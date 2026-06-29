@@ -1,6 +1,6 @@
-# When Identity is Unknown: Self-Generated Personality Enables Stronger Anonymous Role-Playing
+# Rethinking Role-Playing Evaluation: Anonymous Benchmarking and a Systematic Study of Personality Effects
 
-**When Identity is Unknown: Self-Generated Personality Enables Stronger Anonymous Role-Playing**
+**Rethinking Role-Playing Evaluation: Anonymous Benchmarking and a Systematic Study of Personality Effects**
 Ji-Lun Peng, Yun-Nung Chen — National Taiwan University, 2026
 
 [![arXiv](https://img.shields.io/badge/arXiv-2603.03915-b31b1b.svg)](https://arxiv.org/abs/2603.03915)
