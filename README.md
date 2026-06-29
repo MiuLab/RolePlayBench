@@ -1,6 +1,7 @@
 # Rethinking Role-Playing Evaluation: Anonymous Benchmarking and a Systematic Study of Personality Effects
 
 **Rethinking Role-Playing Evaluation: Anonymous Benchmarking and a Systematic Study of Personality Effects**
+
 Ji-Lun Peng, Yun-Nung Chen — National Taiwan University, 2026
 
 [![arXiv](https://img.shields.io/badge/arXiv-2603.03915-b31b1b.svg)](https://arxiv.org/abs/2603.03915)
@@ -20,8 +21,8 @@ Our results show that incorporating personality information consistently improve
 
 The datasets and codebases used for these experiments include:
 
-1. **[CharacterEval](https://github.com/morecry/CharacterEval)**: A Chinese benchmark designed for evaluating role-playing conversational agents. Task: response generation.
-2. **[RoleAgentBench](https://huggingface.co/datasets/RoleAgent/RoleAgentBench)**: A benchmark for evaluating English role-playing agents. Task: response generation.
+1. **[CharacterEval](https://github.com/morecry/CharacterEval)**: A Chinese benchmark designed for evaluating role-playing conversational agents.
+2. **[RoleAgentBench](https://huggingface.co/datasets/RoleAgent/RoleAgentBench)**: A benchmark for evaluating English role-playing agents.
 3. **[InCharacter](https://github.com/Neph0s/InCharacter)**: A codebase for acquiring characters' personalities.
 
 For experimental purposes, we made slight modifications to the code and data in the repositories above to support our anonymous evaluation and personality-augmented RPA. If you would like to access the original code and data from those repositories, please refer to the links above.
@@ -37,7 +38,7 @@ uv sync
 ### Add config
 Fill in the API keys in `config.json` to enable the corresponding LLMs.
 
-### Download datasets
+### Download the reward model
 Download **[BaichuanCharRM](https://huggingface.co/morecry/BaichuanCharRM)** and place it in `./CharacterEval` for the evaluation.
 
 ### Reproduce Experiments
