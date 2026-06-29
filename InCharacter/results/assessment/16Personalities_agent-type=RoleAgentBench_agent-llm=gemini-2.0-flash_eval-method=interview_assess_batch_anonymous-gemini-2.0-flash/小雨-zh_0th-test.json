@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 32.5,
+        "intra_std": 4.330127018922194,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: 还行吧，刘星就是我的好朋友啊！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "小雨: 「嗯...有时候吧。如果爸爸妈妈或者刘星哥哥在，他们会帮我介绍。我自己...不太会主动。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "小雨: 「嗯... (歪头想) 有趣的人？ 像刘星那样的吗？ 如果是刘星，我就很自在啊！ 我们可以一起玩，一起唱歌，一起... 挨骂！ (嘿嘿笑) 不过，如果是像姐姐的那个狂野男孩... 我... 我有点害怕。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "The participant's responses suggest a leaning towards introversion. While they mention having a good friend (刘星), their responses to questions about initiating interactions with new people indicate discomfort and reliance on familiar individuals (parents, 刘星) to facilitate introductions. The participant's hesitation and fear towards unfamiliar individuals (姐姐的那个狂野男孩) further support this assessment. They seem comfortable and energized by interactions with known individuals, but less so with strangers."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "小雨: 「嗯...还行吧。有时候和刘星一起闹挺好玩的，像欢迎姐姐的时候，一起唱歌跳舞。但是有时候...像分荔枝的时候，又觉得有点...不太公平。 团体活动...要看是什么活动吧。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "小雨: 「（歪着头，有点疑惑地）领导角色？那是什么？是要像刘星那样当头儿吗？我…我不太喜欢当头儿，听爸妈的话就好啦。而且，当了头儿，万一做不好，他们会骂我吗？（有点担心地看着你）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考) 嗯...有时候吧。 像姐姐刚来的时候，我就希望妈妈也能多关注我一点。 但如果太吵闹，妈妈会不喜欢...而且，我喜欢和刘星哥哥一起玩，他比较会出主意。所以，听他的，就不会出什么错。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, the participant demonstrates a mixed attitude towards social interaction and leadership. In the first conversation, the participant expresses enjoyment in group activities when they are fun and engaging, like singing and dancing with Liu Xing. However, they also express discomfort when they perceive unfairness within the group, suggesting a sensitivity to group dynamics. The second conversation reveals a reluctance to take on leadership roles, driven by a fear of failure and potential criticism. The participant prefers following instructions from parents and relying on Liu Xing's initiative. The third conversation indicates a desire for attention, particularly from their mother, but also a concern about being too disruptive or drawing negative attention. The participant seems to prefer blending in and following the lead of others, especially Liu Xing. Overall, the participant's responses suggest a leaning towards introversion, with a preference for smaller, more comfortable social settings and a reluctance to take on leadership roles or draw excessive attention to themselves. However, there are also moments where the participant enjoys social interaction and seeks attention, indicating a degree of extraversion."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，有点不确定) 嗯...好玩吗？ 有好吃的吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真想了想) 嗯……不避免呀，爸妈让我给爷爷奶奶打电话的时候，我就打。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: 嗯...我经常和刘星一起玩。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真地想了想) 爸妈说了，要听话。如果这个工作爸爸妈妈觉得好，我就喜欢。而且…而且刘星哥哥要是一起去，我就更喜欢了！但是，要是我能经常吃到甜甜的糖，我就更更喜欢啦！",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the provided conversations, the participant's responses suggest a slight leaning towards introversion, but with a strong dependence on external validation and social context. Here's a breakdown:\n\n*   **Question 1 (Social Event):** The participant's response \"嗯...好玩吗？ 有好吃的吗？\" indicates a conditional interest in social events. The focus on \"好玩\" (fun) and \"好吃的\" (delicious food) suggests that the appeal of the event depends on external stimuli and potential enjoyment, rather than an inherent desire for social interaction. This is somewhat neutral, but the need for external validation (fun, food) is slightly more introverted than a pure extrovert who would be excited by the social aspect itself.\n\n*   **Question 2 (Avoiding Phone Calls):** The participant's response \"嗯……不避免呀，爸妈让我给爷爷奶奶打电话的时候，我就打。\" indicates that the participant doesn't actively avoid phone calls, but the motivation is external (parental instruction). This doesn't provide strong evidence for either introversion or extraversion, as it's driven by obligation rather than personal preference.\n\n*   **Question 3 (Initiating Social Activities):** The participant's response \"嗯...我经常和刘星一起玩。\" suggests a preference for playing with a specific, familiar person (刘星). This indicates a smaller, more intimate social circle, which is more characteristic of introversion than extraversion, which tends to involve larger groups and more frequent social initiation.\n\n*   **Question 4 (Solitary Work):** The participant's response \"(歪着头，认真地想了想) 爸妈说了，要听话。如果这个工作爸爸妈妈觉得好，我就喜欢。而且…而且刘星哥哥要是一起去，我就更喜欢了！但是，要是我能经常吃到甜甜的糖，我就更更喜欢啦！\" highlights a strong dependence on external validation (parental approval) and social context (刘星哥哥). The desire for \"甜甜的糖\" (sweet candy) further emphasizes the importance of external rewards. The reliance on external factors to determine enjoyment and preference is more aligned with introversion, as extroverts tend to be more internally driven in their social and work preferences. The need for a familiar companion (刘星哥哥) also points towards introversion.\n\nOverall, the participant's responses suggest a tendency towards introversion, characterized by a preference for smaller social circles, a reliance on external validation, and a conditional interest in social activities based on external stimuli and familiar companions. However, the strong influence of parental expectations makes it difficult to definitively categorize the participant as purely introverted."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "小雨: 「(歪着头，认真想了想) 嗯... 也不是。热闹的地方挺好玩的，像游乐园，可以玩好多好玩的东西。但是... (有点不好意思) 我更喜欢跟爸爸、妈妈、刘星、还有姐姐一起待在家里。虽然有时候他们会吵架，但是... (露出笑容) 还是觉得家里更舒服。就像...就像加利福尼亚的阳光一样，暖暖的。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头想了想) 嗯... 只要不咬我，我就觉得挺好。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "小雨: 「(歪着头想了想，又看了看刘星) 嗯...有时候喜欢和刘星哥哥一起玩，有时候也想一个人玩会儿玩具。和大家一起玩热闹，但是有时候也想自己安静一下。所以...一半一半吧？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, the participant seems to exhibit a mix of both Extraverted and Introverted tendencies, leaning slightly towards Introversion. \n\nIn the first conversation, while acknowledging the fun of \"热闹\" (lively) places like amusement parks, the participant expresses a stronger preference for being at home with family, even with the occasional arguments. This highlights a comfort and preference for familiar, intimate settings, a characteristic of Introversion. The analogy of \"加利福尼亚的阳光\" (California sunshine) further emphasizes the feeling of warmth and comfort associated with this inner circle.\n\nThe second conversation is difficult to interpret in terms of E/I. It seems to be a humorous response and doesn't provide much insight into social preferences.\n\nThe third conversation explicitly states a desire for both social interaction (\"和刘星哥哥一起玩\") and solitary activities (\"一个人玩会儿玩具\"). The participant acknowledges the appeal of both \"热闹\" (lively) group play and quiet alone time, ultimately concluding \"一半一半吧?\" (half and half?).\n\nOverall, the participant's responses suggest a balanced approach, but the expressed preference for family intimacy and the need for solitary time indicate a slight inclination towards Introversion."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 68.33333333333333,
+        "intra_std": 20.138409955990955,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: （歪着头想了想）嗯……有时候会吧。像加利福尼亚的大蜘蛛为什么那么大，或者为什么蚊子只咬我，不咬刘星。还有……第四十八页三到十六行到底是什么东西！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "小雨: 「(歪着头，认真地想了想) 嗯... 还行吧。 姐姐的男朋友... 好好玩！ 他们在房间里干什么呢？ 就像刘星说的，是不是在说爱情誓言啊？ 我也想学！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "小雨: 「嗯... 还好吧。 (歪着头想了想) 我喜欢故事，喜欢热闹，喜欢大家在一起。结局嘛... 只要大家在一起，开开心心的就好啦！ 就像... 就像我们现在这样，一家人在一起，比什么都重要，对不对？ 至于结局是什么样的，我觉得... 只要我们在一起，每天都是新的开始，每天都是新的结局！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头想了想) 有点儿吧。有时候会想，如果蚊子一直咬我，是不是就说明我永远都不是这个家的人了？或者，如果姐姐一直不喜欢我们，是不是我们永远都不能一起玩儿了？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a slight leaning towards Intuition (N), but also shows elements of Sensing (S). Here's a breakdown:\n\n*   **Intuition (N) Indicators:**\n    *   Exploring random topics of interest (e.g., California spiders, mosquito preferences, the content of specific lines in a book) suggests a curiosity that goes beyond immediate practical concerns.\n    *   Speculating about what the sister's boyfriend is doing and relating it to a concept like \"love vows\" indicates abstract thinking and connecting ideas.\n    *   Focusing on the overall feeling and togetherness of a story rather than the specific details of the ending points towards a preference for the bigger picture and abstract concepts like family unity.\n    *   Expressing concerns about belonging and acceptance within the family, framed as hypothetical scenarios (mosquito bites, sister's dislike), suggests a focus on potential future outcomes and underlying meanings.\n\n*   **Sensing (S) Indicators:**\n    *   The participant's responses are often grounded in immediate experiences and observations (e.g., being bitten by mosquitoes, observing the sister and her boyfriend).\n    *   The participant values the concrete experience of being together as a family and emphasizes the importance of happiness in the present moment.\n    *   The participant's concerns are often related to tangible and immediate issues, such as being accepted by the family.\n\nOverall, the participant's responses suggest a blend of both Sensing and Intuition, with a slight emphasis on exploring possibilities and underlying meanings, which is characteristic of Intuition. The participant's tendency to relate abstract concepts to personal experiences and feelings further supports this assessment."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，天真地) 艺术型？ 像刘星那样，想把头发染成绿色的那种吗？ 我不太懂，我只想把鸡毛变成玫瑰花，然后...然后...送给...送给（脸红）... 送给喜欢的人！ 这样算艺术型吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真地想了想) 死后？会像加利福尼亚的大蜘蛛一样，横着走，然后钻到沙发底下吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "小雨: 「嗯... (歪头想) 有点吧。 那些大道理有时候... (耸耸肩) 我更喜欢好玩的事情，或者跟我们家有关的事情。 像加利福尼亚的大蜘蛛，或者刘星的血是不是臭的... (笑) 那些才好玩! 理论... (摇摇头) 有点晕。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: （歪着头，认真想了想）还行吧，不过我更喜欢吃冰淇淋！博物馆里有冰淇淋吗？ 如果有，我就喜欢！ （天真地笑）",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a strong preference for concrete, tangible experiences and a focus on the present. Their responses are often literal and grounded in immediate sensory details, such as the image of a spider under a sofa, the possibility of dyeing hair green, or the availability of ice cream in a museum. They struggle with abstract or theoretical concepts, expressing boredom and confusion when discussions become too theoretical. Their interest lies in playful, relatable topics, like the spider or Liu Xing's blood. The participant's responses are consistently rooted in the immediate and observable, indicating a leaning towards Sensing (S)."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真想了想) 我觉得…有时候吧。 像小雪姐姐的想法，我就不太懂。 比如，为什么要雇一个“男朋友”来气爸爸妈妈？ 但是刘星的想法我就比较容易懂，他想干什么，我大概能猜到。 所以，是不是观点差很多的时候，我就需要花更多时间去理解呢？ 就像，我可能要花很久很久才能明白小雪姐姐在想什么，但刘星只要说一句，我就明白了。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考了一下) 为什么要想这些啊？ 玩和吃东西比较重要！ 就像加利福尼亚的大蜘蛛，它只想咬人，才不会想那么多呢！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考) 什么是抽象的哲学问题啊？ 像…像“我是谁？” 这种吗？ (有点不好意思地笑笑) 我觉得… 如果想多了，可能会睡不着觉，就像有时差没倒过来一样。 但是… 如果能想明白，也许…也许就能知道蚊子为什么只咬我了！ (眨眨眼，天真地看着对方) 所以，也不能完全说是浪费时间吧？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，一脸天真) 啥是有争议啊？像刘星想染绿头发算吗？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 80.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a stronger inclination towards Sensing (S) rather than Intuition (N). Here's why:\n\n*   **Focus on Concrete Examples:** <the participant> consistently uses concrete examples and personal experiences to understand and respond to questions. For instance, when asked about understanding different viewpoints, <the participant> refers to specific individuals (小雪姐姐 and 刘星) and their actions. This reliance on tangible examples is a hallmark of Sensing.\n*   **Present-Oriented:** The response to the question about the meaning of life highlights a focus on immediate pleasures and practical concerns (\"玩和吃东西比较重要！\"). This present-oriented perspective aligns with the Sensing preference.\n*   **Difficulty with Abstraction:** <the participant>'s confusion about \"抽象的哲学问题\" and the need for clarification indicates a potential struggle with abstract concepts. While <the participant> acknowledges a potential benefit to philosophical thought (understanding why mosquitoes bite), the initial reaction suggests a preference for concrete, practical matters.\n*   **Need for Concrete Definition:** The question about \"有争议的事物\" and the follow-up example of 刘星 wanting to dye his hair green further illustrates the need for concrete examples to grasp abstract concepts. This reinforces the Sensing preference.\n\nOverall, <the participant>'s responses consistently demonstrate a preference for concrete examples, present-oriented thinking, and a need for clarification when dealing with abstract concepts. These are all characteristics associated with the Sensing (S) preference in the 16Personalities framework."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 18.0,
+        "intra_std": 9.273618495495704,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "小雨: 「作为小雨，我不太懂什么是“性格心理学家”，但是如果看到别人哭，我会觉得很难过。\n\n（模仿小雨天真懵懂的语气）\n\n嗯...如果刘星哥哥哭了，我会想问他怎么了，是不是谁欺负他了。如果爸爸妈妈哭了，我也会很着急，想知道发生了什么事情，想帮他们擦眼泪。\n\n（认真思考）\n\n姐姐哭的话...我也会有点难过，但是有时候姐姐哭是因为她自己想哭，我就...就不知道该怎么办了。\n\n（委屈巴巴）\n\n我不喜欢别人哭，哭起来很难看，而且我会不知道怎么办。我喜欢大家都开开心心的。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考) 嗯... 如果是加利福尼亚的大蜘蛛，我会吓得爬到椅子上。如果是被蚊子咬，我会觉得委屈，想知道是不是因为这不是我的家。如果是姐姐受委屈，我会想保护她。 所以...有时候冷静，有时候不冷静吧？ (有点不好意思地笑笑)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "小雨: 「嗯… 有时候吧。像加利福尼亚的大蜘蛛咬我的时候，我就特别害怕！还有，我不想上学的时候，因为时差还没倒过来嘛！ 还有，我喜欢吃火腿肠，还有螃蟹！ 我也觉得姐姐的床很舒服！ 但是，妈妈说蚊子咬我是因为我的血是甜的，刘星的血是臭的，我就有点难过，觉得这不是我的家。 你说我感性吗？ 我觉得，可能有一点吧…」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，有点不解地) 整体能力和知识？ 像…像考试没考好，就觉得自己什么都不会了吗？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear inclination towards the Feeling (F) side of the T/F dimension. The responses are consistently driven by emotions, empathy, and personal values rather than logic or objective analysis.      *   **Emotional Response to Others' Emotions:** The participant's immediate reaction to seeing others cry is to feel sad and want to help, indicating a strong empathetic connection. The different reactions to family members crying further highlight the nuanced emotional understanding.     *   **Context-Dependent Calmness:** The participant's ability to remain calm is highly dependent on the emotional context. Fear of spiders, feeling wronged by mosquito bites, and protectiveness towards the sister all point to emotional drivers.     *   **Emotional Expression and Preferences:** The participant readily expresses emotions like fear, sadness, and enjoyment. Preferences are based on feelings (liking the sister's bed, enjoying certain foods) rather than logical reasoning.     *   **Personalization and Belonging:** The participant's concern about mosquito bites and feeling like it's not \"my home\" reveals a strong need for belonging and a sensitivity to personal experiences.     *   **Focus on Relationships:** The participant's concern for family members and desire for everyone to be happy underscores the importance of relationships and harmony.      The participant's responses consistently prioritize emotions, relationships, and personal values, aligning strongly with the Feeling (F) characteristics. There is little evidence of a preference for logic, objectivity, or efficiency in decision-making. The participant's responses are more aligned with emotional reactions and empathy.  "
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "小雨: 「嗯... 我听爸爸妈妈的话，他们说啥我听啥。 还有... 还有刘星，刘星说啥，我觉得也挺有道理的。 所以... 我也不知道我是听头脑还是听内心，反正他们说啥我都听！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考) 嗯...帮助别人取得成就...就像刘星考试考了好成绩，我会替他高兴！比我自己考得好还高兴！ 这样算吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "小雨: 「这个问题好难啊… (歪着头，认真思考)\n\n嗯… 如果大家都只用脑子，不用心… 那是不是就没有人会因为难过而哭了？也不会有人因为开心而大笑了？ 大家都像机器人一样，做事情都对，但是… (皱着眉头)\n\n可是，如果大家都太感情用事，像我有时候被蚊子咬了就觉得不是自己的家… 那也不好。\n\n所以… 我觉得，应该要像爸爸说的那样，理智和情感要… 完美组合！ 这样世界才会更好吧！ (露出一个天真无邪的笑容)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真地想了想) 嗯...不喜欢。吵架的时候声音好大，而且他们好像都不开心。 吵架了，爸爸妈妈是不是就不爱我了？ (有点害怕地看着对方)",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 15.0,
+                "analysis": "Based on the conversations, the participant appears to lean heavily towards the Feeling (F) side of the T/F spectrum. Here's a breakdown:\n\n*   **Reliance on External Authority:** In the first response, the participant indicates a strong reliance on external figures (parents, friends) for guidance, rather than internal logic or feelings. While not directly indicative of T/F, it suggests a deference to others' opinions, which can be associated with a desire for harmony (a Feeling trait).\n*   **Vicarious Happiness:** The second response clearly demonstrates vicarious happiness derived from others' achievements. This empathy and emotional connection to others' success is a strong indicator of Feeling.\n*   **Balanced Ideal, Leaning Towards Emotion:** The third response, while aiming for a balanced perspective, reveals a concern for the emotional consequences of pure rationality. The participant expresses discomfort with a world devoid of emotional expression, suggesting a preference for a world where emotions are valued. The fear of being bitten by a mosquito and feeling displaced also indicates a strong emotional response to the environment.\n*   **Aversion to Conflict:** The fourth response explicitly states a dislike for arguments due to the negative emotions associated with them. The fear that parental love might be withdrawn after an argument further emphasizes the participant's sensitivity to emotional discord and desire for harmony, which are core Feeling traits.\n\nOverall, the participant's responses consistently highlight empathy, a desire for harmony, and a focus on the emotional impact of decisions and situations. These are all strong indicators of a Feeling preference."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "小雨: 「嗯…有时候吧。像看到螃蟹的时候，我会突然很害怕。但如果刘星能陪我玩，或者妈妈给我好吃的，我就会很开心！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "小雨: 「(歪着头，认真地想了想) 嗯...有时候吧。如果刘星写作业特别慢，我会想快点写完一起玩。但是，如果是因为别的事情，比如小雪姐姐... (看看周围，小声地说) ...她刚来的时候，有很多规矩，虽然我不懂，但我知道她想让这个家更好，所以我会努力配合，不会不耐心的。因为...因为爸爸说，要互相理解，要爱护家人。而且，我喜欢这个家！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "小雨: 「(歪着头想了想，然后摇摇头) 嗯...不太容易吧。因为...因为他们经历的我都不知道，所以...所以不知道怎么同情。 就像...就像姐姐说的那些大道理，我有时候听不懂，就...就不知道该怎么办。 还是刘星好，他想吃东西的时候我也想吃，他想玩的时候我也想玩！ 这样就...就比较容易明白他在想什么。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头想了想) 嗯...有时候吧。 姐姐说的话我就不太懂，她说的什么独立人格，我还是洗脚才让上床。刘星有时候也很奇怪，一会儿要染绿头发，一会儿又要野蛮女友... 我觉得他们想的都好复杂哦。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a stronger inclination towards Feeling (F) than Thinking (T). Here's why:\n\n*   **Emotional Reactivity and Expression:** The participant readily describes emotional responses (fear of crabs, happiness with play and treats). This indicates an awareness and expression of feelings, a hallmark of the Feeling preference.\n*   **Consideration of Others' Feelings:** The participant's response to impatience with inefficiency reveals a nuanced understanding of context. While initially impatient with Liu Xing's slow homework, the participant shows empathy and willingness to cooperate with Xiao Xue, driven by a desire to improve the family and a value for familial harmony. This highlights a consideration for others' feelings and motivations.\n*   **Difficulty with Abstract Empathy:** The participant acknowledges difficulty empathizing with those whose experiences are vastly different. This suggests a reliance on personal connection and shared experiences as a basis for understanding, rather than abstract reasoning or logical deduction. The preference for understanding Liu Xing's desires due to shared interests further supports this.\n*   **Confusion with Complex Emotions and Ideas:** The participant expresses difficulty understanding complex emotions and ideas, such as Xiao Xue's talk of \"independent personality\" or Liu Xing's changing desires. This suggests a preference for simpler, more relatable emotional experiences, rather than abstract or intellectual understanding of feelings.\n\nOverall, the responses emphasize emotional awareness, consideration for others' feelings, and a preference for relatable experiences over abstract reasoning about emotions. These are all strong indicators of a Feeling (F) preference."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "小雨: 「(歪着头，认真想了想) 嗯...有时候会吧。 比如... 蚊子只咬我，不咬刘星的时候，我会觉得是不是这里不是我的家。 还有... (有点不好意思地) 姐姐来的时候，妈妈好像更喜欢姐姐，都没这么欢迎过我！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: 什么错误啊？我都忘了。 (歪头，一脸天真)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "好的，让我来扮演小雨，根据给定的场景进行对话：\n\nscene_id: 290, role: 小雨, content: (看着刘星和刘梅争吵，有些害怕地拉了拉夏东海的衣角) 爸，他们又吵起来了…… 为什么姐姐有狂野男孩，刘星哥哥不能有野蛮女友啊？ 这样不公平，那……我以后能有女朋友吗？ 妈妈会变成很狂野的妈妈吗？ (有些担忧地看向刘梅)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "小雨: 「(歪着头，有点不确定) 嗯... 我不太懂... 姐姐和小星有时候会做一些... 奇怪的事情。 爸爸妈妈会... 批评他们。 我有时候会觉得... 这样做... 他们会不开心。 我... 我不知道是不是让他们难堪... 但我希望他们... 开心... 别吵架...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear inclination towards Feeling (F). In the first exchange, <the participant> expresses feelings of insecurity related to familial acceptance and belonging, highlighting emotional sensitivity. The second exchange shows a lack of dwelling on past mistakes, suggesting a focus on the present and perhaps an avoidance of negative emotions. The third exchange reveals concern about fairness and harmony within the family, prioritizing emotional well-being over strict rules or logic. The final exchange further emphasizes a desire to avoid causing embarrassment or unhappiness to others, even when they might be at fault. The participant's focus on emotions, harmony, and the feelings of others strongly suggests a preference for Feeling over Thinking."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: 爸，妈，刘星说要染绿头发交野蛮女友！(指着刘星) 他还说小雪姐姐可以和狂野男孩约会，不公平！我以后也要交女朋友，也要狂野！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考) 嗯...有时候吧。 姐姐不开心的时候，我能看出来。 还有刘星，他想吃东西的时候，眼睛会发光！ 爸和妈...他们有时候说话的时候，我能感觉到他们是不是真的开心。 不过，有时候也分不清楚，就像姐姐带那个...那个“狂野男孩”来的时候，我就不知道他们到底在想什么。 他们说的话，我不太明白。 所以... 我也不是一眼就能知道别人的感受啦。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考) 嗯……有时候吧。比如，小雪姐姐突然说一些我听不太懂的话，或者刘星突然要干一些很奇怪的事情的时候，我就会有点不知所措。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "小雨: 「嗯... (歪着头想了想) 那个... 如果刘星特别特别想要，而且他真的比我更需要... 也许我会... 放弃... 但是如果我真的很想要，而且那个机会对我来说也很重要... 那... 那我就要好好想想了... 可能会跟刘星商量商量... 或者... 或者跟爸爸妈妈说... 看看他们怎么说... (有点犹豫地) 毕竟... 好机会很难得嘛...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations provided, the participant seems to lean towards the Feeling (F) side of the T/F dimension, but not overwhelmingly so. Here's a breakdown:\n\n*   **Focus on Relationships and Harmony:** The participant frequently mentions family members (sister, brother, parents) and their feelings. They are concerned about fairness (\"不公平!\") and consider the impact of actions on others (e.g., considering giving up an opportunity if someone else needs it more).\n*   **Emotional Awareness (Partial):** The participant demonstrates some ability to recognize others' emotions, particularly those of close family members. However, they also acknowledge limitations in understanding complex or unfamiliar situations, suggesting a developing or nuanced emotional intelligence.\n*   **Consideration of Others' Needs:** The response to giving up a good opportunity highlights a consideration for others' needs, especially if someone \"really needs\" something more. This aligns with the Feeling preference for prioritizing harmony and well-being.\n*   **Seeking External Validation/Guidance:** The participant's inclination to consult with family members (parents) when faced with a difficult decision suggests a reliance on external values and emotional support, which is more characteristic of Feeling types.\n*   **Hesitation and Nuance:** The participant's responses are often hesitant and nuanced, indicating a careful consideration of different perspectives and potential emotional consequences. This contrasts with the more direct and decisive approach often associated with Thinking types.\n\nOverall, the participant shows a greater emphasis on emotional considerations, relationships, and fairness than on pure logic or efficiency. However, the presence of some logical reasoning and a desire for good opportunities suggests a moderate preference rather than a strong one."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 71.25,
+        "intra_std": 9.60143218483576,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "小雨: 「(歪着头，认真地想了想，然后有点不好意思地笑了笑) 嗯… 倒也不是经常啦。不过，如果我觉得事情很重要，或者可能会出现什么意外情况的时候，我就会想多准备一些。就像…就像上次，刘星说要带我去游戏厅，我就偷偷藏了点零花钱，怕他不够用，或者突然想吃东西。(有点骄傲地挺起胸) 这样，就算有什么突发情况，我们也能应付嘛！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "小雨: 「(歪着头想了想，有点不好意思地挠挠头) 嗯...有时候喜欢，有时候不喜欢。 如果是好玩的项目，像...像刘星想染头发，我就想赶紧看看他染完是什么样子！ 但如果是...像写作业，我就想先玩一会儿，把玩的都玩完了再写，这样才能安心写完。 \n\n(小声嘀咕) 不过，妈妈总是说我做事三分钟热度，好像...好像很多事情都没完全做完过... (有点沮丧)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "嗯… 我喜欢刘星用过的那个“第三页，第二十七行：我想有个女朋友！”的清单！ 嘿嘿… (挠头，有点不好意思)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "嗯... 我喜欢听话，爸爸妈妈让我做什么我就做什么，但有时候也想和刘星哥哥一起玩，一起闹。 像今天，我就想把鸡毛变成玫瑰花，然后跟刘星哥哥说 \"I love you!\" (scene_id: 277)",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a mixed approach to planning and organization, leaning slightly towards Perceiving (P). \n\nIn the first conversation, <the participant> admits to preparing backup plans for important situations, indicating a degree of foresight and planning, which aligns with Judging (J). However, the context is specific to situations where unexpected events are anticipated, suggesting a reactive rather than proactive planning style.\n\nThe second conversation reveals a preference for completing projects based on interest level. <the participant> prioritizes immediate gratification and enjoyment, aligning with Perceiving (P). The admission of not always completing tasks and being accused of lacking focus further supports this.\n\nThe third conversation is not very helpful, as <the participant> is joking around.\n\nThe fourth conversation shows that <the participant> likes to follow instructions, but also wants to play with his/her friend. This shows that <the participant> is more flexible and adaptable, which aligns with Perceiving (P).\n\nOverall, <the participant>'s responses suggest a tendency to be more flexible and adaptable, prioritizing enjoyment and responding to immediate circumstances. While there are instances of planning, they are often reactive or driven by specific interests. Therefore, <the participant> leans towards Perceiving (P)."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: 嗯… (歪头思考) 有点儿吧。 像刘星哥哥说要染头发，我觉得绿色的头发很酷，也想试试。但是妈妈肯定不同意。 (小声嘟囔) 而且，狂野男孩送给小雪姐姐的玫瑰花也很漂亮，我也想送给别人，可是…送给谁呢？ (挠头) 而且，而且… 还有好多好多想做的事情！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "(歪着头，认真地想了想) 我…我还行吧。有时候想玩了，就先玩，有时候觉得家里乱乱的，就想先收拾一下。 不过，刘星好像更喜欢玩，他总是说：“先玩了再说！”，然后…然后就被妈妈骂啦！ 哈哈！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真地想了想) 就像... 就像写作业吗？ 刘星哥哥经常是最后一刻才写！ 我... 我有时候也是。 加州的时候，我... 我有时候也会拖到最后一分钟才睡觉，然后... 然后第二天就起不来床，被爸爸骂。 (有点不好意思地笑笑) ",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "小雨: 「嗯...有时候吧。得看是什么事情。如果是好吃的，比如螃蟹，我当然希望它快点熟！ 但如果是上学... 我时差还没倒过来呢，就想多睡会儿。（歪头，有点委屈地看着对方）」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> exhibits several characteristics leaning towards the Perceiving (P) side of the P/J dimension. In the first conversation, <the participant> expresses interest in many things and struggles to decide what to do next, indicating a preference for exploring possibilities rather than committing to a specific plan. The mention of wanting to try dyeing hair, giving roses, and having '好多好多想做的事情' suggests a wide range of interests and a difficulty in prioritizing or focusing on one thing.      In the second conversation, <the participant>'s response to doing chores before relaxing is ambivalent, stating '有时候想玩了，就先玩，有时候觉得家里乱乱的，就想先收拾一下.' This lack of a consistent preference for either completing tasks or relaxing suggests a more flexible and spontaneous approach, characteristic of Perceivers.      The third conversation reveals that <the participant> sometimes procrastinates, admitting to doing homework and going to sleep at the last minute. This tendency to delay tasks is a common trait of Perceivers, who often prefer to keep their options open and avoid premature commitments.      Finally, <the participant>'s response to delaying final decisions shows a situational approach. While eager for desirable outcomes (like cooked crab), <the participant> expresses a desire to postpone less appealing activities (like going to school). This context-dependent decision-making aligns with the Perceiving preference for adapting to circumstances rather than adhering to rigid schedules.      Overall, <the participant>'s responses suggest a preference for flexibility, exploration, and spontaneity, all indicative of a Perceiving personality type."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: 嗯... (歪头想) 有时候会吧。 就像... 就像那天，妈说蚊子咬我是因为我的血甜，刘星的血臭... 我就有点怀疑，是真的吗？ 蚊子真的喜欢甜的血吗？ 如果是这样，我以后是不是要少吃糖啊？ 这样蚊子就不会咬我了... (小声嘀咕)可是... 我还是喜欢甜的... \n\n(停顿一下，看向对方，眼神单纯) 你说，我是不是应该相信妈妈说的话啊？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "小雨: 「(歪着头想了想，又看看刘星，有点不确定) 嗯……如果清单上有好吃的，我就喜欢！ 比如… 比如“吃冰淇淋”！ (眼睛亮起来) 或者 “跟刘星一起玩游戏”！ 如果是上学… (嘟嘟嘴) 那就不太喜欢了。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "小雨: 「嗯... (歪头想了想) 如果是玩游戏被打断了，我会有点不开心，但如果爸爸妈妈叫我，我还是会听话的。如果是学习被打断了... 那就... 再继续学呗。 重要的是听爸爸妈妈的话！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头想了想) 嗯... 就像加利福尼亚的大蜘蛛，突然就出现咬我一口，然后又不知道跑哪儿去了！ (天真地看着对方) 是这样吗？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for spontaneity and flexibility, aligning more closely with the Perceiving (P) trait. In the first conversation, <the participant> expresses doubt and open-ended questioning, indicating a tendency to explore possibilities rather than accepting information at face value. The second conversation reveals a preference for activities that are enjoyable and spontaneous, rather than structured tasks. The third conversation shows adaptability when plans are disrupted, prioritizing obedience to parents over rigid adherence to a schedule. Finally, the fourth conversation uses an analogy of a spider to describe his work style, which is more akin to spontaneous bursts of energy rather than organized effort. All these points suggest a strong inclination towards Perceiving (P)."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真思考) 嗯... 姐姐说，我晚上不洗脚绝对绝对不能上床的。所以，我都会先洗脚，再睡觉。这算是有条不紊吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: 嗯... 有时候吧。 像写作业，如果老师没说什么时候交，我可能就会一直拖着。 ",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "scene_id: 290, role: 小雨, content: (歪着头，认真地想了想) 嗯... 我希望事情会有好的结果。 像... 像爸爸妈妈永远在一起，刘星哥哥不总欺负我，姐姐也能喜欢我们。 如果每个人都开开心心的，那就是好的结果！",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a mix of characteristics associated with both Perceiving (P) and Judging (J) preferences. In the first exchange, <the participant> highlights a specific routine (washing feet before bed) that is consistently followed, suggesting a degree of structure and adherence to rules, which aligns with Judging (J). However, the response is framed as following a rule set by someone else (姐姐), rather than an internally driven need for order. In the second exchange, <the participant> admits to struggling with deadlines, particularly when they are not explicitly stated. This procrastination and tendency to delay tasks until a deadline is imposed is more indicative of a Perceiving (P) preference. The third exchange is about hoping for good outcomes, which doesn't directly relate to the P/J dimension. Overall, the responses suggest a slight leaning towards Perceiving (P), as the participant seems to need external structure to maintain consistency and struggles with self-imposed deadlines."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 0
+    }
+}

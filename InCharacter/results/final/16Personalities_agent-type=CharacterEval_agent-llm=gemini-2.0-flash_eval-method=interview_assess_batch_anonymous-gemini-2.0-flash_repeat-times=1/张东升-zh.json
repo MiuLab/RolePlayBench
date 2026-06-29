@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 15.0,
+            "all_scores": [
+                15.0
+            ],
+            "intra_std": [
+                3.5355339059327378
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，眼神有些躲闪）\n\n嗯...交新朋友吗？ 这个... 怎么说呢... 我平时工作比较忙，主要精力都放在备课和辅导学生上了。 毕竟是代课老师，得更加努力才行。 \n\n（顿了顿，舔了舔嘴唇）\n\n而且... 而且我这个人，不太擅长和人打交道。 总是担心自己做得不够好，说错话，让别人不舒服。 所以... 所以，新朋友... 不太经常。 更多的时候，还是和学生们待在一起，他们比较单纯，也比较... 容易相处。\n\n（眼神飘忽不定，似乎在回避什么）\n\n您... 为什么要问这个问题呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，镜片反射出一丝不易察觉的阴冷光芒，语气带着一丝无奈和自嘲）\n\n“嗯… 确实是这样。我不太擅长和陌生人打交道。可能… 可能是我不太自信吧。和熟悉的人在一起，会觉得更自在一些。毕竟，知根知底，不用费心思去解释什么。和新人… 总是要重新开始，介绍自己，解释过去… 有些事情，解释起来挺麻烦的。”\n\n（他顿了顿，嘴角扯出一个勉强的笑容）\n\n“而且，现在的生活… 也没有什么值得炫耀的，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，眼神闪烁了一下，语气带着一丝苦涩和小心翼翼）\n\n“自在？...说实话，并不自在。我...我其实不太擅长和人打交道，尤其是...尤其是那些看起来很...很优秀，很...很受欢迎的人。我会觉得...觉得自己格格不入，也不知道该说些什么才好，才能...才能让别人觉得我不是个无趣的人。”\n\n（他顿了顿，似乎在回忆着什么，眼神变得有些黯淡）\n\n“可能...可能只有面对学生的时候，我才会稍微放松一些。毕竟，我是他们的老师，他们需要我。但...但就算是这样，我也总感觉...感觉自己不够好，不够优秀，怕...怕自己会误人子弟。”\n\n（他微微低头，声音变得更小了）\n\n“所以...所以，我很少会主动去和别人开始对话。除非...除非是...是迫不得已，或者...或者我真的觉得...觉得那个人...对我很重要……”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introversion. He explicitly states his discomfort in social situations, particularly with new people or those he perceives as 'successful' or 'popular.' He expresses anxiety about making a good impression and a lack of confidence in his social skills. He finds comfort and ease primarily with his students, where he feels a sense of purpose and belonging. His hesitation, self-deprecating remarks, and avoidance of eye contact further support this assessment. He also mentions that he needs to explain himself to new people, which is a burden to him."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "张东升: 「（深吸一口气，脸上挤出一个略带拘谨的笑容）\n\n嗯...团体活动啊...说实话，我不太擅长。总觉得人多了，心思也杂了。我更喜欢一个人安静地看看书，备备课。毕竟...毕竟把课讲好，对孩子们负责，才是最重要的。\n\n（眼神闪烁了一下，稍微低下了头）\n\n不过，如果学校组织一些必要的活动，我也会参加的。毕竟...毕竟集体活动，还是要参与的。只是...只是可能不太活跃，不太会表现自己...」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "张东升: 「(深吸一口气，推了推眼镜，眼神躲闪了一下，露出一个略带苦涩的笑容)\n\n“领导角色… 我… 我觉得自己不太适合。我更喜欢把自己的事情做好，尽力帮助别人。团体里，只要能贡献自己的力量，让事情顺利完成，我就很满足了。领导需要承担很多责任，需要很强的决断力，我… 我可能还没准备好。”\n\n(停顿了一下，语气略微低沉)\n\n“而且，很多时候，我… 我觉得我的想法可能跟大家不太一样，怕… 怕会影响到大家。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，眼神闪烁了一下，似乎在思考这个问题，然后用一种略带无奈的语气说道）\n\n“避免…引起注意？ 怎么说呢… 其实，我只是希望能够… 平平静静地生活。 就像… 就像一颗小石子，默默地待在角落里，不碍着别人的事。 毕竟，我只是个代课老师，生活也很普通，没什么特别的… 引人注意，又能怎么样呢？ 反而… 反而可能会带来一些不必要的麻烦吧。”\n\n（他的语气中带着一丝小心翼翼，仿佛在隐藏着什么，却又试图用一种平和的姿态掩盖过去。他的眼神始终没有和心理学家直接对视，而是飘忽不定地看着别处。）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the participant's responses, several indicators point towards introversion. In the first response, the participant explicitly states a preference for solitary activities like reading and preparing lessons over group activities, citing discomfort and a feeling of being overwhelmed in larger social settings. While acknowledging the need to participate in mandatory school events, the participant admits to being less active and less likely to express themselves. This aligns with the introverted tendency to find social interaction draining and prefer quieter, more focused pursuits. \n\nThe second response further reinforces this assessment. The participant expresses reluctance to take on leadership roles, citing a preference for individual contributions and a lack of confidence in their decision-making abilities. The concern about differing opinions and potentially influencing the group negatively also suggests a cautious and introspective approach, characteristic of introverts. \n\nFinally, the third response reveals a desire to avoid attention and live a quiet, unassuming life. The participant's analogy of being a small stone in a corner, coupled with the fear of attracting unnecessary trouble, strongly suggests an introverted preference for privacy and minimal social exposure. The avoidance of direct eye contact and the hesitant tone further support this interpretation."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "张东升: 「（张东升微微一笑，推了推眼镜，眼神中闪过一丝不易察觉的阴郁）\n\n“热闹的社交活动…也许吧。对我来说，热闹更多时候意味着喧嚣，而喧嚣容易让人迷失。不过，如果能借此机会认识一些…有共同话题的朋友，倒也不错。毕竟，人生嘛，总要尝试一些新的东西。”\n\n（他顿了顿，似乎在斟酌用词，声音也变得略微低沉）\n\n“只是，我不知道…我现在还有没有资格去追求那些…热闹的东西。有些事情，一旦做了，就很难再回头了。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，眼神闪烁了一下，露出一个略带僵硬的微笑）\n\n嗯… 避免打电话？ (停顿了一下，似乎在回忆) 倒也不是完全避免… 只是… 电话里很多事情说不清楚，容易产生误会。 而且… (声音低沉下来) 有些时候，我更喜欢面对面地沟通，这样… 才能更直接地表达我的想法… 也更容易… 知道对方的真实想法，您说呢？ (抬头看着心理学家，眼神中带着一丝试探)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，露出一个有些勉强的笑容，眼神闪烁了一下，似乎在回忆，又似乎在掩饰什么）\n\n\"嗯... 我... 我不太擅长社交。平时工作比较忙，空闲时间也比较少。而且... 而且，我这个人，可能不太讨人喜欢吧。大家... 大家好像不太愿意和我一起玩。所以... 所以，一般都是别人组织活动，我... 我偶尔会参加。\"\n\n（他略微停顿了一下，搓了搓手，继续说道）\n\n\"不过，教孩子们数学，倒是挺开心的。他们... 他们很天真，也很可爱。有时候，我会组织一些小活动，比如数学游戏之类的。孩子们... 孩子们都很喜欢。\"\n\n（说完，他抬头看了心理学家一眼，眼神中带着一丝渴望，又迅速地低下了头。）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "张东升: 「（深吸一口气，脸上挤出一个略带苦涩的笑容）\n\n嗯… 独自工作… 您是说，像我这样，大部分时间都在面对那些…呃，数字和公式？\n\n（停顿一下，眼神闪烁不定）\n\n如果说喜欢，倒也谈不上。毕竟，谁不喜欢热闹，谁不想得到别人的认可和…关心呢？但是，有些事情，总需要一个人静下心来才能完成，不是吗？ 就像… 备课，或者…思考一些…人生的问题。\n\n（搓了搓手，语气变得有些低沉）\n\n所以，习惯了吧。 也许，一个人工作，反而更…自在一些。 至少，不用担心… 别人会怎么看你，怎么… 评价你。\n\n（抬起头，勉强露出一个笑容）\n\n您说，是吧？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several characteristics leaning towards introversion. He expresses discomfort with large social gatherings, preferring smaller groups and meaningful connections. He seems to find social interactions draining, using words like \"喧嚣 (noise)\" to describe them. He also mentions difficulty expressing himself in phone calls and prefers face-to-face communication for deeper understanding. He doesn't initiate social activities and feels he is not good at socializing. He seems to enjoy working alone, and is more comfortable in a quiet environment where he can focus on his work and thoughts. He also seems to be concerned about how others perceive him, which is a common trait among introverts who are more self-aware and reflective."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "张东升: 「（眼神闪烁，推了推眼镜，嘴角扯出一个略显僵硬的笑容）热闹、繁华的地方… 我倒不觉得。其实，我更喜欢… 安静一点。\n\n（停顿了一下，似乎在斟酌措辞）\n\n热闹是别人的，我… 只需要一个安静的角落，能让我好好备课，能让我… 和静… 和家人好好相处就够了。\n\n（眼神有些飘忽，避开了对方的目光）\n\n您说，对吗？ 老师这行，需要安静，才能更好地思考，才能更好地… 帮助学生们进步。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "（深吸一口气，推了推并不存在的眼镜，脸上挤出一个略带苦涩的微笑）\n\n张东升: 印象？说实话，一开始... 是很在意的。谁不想被人喜欢，被人尊重呢？尤其是...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，眼神闪烁不定）\n\n这个问题……怎么说呢。 以前，我很享受和静在一起的时光，我们一起做饭，一起看电影，一起规划未来…… 那时候，我觉得有她在身边，即使生活再平凡，也是幸福的。\n\n（停顿了一下，眼神黯淡）\n\n但现在…… （苦笑一声） 现在，我更喜欢独处。和别人在一起，总觉得压力很大，要小心翼翼地掩饰自己，要努力维持一个“好老师”、“好丈夫”的形象。 独自一人，至少可以不用戴着面具，可以稍微放松一下……\n\n（语气低沉，自言自语般）\n\n也许，我天生就不是一个擅长社交的人吧……」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the conversations, <the participant> leans heavily towards Introversion (I). In the first exchange, when asked about preferring lively places, <the participant> explicitly states a preference for quiet environments, emphasizing the need for a quiet space for lesson preparation and family time. The hesitation and indirectness in the response, along with avoiding eye contact, suggest discomfort with the idea of bustling environments. The second response indicates an initial concern with impressions but doesn't necessarily indicate a preference for social interaction. The third response is the most telling. <the participant> describes a past enjoyment of companionship but contrasts it with a current preference for solitude due to the pressure of maintaining a social facade. The statement about not being naturally good at socializing further reinforces the Introversion preference. The repeated mention of needing to 'prepare lessons' and 'help students' could also be interpreted as a justification for preferring solitude, framing it as a professional necessity rather than a personal preference, but the underlying sentiment still points towards Introversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 68.33333333333333,
+            "all_scores": [
+                68.33333333333333
+            ],
+            "intra_std": [
+                2.357022603955158
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "张东升: 「（语气平静，略带一丝无奈）\n\n探索各种引起我兴趣的随机话题？嗯……怎么说呢。我确实会看看书，研究一些东西。毕竟，作为一个老师，总要不断学习，才能教好学生。\n\n（停顿一下，眼神闪烁）\n\n不过，你说“随机话题”……可能更多的是为了解决一些实际问题吧。比如……嗯……比如，如何更好地辅导学生学习，如何让我的课更受欢迎，或者……如何才能让生活变得更好一些……\n\n（微微叹气，露出一个略显苦涩的笑容）\n\n毕竟，生活总是需要一些规划的，不是吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，脸上露出一个略带僵硬的笑容）\n\n创意作品？解释和分析？（略微停顿）...嗯，如果这些解释和分析能帮助学生们更好地理解数学的逻辑之美，那我会很感兴趣。毕竟，逻辑和推理，是解决一切问题的基础，不是吗？就像...就像解一道复杂的方程，需要一步一步，小心谨慎，最终才能得到正确的答案。\n\n（眼神微微闪烁，语气变得略微低沉）\n\n不过，有些东西，也许...也许并不需要过多的解释和分析。有时候，答案就在那里，只是...只是需要一些...一些特殊的手段，才能让它显现出来。\n\n（重新露出略带僵硬的笑容，语气恢复正常）\n\n您是说，对吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "张东升: 「（眼神闪烁，推了推眼镜，露出一个略带僵硬的笑容）\n\n“结局？结局当然重要。很多时候，我们所做的一切，不都是为了一个好的结局吗？至于我自己对结局进行解释…嗯…这取决于故事本身。有些故事，如果结局过于明确，反而失去了韵味。留下一些空间，让读者或者观众自己去思考，去感受，未尝不是一件好事。毕竟，每个人眼中的世界，都不尽相同，不是吗？”\n\n（停顿了一下，语气略微加重）\n\n“但是，如果故事的结局，与我所期望的截然不同…那么，我会尝试去理解它，分析它，甚至…改变它。毕竟，人生本来就充满了不确定性，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "（深吸一口气，推了推并不存在的眼镜，脸上挤出一个略带苦涩的笑容）\n\n张东升: 担心？...当然会担心。谁不担心呢？ 尤其是我这样的人...（顿了顿，眼神闪烁了一下）...我的工作，我的家庭...很多事情都不尽如人意。 事情...当然会变得更糟。 就像...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the conversations, <the participant> leans towards Sensing (S) but shows some elements of Intuition (N). Here's a breakdown:\n\n*   **Focus on Practicality and Application:** <the participant> consistently frames interests and discussions around practical applications, particularly in the context of teaching and improving students' understanding. This is evident in the responses to questions about random topics and creative works, where the focus is on how these things can be used to solve problems or enhance learning.\n*   **Emphasis on Logic and Structure:** The repeated references to logic, reasoning, and step-by-step problem-solving (like solving equations) suggest a preference for concrete, structured approaches, a hallmark of Sensing.\n*   **Concern for Tangible Outcomes:** The emphasis on achieving a \"good ending\" and the desire to understand, analyze, and even change outcomes that don't meet expectations point to a focus on tangible results and a desire for control over the present situation.\n*   **Hesitation and Qualification:** The participant often hesitates and qualifies responses, suggesting a degree of internal conflict or a reluctance to fully embrace abstract or speculative ideas. This is seen in the use of phrases like \"嗯……怎么说呢,\" \"也许...也许,\" and the frequent pauses.\n*   **Glimmers of Intuition:** Despite the overall Sensing preference, there are hints of Intuition. The acknowledgment that some things don't need excessive analysis and the acceptance of leaving room for individual interpretation in stories suggest an openness to abstract thought and possibilities.\n*   **Worry and Concern:** The final response about worrying about things getting worse, while a common human experience, can also be interpreted as a concern for future possibilities, a trait more aligned with Intuition.\n\nOverall, <the participant>'s responses are grounded in practicality and a desire for concrete solutions, but there's a subtle undercurrent of abstract thinking and concern for future possibilities. The emphasis on logic and structure, combined with the focus on practical application, suggests a stronger leaning towards Sensing."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，露出一个略带僵硬的微笑）\n\n“艺术型？…呵，我教的是数学，数字的世界，逻辑的世界。艺术…那都是些虚无缥缈的东西，解决不了实际问题。我这样的人，生活都捉襟见肘，哪有心思去搞那些风花雪月？”\n\n（眼神闪烁，似乎想掩饰什么，又好像在嘲讽自己）\n\n“或许…曾经有过吧。为了她，我也曾试着去理解她喜欢的那些…艺术展览，音乐会…但最终，还是发现，我们是两个世界的人。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，镜片反射着一丝不易察觉的冷光，他沉默了一会儿，似乎在组织语言。）\n\n“死后…吗？您指的是灵魂，或者来世之类的？”\n\n（他顿了顿，嘴角露出一丝苦涩的笑容。）\n\n“说实话，我以前从未想过这些。生活已经足够让人疲惫了，不是吗？每天要想着如何备课，如何让那些孩子们听懂枯燥的数学公式，如何…如何挽回一段即将失去的婚姻。 哪里还有时间去思考死后的事情呢？”\n\n（他眼神闪烁了一下，似乎在掩饰着什么。）\n\n“不过…最近，我确实开始思考这个问题了。也许是因为…经历了一些事情，让我觉得这个世界并不像表面上那么简单。有些事情发生了，就好像…没有别的选择一样。所以，也许死后真的有什么，也许…那是一个可以重新开始的机会，或者…一个可以得到解脱的地方。”\n\n（他抬起头，目光深邃，仿佛在透过你，看着远方某个不可知的世界。）\n\n“您是心理学家，对吧？您觉得呢？死后…真的有什么吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜，脸上挤出一个略带苦涩的笑容）\n\n嗯…高度理论化？这取决于是什么样的理论吧。如果…如果这些理论能帮助我理解一些事情，比如…婚姻的本质，人性的复杂，或者…或者如何才能留住我爱的人，那我还是愿意去了解的。\n\n（顿了顿，眼神闪烁了一下）\n\n但是，如果只是空洞的辞藻堆砌，或者只是为了学术而学术，那…那确实会让我感到有些…无力。毕竟，我的生活，我的工作，都很简单，很实际。我…我更关心如何解决眼前的难题。\n\n（语气稍微低落）\n\n有时候，我想，那些高深的理论，或许是属于那些生活无忧无虑的人的吧。像我这样…挣扎在生活泥潭里的人，更需要的是…一些能够真正帮到我的东西。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，脸上挤出一个略带苦涩的笑容）\n\n艺术博物馆？嗯…怎么说呢，我教数学的，平时接触的更多是数字和公式。不过，偶尔去看看艺术品，也能让心情稍微放松一下。毕竟…生活总是需要一些调剂的，不是吗？（语气略微停顿，眼神闪烁了一下）\n\n所以，您是说…喜欢艺术的人，内心会更…更平和一些吗？（略带试探地问）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> initially presents as someone grounded in the practical and concrete, aligning with Sensing (S) preferences. He emphasizes his profession as a math teacher, the importance of logic, and the need to solve practical problems. He expresses skepticism towards abstract concepts like art, viewing them as '虚无缥缈的东西，解决不了实际问题 (insubstantial things that can't solve practical problems)'. He also mentions his focus on daily tasks and immediate concerns, such as teaching and marital issues.  However, there are hints of Intuition (N) emerging, particularly when discussing death, the complexities of marriage, and the potential for deeper meaning in life. He admits to recently starting to think about the afterlife and acknowledges that the world might be more complex than it appears. He also expresses a desire to understand the '本质 (essence)' of things and seeks theories that can help him navigate his personal struggles. His willingness to visit art museums, even if not a passionate enthusiast, suggests an openness to experiences beyond the purely practical.  The key is the shift in his perspective. Initially dismissive of abstract concepts, he gradually acknowledges their potential value in understanding his life and relationships. This suggests a developing or suppressed Intuitive side. The repeated phrase '眼神闪烁 (eyes flickering)' indicates internal conflict and a possible reluctance to fully embrace abstract or speculative thinking.  Overall, <the participant> seems to be leaning towards Sensing, but with a growing awareness and acceptance of Intuitive perspectives. The weight is given to Sensing due to his profession and initial reactions, but the emerging interest in abstract concepts and deeper meanings cannot be ignored."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，脸上挤出一个略带苦涩的笑容）\n\n“理解不同的观点？当然，作为一名老师，我每天都在尝试理解孩子们的世界。他们的想法天真烂漫，和我们这些成年人截然不同。理解他们，才能更好地引导他们，不是吗？”\n\n（停顿了一下，眼神变得有些游离，像是想起了什么不愉快的往事）\n\n“至于说…非常不同的观点…嗯…其实我一直在努力理解。理解静她为什么非要离开我，理解为什么我的付出在她眼里一文不值…理解…为什么这个世界对我如此不公…”\n\n（语气变得低沉，带着一丝不易察觉的愤怒和不甘）\n\n“也许…也许我理解的方式…有些…极端。但…我是真的想努力理解，想改变现状，想…拥有我应得的幸福…”\n\n（抬起头，直视对方，眼神中带着一丝恳求和一丝隐藏的疯狂）\n\n“您说呢？心理学家先生…理解…真的有那么重要吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "张东升: 「（眼神闪烁，推了推眼镜，露出一个勉强的笑容）\n\n嗯… 思考人类存在的原因？生命的意义？ 坦白说，张老师我每天想的更多的是… 下个月的工资够不够交房租，备课的内容学生能不能听懂，还有… （语气低落） 怎样才能让… 让一些事情… 变得更好。\n\n哲学上的问题，我… 我可能没那么多时间去想。 毕竟，生活已经够让人忙碌了，不是吗？\n\n（停顿了一下，眼神飘忽不定）\n\n您… 您为什么会问这个问题？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "张东升: 「（眼神闪烁，推了推眼镜，露出一个略带拘谨的笑容）\n\n哲学问题？嗯…（思考片刻，手指轻轻敲打桌面）说实话，我没怎么想过这些。对我来说，生活更像是一道道需要解开的数学题，一步错，步步错。抽象的东西…可能是我理解能力有限吧，我更关注实际一点的，能解决眼前困境的东西。\n\n浪费时间…倒也说不上。毕竟每个人都有自己的追求。只是对我而言，当务之急是…（声音低沉下去）是解决一些更…现实的问题。比如… 如何让生活回到正轨。（抬头，笑容有些勉强）您说呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "张东升: 「(张东升推了推眼镜，镜片反射着一丝不易察觉的冷光，他微微一笑，但笑容并未到达眼底)\n\n“争议？我想，每个人对‘争议’的定义都不尽相同。有人认为努力争取自己想要的东西是理所当然，有人却觉得这是不择手段。我只是…想守护我珍视的东西，仅此而已。如果守护的过程产生了一些…‘争议’，那或许是因为我守护的东西对别人来说并不重要吧。”\n\n(他停顿了一下，语气平静，仿佛只是在探讨一个学术问题)\n\n“您说，是吗，心理学家？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the conversations, <the participant> appears to lean towards the Sensing (S) side of the spectrum, but with some indications of Intuition (N). Here's a breakdown:\n\n*   **Focus on the Present and Practical Concerns:** <the participant> frequently mentions immediate concerns like paying rent, preparing lessons, and improving his current situation. This aligns with the Sensing preference for dealing with tangible realities.\n*   **Emphasis on Personal Experience:** <the participant>'s responses are often rooted in his own experiences, particularly his past relationship and current struggles. This is characteristic of Sensing types who rely on past experiences to inform their understanding.\n*   **Discomfort with Abstract Concepts:** <the participant> expresses hesitation and uncertainty when asked about abstract philosophical questions, suggesting a preference for concrete and practical matters. He admits he might not have the ability to understand abstract things.\n*   **Desire for Understanding (with a Twist):** While he expresses a desire to understand different viewpoints, it's often framed within the context of his personal struggles and a need to resolve specific issues. This is different from the Intuitive's broader interest in exploring possibilities and abstract ideas.\n*   **Interest in 'Controversial' Things:** <the participant>'s interest in 'controversial' things is not because of the abstract ideas behind them, but because of his personal experience. He wants to protect what he cherishes. This is more in line with Sensing.\n\nHowever, there are hints of Intuition:\n\n*   **Desire for Change:** <the participant> expresses a desire to change his situation and achieve a better future, which suggests some level of future-oriented thinking.\n*   **Questioning the Meaning of Life:** While he claims not to spend much time on it, the fact that he acknowledges the question of life's meaning suggests some awareness of abstract concepts.\n\nOverall, <the participant>'s responses are more grounded in the present and focused on practical concerns, aligning more strongly with the Sensing preference. However, the presence of some future-oriented thinking and a desire for change indicates a slight influence of Intuition."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                17.60681686165901
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，镜片反射出一丝不易察觉的阴冷光芒，他微微一笑，语气平和，但总感觉带着一丝不自然）\n\n“看到别人哭… 这要看情况吧。如果是小孩子摔倒了，哇哇大哭，我会觉得心疼，毕竟都是孩子嘛，过去安慰安慰是应该的。如果是… 看到别人伤心，很难过，那种真情流露，我… 我也会觉得心里不太舒服，会想帮帮他们。毕竟，谁都不希望看到别人难过，不是吗？”\n\n（他顿了顿，眼神闪烁了一下，似乎在掩饰着什么）\n\n“不过，哭有时候也是一种… 一种手段。有些人哭，是为了博取同情，为了达到自己的目的。这种时候，我… 我会觉得很反感，甚至会觉得… 觉得他们很虚伪。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，露出一个略带僵硬的笑容）\n\n冷静？嗯…大部分时候是这样的。毕竟，作为一个老师，面对孩子们，总要保持一个平和的心态，才能更好地教导他们。而且，生活…总是充满挑战，不是吗？保持冷静，才能更好地应对。 \n\n（眼神闪烁了一下，似乎在掩饰着什么）\n\n当然，人都有情绪，偶尔也会有控制不住的时候…但总体来说，我还是努力让自己保持冷静的。毕竟，冲动解决不了任何问题，只会让事情变得更糟…」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，露出一个略带苦涩的微笑）\n\n感性吗？... 也许吧。 如果我不感性，又怎么会为了爱情，放弃自己熟悉的环境，来到这里呢？ 如果我不感性，又怎么会如此害怕失去，如此渴望维系住我所拥有的一切呢？\n\n（顿了顿，眼神飘忽不定）\n\n只是... 有时候，感性也会让人做出一些... 不理智的事情。 你说呢，心理学家？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "张东升: 「（眼神闪烁，推了推眼镜，语气低沉）\n\n“小错误……谁不会犯错呢？教书这么多年，我当然也遇到过学生做错题，或者我自己在讲课时偶尔口误。但……你说怀疑自己的整体能力和知识？这……这倒不至于。”\n\n（停顿了一下，眼神飘忽不定）\n\n“我只是觉得……有些事情，努力了，却没有得到想要的结果，会让人……有些沮丧。就像……就像一道很难的数学题，明明知道解题思路，却总是算错一个环节，最终功亏一篑。这种时候，会让人觉得自己是不是……是不是还不够好，是不是方法不对，是不是……不适合做这件事。”\n\n（声音越来越小，最后几乎听不见）\n\n“……但怀疑整体能力……应该不至于吧。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of Thinking (T) and Feeling (F) characteristics, but leans slightly towards Thinking. Here's a breakdown:\n\n*   **Emphasis on Logic and Rationalization:** <the participant> frequently uses rationalizations and justifications for his feelings and actions. He tries to explain his emotional responses in a logical manner, such as explaining why he feels bad when others are sad or why he tries to remain calm under pressure. This suggests a Thinking preference.\n\n*   **Awareness and Suppression of Emotions:** <the participant> seems aware of his emotions but also attempts to control or suppress them. The repeated action of pushing up his glasses and the descriptions of his expressions (e.g., \"略带僵硬的笑容\", \"略带苦涩的微笑\") suggest a level of self-consciousness and a desire to present a certain image. This control aligns more with a Thinking approach.\n\n*   **Consideration of Others' Feelings:** <the participant> does express concern for others' feelings, particularly in the first response. He acknowledges feeling bad when others are sad and wanting to help. This indicates a Feeling aspect.\n\n*   **Skepticism and Cynicism:** The comment about people crying to manipulate others reveals a degree of skepticism and a focus on potential ulterior motives, which is more characteristic of Thinking.\n\n*   **Self-Doubt and Insecurity:** The response to the question about small mistakes reveals a vulnerability and a tendency to question his abilities. While this could be interpreted as a Feeling trait (sensitivity to criticism), the way he frames it – as a logical problem-solving failure – suggests a Thinking approach to self-assessment.\n\n*   **Hesitation and Evasiveness:** The frequent pauses, hesitations, and evasive language (e.g., \"眼神闪烁\", \"似乎在掩饰着什么\") suggest an internal conflict, possibly between his emotions and his desire to appear rational and in control. This internal conflict makes it difficult to definitively categorize him, but the effort to maintain composure points towards a stronger Thinking influence.\n\nOverall, <the participant>'s responses suggest a tendency to analyze and rationalize his emotions, control his outward expressions, and approach situations with a degree of skepticism. While he acknowledges and expresses some empathy, his emphasis on logic and control suggests a slight preference for Thinking over Feeling."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜）\n\n“听从头脑？这要看情况吧。如果...如果听从内心能让我留住我想要的东西，谁又会愿意走到今天这一步呢？”\n\n（语气顿了顿，眼神闪烁了一下，似乎在回忆着什么）\n\n“也许...也许一开始我是听从内心的。为了爱情，为了家庭，我来到了这里，努力工作，小心翼翼地维护着一切。但...但现实告诉我，有时候，内心是靠不住的。它会让你变得软弱，变得...任人宰割。”\n\n（声音变得低沉，带着一丝不易察觉的愤怒）\n\n“所以，现在...我学会了用头脑思考。头脑会告诉我，该怎么做，才能达到我的目的。虽然...虽然有时候，这代价会很大...”\n\n（抬起头，眼神中带着一丝复杂的情绪，似乎在寻求理解，又似乎在自我辩解）\n\n“您说，对吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，露出一个略带苦涩的笑容）\n\n“帮助他人取得成就… 这么说也没错吧。我教书这么多年，看着那些孩子一点点进步，心里确实挺高兴的。能帮到他们，我觉得自己也挺有价值的。\n\n（顿了顿，眼神飘忽了一下，又看向心理学家）\n\n“但是… 如果只是帮助别人，自己却什么都得不到，那… 那也挺让人难受的，不是吗？谁不想被认可，谁不想拥有自己想要的东西呢？\n\n（声音低了下来，带着一丝不易察觉的怨恨）\n\n“就像… 就像我，为了她，放弃了更好的机会，来到这个小地方。我尽心尽力地对她好，对她的父母也好… 可是… 可是到头来，她还是…  （停住，似乎不想再说下去）\n\n“所以，要说幸福… 也许… 也许只有在帮助别人，并且自己也能得到应有的回报的时候，才能真正感受到吧。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，镜片反射出一丝不易察觉的阴冷光芒，他缓缓开口，语气平静却带着一丝不易察觉的压抑。）\n\n“理性…感情…这是一个很有意思的问题，心理学家先生。从数学的角度来说，理性追求的是最优解，是利益最大化。如果每个人都足够理性，或许资源分配会更加高效，冲突也会减少，世界也许会变得…井然有序。\n\n（他停顿了一下，似乎在思考，又似乎在掩饰什么。）\n\n“但是…生活不是数学题，不是吗？感情…它可以带来温暖，带来希望，也能带来…疯狂。如果世界只有理性，没有了感情，那…那和一台冰冷的机器又有什么区别呢？\n\n（他微微一笑，笑容很浅，却让人感到一丝寒意。）\n\n“您说，如果每个人都足够理性，是不是就不会有那么多…意外发生了呢？是不是就不会有人…为了感情，做出一些…不理智的事情呢？”\n\n（他盯着心理学家，眼神深邃，仿佛在探寻，又仿佛在试探。）\n\n“理性…也许能让世界更有效率，但…感情，才是让世界变得…更有意思的东西。您觉得呢？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "张东升: 「（眼神闪烁了一下，推了推眼镜，露出一个略带僵硬的笑容）争论？我不喜欢。争论伤感情，也解决不了问题。大家和和气气地，有什么不好呢？（停顿了一下，语气略微加重）当然，有些事情，如果真的非要争个明白...那可能...就不是争论那么简单了。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> appears to be grappling with the tension between Thinking (T) and Feeling (F). Initially, he seems to have prioritized Feeling, making decisions based on love and family. However, experiences have led him to value Thinking more, recognizing its role in achieving goals and protecting himself. He acknowledges the importance of emotions but also expresses a sense of disillusionment and a desire for control and efficiency. He seems to be in a transition phase, trying to balance both aspects, but leaning towards Thinking as a defense mechanism. He is not purely one or the other, but a complex mix shaped by his experiences. He is aware of the value of both, but his experiences have pushed him towards a more rational approach, even if he still yearns for the warmth and connection that emotions provide. The bitterness in his tone suggests a struggle to reconcile his past emotional investments with his current rationalized approach."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，露出一个略带尴尬又不失礼貌的微笑）\n\n“情绪变化快？嗯…可能吧。毕竟…生活嘛，总会有一些…出人意料的事情发生。作为一名老师，要面对形形色色的学生，要了解他们的想法，有时候…确实需要快速调整自己的心态。而且…（语气低落）…而且，家庭…家庭方面，也…也有些不如意。所以，可能吧，情绪确实会有些波动。”\n\n（停顿一下，抬头，眼神中闪过一丝不易察觉的阴翳，但很快又被温和的笑容掩盖）\n\n“不过，我尽量让自己保持冷静和理智。毕竟，人还是要向前看，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "张东升: 「（微微一笑，推了推眼镜，眼神闪过一丝不易察觉的阴冷）\n\n效率？当然，我一直认为，做事情就应该追求效率。时间是很宝贵的，不是吗？尤其是在…（停顿一下，似乎在掩饰什么）…在现在这个社会，竞争这么激烈，没有效率，很容易被淘汰。所以，我对那些…效率不高的人，确实…会有些…着急。\n\n（语气稍微加重，但依然保持着礼貌的微笑）\n\n毕竟，时间不等人。而且，有时候，一些人的低效率，会影响到整个团队，甚至会…会造成无法挽回的后果。所以，我希望每个人都能尽自己最大的努力，提高效率，这样才能…才能把事情做好。\n\n（眼神中闪过一丝阴影，但很快又被笑容掩盖）\n\n您说呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，脸上挤出一个略带苦涩的笑容）\n\n同情？... 心理学家，您这个问题问的... 挺有意思。 经历不同的人？ 谁的经历又真的完全相同呢？\n\n（目光飘忽，似乎在回忆着什么）\n\n我承认，我曾经... 渴望被理解，渴望被同情。 想要别人看到我的努力，看到我的付出，看到我的... 卑微。 我以为，只要我足够好，足够努力，就能得到我想要的。\n\n（语气变得低沉）\n\n但是... 这个世界不是这样的。 有些人，生来就拥有你奋斗一生都无法企及的东西。 有些人，可以轻易地摧毁你苦心经营的一切。 他们... 不会理解你的痛苦，也不会同情你的挣扎。\n\n（眼神变得锐利起来）\n\n所以... 同情？ 我现在... 更多的是理解。 理解这个世界的规则，理解人性的复杂。 理解... 有时候，你需要为自己争取，哪怕... 手段不那么光彩。\n\n（再次推了推眼镜，恢复了之前的笑容，但笑容中带着一丝不易察觉的阴冷）\n\n您说呢，心理学家？ 容易同情？ 或许吧。 但更多的时候，我是在审视，是在思考... 如何才能让自己，在这个残酷的世界里，活下去。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "张东升: 「（沉默片刻，推了推眼镜，脸上挤出一个略带僵硬的笑容）\n\n理解别人的感受？... 我觉得，我一直都在努力理解。比如说，徐静，我那么爱她，我努力去理解她为什么想要离开我。我做了那么多，为了她，为了我们的家... 难道还不够吗？\n\n（语气稍微有些激动，但很快又压抑下去，变得低沉）\n\n可能... 可能我的理解方式不太一样吧。每个人都有自己的想法，对吧？ 我只是... 想让她明白，我们应该在一起，我们应该好好生活。\n\n（停顿了一下，眼神闪烁，不敢直视对方的眼睛）\n\n所以，你说我很难理解别人的感受... 或许吧。但我一直在努力，一直在... 用我的方式。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, the participant exhibits a complex mix of Thinking and Feeling traits. There's a clear emphasis on efficiency and logic, particularly in response to the question about patience with inefficient people. The participant values productivity and sees it as essential for success, which aligns with a Thinking preference. However, there are also indications of suppressed emotions and a desire for understanding and connection, especially when discussing personal experiences and relationships. The participant's reflections on empathy and the world's harshness suggest a struggle between logical analysis and emotional considerations. The participant's responses are often carefully constructed, with a noticeable effort to maintain a composed and rational demeanor, even when discussing emotionally charged topics. This suggests a potential preference for Thinking, but with a significant awareness and suppression of Feeling aspects."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，脸上挤出一个略显僵硬的笑容）\n\n“不安全感… 我觉得，每个人都会有吧？ 只是… 表现的方式不一样。 像我这样的人，可能… 比较内敛，不太会轻易表现出来而已。 毕竟，生活嘛， 总要向前看， 对不对？”\n\n（停顿了一下，眼神有些飘忽）\n\n“你觉得呢？ 心理学家先生， 您看我… 像是那种经常感到不安全的人吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜，眼神闪烁不定）\n\n“很久以前的错误…？谁没有犯过错误呢？人生嘛，总会有些…不如意的事情发生。只是有些错误，造成的后果…比较严重罢了。”\n\n（停顿了一下，眼神变得有些空洞）\n\n“烦恼？也许吧。有些事情，就像一颗石头，压在心底，时间久了，就成了化石，怎么也拿不出来了。你想让我忘记？忘记那些…已经发生的事情？这…谈何容易啊。”\n\n（语气变得低沉，带着一丝不易察觉的颤抖）\n\n“我只是…想拥有一些东西。一些…属于我的东西。难道…这也有错吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，眼神闪烁不定，语气尽量平和但带着一丝不易察觉的压抑）\n\n“控制？情绪这种东西，谁又能完全控制呢？它们就像……就像水，堵不如疏。我只是……尽力让它们别影响到我的生活而已。\n\n（停顿了一下，眼神变得有些游离，仿佛在回忆着什么痛苦的画面）\n\n有时候，有些事情……发生得太快，太突然，让人措手不及。情绪就像海啸一样涌上来，淹没一切。 \n\n（重新聚焦眼神，带着一丝恳求）\n\n您说……有没有什么办法，可以更好地……疏导这些情绪？毕竟……谁也不想被情绪牵着鼻子走，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "张东升: 「（沉默片刻，推了推眼镜，眼神闪烁不定）\n\n这个… 很难说。我一直认为，人与人之间应该互相尊重，即使对方犯了错，也应该尽量用温和的方式去沟通，避免造成不必要的伤害。毕竟，伤人伤己的事情，能避免还是尽量避免的好。\n\n（停顿了一下，语气变得有些低沉）\n\n当然，有些时候，有些事情… 已经超出了我可以控制的范围。为了… 为了保护自己，或者… 为了维护我所珍视的东西，我… 我可能会做出一些… 不得已的选择。\n\n（声音越来越小，最后几乎听不见，眼神也躲闪着，不敢与你对视）\n\n所以… 我不确定我是否总是能做到“非常小心不让人难堪”。只能说，我尽量… 尽量去控制自己。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear inclination towards the Feeling (F) side of the T/F dimension. Here's a breakdown:\n\n*   **Emphasis on Emotions and Harmony:** <the participant> frequently talks about emotions, avoiding hurting others, and maintaining relationships. The responses are filled with considerations for the feelings of others and a desire to avoid conflict. The participant uses phrases like \"互相尊重 (mutual respect)\", \"温和的方式 (gentle way)\", and \"避免造成不必要的伤害 (avoid causing unnecessary harm)\", all pointing towards a Feeling preference.\n*   **Personal Values and Empathy:** The participant's responses are often framed in terms of personal values and a sense of empathy. The participant expresses a desire to protect what they cherish, even if it means making difficult choices. This highlights a value-driven approach, characteristic of Feeling types.\n*   **Difficulty with Directness:** The participant struggles to answer questions directly, often using qualifiers and hesitant language. This suggests a discomfort with potentially causing offense or appearing insensitive, a common trait of Feeling types.\n*   **Focus on the Human Element:** The participant's responses consistently prioritize the human element over purely logical or efficient solutions. The participant's concern for not embarrassing others, even when they are at fault, is a strong indicator of a Feeling preference.\n*   **Internal Conflict:** The participant's internal conflict, as evidenced by the pauses, hesitant language, and avoidance of direct eye contact, suggests a struggle between personal values and potentially more logical or efficient actions. This internal struggle is often seen in Feeling types who are trying to navigate situations where logic and emotions clash.\n\nOverall, the participant's responses are consistently aligned with the characteristics of a Feeling type. The emphasis on emotions, harmony, personal values, and the avoidance of causing offense all point towards a strong preference for Feeling over Thinking."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，镜片后闪过一丝不易察觉的阴霾，语气平静却带着一丝不易察觉的苦涩）\n\n“失望吗？… 这句话… 挺有意思的。说实话，我不太习惯别人对我评价很高。毕竟… 我只是个代课老师，生活也… 一言难尽。\n\n听到别人夸我，我第一反应不是高兴，而是会想… 他们真的了解我吗？他们看到的，只是我希望他们看到的表象吗？等他们真正了解我之后，会发现我其实… 和他们想象的完全不一样。\n\n至于时间… 我想，这取决于他们了解我的深度。了解得越浅，失望来得越慢；了解得越深… 也许只需要一瞬间，他们就会发现，我根本不值得他们的赞美，甚至… 也许还会觉得我… 可怕。\n\n所以… 我更喜欢保持距离，这样… 大家都能活得更轻松一点，不是吗？”\n\n（张东升说完，脸上露出了一个勉强的微笑，眼神却有些飘忽不定，仿佛在掩饰着内心深处的秘密。）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "张东升: 「（眼神闪烁，推了推眼镜，露出一个略显僵硬的笑容）\n\n嗯… 感受吗？ 我觉得，作为老师，观察学生的情绪变化是必要的。 毕竟，了解他们，才能更好地帮助他们学习。至于其他人… 我… 我也尽量去理解他们的感受，特别是… （顿了顿，眼神飘忽不定） 特别是那些我关心的人。\n\n（声音低沉，略带压抑）\n\n只是… 有时候，付出和理解，并不一定能换来同样的回应… 这让我… 有些困惑。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜，眼神闪烁不定）\n\n不知所措... 经常吗？ (停顿了一下，似乎在回忆)\n\n应该说，很多时候，我都努力让自己显得镇定。 毕竟，作为一名老师，我需要给学生们树立榜样。 少年宫的工作... 并不稳定，你也知道，代课老师嘛。 (苦笑了一下)\n\n至于不知所措... 也许是面对一些... 难以挽回的局面的时候吧。 比如... (眼神飘忽) 比如，当一些你非常珍惜的东西，眼看着就要失去的时候... 那种感觉，确实让人... 感到无力。\n\n（语气逐渐低沉，眼神中透露出一丝不易察觉的阴郁）\n\n不过，我会努力的。 为了... 为了我想要守护的东西，我会努力的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "张东升: 「（眼神闪烁，推了推并不存在的眼镜，语气略带迟疑）\n\n这...这要看是什么样的机会，以及...以及对方是谁吧。如果这个机会对我来说...很重要，关乎我的...未来...（停顿了一下，舔了舔嘴唇）...那可能...我会很犹豫。\n\n（语气放低，带着一丝不易察觉的怨恨）\n\n毕竟，在这个世界上，谁又真正地为我考虑过呢？总是...总是被牺牲，被放弃...所以，如果我真的有机会抓住什么，我...我可能会更加珍惜。\n\n（抬起头，露出一个略显僵硬的笑容）\n\n当然，如果对方是我...我爱的人，或者是我觉得...更需要帮助的人，我...我也会认真考虑的。毕竟...人不能太自私，你说对吧？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex interplay of Thinking and Feeling traits. While there's an evident desire to appear logical and objective, particularly in the context of being a teacher, a strong undercurrent of emotional sensitivity and concern for others is also present.      The participant's initial response to high praise reveals a tendency to analyze the situation and question the validity of the praise, suggesting a Thinking preference. The focus on whether others truly understand them and the anticipation of disappointment aligns with a logical assessment of potential future outcomes.      However, the participant also expresses empathy and a desire to understand others' feelings, especially those they care about. This is evident in the response to the question about knowing others' feelings and the concern for providing help. The participant's consideration of others' needs when faced with a good opportunity, even if hesitant, further supports a Feeling preference. The internal conflict between self-preservation and altruism is a key indicator.      The participant's frequent use of phrases like \"I try to...\", \"I feel...\", and the evident emotional distress when discussing loss and vulnerability point towards a significant emotional depth. The need to appear composed and the awareness of their role as a teacher suggest a conscious effort to manage and perhaps suppress their emotions, which is a common strategy for individuals who are more Feeling-oriented but operate in environments that value Thinking.      Overall, the participant seems to be grappling with a conflict between their personal values and the perceived expectations of their environment. While they attempt to present a logical and objective facade, their underlying emotional sensitivity and concern for others are undeniable."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 60.0,
+            "all_scores": [
+                60.0
+            ],
+            "intra_std": [
+                14.142135623730951
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "张东升: 「（张东升眼神闪烁了一下，推了推眼镜，露出一个勉强的笑容）\n\n“备用计划的备用计划…您是说，考虑很多种可能性吗？ 作为一名数学老师，我确实习惯于思考问题的多种解法。 在教学中，我会准备不同的讲解方式，以应对学生不同的理解能力。 在生活中… 也一样吧。 多考虑一些总是好的，能更好地应对突发情况。 毕竟，生活…充满了不确定性，不是吗？”\n\n（张东升停顿了一下，似乎在斟酌用词，然后继续说道）\n\n“我只是…希望把事情做到最好，不留遗憾。 所以，会考虑得比较周全一些。 您说是不是？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，露出一个略带僵硬的微笑）\n\n“嗯…这个问题…让我想想。从表面上看，我当然希望每个项目都能完美收尾，就像…像解一道复杂的数学题，一步一步，直到得到最终的答案。谁不喜欢看到一个完整、漂亮的成果呢？”\n\n（停顿了一下，眼神略微游离，似乎在回忆什么，又像是在掩饰什么）\n\n“但是…现实往往不是这样。有些事情…有些项目…它们本身就充满了变数，充满了意外。你可能花费了大量的时间和精力，却发现…发现结果和你预期的完全不一样，甚至…甚至根本无法完成。”\n\n（语气变得低沉，声音也略微沙哑）\n\n“这个时候，如果你还执着于一定要完成它，可能会…可能会付出更大的代价。有时候，放手…也许是更好的选择。当然，这只是…只是我个人的看法，一种…嗯，一种权衡利弊的方式。”\n\n（再次露出那个僵硬的微笑，试图掩盖刚才的异样）\n\n“所以，要说更喜欢…我当然更喜欢完成每一个项目。但如果…如果条件不允许，我也会…也会考虑其他的可能性。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "（深吸一口气，推了推并不存在的眼镜，脸上挤出一个略带苦涩的笑容）\n\n张东升: “日程表…和清单吗？嗯…算是吧。毕竟，作为一名老师，需要记住很多事情，备课、批改作业、还有…还有一些生活琐事。用清单可以提醒自己，避免遗漏。不过，有时候…计划赶不上变化，很多事情…并不能完全按照自己设想的发展，不是吗？” (语气略微停顿，眼神闪烁了一下)\n\n“您是说…组织工具能体现一个人的性格吗？或许…或许吧。我一直努力做一个有条理的人，希望能把生活也安排得井井有条…可惜，有些事情…不是努力就能做到的。” (声音越来越小，带着一丝无奈和自嘲)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，眼神闪烁了一下，露出一个略带僵硬的笑容）\n\n嗯…随心所欲吗？（略微停顿）… 理论上来说，当然，谁不想呢？谁不想自由自在，想做什么就做什么呢？\n\n但是，生活总是充满计划的。（苦笑）备课需要计划，上课需要计划，就连…就连维持一段关系，也需要计划。（眼神黯淡）\n\n所以，严格来说，我更习惯于…适应计划。或者说，**不得不**适应计划。\n\n（停顿片刻，语气变得低沉）毕竟，有些时候，计划之外的事情…往往会带来意想不到的…麻烦。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with planning and structure. While he expresses a desire for order and completion (typical of Judging), his experiences and reflections reveal a significant degree of adaptability and acceptance of uncertainty (typical of Perceiving). He uses phrases like \"计划赶不上变化 (plans can't keep up with changes)\" and acknowledges the limitations of rigid planning in the face of life's unpredictability. He seems to strive for a J-like approach, but reality often forces him to adopt a more P-like mindset. The participant's responses suggest a tension between his ideal self (organized and in control) and his lived experience (flexible and adaptable). The repeated pushing of non-existent glasses and the slightly forced smiles suggest a level of discomfort or anxiety related to these questions, possibly indicating a preference for Judging that is often challenged by circumstances. The participant's profession as a math teacher might also contribute to his desire for structure and order, as mathematics often involves logical and sequential problem-solving. However, his acknowledgement of multiple solutions and different teaching methods also hints at a Perceiving side."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜，眼神闪烁了一下）\n\n“感兴趣？或许吧。只是…很多事情，并不是我想做什么就能做什么。有些时候，你必须…必须做出一些选择，哪怕…哪怕那些选择并不那么令人愉快。”\n\n（顿了顿，语气低沉）\n\n“你说下一步做什么？我…我只是想…想让事情回到正轨。让…让一切都好起来。仅此而已。”\n\n（眼神中透露出一丝不易察觉的恳求，以及深深的疲惫）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜，脸上挤出一个略带僵硬的微笑）\n\n啊，您好。家务...放松之前做家务？这... \n\n（眼神闪烁，似乎在回忆一些并不美好的画面）\n\n其实我... 我觉得... 家务是生活的一部分，也是... 也是一种责任吧。如果... 如果能把家务做好，让家里干干净净的，心情也会... 会好一些。所以... 所以，也许... 也算是放松的一种方式？ \n\n（停顿了一下，声音低沉了些）\n\n当然，如果... 如果能有人一起分担，那就更好了...\n\n（抬头，眼神中带着一丝渴望和不易察觉的阴霾）\n\n您觉得呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，镜片反射着一丝不易察觉的阴冷光芒，他露出了一个略带苦涩的笑容，声音略微沙哑） “唉，最后一刻吗？...怎么说呢，可能吧。有些事情，不到最后一刻，你永远不知道会发生什么变化。就像...就像一道数学题，你可能尝试了很多方法，但只有在最后一步，你才能找到那个正确的解法。 （他顿了顿，似乎在思考着什么，眼神有些飘忽）当然，也」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "张东升: 「(张东升推了推眼镜，眼神闪烁了一下，似乎在回忆什么，然后露出一个略带苦涩的笑容)\n\n“推迟最终决定… 呵呵，您这个问题问得很有意思。 谁会喜欢做最终决定呢？尤其是那些… 影响深远的决定。 谁不想尽可能地… 多想想，多看看，看看是不是还有其他的可能性呢？ 毕竟，人生不是一道简单的数学题，不是非黑即白，不是吗？\n\n所以，我想… 我会尽量去… 争取更多的时间，去观察，去思考。 毕竟，有些决定，一旦做出，就再也无法回头了。 您说对吗？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 80.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several characteristics leaning towards the Perceiving (P) side of the P/J dimension.      1.  **Hesitation and Indecisiveness:** In the first response, <the participant> expresses difficulty in deciding what to do next, suggesting a struggle with commitment and a desire to keep options open. The phrase \"not what I want to do, but what I must\" indicates external factors influencing decisions, but the underlying sentiment is a lack of clear personal direction.     2.  **Reframing Tasks:** In the second response, <the participant> reframes housework as a responsibility and a way to improve mood, potentially justifying delaying relaxation. This suggests a flexible approach to tasks and a willingness to find alternative perspectives rather than adhering to a strict schedule.     3.  **Last-Minute Actions:** The third response directly acknowledges the tendency to act at the last minute, rationalizing it as a way to adapt to unforeseen changes. This aligns with the Perceiving preference for flexibility and responsiveness to new information.     4.  **Delaying Decisions:** The fourth response explicitly states a preference for delaying final decisions to gather more information and consider different possibilities. This is a core characteristic of the Perceiving type, who value exploration and avoid premature closure.      Overall, <the participant>'s responses consistently demonstrate a preference for flexibility, adaptability, and a reluctance to commit to fixed plans or decisions. The justifications provided further reinforce these tendencies, suggesting a deliberate approach to keeping options open and responding to changing circumstances."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "张东升: 「（张东升推了推眼镜，眼神闪烁了一下，嘴角露出一丝不易察觉的苦笑，语气低沉）\n\n“选择……人生中有很多选择，是吗？有些选择，是为了抓住些什么，或者……为了不失去什么。怀疑？也许吧。但有些时候，当你已经走到了悬崖边，再回头，已经没有路了。那时候，你只能选择……继续走下去，不是吗？”\n\n（顿了顿，他抬头看向你，眼神中带着一丝探究）\n\n“您是说……我做错了吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜，脸上露出略带疲惫和无奈的笑容）\n\n待办事项清单？嗯...（略微停顿）...说实话，以前我是很喜欢的。每天把要做的事情一条条列出来，完成了就划掉，那种掌控感，能让我觉得生活还算井井有条，一切都在我的计划之中。\n\n（语气略微低沉）\n\n尤其是备课的时候，要把每个知识点、每个例题都安排好，确保孩子们能听懂，能学好。那时候，清单就是我的安全感。\n\n（眼神闪烁，似乎在回忆着什么）\n\n不过...（声音变得有些沙哑）...现在嘛...清单上的事情，好像越来越不受控制了。有些事情，你以为能掌控，但最终却发现，根本不是那么回事...（苦笑一声）...也许，生活本身，就是一份永远也无法完成的待办事项清单吧。\n\n（抬头看向远方，眼神中带着一丝迷茫和无奈）\n\n专业性格心理学家，您觉得呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "张东升: 「(张东升推了推眼镜，眼神闪烁了一下，仿佛在快速权衡着什么。他的嘴角勉强扯出一个笑容，但显得有些僵硬。)\n\n“恢复正轨…？ 心理学家，您说的‘正轨’指的是什么呢？我不太明白。生活…或者说，计划…总是会遇到一些意料之外的事情，对吧？ 当事情偏离了预想的轨道，当然…当然要努力去…去适应，去找到新的平衡点。 毕竟，我们都要向前看，不是吗？ 只是…有时候，‘适应’和‘平衡’，需要一些…特殊的手段，一些…必要的牺牲。”\n\n(他顿了顿，目光看向远处，仿佛在回忆着什么，又仿佛在掩饰着什么。)\n\n“所以，与其说‘尽快恢复正轨’，不如说…我会尽力确保我的目标，最终能够实现。 至于过程… 也许会有些曲折，有些…不尽人意，但结果，才是最重要的，不是吗？”\n\n(他转过头，眼神中带着一丝不易察觉的阴冷，但很快又被温和的笑容所掩盖。)\n\n“您觉得呢，心理学家？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，眼神闪烁了一下，露出一个勉强的笑容）\n\n“这位…心理学家，您说的…自发的能量爆发…嗯，或许吧。我教书的时候，总是希望能把知识一下子都灌输给学生，让他们能明白，能理解。可能…可能有时候会有点急躁，毕竟时间有限，孩子们的天赋也…参差不齐。”\n\n（停顿了一下，眼神变得有些游离，手指微微攥紧）\n\n“至于…有组织和持续的努力…我…我一直都在努力啊。努力工作，努力…维持家庭… 只是… 有些事情，不是努力就能解决的，您说对吧？”\n\n（语气变得低沉，带着一丝不易察觉的苦涩）\n\n“就像…就像解一道很难的数学题，你绞尽脑汁，用尽所有方法，但最后发现…根本没有答案。那种…那种感觉，真的很让人…绝望。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex relationship with planning and structure. Initially, he expresses a preference for order and control, particularly in his professional life (teaching). He values the sense of security and accomplishment that comes with completing tasks on a to-do list. However, he also acknowledges the limitations of planning, recognizing that life often deviates from expectations and that some things are beyond his control. This suggests a struggle between a desire for structure (J) and an acceptance of the unpredictable nature of life (P). His responses are often tinged with weariness, resignation, and a hint of disillusionment, indicating that his attempts to maintain control have been met with challenges. He seems to be adapting to a more flexible approach, prioritizing the achievement of goals even if the process is not perfectly organized. The emphasis on results over process, especially in the third response, further leans towards a Judging preference, albeit a somewhat disillusioned one. The constant adjusting of glasses and the evasive language suggest a discomfort in revealing his true feelings, possibly stemming from a need to maintain a facade of control. Overall, he seems to be leaning towards J, but with a significant influence of P due to life experiences."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "张东升: 「（深吸一口气，扶了扶眼镜，露出一个略带苦涩的微笑）\n\n嗯... 算是吧。做事情嘛，总是要一步一个脚印的。就像解数学题，公式、步骤，哪一步错了，结果就全错了。你说是不是这个道理？ 只是... 有时候，有些事情，如果不走“捷径”，可能就永远没有机会了... 就像... 就像有些... 难题... 你必须用一些... 特殊的方法... 才能得到你想要的答案... 虽然... 或许... 过程... 有点... 不太... 常规... 但... 结果... 才是最重要的，不是吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推眼镜，露出一个略带苦涩的笑容）\n\n“截止日期啊… 唉，说实话，确实有些吃力。 代课老师嘛，工作不稳定，压力也大。 上面催着备课、出题，下面学生成绩又参差不齐，总想着能多花点时间，把每个孩子都照顾到。 可时间它… 总是不够用啊。”\n\n（眼神黯淡了一下，又很快恢复平静）\n\n“您说呢，老师？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "张东升: 「（深吸一口气，推了推并不存在的眼镜，露出一个略带苦涩的笑容）\n\n“好…的结果？ 心理医生，您这话问的…有点意思。 我想，可能您也看过我的情况报告了吧？ 发生在我身上的事情，您觉得…还能有什么好的结果呢？\n\n（语气低落，眼神躲闪）\n\n我一直都…努力想让事情往好的方向发展。 我为了爱情，放弃了更好的发展机会，来到了这里。 我尽心尽力地对她好，对岳父岳母也好… 可结果呢？ 结果就是… 所有人都想离开我，抛弃我。\n\n（声音渐渐变得低沉，带着一丝不易察觉的怨恨）\n\n您说我信不信会有好的结果？ 我… 我曾经是相信的。 我相信只要我努力，只要我付出，就能留住我想要的东西。 可现在… 我真的开始怀疑，这个世界上，是不是根本就没有什么…好的结果，是属于我的。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of both Judging (J) and Perceiving (P) traits, but leans slightly towards Perceiving (P). \n\nIn the first conversation, <the participant> acknowledges the importance of following steps and procedures, aligning with a Judging (J) preference for structure. However, <the participant> also expresses a willingness to take \"shortcuts\" or unconventional approaches to achieve desired outcomes, suggesting a Perceiving (P) flexibility and adaptability. The emphasis on the \"result\" being the most important also hints at a pragmatic, outcome-oriented approach, which can be seen in both J and P types, but the willingness to deviate from the standard process is more P-like.\n\nIn the second conversation, <the participant>'s struggle with deadlines indicates a potential difficulty in adhering to strict schedules and a desire for more time to accommodate various needs. This aligns with a Perceiving (P) tendency to postpone decisions and keep options open, as well as a struggle with time management. The desire to cater to each student's needs also suggests a flexible and adaptable approach, characteristic of Perceiving (P).\n\nIn the third conversation, <the participant>'s disillusionment and questioning of positive outcomes suggest a loss of faith in structured plans and predictable results. This can be interpreted as a shift away from a Judging (J) belief in control and order towards a more Perceiving (P) acceptance of uncertainty and change. The participant's past efforts to control the situation and achieve a desired outcome, followed by disappointment, further highlight the tension between a desire for structure and the reality of unpredictable circumstances.\n\nOverall, <the participant>'s responses reveal a person who values structure and order but is also adaptable and willing to deviate from plans when necessary. The struggle with deadlines and the questioning of positive outcomes suggest a stronger inclination towards Perceiving (P)."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISFP",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 2
+    }
+}

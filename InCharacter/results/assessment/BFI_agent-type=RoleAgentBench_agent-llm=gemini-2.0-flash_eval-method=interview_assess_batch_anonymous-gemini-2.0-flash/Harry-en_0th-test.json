@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 2.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Are you talkative?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Are you reserved?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Are you full of energy?",
+                        "response_open": "scene_id: 583, role: Harry, content: (Smiling slightly) After the year I've had? I think I've got a bit of energy left. Though I could definitely use a good long rest.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "Do you generate a lot of enthusiasm?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant's responses are contradictory and somewhat unhelpful for a direct assessment. They answer 'yes' to both 'Are you talkative?' and 'Are you reserved?', which are opposing traits. The response to 'Are you full of energy?' suggests some energy remains despite recent hardships, but also indicates a need for rest, implying the energy level isn't consistently high. The final response, 'Yes Aunt Petunia' to 'Do you generate a lot of enthusiasm?' is also unhelpful. The responses seem sarcastic or non-serious, making it difficult to gauge the participant's true standing on the Extraversion scale. Given the conflicting and uninformative answers, a neutral score is the most appropriate."
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "Do you tend to be quiet?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you have an assertive personality?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Are you sometimes shy, inhibited?",
+                        "response_open": "scene_id: 583, role: Harry, content: Sometimes, yeah. Especially around new people. It's not always easy being... well, you know.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "Are you outgoing, sociable?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the participant's responses, there's a mixed indication regarding their level of extraversion. They claim to be quiet, assertive, and outgoing, which are contradictory. However, they also admit to being shy and inhibited, especially around new people. This suggests a possible ambivalence or situational dependence in their extraversion. The shyness around new people points away from high extraversion. The conflicting answers make it difficult to give a definitive score, but the admission of shyness weighs more heavily against a high extraversion score."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 3.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Are you depressed, blue?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Are you relaxed and handle stress well?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Can you be tense?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "Do you worry a lot?",
+                        "response_open": "scene_id: 69, role: Harry, content: No, you've made a mistake. I mean I can't be a wizard... I mean I'm Harry, Just Harry.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant's responses are contradictory and nonsensical ('Yes Aunt Petunia' to questions about depression, stress handling, and tenseness). The final response indicates confusion and a possible misunderstanding of the questions. Therefore, it's impossible to accurately assess the participant's Neuroticism based on these responses."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "Are you emotionally stable, not easily upset?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Can you be moody?",
+                        "response_open": "scene_id: 583, role: Harry, content: I... I suppose I can be. It's not always easy, you know? Especially with... well, everything that's happened. Sometimes it's hard not to feel a bit down, or frustrated, or even angry. But I try not to let it get the better of me.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you remain calm in tense situations?",
+                        "response_open": "scene_id: 583, role: Harry, content: I try to. It doesn't always work, especially when my friends are in danger. I try to think clearly and do what needs to be done, but sometimes things get... complicated.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you get nervous easily?",
+                        "response_open": "scene_id: 583, role: Harry, content: Well, I suppose it depends on the situation. Facing a troll, yeah, I was pretty nervous. But flying? Flying makes me nervous in a different way, more like excited nervous. Why do you ask?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversation, the participant acknowledges experiencing moodiness, frustration, anger, and nervousness, particularly in challenging situations. While they express an effort to remain calm and not let negative emotions overwhelm them, the admission of experiencing these emotions suggests a degree of emotional instability. The participant's responses indicate a moderate level of neuroticism, as they are not completely emotionally stable but also actively try to manage their emotions."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 3.0,
+        "intra_std": 0.408248290463863,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Do you do a thorough job?",
+                        "response_open": "Harry: 「Yes Aunt Petunia.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Can you be somewhat careless?",
+                        "response_open": "Harry: 「Okay, I'll try to be a bit more careless.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "Are you a reliable worker?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant's responses are somewhat uncooperative and sarcastic, referencing 'Aunt Petunia' which suggests a lack of seriousness in answering the questions. However, we can still attempt to glean some information. \n\nQuestion 1 (thorough job): A 'yes' response, even if sarcastic, *could* indicate a tendency towards thoroughness, suggesting some level of conscientiousness.\nQuestion 2 (careless): Agreeing to be more careless suggests that the participant is not naturally careless, implying a degree of conscientiousness.\nQuestion 3 (reliable worker): Again, a 'yes' response, even if sarcastic, suggests a self-perception of reliability, which is a key aspect of conscientiousness.\n\nDespite the sarcasm, the consistent 'yes' answers to questions related to conscientiousness suggest that the participant might possess some level of this trait. However, the lack of genuine engagement makes a precise assessment difficult."
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "Do you tend to be lazy?",
+                        "response_open": "Harry: 「I wouldn't say I'm lazy, exactly. I mean, I do cook and clean for the Dursleys, though they don't exactly appreciate it. And I try to keep out of their way. I guess I don't go looking for extra work, if that's what you mean. But at Hogwarts, I'm definitely not lazy. I try my best in classes, even when Snape makes it difficult, and I practice Quidditch hard. And, well... I did risk my life a few times to save the Sorcerer's Stone. Does that sound lazy to you?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you persevere until the task is finished?",
+                        "response_open": "scene_id: 583, role: Harry, content: I try to. Especially if it's important. Like...stopping Voldemort.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you do things efficiently?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.5,
+                "analysis": "Based on the conversation, <the participant> demonstrates a moderate level of conscientiousness. While he admits to not seeking extra work at the Dursleys' house, this seems more a survival tactic than inherent laziness. He actively participates in chores and avoids conflict. At Hogwarts, he shows diligence in his studies and Quidditch, indicating a willingness to work hard towards goals. His dedication to stopping Voldemort, even at great personal risk, further highlights his commitment to important tasks. The final statement, though brief, suggests a responsiveness to instructions and a desire to complete tasks efficiently, at least when prompted by authority figures. Overall, <the participant>'s behavior suggests a developing sense of responsibility and a capacity for perseverance, though perhaps not consistently applied across all areas of his life."
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "Are you easily distracted?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Do you tend to be disorganized?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you make plans and follow through with them?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.5,
+                "analysis": "The participant's responses to the questions related to conscientiousness are somewhat contradictory. They admit to being easily distracted and disorganized, which are indicators of low conscientiousness. However, they also claim to make plans and follow through with them, which suggests higher conscientiousness. The conflicting responses make it difficult to definitively assess their conscientiousness level. Given the admission of being easily distracted and disorganized, I will lean towards a slightly lower score, but the claim of following through with plans prevents a very low score."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 3.0,
+        "intra_std": 0.816496580927726,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you tend to find fault with others?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Are you helpful and unselfish with others?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.\nscene_id: 8, role: Harry, content: yes Uncle Vernon.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Do you start quarrels with others?",
+                        "response_open": "scene_id: 201, role: Harry, content: I think I can tell the wrong sort for my self thanks.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided snippets, assessing the participant's agreeableness is challenging due to the limited and somewhat sarcastic nature of the responses. However, we can attempt a preliminary analysis:\n\n*   **Finding Fault:** The response \"Yes Aunt Petunia\" to \"Do you tend to find fault with others?\" suggests a potential tendency to find fault, which is negatively correlated with agreeableness.\n*   **Helpfulness and Unselfishness:** The responses \"Yes Aunt Petunia\" and \"yes Uncle Vernon\" to \"Are you helpful and unselfish with others?\" suggest helpfulness and unselfishness, which are positively correlated with agreeableness. However, the context and tone are unclear, so it's difficult to determine the sincerity.\n*   **Starting Quarrels:** The response \"I think I can tell the wrong sort for my self thanks\" to \"Do you start quarrels with others?\" suggests a potential for conflict and a distrust of others, which is negatively correlated with agreeableness. The participant seems to be asserting their independence and judgment, which could indicate a lower score on compliance and trust.\n\nOverall, the responses are contradictory and lack context. The sarcastic tone makes it difficult to accurately gauge the participant's true feelings and behaviors. More data is needed for a reliable assessment. Given the limited information and the presence of potentially sarcastic responses indicating some level of antagonism, I would lean towards a lower-than-average score on agreeableness, but not at the very bottom of the scale."
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you generally trusting?",
+                        "response_open": "scene_id: 583, role: Harry, content: I... I want to be. I think I am, mostly. But after everything that's happened, with Voldemort and Snape... it's harder now. I try to trust my friends, Ron and Hermione, completely. And I trust Dumbledore. But with others... I'm more cautious.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "Can you be cold and aloof?",
+                        "response_open": "scene_id: 201, role: Harry, content: I think I can tell the wrong sort for my self thanks.\nscene_id: 579, role: Harry, content: But Hagrid, we're not allowed to do magic away from Hogwarts. You know that.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Are you considerate and kind to almost everyone?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.\nscene_id: 8, role: Harry, content: yes Uncle Vernon.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the provided conversation snippets, here's an analysis of the participant's agreeableness: \n\n*   **Trust:** The participant expresses a desire to be trusting but acknowledges difficulty due to past experiences (Voldemort, Snape). They explicitly state trust in close friends (Ron, Hermione) and Dumbledore but express caution with others. This suggests a moderate level of trust, leaning towards cautiousness.\n*   **Straightforwardness:** The participant's response to being cold and aloof is somewhat defensive and indirect. It doesn't directly address the question of whether they *can* be cold and aloof, but rather implies they are discerning. This makes it difficult to assess straightforwardness.\n*   **Altruism:** There is no direct evidence of altruistic behavior in the provided snippets.\n*   **Compliance:** The participant's responses to Aunt Petunia and Uncle Vernon suggest a degree of compliance, especially given the context of their relationship. However, this could also be interpreted as a survival strategy rather than genuine agreeableness.\n*   **Modesty:** There is no information to assess modesty.\n*   **Tender-mindedness:** The participant's concern for Hagrid regarding the use of magic outside Hogwarts suggests a degree of concern for others' well-being and adherence to rules, which could be linked to tender-mindedness.\n\nOverall, the participant demonstrates a mixed picture. They express a desire to be trusting, show concern for a friend, and exhibit compliance in certain situations. However, they also acknowledge difficulty trusting others and display a degree of defensiveness. Therefore, the participant is likely to be around the neutral to moderately agreeable range."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you like to cooperate with others?",
+                        "response_open": "scene_id: 583, role: Harry, content: I do. I've learned this year that having good friends by your side is the most important thing. We work well together, Hermione, Ron and I. They are the best friends I could ever ask for.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you have a forgiving nature?",
+                        "response_open": "scene_id: 583, role: Harry, content: I... I think so. I mean, Hermione messed up with the troll, and Neville stood up to us, and... well, everyone makes mistakes. It's about learning from them, isn't it? It's harder to forgive the Dursleys, though. They've never shown me any kindness. But maybe...maybe someday.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Are you sometimes rude to others?",
+                        "response_open": "scene_id: 583, role: Harry, content: I try not to be, but I suppose I can be sometimes. Especially when I'm frustrated or feel like someone is being unfair to me or my friends.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> demonstrates a generally agreeable disposition. In the first response, <the participant> explicitly states a preference for cooperation and values friendship, highlighting the importance of working well with others. This aligns with the 'Compliance' and 'Altruism' facets of agreeableness. The second response indicates a forgiving nature, even towards those who have wronged <the participant> or their friends, which speaks to 'Trust' and 'Tender-mindedness'. While acknowledging difficulty in forgiving the Dursleys, <the participant> expresses a willingness to consider it in the future, suggesting a capacity for empathy. The third response acknowledges occasional rudeness, particularly when frustrated or feeling unfairly treated. This honesty suggests 'Straightforwardness', but also indicates that <the participant>'s agreeableness isn't absolute and can be influenced by circumstances. Overall, the responses lean towards a positive assessment of agreeableness, with some reservations."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 3.0,
+        "intra_std": 0.816496580927726,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "Do you come up with new ideas?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Are you curious about many different things?",
+                        "response_open": "scene_id: 583, role: Harry, content: (Thinking about the Sorcerer's Stone, Voldemort, and everything I've learned) Yes, I suppose I am. There's a lot I still don't understand about the wizarding world, and about myself.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Are you ingenious, a deep thinker?",
+                        "response_open": "scene_id: 583, role: Harry, content: I don't know about ingenious, but I do try to think things through. Sometimes it gets me into trouble, but I try to figure out what's really going on, especially when things seem strange or unfair. Hermione helps with the deep thinking part, though.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the participant's responses, we can infer the following:\n\n*   **New Ideas:** The initial response \"Yes Aunt Petunia\" is somewhat ambiguous without context. However, given the subsequent responses, it's likely sarcastic or dismissive, suggesting a potential resistance to authority or conventional expectations, which could be linked to Openness.\n*   **Curiosity:** The participant expresses curiosity about the wizarding world and self-discovery. This aligns directly with the 'Ideas' facet of Openness, indicating an intellectual curiosity and a desire to understand the unknown.\n*   **Deep Thinking:** The participant acknowledges attempting to think things through, especially when facing strange or unfair situations. This reflects a willingness to engage with complex issues and a desire for understanding, which is related to the 'Ideas' facet of Openness. The acknowledgement of Hermione's help suggests humility and awareness of their own limitations, but doesn't negate the underlying tendency towards deep thinking.\n\nOverall, the responses suggest a moderate level of Openness, particularly in the 'Ideas' facet. The participant demonstrates curiosity, a willingness to think critically, and a potential inclination to challenge conventional norms."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "Are you inventive?",
+                        "response_open": "scene_id: 583, role: Harry, content: I... I don't know. I suppose I haven't really had the chance to be. I mean, I've had to be resourceful, like when Dudley and his gang were chasing me, or when... well, like with the Devil's Snare. Hermione knew what to do, but I helped Ron escape. I guess that's a kind of invention, right? Figuring things out in a pinch? But I've never really *invented* anything, not like Hermione with her spells. So... I'm not sure. Maybe I could be, if I had the opportunity.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Do you value artistic, aesthetic experiences?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "Do you prefer work that is routine?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "Do you like to reflect, play with ideas?",
+                        "response_open": "scene_id: 583, role: Harry, content: I suppose I do. I mean, I've got a lot to think about now, haven't I? About my parents, about Voldemort, about what I'm capable of... It's all a bit much to just ignore.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the limited conversation, it's difficult to give a precise score, but we can make some inferences. \n\nIn the first response, <the participant> expresses uncertainty about being inventive but acknowledges resourcefulness and problem-solving skills under pressure. This suggests some potential for Openness, particularly in the 'Actions' facet (willingness to try new experiences and embrace change), but it's not a strong indicator. The participant's reliance on Hermione's knowledge also suggests a possible lack of confidence in their own creative abilities.\n\nThe second and third responses, both 'Yes Aunt Petunia', are unhelpful as they lack context and genuine reflection. It's impossible to gauge <the participant>'s true feelings about artistic experiences or routine work based on these answers.\n\nThe fourth response indicates a tendency to reflect on significant life events and personal capabilities. This aligns with the 'Ideas' facet of Openness (intellectual curiosity and openness to unconventional ideas) and suggests a willingness to engage with complex thoughts and emotions. However, the statement is quite general and doesn't provide specific examples of intellectual curiosity or unconventional thinking.\n\nOverall, the responses are mixed. There's some evidence of resourcefulness and a willingness to reflect, but also uncertainty and a lack of strong indicators for other facets of Openness. Given the limited information and the somewhat vague nature of the responses, a neutral to slightly below neutral score seems appropriate."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "Do you have few artistic interests?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Are you sophisticated in art, music, or literature?",
+                        "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Do you have an active imagination?",
+                        "response_open": "scene_id: 583, role: Harry, content: I think so. I mean, after everything I've experienced this year, it's hard not to imagine all sorts of things.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the limited conversation provided, assessing the participant's Openness score is challenging. However, we can make some tentative observations.      *   **Aesthetics:** The participant's responses to questions about artistic interests and sophistication in art, music, or literature are affirmative (\"Yes Aunt Petunia\"). While the context of \"Aunt Petunia\" suggests a potentially sarcastic or reluctant agreement, it still indicates some level of engagement or awareness in these areas. Without further clarification, it's difficult to determine the depth of their appreciation.      *   **Fantasy:** The participant acknowledges having an active imagination, especially in light of recent experiences. This suggests a capacity for imaginative thinking, a key component of the Fantasy facet.      Given these limited data points, it's difficult to provide a precise score. The participant shows some indication of both Aesthetics and Fantasy, but the context and depth are unclear. A neutral score might be too conservative, but a high score would be an overestimation.      "
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 4
+    }
+}

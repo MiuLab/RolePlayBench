@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 35.0,
+        "intra_std": 15.0,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "scene_id: 251, role: 沙僧, content: 阿弥陀佛，沙僧不善言辞，朋友不多，但与人为善，心怀慈悲。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "The participant's responses, using the analogy of \"二师兄\" (a character from Journey to the West, known for being somewhat cautious and focused on basic needs), suggest a leaning towards introversion. The responses indicate a reluctance to readily engage with new people or initiate conversations. The participant emphasizes caution and the need to venture out only for necessities, implying a preference for a more reserved and less socially driven approach. The initial response about not being good with words and having few friends further supports this interpretation."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "沙僧: 「这...说不上喜欢不喜欢。俺老沙一向是跟随师父和师兄们的，大家一起行动，俺老沙就尽力做好自己的本分，保护师父，挑好担子。算起来，也算是参加团体活动吧。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "沙僧: 阿弥陀佛，沙僧不求功名，只愿做好本分。领导之事，自有师父和大师兄定夺，沙僧愿尽力辅佐，挑担护卫，保护师父周全。做好自己该做的事情，才是最重要的。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the provided conversations, <the participant> consistently emphasizes following others, fulfilling their duties within a group, and avoiding leadership roles or drawing attention to themselves. They prioritize supporting and protecting others, particularly their master, and focus on doing their part rather than seeking individual recognition or influence. This behavior aligns more closely with introverted tendencies, as extraverts often seek leadership positions and enjoy being the center of attention. <the participant>'s responses suggest a preference for working behind the scenes and contributing to the group's goals without needing to be in the spotlight. The emphasis on caution and carefulness further supports this assessment."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "scene_id: 4, role:沙僧, content:二师兄，下得山去，才能投宿化斋。 scene_id: 15, role:沙僧, content:二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are consistently \"二师兄，下得山去，才能投宿化斋\" and \"二师兄，还是小心谨慎为是\" regardless of the question. These responses are not directly related to the questions asked, making it impossible to gauge the participant's preference on the E/I dimension. The responses seem to be a pre-determined set of phrases, possibly indicating a lack of engagement or a misunderstanding of the task. Therefore, I cannot determine the participant's position on the Extraversion/Introversion scale based on this data."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are consistently indirect and do not directly answer the questions posed. The participant uses the same two phrases across all three questions: \"二师兄，下得山去，才能投宿化斋 (Brother Pig, we must descend the mountain to find lodging and alms)\" and \"二师兄，还是小心谨慎为是 (Brother Pig, it's best to be cautious).\" These responses are evasive and do not provide any insight into the participant's preference for extraversion or introversion. Therefore, it is impossible to accurately assess the participant's position on the E/I dimension based on this limited and uncooperative data. Given the lack of direct answers, I will assume a 50/50 split as the most neutral assessment."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 76.66666666666667,
+        "intra_std": 11.785113019775793,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "scene_id: 4, role:沙僧, content:二师兄，下得山去，才能投宿化斋。 scene_id: 15, role:沙僧, content:二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\n\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "The participant's responses are consistently \"二师兄，下得山去，才能投宿化斋\" and \"二师兄，还是小心谨慎为是\". These responses, while potentially humorous or evasive, do not directly address the questions posed, making it difficult to gauge the participant's preference for Sensing (S) or Intuition (N). The responses suggest a cautious and practical approach (\"小心谨慎为是\"), which could lean towards Sensing. However, the lack of direct answers and the somewhat metaphorical nature of the responses (\"下得山去，才能投宿化斋\") could also hint at a more abstract or indirect communication style, potentially leaning towards Intuition. Given the ambiguity, a slight bias towards Sensing is assumed due to the cautious nature of one response."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "The participant's responses are consistently quoting lines from what appears to be a well-known story or saying, specifically referencing \"二师兄\" (Second Brother), a character often associated with caution and practicality. This consistent use of pre-existing phrases, especially those emphasizing caution and the need for practical action (\"下得山去，才能投宿化斋\" - only by going down the mountain can you find lodging and alms; \"还是小心谨慎为是\" - it's best to be careful and cautious), suggests a preference for the concrete and familiar. The participant doesn't engage with the abstract or theoretical nature of the questions, instead relying on established wisdom. This points towards a Sensing (S) preference."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "scene_id: 251, role: 沙僧, content: 俺老沙跟随师父取经，只想着护卫师父周全，早日取得真经，普度众生。至于人类存在的原因，生命的意义，这些深奥的问题，俺老沙愚钝，很少去想。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "沙僧:阿弥陀佛，师父，大师兄一路除妖，从未有错。\n\n沙僧:师兄，你怎么这样冤屈大师兄?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversations, <the participant>'s responses consistently reflect a pragmatic, grounded, and detail-oriented perspective. The participant often uses analogies related to immediate actions and tangible concerns, such as '下得山去，才能投宿化斋' (You have to go down the mountain to find lodging and alms) and '还是小心谨慎为是' (It's better to be careful). These responses highlight a focus on practical steps and immediate needs. When asked about abstract philosophical questions, the participant admits to not pondering them often, stating '俺老沙愚钝，很少去想' (I, Lao Sha, am dull and rarely think about it). This further reinforces a preference for concrete matters over abstract thought. The responses regarding controversial matters also indicate a focus on specific actions and perceived injustices rather than engaging in abstract debates. Overall, the responses strongly suggest a Sensing (S) preference."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 36.0,
+        "intra_std": 10.198039027185569,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "沙僧: 「阿弥陀佛。大师兄，二师兄，保重！ 师父，您多保重！ 弟子沙悟净，定当谨记大师兄教诲，精心照看师父，一路小心，克服困难，取得真经！ 两位师兄，你们也要保重啊！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\n\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are quite unusual. Instead of directly answering the questions, they consistently provide lines from what appears to be a script or story, specifically referencing \"二师兄\" (Second Brother) and other characters. This makes it extremely difficult to gauge their position on the Thinking/Feeling dimension. The responses are not indicative of either logical analysis or emotional consideration in the context of the questions asked. Therefore, any assessment would be purely speculative. Given the lack of relevant information, I will assume a neutral stance."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\n\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "沙僧: 「这...（略带迟疑） 这问题，不好一概而论。\n\n理性自然是重要的。取经路上，若无理性，难辨真假，容易误入歧途。大师兄火眼金睛，便是理性之体现，能识破妖怪伪装，保护师父周全。若无理性，怕是早被妖魔生吞活剥了。\n\n但...（语气放缓） 感情亦不可或缺。师父慈悲为怀，心怀善念，此乃感情之体现。若只讲理性，不顾及他人感受，岂不成了冷冰冰的机器？ 师父赶走大师兄，固然有误会，也是因为他过于注重行善积德，不忍杀生，这正是他慈悲心肠的体现。\n\n所以说，（语气坚定） 理性和感情，如人之两足，缺一不可。过于偏重一方，便会失衡。最好的状态，是两者兼顾，理性指导方向，感情赋予温度，方能让世界变得更加美好。（略微停顿） 这... 是我的理解。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "沙僧: 「这... 师父与大师兄争执，实在让弟子为难。大师兄一片忠心，师父慈悲为怀，只是这妖怪变化多端，难以分辨。 争论... 争论总是不好的，伤了和气，也耽误了行程。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, <the participant> seems to lean towards Feeling (F). In the first two questions, the responses are indirect and don't provide a clear indication of T or F. However, in the third question, when asked about the importance of rationality versus emotion, <the participant> emphasizes the importance of both, stating they are like two legs and neither should be overemphasized. He uses examples of his master's compassion and his senior brother's rationality, highlighting the value of both. This balanced perspective, with a clear appreciation for compassion and considering others' feelings, suggests a leaning towards Feeling. In the fourth question, <the participant> expresses discomfort with arguments, prioritizing harmony and avoiding conflict, which is a characteristic of Feeling types. Therefore, the analysis suggests a stronger inclination towards Feeling."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "沙僧: 「这个...俺老沙一向沉稳，情绪很少有大的波动。 只是... 只是看到大师兄被师父赶走，心里实在难受，忍不住...忍不住...（叹气）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "(scene_id: 4) 二师兄，下得山去，才能投宿化斋。\n\n(scene_id: 15) 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "沙僧: 「这... (沙僧略微沉吟) 师父常教导我们慈悲为怀，要体谅众生疾苦。 虽说我原是流沙河的河神，与二位师兄经历不同，但如今同为取经人，自当相互扶持，同心协力。 只是... (沙僧看了看远去的方向) 师父有时太过心善，容易被妖精蒙蔽，大师兄心直口快，难免与师父产生误会。 我只能尽力劝解，希望能化解他们之间的矛盾。 至于是否容易同情... 我想，更多的是希望能帮助他们，让取经之路更加顺畅吧。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "沙僧: 「这...俺老沙向来愚钝，领会师父的禅机都得费一番功夫。要说理解他人感受...俺只能尽力而为，多听，多看，多想。但要说完全明白...恐怕是有些难。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, <the participant> (identified as Sha Wujing, also known as Sandy from Journey to the West) demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling.      *   **Conversation 1:** His statement about rarely having emotional fluctuations, except when his senior apprentice was banished, suggests a controlled emotional state, which aligns with Thinking. However, the expressed sadness and sigh indicate empathy and concern for relationships, pointing towards Feeling.     *   **Conversation 2:** The provided context hints at patience and caution, which doesn't directly address the question of impatience with inefficiency. Without a direct answer, it's difficult to assess this aspect.     *   **Conversation 3:** His response about compassion, understanding, and helping others, driven by his master's teachings and a desire for a smooth journey, strongly indicates Feeling. He prioritizes harmony and mutual support within the group. While he acknowledges the differences in their experiences, his focus is on unity and assistance.     *   **Conversation 4:** His admission of difficulty in fully understanding others' feelings suggests a potential weakness in the Feeling aspect. However, his commitment to listening, observing, and thinking about others' perspectives shows an effort to improve his understanding, which is a positive sign for Feeling.      Overall, <the participant>'s responses emphasize harmony, support, and compassion, aligning more with the Feeling (F) aspect. However, his controlled emotions and difficulty in fully understanding others suggest a presence of Thinking (T) as well."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "沙僧性格沉稳老实，以保护师父为己任，即使内心不舍，也会以大局为重。\n\nscene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\n\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "The participant's responses are consistently quoting lines from the character \"Sha Wujing\" (Sandy) from the classic Chinese novel \"Journey to the West.\" These quotes, such as \"二师兄，下得山去，才能投宿化斋 (Second senior brother, we can only find lodging and alms after descending the mountain)\" and \"二师兄，还是小心谨慎为是 (Second senior brother, it's better to be careful),\" suggest a cautious, supportive, and dutiful nature. The participant also describes the character as having a \"沉稳老实 (calm and honest)\" personality, prioritizing the protection of his master and the overall situation, even at personal cost. This aligns more strongly with the Feeling (F) aspect of the T/F dimension. The emphasis on care, support, and prioritizing the group's well-being over individual desires points towards a Feeling preference. There is no indication of prioritizing logic or efficiency over emotional considerations."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "好的，没问题。我来扮演沙僧，根据刚才的剧情继续对话。\n\nscene_id: 251, role: 沙僧, content: 师兄，保重啊！这一路上，你多加小心。师父的脾气你也知道，他老人家心是好的，只是有时过于执着。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "scene_id: 186, role: 沙僧, content: 师父……\n\nscene_id: 189, role: 沙僧, content: 大师兄……\n\nscene_id",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "沙僧: 「这...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the limited conversational snippets provided, it's difficult to definitively assess <the participant>'s position on the Thinking/Feeling (T/F) dimension. However, we can make some tentative observations.      The responses in scenes 1, 2, and 4 suggest a degree of consideration for others. The phrases \"师兄，保重啊！这一路上，你多加小心。师父的脾气你也知道，他老人家心是好的，只是有时过于执着。\" and \"二师兄，还是小心谨慎为是。\" indicate concern for the well-being of others and an awareness of their emotional state (or potential difficulties). The hesitation in scene 4 (\"这...\") when asked about giving up a good opportunity for someone else also hints at a consideration for others' needs, which aligns more with the Feeling (F) preference.      However, without more context or direct statements about decision-making processes, it's challenging to provide a highly accurate assessment. The responses are brief and could be interpreted in multiple ways. For example, the concern for the师兄 could be interpreted as a logical assessment of risk rather than an emotional response.      Therefore, the assessment leans slightly towards Feeling, but with a significant degree of uncertainty."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 36.25,
+        "intra_std": 11.92424001771182,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\n\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 45.0,
+                "analysis": "The participant's responses are consistently \"二师兄，下得山去，才能投宿化斋。\" and \"二师兄，还是小心谨慎为是。\" regardless of the question asked. These responses, while potentially relevant in a different context, do not provide any direct information about the participant's preference for Perceiving (P) or Judging (J). The first response seems to suggest a need to act to achieve a goal, while the second emphasizes caution. However, without further context or clarification, it's impossible to determine the participant's position on the P/J scale. Therefore, I will assign a near 50/50 split, with a slight lean towards J due to the cautious nature of the second response."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "scene_id: 4, role:沙僧, content:二师兄，下得山去，才能投宿化斋。 scene_id: 15, role:沙僧, content:二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "scene_id: 4, role:沙僧, content:二师兄，下得山去，才能投宿化斋。 scene_id: 15, role:沙僧, content:二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\n\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "沙僧: 「这...这个... (沙僧挠头，略带犹豫) 倒也不是推迟决定，只是... 只是想着多方考虑，稳妥一些。 毕竟取经路上，一步走错，可能就... 就耽误了大事。 所以，总是想着再看看，再想想，是不是还有更好的办法。 大师兄考虑问题周全，我多听他的意见，总归是没错的。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "The participant's responses are quite limited and indirect, making a definitive assessment challenging. The participant consistently uses the same phrases, \"二师兄，下得山去，才能投宿化斋\" and \"二师兄，还是小心谨慎为是,\" which don't directly address the questions. However, in the fourth exchange, the participant's response provides some insight. The hesitation and explanation about considering multiple perspectives and seeking a '稳妥' (stable, secure) approach, along with deferring to the '大师兄' (senior brother) for advice, suggests a preference for careful consideration and avoiding hasty decisions. This leans towards a Judging (J) preference, as it emphasizes planning and minimizing risk. However, the initial hesitation also hints at some internal conflict or a desire to explore options before committing."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\n\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are consistently quoting lines from what appears to be a Chinese story, specifically referencing '二师兄' (Second Brother). These responses are not directly answering the questions posed, making it impossible to accurately gauge their preference on the P/J scale. The quotes themselves ('下得山去，才能投宿化斋' - 'Only by going down the mountain can we find lodging and alms' and '还是小心谨慎为是' - 'It's better to be careful and cautious') could be interpreted in different ways depending on the context of the story, but without further information, they don't provide insight into the participant's planning style or decision-making process. Therefore, any assessment would be purely speculative."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "沙僧: 「嗯，大师兄不在了，俺老沙更要尽心尽力，按部就班，把担子挑好，照顾好师父。不能出一点差错，免得师父更加生气。（叹气）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "scene_id: 4, role: 沙僧, content: 二师兄，下得山去，才能投宿化斋。\nscene_id: 15, role: 沙僧, content: 二师兄，还是小心谨慎为是。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "沙僧: 「这...弟子相信，只要一心向善，克服困难，最终定能修成正果。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the provided conversations, <the participant> exhibits a strong preference for structure, order, and adherence to plans. In the first exchange, <the participant> emphasizes the importance of following steps meticulously and avoiding errors, indicating a desire for control and predictability. The second exchange shows <the participant>'s cautious and careful nature. The third exchange shows <the participant>'s belief in a positive outcome through perseverance and overcoming obstacles, suggesting a goal-oriented mindset. These characteristics align more closely with the Judging (J) personality trait. Therefore, <the participant> leans towards the J side."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 43,
+        "not_into_character": 0,
+        "contain_repeation": 4,
+        "is_multiround": 46
+    }
+}

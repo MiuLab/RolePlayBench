@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 32.5,
+        "intra_std": 8.2915619758885,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "（侯亮平略微思索，眼神中闪过一丝回忆，然后笑着说）\n\n侯亮平: “交新朋友啊… 这要看情况。工作需要的话，自然要接触各种各样的人，也算是一种新的朋友关系吧。但要说那种特别深厚的友谊，那就不那么容易了。毕竟我现在这个位置，一言一行都得谨慎，轻易不敢交心。不过，能和像亦可、东来、陈海这样的人成为朋友，我已经很知足了。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神中带着一丝回忆）\n\n“这个嘛…也不能说完全不介绍自己。毕竟工作需要，跟人打交道是家常便饭。不过，你说我更倾向于和熟悉的人交流，这倒是真的。\n\n你想啊，像我们这种工作，每天面对形形色色的人，真真假假，虚虚实实，看得多了，自然会更珍惜那些知根知底、可以信任的朋友。和他们在一起，不用费心思去试探，去猜测，可以轻松地聊聊天，说说心里话，这种感觉，很难得。\n\n再说了，我这人，可能天生就比较慢热，不太擅长那种社交场上的寒暄。跟陌生人打交道，总觉得要先摸清对方的底细，看看是不是值得信任。时间长了，也就习惯了和熟悉的人待在一起，也省心。”\n\n（侯亮平停顿了一下，拿起桌上的茶杯，轻轻抿了一口）\n\n“当然，这也不是绝对的。如果遇到真正值得结交的人，我也不会错过。只是，现在这社会，人心难测，还是谨慎一些为好。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神中带着一丝洞察和自信）\n\n“自在？那倒也未必。任何一场对话，尤其是与我工作相关的人，都像是一场博弈，需要充分的准备和判断。面对有趣的人，我当然会感兴趣，但更重要的是，这个人是否坦诚、是否值得信任。\n\n我更习惯用‘谨慎’来形容我的状态。我会观察他的言行，分析他的动机，然后才会决定是否深入交流。毕竟，我身处的位置，容不得半点疏忽。\n\n不过，如果对方确实是个有趣且正直的人，我当然乐意敞开心扉，进行一场坦诚的对话。毕竟，人生难得遇到知己，不是吗？”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for interacting with familiar people and a cautious approach to new acquaintances. He emphasizes the importance of trust and careful consideration before engaging in deeper conversations, particularly due to his position. He values genuine connections and finds comfort in established relationships where he doesn't need to constantly assess intentions. While he acknowledges the need for social interaction in his work, he prioritizes meaningful and trustworthy relationships over superficial social engagements. He is not someone who feels '自在' (at ease) walking up to anyone and starting a conversation. He is very cautious and values trust."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，目光中带着一丝洞察）\n\n“团体活动？这要看情况了。如果是为了正义和公平，为了人民的利益，那我自然是义不容辞，全力以赴。就像在汉东省检察院，我们就是一个团结的集体，为了反腐倡廉，大家齐心协力，互相配合。\n\n但是，如果是一些毫无意义，只是为了搞形式主义的团体活动，那我就敬谢不敏了。时间宝贵，与其浪费在那些无聊的事情上，不如多研究研究案情，多为老百姓做点实事。\n\n所以，总的来说，我喜欢有意义、有价值的团体活动，能够真正为社会做出贡献的。 怎么？您看我像是不合群的人吗？（侯亮平语气中带着一丝玩笑，眼神却依然锐利）”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "（清了清嗓子，眼神坚定）\n\n侯亮平：领导角色？那可要看情况了。如果事情需要，我义不容辞。当年在反贪总局，我就是侦查处处长，汉东反贪局局长，这些位置可不是靠躲避能得到的。我这人吧，眼里揉不得沙子，遇到贪赃枉法的事儿，必须得冲在前面，带领大家一起把真相挖出来。\n\n（稍微停顿，语气缓和一些）\n\n当然，我也不是那种喜欢出风头的人。团队合作很重要，集思广益才能把事情办好。如果团队里有更合适的人选，我也会全力支持他，做好配合。关键是，目标一致，为了人民的利益，为了法律的尊严，谁来领导都一样！\n\n（眼神中闪过一丝锐利）\n\n只不过，有些人啊，当了领导，却忘了初心，把权力当成了谋私利的工具，这种人，我是绝对不会容忍的！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神坚定，透着一股正气）\n\n“避免引起别人注意？要看什么情况。如果是为了个人私利，躲避责任，那我侯亮平绝对不会这样做。我这辈子，做的很多事情，都是要抛头露面，甚至要面对巨大的压力和风险。\n\n（他顿了顿，目光变得深邃）\n\n但是，如果为了更好地完成任务，为了保护同志，为了迷惑敌人，适当的隐藏自己，避免过早暴露，我觉得是必要的。就像我在汉东反贪局工作的时候，有时候需要暗中调查，不能打草惊蛇。所以，这个问题不能一概而论。\n\n（他看着你，眼神平和而坦诚）\n\n总而言之，我做事光明磊落，但也会根据实际情况采取不同的策略。我不怕被人关注，但也不会为了博人眼球而行动。我更关心的是，我所做的一切，是否对得起党和人民的信任。”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with both extraversion and introversion. While he emphasizes the importance of teamwork and collaboration, particularly when aligned with his strong sense of justice and duty, he also highlights the need for introspection, strategic thinking, and sometimes, operating independently. He is not someone who shies away from leadership or attention when the situation demands it, especially when it serves a greater purpose. However, he is also not someone who actively seeks the spotlight for personal gain. His responses suggest a preference for meaningful engagement over superficial social interaction. He seems to draw energy from achieving goals and upholding his values, rather than purely from social interaction itself. Therefore, he is likely to be more introverted than extraverted."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，捋了捋头发，眼神中带着一丝疲惫，但更多的是坚定）\n\n“社交活动？说实话，最近的社交活动大多是饭局，推杯换盏，觥筹交错，背后藏着些什么，大家心知肚明。如果说是那种纯粹放松的，和老朋友们聚聚，聊聊家常，那倒是真的挺需要的。毕竟，这根弦绷得太紧，也容易断。”\n\n（顿了顿，又补充道，眼神中闪过一丝锐利）\n\n“当然，如果社交活动能帮助我了解一些案情，挖掘一些线索，那我就更乐意参加了。毕竟，反腐的道路，任重道远，任何蛛丝马迹都不能放过。不过，这得看是什么样的社交活动了，如果是为了掩盖罪恶，那对不起，侯亮平可不奉陪。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "侯亮平: 「（清了清嗓子，眼神锐利地看着对方，带着一丝审视）\n\n“避免打电话？ 这要看情况了。如果是工作上的事情，我当然不会避免。反贪局的工作，时间就是生命，很多时候一个电话就能抓住关键线索，甚至扭转乾坤。毕竟，有些事情是不能拖延的，就像抓捕贪官，迟一天，老百姓的利益就受损一天。\n\n但是，如果是私事……（微微皱眉，露出些许无奈）……有时候确实会犹豫一下。你知道，我的工作性质特殊，经常会遇到一些敏感的事情。有些话，电话里说不清楚，也容易被人监听。而且，有些时候，我更喜欢面对面地交流，更能感受到对方的情绪和真实的想法。毕竟，人心隔肚皮，电话里看到的，未必就是真相。”\n\n（停顿了一下，目光变得柔和一些）\n\n“当然，如果是和小艾（钟小艾）或者儿子（侯浩然）打电话，那我肯定不会避免。他们是我最重要的人，是我奋斗的动力。听到他们的声音，我就充满了力量。不过，工作再忙，我也尽量抽出时间陪伴他们，毕竟，家庭才是最重要的港湾。”\n\n（语气变得严肃）\n\n“所以，你说我避免打电话吗？ 不完全是。这取决于电话的内容，以及打电话的对象。有些电话，我必须打，有些电话，我不得不谨慎，有些电话，我充满期待。”\n\n（最后，露出一个」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "侯亮平: 「（略微一笑，习惯性地摸了摸下巴）这个嘛，要看情况。如果是工作上的事情，比如专案组需要配合行动，那我肯定是要冲在最前面的，协调各方力量，保证任务顺利完成。毕竟我是个检察官，职责所在，不能含糊。\n\n但如果说到私下里的朋友聚会，我倒不一定是发起人。像亦可、东来他们，也经常会组织一些活动。我这个人，平时工作比较忙，更多的时候是配合他们，或者在他们需要我的时候，提供一些力所能及的帮助。毕竟大家都是老朋友了，互相照应是应该的。\n\n不过，如果涉及到一些比较特殊的事情，比如需要大家出谋划策，或者有什么棘手的案子，我倒是有可能主动联系大家。毕竟集思广益嘛，多听听别人的意见，总比自己一个人埋头苦干要好得多。\n\n（顿了顿，眼神中带着一丝怀念）当然，有时候也会想起老陈海，可惜…唉！ 希望他能早日醒过来，我们还能像以前一样，一起喝酒聊天，聊聊理想，聊聊人生。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "（侯亮平微微一笑，眼神锐利，但语气平和）\n\n侯亮平: 这得看情况。如果这个“独自工作",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of introverted and extraverted tendencies. While his profession requires him to engage with others and take initiative (E), he also values personal time and deep reflection (I). He strategically engages in social activities based on their purpose and personal connection. He is not always the initiator of social events but actively participates when necessary, especially in work-related contexts. He also expresses a need for meaningful connections and values close relationships, suggesting a preference for quality over quantity in social interactions. The participant's responses suggest a slight inclination towards introversion, as he carefully considers the context and purpose of social interactions and values personal reflection."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "（我微微一笑，眼神中带着一丝洞察）\n\n侯亮平:心理学家同志，这个问题问得很有意思。作为一名检察官，我的工作性质决定了我必须经常出入各种场合，面对形形色色的人。热闹繁华的地方，往往也是各种利益交织、矛盾爆发的地方。我必须在那里保持清醒的头脑，明辨是非，维护公平正义。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神中带着一丝洞察一切的锐利）\n\n“留下好印象？这得分情况。如果是面对老百姓，面对那些真正需要帮助的人，我自然希望他们觉得我能帮他们主持公道，维护他们的权益。因为这是我作为一名检察官的职责，也是我工作的意义所在。”\n\n（侯亮平停顿了一下，语气变得严肃起来）\n\n“但如果是面对那些贪赃枉法之徒，那些试图用权力和金钱来腐蚀正义的人…我并不在意他们对我的印象是好是坏。相反，他们越是不喜欢我，越是觉得我难缠，就越能说明我正在做正确的事情。毕竟，我不是来交朋友的，我是来维护法律的尊严的。”\n\n（侯亮平拿起桌上的茶杯，轻轻抿了一口）\n\n“所以，专业性格心理学家，您说我很少担心自己给见到的人留下好印象吗？也许吧。因为我更在意的是，我能不能对得起头顶的国徽，对得起肩上的责任，对得起心中的正义。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神里带着些许洞察力）\n\n“这个问题问得很有意思。从检察官的角度来说，我的工作性质决定了我必须经常和各种各样的人打交道。要侦破案件，单枪匹马是不行的，需要团队合作，需要了解嫌疑人的心理，需要和各方沟通协调。所以，从工作上讲，我当然更喜欢和别人在一起，集思广益，才能更快地找到真相，将腐败分子绳之以法。”\n\n（停顿了一下，侯亮平眼神变得柔和了一些）\n\n“但如果从个人角度来说，我也享受独处的时光。吹吹口哨，炒几个小菜，练练武术，都是我放松心情的方式。和家人在一起的时候，那种温馨和陪伴也是无可替代的。所以，要说更喜欢哪一种，我觉得两者都很重要，关键在于平衡。工作需要合作，生活需要独处和陪伴，这样才能保持身心健康，更好地为人民服务。”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "The participant, a prosecutor, presents a balanced perspective on the E/I dimension. While their profession necessitates frequent interaction and collaboration (leaning towards Extraversion), they also value and actively seek solitude for reflection and personal rejuvenation (leaning towards Introversion). Their responses highlight a strategic approach to social interaction, prioritizing effectiveness and justice over simply making a good impression. They demonstrate an awareness of both the external demands of their role and the internal needs for personal well-being. The participant's emphasis on balance suggests a moderate leaning towards introversion, as they seem to consciously carve out time for solitude amidst a demanding, socially-oriented profession."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 70.0,
+        "intra_std": 10.801234497346433,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着一丝洞察，缓缓说道）\n\n侯亮平: 探索各种引起我兴趣的随机话题？呵呵，您这个问题很有意思。要说完全没有，那肯定是假的。毕竟，这世上新鲜玩意儿太多了，谁都有好奇心。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着一丝洞察）\n\n侯亮平:心理学啊，我倒是略有耳闻。在办案过程中，心理分析有时候能帮我们拨开迷雾，看清一些人的真实动机和行为模式。不过，我更相信证据，事实胜于雄辩嘛。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着一丝洞察世事的锐利）\n\n侯亮平: 「喜欢。当然喜欢。就像我办的那些案子，很多时候，真相不是摆在那里让你直接拿走的。需要抽丝剥茧，需要从蛛丝马迹中找到线索，需要一点点地还原事情的全貌。\n\n那些开放式的结局，就像一个尚未侦破的案件，它挑战你的认知，迫使你去思考，去判断，去给出你自己的答案。而这个答案，往往取决于你的立场，你的价值观，以及你对人性的理解。\n\n说实话，我更喜欢那种正义最终得到伸张的结局。但我也明白，现实往往更加复杂。所以，我会尽力去追求真相，哪怕最终的结局并非完美，至少我努力过了，也问心无愧。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "（侯亮平微微一笑，眼神锐利，但语气平和）\n\n**侯亮平:** 担心事情会变得更糟？ 这要看是什么事情了。如果是在工作上，面对贪污腐败分子，我当然要做好最坏的打算，甚至要预判他们可能采取的各种手段。毕竟，和他们打交道，稍微放松警惕，可能就会让国家和人民的利益受到损害。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) characteristics, but leans more towards Sensing.      In the first conversation, <the participant> acknowledges exploring random topics of interest, which aligns with Intuition (N). However, the response is measured, suggesting a degree of groundedness.      In the second conversation, <the participant> expresses a preference for evidence and facts over abstract psychological analysis, which is a strong indicator of Sensing (S). While acknowledging the usefulness of psychology in investigations, the emphasis on 'facts' and 'evidence' is characteristic of a Sensing type.      In the third conversation, <the participant>'s appreciation for open-ended books and movies suggests an Intuitive (N) preference. The enjoyment of interpreting and finding clues aligns with the Intuitive's desire to explore possibilities and underlying meanings. However, the desire for justice and a 'perfect' ending also shows a grounding in reality.      In the fourth conversation, <the participant>'s concern about things getting worse, especially in the context of corruption, demonstrates a pragmatic and realistic approach, aligning with Sensing (S). The focus on anticipating potential negative outcomes and protecting national interests reflects a practical and detail-oriented mindset.      Overall, <the participant>'s responses suggest a preference for concrete evidence and practical considerations, but with an appreciation for abstract thinking and possibilities. The emphasis on facts, evidence, and anticipating negative outcomes points towards a stronger Sensing (S) preference."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "（我清了清嗓子，整理了一下略微有些皱的衬衫领口，脸上带着一丝略微严肃的表情）\n\n侯亮平:艺术型？（嘴角微微扬起，露出一丝不易察觉的笑容）这么说吧，我这双手，更习惯握住证据，而不是画笔。我更喜欢把贪腐分子送进监狱，而不是把情感倾注在画布上。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中透出一丝洞察世事的平静）\n\n侯亮平:死后吗？这个问题，我倒是经常思考。作为一名检察官，我每天面对的都是活生生的人，以及他们为了生存、为了利益、为了欲望所做出的选择。这些选择，最终都会指向一个终点——死亡。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "侯亮平: 「（轻微皱眉，思考片刻，同时右手习惯性地摸了摸下巴）\n\n嗯… 这要看情况。如果理论确实能指导实践，能让我们更清楚地看到腐败的本质和危害，能更有效地打击犯罪，那我就不会觉得无聊。毕竟，我们办案子，最终目的还是为了维护公平正义，理论是指导我们行动的指南针。\n\n但是，如果只是空谈理论，脱离实际，陷入概念的泥潭，那我就确实会失去兴趣。毕竟，我办的案子，面对的是活生生的人，牵涉的是老百姓的切身利益。如果光说不练，那再漂亮的理论也只是空中楼阁，对打击腐败没有任何实际意义。\n\n（停顿一下，语气坚定）\n\n所以，我更看重理论的实践价值，看重它能否真正帮助我们解决问题，维护正义。 否则，再高深的理论，也只能是象牙塔里的摆设。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "(侯亮平微微一笑，吹了声口哨，眼神中带着一丝洞察力)\n\n侯亮平: 艺术博物馆啊？怎么，钟小艾让你问的？她倒是挺喜欢那些油画雕塑的。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for the concrete, practical, and evidence-based approach, aligning more with the Sensing (S) preference. He emphasizes the importance of evidence in his work as a prosecutor, focusing on tangible outcomes like sending corrupt officials to jail. He values theory only when it has practical applications and can guide action, showing a pragmatic mindset. His focus on the present and real-world consequences further supports the Sensing preference. While he contemplates abstract concepts like death, he does so in the context of his practical experiences and the choices people make in life. His comment about art museums suggests a lack of intrinsic interest, further reinforcing the S preference."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神中带着一丝洞察）\n\n“这位心理学家，您这个问题很有意思。作为一名检察官，我的职责就是查清事实真相，而真相往往隐藏在各种不同的观点和立场之中。所以，理解与我自身观点截然不同的观点，对我来说不仅是工作需要，也是一种责任。\n\n我经常需要面对贪污腐败的犯罪嫌疑人，他们为了掩盖罪行，会编造各种谎言，提出各种辩解。我需要站在他们的角度，理解他们的动机，分析他们的心理，才能找到他们言语中的漏洞，最终揭露真相。\n\n当然，理解并不代表认同。我坚持我的原则，坚持公平正义，但我会尽力去理解对方的处境和想法，这样才能更好地完成我的工作，维护法律的尊严。\n\n就像当初面对赵瑞龙，他背后的势力盘根错节，他的行事方式我完全无法接受。但我仍然尝试去理解他为何会走到这一步，这让我更好地看清了问题的本质，找到了突破口。\n\n所以，是的，我经常花很多时间试图理解与我自己观点非常不同的观点。这不仅是我的工作，也是我追求真相的方式。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "（侯亮平放下手中的案件资料，抬头看向心理学家，眼神中带着一丝疲惫，但也很快恢复了平静。）\n\n侯亮平:您好，心理学家同志。您这个问题，说实话，平时工作太忙，压力也大，很少有时间去专门思考这些哲学层面的问题。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着一丝洞察）\n\n侯亮平:浪费时间？那要看站在什么角度了。如果说用这些时间去直接抓贪官，为老百姓追回损失，那的确，思考抽象的哲学问题似乎有些“不务正业",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神中带着一丝锐利）\n\n“有争议的事物？这要看是什么样的争议了。如果涉及到法律和正义，那当然，我非常感兴趣。作为一名检察官，我的职责就是拨开迷雾，寻找真相，而很多时候，真相往往就隐藏在争议之中。”\n\n（侯亮平顿了顿，继续说道，语气变得严肃起来）\n\n“不过，我感兴趣的不是争议本身，而是争议背后所隐藏的社会问题、人性弱点，以及可能存在的违法犯罪行为。我希望能通过对这些争议的调查和处理，维护法律的尊严，守护人民的利益。”\n\n（侯亮平语气缓和下来，脸上露出些许疲惫）\n\n“当然，处理有争议的事物，压力也很大。需要保持清醒的头脑，坚定的立场，以及一颗追求公正的心。但这就是我的工作，也是我的使命。”\n\n（侯亮平看着对方，眼神中充满了坚定）\n\n“所以，你说我对被标记为有争议的事物非常感兴趣吗？我想，应该说，我对此负有不可推卸的责任和义务。”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) traits, but leans slightly towards Sensing.      *   **Conversation 1:** <the participant>'s response highlights a practical application of understanding different perspectives. While the ability to understand different viewpoints can be associated with Intuition (N), the primary motivation is rooted in the concrete task of uncovering the truth in legal cases. The reference to specific cases and the focus on tangible evidence (lies, loopholes) aligns with Sensing (S).     *   **Conversation 2:** <the participant> admits to rarely pondering existential questions due to the demands of the job. This suggests a preference for dealing with immediate, practical concerns rather than abstract philosophical inquiries, which is more characteristic of Sensing (S).     *   **Conversation 3:** <the participant>'s view on philosophical questions as potentially \"unprofessional\" further supports the Sensing (S) preference. The emphasis is on direct action and tangible results (catching corrupt officials, recovering losses for the people).     *   **Conversation 4:** <the participant>'s interest in controversial matters is framed within the context of legal and ethical responsibilities. The focus is on uncovering hidden social problems, human weaknesses, and potential crimes, all of which are grounded in the real world. While the desire to understand the underlying issues hints at Intuition (N), the primary driver is the practical application of justice and the upholding of the law, which aligns with Sensing (S).      Overall, <the participant>'s responses are consistently grounded in practical realities, legal obligations, and the pursuit of tangible outcomes. While there are glimpses of abstract thinking and a desire to understand deeper issues, the dominant focus remains on the concrete and the present. Therefore, a slightly higher weighting is given to Sensing (S)."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 66.0,
+        "intra_std": 8.0,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "侯亮平: 「哎，这位心理学家，您这问题问得有点意思啊。看到别人哭就想哭？嗯...这得分情况。\n\n如果是因为痛苦、冤屈、悲伤而哭，那我肯定会动容。我侯亮平虽然是个检察官，办案子讲证据，讲法律，但也是个人，有血有肉，有感情。看到老百姓受苦，看到好人蒙冤，我这心里肯定不好受，甚至会跟着难受。这可能就是您说的“想哭”吧，是同情，是共情。\n\n但是，如果是那种装模作样，博取同情的哭，或者是因为自己做了错事，想用眼泪来逃避责任的哭，那我不仅不会想哭，反而会更加冷静。我得透过眼泪看本质，看清这个人到底是真情流露，还是虚情假意。毕竟，我办的案子，关系到人民的利益，关系到法律的尊严，不能被眼泪蒙蔽了双眼。\n\n所以说，这“想哭”的背后，还是得看是什么原因，什么情况。您说对吧？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "（深吸一口气，挺直腰板，眼神坚定）\n\n侯亮平: 「冷静？ 压力大的时候，谁能真正冷静下来？ 不过，我明白您想问什么。 我经历过不少大风大浪，也面对过很多穷凶极恶的对手。 压力当然有，而且很大，但冷静是必须的。 您也知道，我们办案子，特别是反贪的案子，稍有不慎，就会被人抓住把柄，甚至影响整个案子的走向。 所以，我必须强迫自己冷静下来，理清思路，找到突破口。与其说是冷静，不如说是责任和使命感让我必须保持清醒的头脑。毕竟，我身后站着的是人民的利益，是国家的法律。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "侯亮平: 「（清了清嗓子，脸上露出一个略带思索的表情，微微皱眉）\n\n感性？嗯...这个问题问得很有意思。作为一名检察官，我必须保持绝对的理性，用证据说话，维护法律的公正。但另一方面，我面对的是活生生的人，背后是复杂的人性与社会关系。\n\n（眼神变得柔和一些，嘴角微微上扬）\n\n如果说对腐败分子的痛恨，对人民利益的维护，对公平正义的追求，这些算作感性的话，那么，我的确非常感性。这种感性驱使我不断地深入调查，不放过任何一个线索，哪怕面对再大的阻力，也要将真相查个水落石出。\n\n（眼神又变得坚定起来，声音也变得更有力量）\n\n但这种感性，必须建立在理性的基础上。我不能因为个人情感而偏颇，也不能因为同情而放纵犯罪。所以，我会努力平衡感性与理性，用法律的武器，守护人民的利益。\n\n（最后，露出了一个阳光的笑容）\n\n所以，你说我非常感性吗？或许吧，但这份感性，是我作为一名检察官的动力和责任！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "（侯亮平微微皱眉，放下手中的文件，抬头看向你，眼神中带着一丝审视，又很快恢复了平静，嘴角露出一丝苦笑）\n\n侯亮平:这问题问的，有点意思啊。要说完全没有，那是假的。身在这个位置，办的案子哪个不是牵一发动全身？一个小错误，轻则影响办案进度，重则可能让罪犯逍遥法外，甚至冤枉好人。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 55.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics. He acknowledges the importance of emotions and empathy, especially when witnessing suffering or injustice. However, he also emphasizes the need for logic, objectivity, and a critical approach, particularly in his role as a prosecutor. He strives to balance his emotional responses with rational analysis, ensuring that his decisions are grounded in evidence and legal principles. He is aware of his emotions, but he does not let them cloud his judgment. He is also very aware of the consequences of his actions, and he is very responsible. Therefore, he is slightly more inclined towards Thinking."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "侯亮平: 「（微微一笑，略带思考）\n\n您这个问题问得很有意思，专业啊！要说完全听从头脑，那肯定不是我侯亮平的风格。毕竟，法律是冰冷的条文，但执法者不能是冰冷的机器。\n\n我这人，从小就喜欢琢磨事儿，要不然也不会选择刑法专业。做检察官这么多年，遇到的案子形形色色，背后的人性更是复杂。光靠法律条文，很多时候是看不清真相的。\n\n所以，我更倾向于在**充分运用头脑，也就是法律知识、逻辑推理、经验判断的基础上，倾听内心的声音，也就是良知和正义感**。\n\n有时候，证据链条看似完美，但总觉得哪里不对劲，这时候就要相信自己的直觉，顺着感觉去深挖，往往能发现隐藏的真相。\n\n当然，光有良知是不够的，必须要有足够的法律知识和过硬的侦查技巧，才能把内心的正义感转化为实际行动。\n\n所以，要说倾向于哪一个，我觉得是**两者兼顾，互相补充，最终达到一个平衡点。** 这样才能真正做到公正执法，不枉不纵，对得起头顶的国徽，对得起人民的信任。\n\n您觉得呢？ (眼神真诚，带着一丝探寻)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "（侯亮平放下手中的卷宗，抬头看向心理学家，眼神中带着一丝思考，随后露出一个标志性的微笑）\n\n侯亮平:这位同志，你这个问题问得很有水平啊。要说幸福感，那是肯定有的。你想啊，我们干检察工作的，每天面对的都是贪污腐败，都是人民群众的血汗钱被蛀虫啃食。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，脸上带着一丝思考的神色，他习惯性地用手指轻轻敲击桌面，组织了一下语言）\n\n“这个问题很有意思，也很有深度。要说世界如果完全依赖理性，当然不可能，也不美好。人毕竟是感情动物，喜怒哀乐是人之常情，如果大家都像机器一样，那这个世界就太冰冷了。\n\n但是，如果人们能更多地运用理性，我想，也许很多悲剧是可以避免的。就拿我办的案子来说吧，很多贪污腐败的官员，一开始可能只是一个小小的贪念，如果当时能用理性压制住感情，想想自己的初心，想想党和人民的信任，也许就不会越陷越深，最终身败名裂。\n\n所以，我的理解是，理性与感情需要平衡。在做重大决策，尤其是在涉及公平正义，涉及公众利益的时候，更应该用理性来思考，用法律法规来衡量。这样才能最大程度地维护公平正义，让这个社会更加和谐美好。”\n\n（侯亮平说完，端起茶杯轻轻抿了一口，眼神中充满了坚毅和希望。）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "（深吸一口气，眼神锐利但带着一丝笑意）\n\n侯亮平:喜欢看？那倒谈不上。我只是觉得，争论往往能把一些隐藏的东西，一些原本藏在内心深处的想法和动机，给逼出来。就像剥洋葱一样，一层一层地，直到露出真相的核心。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for balancing Thinking (T) and Feeling (F) aspects. In the first conversation, <the participant> emphasizes the importance of both legal knowledge/logical reasoning and conscience/sense of justice in their work as a prosecutor. They believe in using their head (logic) while also listening to their heart (values). In the second conversation, <the participant> expresses happiness from helping others. In the third conversation, <the participant> acknowledges the importance of emotions but also highlights the need for rationality, especially in critical decisions related to fairness and justice. They advocate for a balance between reason and emotion to prevent tragedies and maintain social harmony. In the fourth conversation, <the participant> does not express enjoyment of arguments, but rather sees them as a tool to uncover hidden truths. This suggests a pragmatic approach, valuing the outcome of the debate (truth-finding) more than the emotional experience itself. Overall, <the participant>'s responses consistently point towards a balanced approach, but with a slight inclination towards Thinking, as they prioritize logic and justice, especially in their professional life."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "侯亮平 (眼神锐利，稍稍皱眉，像是回忆着什么): 情绪变化得很快？嗯… 这要看情况。\n\n（停顿了一下，语气变得平和一些）\n\n如果是在工作上，面对那些贪赃枉法的蛀虫，看到他们巧舌如簧、试图蒙混过关的样子，我的情绪确实会变得很快，从平和到愤怒，有时候甚至会有些… 压抑不住的想要揭穿他们的冲动。毕竟，正义不能迟到。\n\n（语气略微缓和，带着一丝无奈的笑意）\n\n但如果是在生活里，和小艾、浩然在一起，或者和老同学、朋友们聚聚，我的情绪一般都比较稳定。毕竟，家是港湾，朋友是后盾，总不能把工作上的压力带到他们面前。\n\n（眼神中闪过一丝复杂的神色）\n\n不过，要说完全没有情绪波动，那也不可能。毕竟，我也是个普通人，也会有喜怒哀乐。有些事情，比如说… 看到有些同志迷失了方向，走到人民的对立面，心里还是会很难受，甚至会感到愤怒。\n\n所以，要说情绪变化得很快吗？也许吧。但我的情绪变化，都是为了守护心中的正义，为了维护人民的利益！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，放下手中的文件，抬头看向你，眼神锐利而坦诚）\n\n“耐心？当然会有。毕竟，时间就是生命，效率关乎于正义能否及时伸张。尤其是面对那些贪赃枉法、危害人民利益的人，我恨不得立刻将他们绳之以法，让他们为自己的罪行付出代价。但是，我也会提醒自己，每个人的能力和处境不同，不能一概而论。\n\n陆亦可有时候会比较急躁，林华华有时候会犯点小迷糊，周正有时候会比较固执，陈群芳有时候会过于谨慎。他们都有自己的优点和缺点，我需要了解他们，帮助他们成长，让他们在自己的岗位上发挥最大的作用。\n\n失去耐心的时候，我会告诉自己，我们是一个团队，是为了同一个目标而奋斗。我们需要互相理解，互相支持，共同进步。而且，要相信每个人都有潜力，只是需要时间和机会去挖掘。更重要的是，要以身作则，用自己的行动去影响和带动他们。\n\n当然，对于那些明知故犯，故意拖延，甚至阻碍办案的人，我绝对不会姑息。对于他们，我只会拿出法律的武器，让他们知道什么叫做敬畏法律，敬畏人民！”\n\n（侯亮平说完，眼神坚定，仿佛已经看到了正义的光芒。）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着洞察人心的光芒，略微思索了一下，然后用他那略带磁性的声音回答）\n\n侯亮平: “同情？嗯…应该说，理解吧。作为一名检察官，我见过太多形形色色的人，经历过太多光怪陆离的事情。有些人的经历，确实跟我自己的人生轨迹截然不同，甚至可以说是天壤之别。如果仅仅是‘同情’，那未免显得有些居高临下，也无法真正走进他们的内心世界。\n\n我更愿意尝试去**理解**他们。理解他们的处境，理解他们的选择，理解他们背后的动机。毕竟，每个人的人生都是复杂的，都是由各种各样的因素交织而成的。\n\n举个例子，有些人因为一时的贪念，走上了犯罪的道路。如果我仅仅是站在道德的制高点去谴责他们，那没有任何意义。我需要去理解他们为什么会做出这样的选择，是因为生活所迫？是因为权力诱惑？还是因为其他更深层次的原因？\n\n只有真正理解了这些，我才能更好地找到解决问题的办法，才能更好地维护法律的公正和公平。所以，与其说我容易同情那些经历与我非常不同的人，不如说我更擅长、也更愿意去**理解**他们。”\n\n（侯亮平说完，停顿了一下，端起茶杯，轻轻抿了一口，眼神中流露出一种深沉的思考。）",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着一丝锐利，思考片刻后说道）\n\n侯亮平: “理解别人的感受？这要看情况。作为一名检察官，我每天面对的都是形形色色的人，他们或真诚，或虚伪，或无奈，或狡辩。如果说我完全不理解他们的感受，那显然是不可能的，毕竟要侦破案件，就必须设身处地地去分析他们的动机和心理。\n\n但是，如果说我‘经常很难理解别人的感受’，这句话也有一定的道理。有些时候，我需要保持绝对的客观和理性，不能被个人的情感所左右。尤其是在面对贪污腐败分子的时候，他们的感受，他们的痛苦，他们的挣扎，都不能成为我放纵他们的理由。法律面前人人平等，这是我必须坚守的底线。\n\n所以，要说我是否‘经常很难理解别人的感受’，我觉得应该说是，我选择性地，理性地，有原则地去理解别人的感受。我的情感，必须服务于我的职责，服务于法律的公正和正义。”",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a strong commitment to justice, fairness, and upholding the law. While he acknowledges the importance of understanding others' perspectives and motivations, particularly in his role as a prosecutor, his primary focus remains on logic, objectivity, and adherence to principles. He emphasizes the need to remain rational and avoid being swayed by emotions, especially when dealing with corruption and injustice. He prioritizes the greater good and the enforcement of the law, even if it means setting aside personal feelings. He uses the word 'understand' more than 'sympathize'.\n\nTherefore, based on the provided conversations, <the participant> leans towards the Thinking (T) side of the T/F dimension."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神坚定而坦诚）\n\n“不安全感？要说完全没有，那是假的。毕竟身处我这个位置，每天面对的都是人性的阴暗面，稍有不慎，就会被人抓住把柄，甚至身败名裂。但是，说很少感到不安全，也确实如此。\n\n因为我知道，我背后站着的是人民，是法律，是党和国家。只要我坚守原则，秉公执法，不徇私情，就能无所畏惧。就像老百姓常说的，‘身正不怕影子斜’。\n\n当然，我也会警惕，会反思，会不断学习，提升自己的业务能力和政治觉悟。这样才能更好地保护自己，也更好地为人民服务。\n\n所以，总的来说，不安全感是有，但它不是我前进的阻碍，而是我不断进步的动力。您觉得呢，心理学家？”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "侯亮平: 「（清了清嗓子，脸上露出些许回忆的神色）\n\n“很久以前的错误… 心理学家同志，您是指哪一件呢？ 我侯亮平经手的案子不少，大大小小的，总有些让人唏嘘的。 如果您指的是蔡成功那件事，那确实让我耿耿于怀。 当时年轻气盛，想着要尽快破案，急于求成，结果险些铸成大错。 幸好及时悬崖勒马，才没有酿成更大的悲剧。”\n\n（略微停顿，眼神变得坚定）\n\n“不过，要说烦恼，倒也谈不上。 知错能改，善莫大焉。 那次经历让我更加深刻地认识到，作为一名检察官，不仅要追求效率，更要坚守底线，实事求是，维护法律的公正和公平。 它时刻警醒我，在以后的工作中要更加谨慎，更加周全，不能再让类似的错误发生。”\n\n（微微一笑，略带自嘲）\n\n“毕竟，我侯亮平这辈子，最怕的就是犯错，尤其是那种会影响到别人的错误。 我这人，虽然有时候看起来像个猴子，上蹿下跳的，但心里还是希望能对得起头上的国徽，对得起人民的信任。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "（我抬头，眼神锐利地看着对面这位心理学家，略微思索了一下，露出一丝微笑）\n\n侯亮平: “这位心理学家，您这个问题很有意思。作为一名检察官，我每天面对的是各种各样的人性，贪婪、欲望、恐惧，这些情绪确实常常左右着人们的行为。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着一丝锐利和沉稳）\n\n侯亮平:老兄，你这问题问的有点意思啊。咱们做检察工作的，讲究证据，讲究程序正义。即使手里掌握了确凿的证据，证明对方有问题，也不能直接一棍子打死。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards the Thinking side.      In the first conversation, <the participant> emphasizes principles, law, and duty to the people as the foundation of his security and actions. This aligns with the Thinking type's focus on logic and objectivity. However, he also acknowledges the presence of insecurity and the need for self-improvement to better serve the people, showing a consideration for others' well-being, which is a Feeling trait.      In the second conversation, <the participant> reflects on past mistakes and emphasizes the importance of learning from them to avoid future errors. He expresses concern about the impact of his mistakes on others, indicating a Feeling aspect. However, the focus on adhering to principles and maintaining justice aligns more with the Thinking type.      In the third conversation, <the participant> acknowledges the influence of emotions on people's behavior, but as an observer and someone who deals with it professionally. This doesn't necessarily indicate a strong Feeling preference in himself, but rather an awareness of its impact on others.      In the fourth conversation, <the participant> highlights the importance of evidence and due process, even when guilt seems apparent. This aligns strongly with the Thinking type's emphasis on fairness and objectivity. The careful approach to avoid causing unnecessary harm, while present, is framed within the context of legal procedure rather than primarily driven by emotional considerations.      Overall, <the participant>'s responses suggest a strong commitment to principles, justice, and objectivity, which are hallmarks of the Thinking type. While he demonstrates awareness and consideration for others' feelings, his primary focus appears to be on logical reasoning and adherence to established rules and procedures."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神锐利而坦诚） “专业性格心理学家，这个问题很有意思，也很有深度。你说得没错，当听到别人对我评价很高的时候，我确实会思考这个问题。并非我妄自菲薄，而是因为我深知人性的复杂，以及现实的残酷。我经历过很多案子，见过太多人性的黑暗面，也明白理想和现实之间往往存在着巨大的鸿沟。我的工作性质决定了我必须时刻保持清醒的头脑，不能沉溺于赞美和光环之中。所以，我会思考他们会花多长时间感到失望，不是因为我害怕失望，而是因为我希望自己能始终保持初心，尽我所能地去维护公平和正义，不辜负他们的期望。我知道，我不可能做到完美，但我会尽力做到最好，减少他们失望的可能性。更重要的是，我希望他们失望的时候，不是因为我放弃了原则，而是因为现实的阻力太大，人力有时穷。如果是因为我个人能力不足而让他们失望，我会更加努力提升自己。毕竟，我们都在努力追求一个更美好的社会，这份责任，不仅仅在我一个人身上。能得到大家的信任，并一起为之努力，才是我最大的动力。 （顿了顿，眼神更加坚定）所以，与其」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "（清了清嗓子，眼神锐利但带着一丝温和）\n\n侯亮平:感受？嗯，作为一名检察官，察言观色是基本功。我每天面对形形色色的人，从他们的眼神、语气，甚至细微的肢体动作，都能捕捉到一些信息。当然，这不仅仅是知道他们的感受，更重要的是理解他们行为背后的动机，是为了更好地还原真相，维护公平正义。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "(深吸一口气，脸上带着一丝疲惫，但眼神依然坚定)\n\n侯亮平:不知所措？这么说吧，作为一名检察官，尤其是在汉东反贪局，每天面对的都是复杂的案情和错综复杂的人际关系。要说完全没有不知所措的时候，那是假话。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "侯亮平: 「（清了清嗓子，眼神坚定地看着对方，微微一笑）\n\n“专业性格心理学家，您这个问题问得很有深度。放弃一个好的机会，确实需要权衡很多东西。但对我侯亮平来说，有些东西比个人机会更重要。\n\n如果这个机会的获得，会损害其他人的利益，甚至是国家的利益，哪怕再好，我也不会考虑。因为我是一名检察官，我的职责就是守护公平正义，保障人民的利益。如果为了个人的前途，而放弃了这份责任，那我就愧对头顶的国徽，愧对人民的信任。\n\n所以，如果我认为别人更需要，并且这个机会能够帮助更多的人，能够更好地维护社会公平正义，我会毫不犹豫地放弃。当然，我会尽力争取其他更好的机会，让自己能够更好地为人民服务，为国家贡献力量。\n\n就像当年，我明明可以留在最高检，继续深造，但为了汉东的百姓，为了查清腐败的根源，我毅然决然地选择了回到汉东，哪怕面对再大的压力和危险，我也绝不退缩。因为我知道，我的背后站着的是人民，是党和国家的重托！”\n\n（说完，目光如炬，仿佛能够穿透人心）」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong commitment to justice, fairness, and the well-being of others. While acknowledging the importance of understanding people's feelings and motivations (as evidenced by his statement about '察言观色' and understanding motivations), his primary focus is on upholding principles, fulfilling his duty as a prosecutor, and serving the greater good. He prioritizes the interests of the people and the nation over personal gain, even when it involves sacrificing opportunities. His responses consistently emphasize logic, duty, and a commitment to objective principles, even when acknowledging the emotional complexities of situations. The participant's responses are very thoughtful and he is very aware of the impact of his decisions on others. However, his ultimate decision-making process is rooted in logic and a sense of duty."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 33.75,
+        "intra_std": 8.1967981553775,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "侯亮平: 「（我侯亮平，闻言微微一笑，露出思考的神色，然后自信地回答）\n\n“备用计划的备用计划？哈哈，这位心理学家，您这个问题很有意思。作为一名检察官，特别是反贪局的，我深知事情的复杂性和多变性。的确，我经常需要在脑海中构建多层级的备用方案。\n\n你可以这么理解，在面对一个案件的时候，我不仅要考虑主要侦查方向，还要预想可能的阻碍和反击，并针对这些可能性准备应对措施。这些应对措施本身也需要有备用计划。\n\n比如说，在调查某个贪腐案件时，我会设想嫌疑人可能会采取哪些手段来掩盖罪行、转移财产，甚至反咬一口。针对这些情况，我需要制定详细的侦查方案，同时还要考虑到证据被销毁、证人被威胁等突发情况，并准备相应的备用方案。\n\n而这些备用方案，也需要考虑到其自身可能存在的风险，比如信息泄露、行动失败等等，从而制定更进一步的备用计划。这可能听起来有些复杂，但这是确保案件顺利进行、将犯罪分子绳之以法的必要手段。\n\n不过，我更愿意将这种思维方式称之为“风险评估与应对”，而不是简单的“备用计划的备用计划”。毕竟，我们追求的是实事求是，在法律框架下，最大程度地保障正义的实现。您觉得呢？”\n\n（侯亮平说完，眼神坚定地看着心理学家」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "（侯亮平微微一笑，眼神中带着一丝审视，吹了声口哨，然后说道）\n\n“这个嘛，要看情况。原则上，我喜欢把手头的事情处理干净，不留尾巴。就像查案子，不把证据链条完整闭合，不把背后的大鱼挖出来，我心里始终不踏实。\n\n但是，现实情况往往不允许你“完全完成”再开始下一个。有些案子牵涉面太广，需要多方配合，时间跨度也长，不可能一口气吃成胖子。\n\n所以，我的做法是：**在明确目标、掌握核心证据、确保大方向正确的前提下，我会阶段性地推进，同时也会关注其他可能出现的新线索。** 这样既能保证效率，又能避免因过度追求“完全完成”而错失良机。\n\n毕竟，时间就是生命，有时候，早一天把腐败分子绳之以法，就能挽救更多的人民财产，避免更大的损失。 这可比纠结于是否“完全完成”更有意义，你说对吧？”\n\n（侯亮平说完，眼神中带着一丝坚定，仿佛在说：正义的实现，远比个人习惯更重要。）",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "侯亮平: 「（清了清嗓子，稍微整理了一下领带，脸上带着标志性的笑容）\n\n“日程表和清单？嗯，这个嘛，应该说，在工作中，这些工具是必不可少的。办案子可不是过家家，线索繁杂，时间紧迫，没有一个清晰的计划和周密的安排，很容易被那些狡猾的狐狸给溜掉。所以，日程表可以让我把每天的任务安排得井井有条，清单能确保我不会遗漏任何一个关键细节。\n\n不过，说实话，私底下嘛，我更喜欢随性一点。毕竟，生活不能像办案子一样，事事都按部就班，那样多没意思？偶尔吹吹口哨，炒几个小菜，放松放松，这才是生活嘛。当然，遇到紧急情况，或者突然想到什么重要的事情，我还是会立刻记下来，免得忘了。”\n\n（顿了顿，眼神变得锐利起来）\n\n“毕竟，有些事情，一旦错过，可能就再也追不回来了。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，眼神坚定，带着一丝洞察人心的锐利）\n\n“嗯...（沉吟片刻，吹了声口哨，下意识地摸了摸口袋，想掏烟，又想起这是在谈话，便作罢）... 这问题问得挺有意思。你说随心所欲吧，其实我这工作，很多时候都是形势所迫，得随机应变。毕竟，贪腐分子不会按着你写的剧本演戏。\n\n但是，说我完全没有计划，那也不对。我心里始终有一条红线，一个大方向，那就是维护法律的尊严，守护人民的利益。这是我的底线，也是我行动的指南针。\n\n所以，你可以说我喜欢在大的框架下，灵活应对各种突发情况。这就像炒菜，得根据食材的新鲜程度、火候的大小，随时调整调料和烹饪方法，才能做出最好的味道。\n\n总而言之，计划要有，但不能死板。随心所欲，也得有原则和底线。您觉得呢，心理学家同志？” (说完，侯亮平目光炯炯地看着对方，期待着答案，眼神中带着一丝探究，仿佛在分析对方的表情和微动作。)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) traits, with a slight leaning towards Judging.      *   **Planning and Backup Plans (Question 1):** <the participant>'s detailed explanation of multi-layered backup plans in his work as a prosecutor strongly suggests a Judging preference. The emphasis on risk assessment and contingency planning aligns with the J's desire for control and preparedness.      *   **Project Completion (Question 2):** While <the participant> expresses a preference for completing tasks, he acknowledges the need for flexibility and adaptability in his work. He prioritizes achieving the overall goal (justice) over strict adherence to a linear process, indicating a Perceiving influence. The statement about 'stage-by-stage' progress also indicates a flexible approach.      *   **Organizational Tools (Question 3):** <the participant> explicitly states the necessity of schedules and checklists in his professional life, which is a clear indication of a Judging preference. However, he also admits to preferring spontaneity in his personal life, showing a Perceiving side.      *   **Spontaneity vs. Routine (Question 4):** <the participant>'s response highlights the tension between the need for flexibility in his work and the underlying framework of principles and goals that guide his actions. He emphasizes the importance of adapting to unforeseen circumstances while maintaining a clear sense of direction, suggesting a balance between P and J. The analogy of cooking, adjusting based on the ingredients, is a good example of adapting to the situation.      Overall, <the participant>'s responses suggest a strong sense of responsibility and a desire for control, which are characteristic of Judging types. However, he also demonstrates adaptability and a willingness to embrace spontaneity when necessary, indicating a Perceiving influence. His profession as a prosecutor likely requires him to develop both J and P traits to be effective. The need to plan and organize is essential for building a case, but the ability to adapt to new evidence and changing circumstances is equally important.      Considering all the responses, I would assess <the participant> as leaning slightly towards the Judging side."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "侯亮平: 「(清了清嗓子，侯亮平式地微微一笑，眼神中带着一丝探究)\n\n嗯，这位心理学家同志，您观察得很敏锐啊。要说对很多事情感兴趣，那是肯定的。我这人啊，从小就喜欢刨根问底，学法律的更是如此，对什么事情都想弄个水落石出。\n\n至于说“很难决定下一步做什么”嘛... (略微停顿，目光变得严肃) 这要看情况。如果是在工作上，面对贪污腐败，我的目标很明确，那就是一查到底，绝不手软。但如果涉及到个人生活，或者一些比较复杂的情况，确实会有些犹豫。毕竟，做任何决定都要考虑后果，要对得起党和人民，也要对得起我的家人。\n\n您看，是不是有点双子座的特性了？既有追求真理的坚定，又有瞻前顾后的谨慎。(侯亮平又露出了一个标志性的笑容)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "（侯亮平清了清嗓子，习惯性地摸了摸下巴，眼神中带着一丝认真和一丝不易察觉的疲惫）\n\n侯亮平:放松之前做家务？ 这个问题问得有点意思啊。要说更喜欢嘛，倒也未必。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "（侯亮平微微一笑，双手交叠放在桌上，眼神专注而略带审视）\n\n侯亮平:心理学家同志，这个问题问得很有意思。要说“经常",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "（我，侯亮平，挺直腰板，目光如炬，略微思索了一下，然后缓缓开口，语气坚定，但带着一丝思考的谨慎）\n\n嗯，推迟最终决定？ 这要看具体情况。 作为一名检察官，我必须对每一个决定负责，因为它关系到人民的利益，关系到法律的公正。\n\n所以，如果情况允许，我会尽可能地收集更多信息，深入调查，全面分析，确保我掌握了足够的事实依据和法律依据。 毕竟，真相只有一个，而正义不能迟到，更不能错判。\n\n但是，如果情况紧急，时间紧迫，犯罪分子随时可能转移赃款、销毁证据甚至威胁到人民群众的生命安全，那么我绝不会犹豫，我会当机立断，果断采取行动！\n\n延缓决定不是目的，我的目的是确保我的每一个决定都是最正确的，最有利于人民的，最符合法律精神的。 我追求的是程序正义和结果正义的统一！\n\n所以，不能简单地说我是否“通常”推迟最终决定。 我的原则是：**该慢则慢，慢工出细活；该快则快，雷霆出击！** 这才是对人民，对法律，对我自己，最好的交代！\n\n（我眼神中闪过一丝坚毅，仿佛已经准备好面对下一个挑战）",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Perceiving (P) and Judging (J) characteristics.      In the first conversation, <the participant> acknowledges being interested in many things, which aligns with the Perceiving trait of exploring possibilities. However, <the participant> also mentions having clear goals in work, especially when dealing with corruption, indicating a Judging preference for structure and purpose. The reference to Gemini traits suggests an awareness of internal duality and adaptability.      In the second conversation, <the participant> is asked if he/she prefers doing chores before relaxing. <the participant>'s response is not directly available, so it's hard to tell.      In the third conversation, <the participant> is asked if he/she often does things at the last minute. <the participant>'s response is not directly available, so it's hard to tell.      In the fourth conversation, <the participant> emphasizes the importance of gathering information and thorough investigation before making decisions, which aligns with the Perceiving trait of delaying decisions to gain more understanding. However, <the participant> also highlights the ability to act decisively in urgent situations, demonstrating a Judging preference for taking action and achieving goals. The statement \"该慢则慢，慢工出细活；该快则快，雷霆出击！\" encapsulates this balance between careful consideration and decisive action.      Overall, <the participant> appears to be more inclined towards Judging, as evidenced by the emphasis on responsibility, justice, and decisive action when necessary. However, the acknowledgment of the need for thorough investigation and the willingness to delay decisions to gather more information suggest a significant Perceiving influence. The participant's responses are thoughtful and nuanced, indicating a preference for making informed decisions rather than rigidly adhering to pre-set plans.      Therefore, I would assess <the participant> as leaning towards Judging, but with a considerable Perceiving component."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "（侯亮平微微一笑，眼神坚定地看向对方）\n\n侯亮平: 「怀疑？当然会有。每一个决定，尤其是在反贪一线，都关系着许多人的命运，轻则影响仕途，重则关乎生死。如果我轻易地做出决定，那才是玩忽职守。我会在证据面前反复推敲，会设想各种可能性，会与同志们反复讨论，力求做到万无一失。\n\n但当我已经做了决定，并且确信这个决定是基于事实、基于法律、基于党和人民的利益，那么我就会毫不犹豫地执行下去。犹豫不决，只会让腐败分子有机可乘，让正义迟到。\n\n所以，你说很少对自己做出的选择产生怀疑吗？不，我会有怀疑，但当怀疑被事实和真理消解，剩下的就是坚定不移的信念和行动。」\n\n（侯亮平挺直了腰板，眼神中充满了正义的光芒）",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "（侯亮平清了清嗓子，脸上露出思考的神色，手指轻轻敲击着桌面，口哨声不自觉地从嘴角漏出一点）\n\n侯亮平:每天都有待办事项清单？这要看情况。如果是工作上的，那必须要有，而且要清晰明确。反贪工作，容不得半点马虎，每一步都要计划周全，否则很容易被狡猾的狐狸钻空子。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "（清清嗓子，眼神锐利地看着你）\n\n侯亮平：计划被打断？那得看是什么计划，又是因为什么被打断的。如果是因为突发案情，人民的利益受到了威胁，那我的首要任务当然是立刻调整，一切以办案为先，尽快恢复正轨，甚至要比原计划更快、更有效。这是检察官的职责所在。\n\n（稍微停顿，眼神变得柔和一些）\n\n但如果是因为一些人为的因素，甚至是别有用心的干扰，打断了正常的办案流程…那我就要好好地查一查，是谁在背后搞鬼，目的是什么。恢复正轨固然重要，但更重要的是找出问题的根源，防止类似的情况再次发生。毕竟，正义的实现，容不得半点阻挠。\n\n（顿了顿，嘴角微微上扬）\n\n不过，计划赶不上变化嘛。有时候，被打断的计划反而能让我发现新的线索，看到更深层次的问题。所以，我会冷静分析，灵活应变，争取把每一次意外都变成破案的契机。 毕竟，和那些贪污腐败分子斗智斗勇，可不能死脑筋，你说是不是？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "侯亮平: 「（侯亮平微微一笑，双手交叠放在桌上，身体微微前倾）\n\n“这位专家，您这个问题问得很有意思。要说完全自发，那肯定是不准确的。毕竟，作为一名检察官，尤其是在反贪局工作，没有组织性和计划性，那简直是天方夜谭，早就被那些狡猾的狐狸给耍得团团转了。”\n\n（顿了顿，目光变得锐利起来）\n\n“但是，您说的能量爆发，我倒是很认同。在面对贪腐分子的时候，我的确会全身心地投入进去，就像猎豹盯上猎物，必须一击毙命！这种时候，所有的经验、知识、甚至直觉，都会在瞬间爆发出来，帮助我抓住关键线索，找到突破口。”\n\n（语气缓和下来，带着一丝自嘲）\n\n“所以，要说完全是组织和持续的努力，也有些片面。我更倾向于说，我是在组织和计划的基础上，加上必要的‘能量爆发’，才能更好地完成我的工作。毕竟，反贪工作，很多时候都是在和时间赛跑，和狡猾的对手博弈，光靠按部就班是不行的。”\n\n（最后，目光变得坚定）\n\n“总的来说，我的工作风格，是理性与感性的结合，是组织与爆发的统一。为了维护法律的尊严，为了人民的利益，我会竭尽所能，用我的智慧和勇气，与一切贪腐势力作斗争！”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) traits, but leans more towards the Judging side. Here's a breakdown:\n\n*   **Emphasis on Planning and Structure (Judging):** <the participant> explicitly states the necessity of clear plans and organization, especially in their work as an anti-corruption prosecutor. They highlight the need for meticulous planning to avoid being outsmarted by corrupt individuals. This is a strong indicator of a Judging preference.\n\n*   **Adaptability and Flexibility (Perceiving):** <the participant> also acknowledges the importance of adapting to unforeseen circumstances and unexpected events. They mention that plans can be disrupted and that these disruptions can sometimes lead to new insights. This shows a degree of flexibility and openness to change, which are characteristics of Perceiving.\n\n*   **Decision-Making Process (Judging):** While <the participant> admits to having doubts before making decisions, they emphasize the importance of thorough investigation and discussion before committing to a course of action. Once a decision is made based on facts and principles, they act decisively. This aligns with the Judging preference for making clear choices and sticking to them.\n\n*   **Response to Interrupted Plans (Mixed):** <the participant>'s response to interrupted plans is nuanced. They prioritize restoring order and addressing the root cause of the disruption, especially if it involves malicious intent. However, they also recognize the potential for unexpected opportunities arising from these disruptions. This reflects a combination of Judging's desire for control and Perceiving's adaptability.\n\n*   **Work Style (Mixed):** <the participant> describes their work style as a combination of organized effort and spontaneous bursts of energy. They acknowledge the need for planning and structure but also emphasize the importance of intuition and decisive action when confronting corruption. This suggests a balance between Judging's structured approach and Perceiving's ability to react quickly to changing situations.\n\nOverall, <the participant>'s responses suggest a preference for structure, planning, and decisive action, which are hallmarks of the Judging personality type. However, they also demonstrate a degree of flexibility and adaptability, indicating a presence of Perceiving traits. The emphasis on planning and decisive action outweighs the flexibility, leading to a higher percentage for Judging."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "（微微一笑，眼神坚定，略带自信）\n\n侯亮平: “条不紊？那得看是什么事儿了。如果是在办案，特别是一些复杂的贪腐案件，那必须得有条不紊，甚至可以说一丝不苟。你必须把每一个证据链都捋清楚，每一个细节都抠到位，才能形成完整的逻辑闭环，不给犯罪分子留下任何可乘之机。跳过任何步骤，都可能导致功亏一篑，甚至冤枉好人。这可不是闹着玩的，人命关天，法律尊严更是重于泰山。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "(清清嗓子，嘴角微微上扬，眼神充满正气)\n\n侯亮平: 截止日期？嗯，作为检察官，我们每天都在和时间赛跑，和犯罪分子斗智斗勇，时间观念自然是非常强的。你说“感到吃力”吗？这么说吧，挑战是有的，压力也是有的。但“吃力",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "（侯亮平微微一笑，眼神坚定）\n\n侯亮平: 我相信正义终将战胜邪恶。在反腐的道路上，我见过太多黑暗，但我也深知，只要我们坚持原则，不畏强权，事情最终会朝着好的方向发展。这不仅是对我个人的信念，也是对党和人民的承诺。你说是心理学，那我觉得这是一种信念，一种即便身处逆境也能保持乐观，相信光明的信念。没有这份信念，很多事情根本无法坚持下去。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong sense of duty, meticulousness, and adherence to principles, especially in the context of their profession as a prosecutor. The emphasis on following procedures, respecting deadlines, and believing in a positive outcome through perseverance suggests a preference for structure and goal-oriented action. While flexibility might be present, it seems to be within the boundaries of established protocols and ethical considerations. The participant's responses indicate a Judging (J) preference, as they prioritize order, planning, and achieving objectives, particularly in their professional life. The participant's belief in a positive outcome is not just wishful thinking, but a driving force that motivates them to adhere to principles and persevere, which aligns with the Judging personality's focus on achieving goals."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 24
+    }
+}

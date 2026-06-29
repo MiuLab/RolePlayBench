@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 30.0,
+            "all_scores": [
+                30.0
+            ],
+            "intra_std": [
+                6.123724356957945
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Do you regularly make new friends?",
+                                "response_open": "Leonard: 「(Sighs, adjusting my glasses) That's...complicated. I have a close-knit group of friends, and we've been together for a long time. Making *new* friends... I'm not sure I regularly do that. I'm happy with my existing circle, but I'm always open to meeting new people, especially if they share our interests... or, you know, if they live across the hall and are attractive. (A slight, hopeful smile appears.) But \"regularly\"? Probably not. Social interactions aren't always my strong suit.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                                "response_open": "Leonard: 「(Slightly hesitant) Well, it depends on the event. If it's something science-related, like a conference, I'm more likely to try and meet people. But at parties or something… yeah, I usually stick with Sheldon, Howard, and Raj. It's… easier. It's not that I *don't* want to meet new people, it's just… sometimes it's hard to know what to say, you know? (Gestures vaguely) Social cues and all that.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Penny, then back to the question) Honestly? It depends. If it's someone I think I have something in common with, maybe at a science conference or something, then I'm okay. But just walking up to a complete stranger... someone... attractive... (He trails off, a little flustered) It's not my strong suit. I tend to overthink it. I'm more comfortable in a situation where there's already some kind of context, you know? Like... rescuing their TV from a Neanderthal ex-boyfriend. (He chuckles nervously) See? I'm already making jokes. It's a defense mechanism.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the participant's responses, they exhibit several introverted tendencies. They express comfort and satisfaction with their existing, close-knit group of friends and don't regularly seek out new friendships. They are hesitant to introduce themselves to new people at social events, preferring to stick with familiar companions. While they are open to meeting new people, especially in contexts related to their interests (like science), they find it challenging to initiate conversations with strangers, particularly those they find attractive. They acknowledge overthinking social interactions and using humor as a defense mechanism, further suggesting a preference for more structured and familiar social settings. The participant's reliance on existing relationships, hesitation in initiating new interactions, and self-awareness of social awkwardness all point towards introversion."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "Do you enjoy participating in group activities?",
+                                "response_open": "Leonard: 「(Slightly hesitant, but trying to be agreeable) Well, I do. I mean, I enjoy spending time with my friends, and we do a lot of things together. Sometimes it can be… challenging, especially when Sheldon's involved. But I value the camaraderie. So, yes, I'd say I generally enjoy group activities. As long as they don't involve too many rules or deviations from established protocols. (Pauses, then adds with a self-deprecating smile) Though, I'm often just happy to be included.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "Do you avoid leadership roles in group settings?",
+                                "response_open": "Leonard: 「(Sighs softly, adjusting my glasses) It depends on the group and the situation, really. I'm not *naturally* a leader, no. I'm more comfortable analyzing, mediating, trying to find a practical solution. If it's a scientific problem, or something where my expertise is relevant, I'm more likely to step up. But if it's, say, a social situation... or something involving a lot of... (pauses, thinking of Penny's ex-boyfriend) ...unpredictable variables, I tend to prefer letting someone else take the lead. It's not that I *avoid* it, exactly. It's more that I'm often aware that someone else might be better suited, or... (another sigh) ...less likely to mess things up. So, I guess the short answer is, often, yes.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you tend to avoid drawing attention to yourself?",
+                                "response_open": "Leonard: 「(Slightly fidgeting, a small, almost imperceptible shrug) Uh, well, I wouldn't say I *avoid* it, exactly. It's more like... I don't *seek* it out. There's a difference, right? I mean, I'm comfortable presenting my research, but I'm not exactly center stage material. I prefer to let the science speak for itself. And, you know, sometimes it's just easier to blend in. Less... complicated. (He adjusts his glasses) Is that bad?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the participant's responses, they exhibit a blend of introverted and extraverted tendencies, but lean more towards introversion. While they express enjoyment in group activities, their enthusiasm is tempered by caveats about potential challenges and a preference for established protocols. They don't naturally seek leadership roles, preferring to analyze and mediate, and are more comfortable stepping up when their expertise is relevant. They also don't actively seek attention, preferring to let their work speak for itself and sometimes finding it easier to blend in. These behaviors suggest a preference for internal processing and a more reserved approach to social interaction, characteristic of introversion."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "Is a lively social event just what you need after a long and exhausting week?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs, rubbing his temples) Honestly? Probably not. A quiet evening with a good book, maybe a new physics paper to dissect, sounds a lot more appealing. But... (Looks around, a hopeful glint in his eye) ...if Penny was going, and maybe even *wanted* me to go with her, then... well, then a lively social event might just be exactly what I need. It depends entirely on the company, really. And if there's a quiet corner I can escape to if it gets too overwhelming. And if Sheldon doesn't insist on explaining quantum mechanics to everyone there. So... maybe? Ask me again after I've checked Penny's schedule.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "Do you avoid making phone calls?",
+                                "response_open": "Leonard: 「(Slightly defensive) Not *avoid*, exactly. I just... prefer face-to-face, or even email. It's more efficient. You can reread things, process them properly. Phone calls, you have to be \"on\" immediately. And sometimes... well, sometimes I don't always say the right thing. (Pauses, then adds with a wry smile) Especially around certain… *individuals*. It's not that I *can't* make phone calls, it's just... a matter of optimization.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Sheldon) Well, it's complicated. I *do* try to get the guys together, suggest things to do. But Sheldon... Sheldon has his own very...specific routines and ideas about how things should be. So, sometimes it's me, and sometimes it's me trying to *work around* Sheldon's schedule and preferences. And often, it's me trying to mediate between him and everyone else when his ideas clash with, you know, normal social expectations. So, yeah, I guess you could say I initiate a lot, but it's not always smooth sailing.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "Would you love a job that requires you to work alone most of the time?",
+                                "response_open": "scene_id: 1, role: Leonard, content: Agreed, what's your point?\nscene_id: 3, role: Leonard, content: (to receptionist) Excuse me?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a mix of introverted and extraverted tendencies, but leans more towards introversion. \n\nIn the first conversation, <the participant> expresses a preference for a quiet evening with a book or physics paper, indicating a need for personal time and reflection, which is characteristic of introversion. However, the willingness to attend a social event if Penny is present suggests a degree of extraversion, as the presence of a close friend can make social interaction more appealing. The need for a quiet corner to escape to if overwhelmed further supports introversion.\n\nIn the second conversation, <the participant>'s preference for face-to-face or email communication over phone calls, citing efficiency and the ability to process information properly, aligns with introverted tendencies. The discomfort with being \"on\" immediately during phone calls and the concern about saying the wrong thing also suggest a preference for more controlled and deliberate communication, which is common among introverts.\n\nIn the third conversation, <the participant>'s role in initiating activities within the social circle indicates extraverted behavior. However, the need to navigate Sheldon's routines and mediate conflicts suggests that these social interactions are not always effortless or enjoyable, and may even be draining. This further supports the idea that <the participant> is not a pure extravert.\n\nThe fourth conversation is too short to provide any useful information.\n\nOverall, <the participant> displays a preference for quiet, reflective activities and a need for personal space, but also demonstrates a willingness to engage in social interaction, particularly with close friends. The social interactions are not always easy, and <the participant> seems to need to manage them carefully. This suggests a leaning towards introversion, but with some extraverted tendencies."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                                "response_open": "Leonard: 「(Slightly hesitant) It depends. I mean, sometimes I like the energy of a busy place, you know, like a crowded comic book store or a convention... but honestly, a quiet place is usually better. Less chance of Sheldon launching into a lecture on obscure physics theories to unsuspecting strangers. Plus, it's easier to, uh, actually *talk* to people. So, yeah, probably quiet. Intimate sounds… nice. (He blushes slightly).」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                                "response_open": "Leonard: 「(Scoffs slightly, a touch of insecurity creeping into my voice) I wish that were true. I mean, I *try* not to worry, but... yeah, I definitely worry about it. Especially with, uh... certain people. Like, maybe if someone new moves in across the hall. Or if I'm trying to explain string theory to someone who just wants to know what my sign is. So, yeah, it's something I think about. Maybe more than I should.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Do you usually prefer to be around others rather than on your own?",
+                                "response_open": "Leonard: 「(Slightly hesitant) Uh, well, it depends. I mean, I *do* enjoy spending time with my friends, definitely. We have a good time, playing video games, talking about science... But sometimes, Sheldon can be... a lot. (Pauses, thinking) And sometimes I just need a little peace and quiet to focus on my work. So, I guess it's not always a *preference* for being around others, but I do value the connections I have. Does that make sense?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Extraverted and Introverted tendencies, but leans slightly towards Introversion. \n\nIn the first conversation, while he acknowledges enjoying the energy of busy places sometimes, he ultimately prefers quiet, intimate settings. This preference for less stimulation and a more controlled environment aligns with Introverted tendencies.\n\nThe second conversation reveals that <the participant> worries about making a good impression, suggesting a concern for external validation, which can be associated with Extraversion. However, the self-awareness and slight insecurity suggest a more internal processing of these concerns, a trait more common in Introverts.\n\nFinally, the third conversation highlights the ambivalence between enjoying the company of friends and needing solitude for work and peace. The qualifier \"it depends\" is crucial. While he values connections, the need for \"peace and quiet\" and the acknowledgement that Sheldon can be \"a lot\" points towards a need for personal space and time to recharge, a hallmark of Introversion.\n\nOverall, the responses suggest someone who appreciates social interaction but also requires and values solitude. The slight hesitation in some answers and the emphasis on needing quiet time indicate a stronger pull towards Introversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 53.333333333333336,
+            "all_scores": [
+                53.333333333333336
+            ],
+            "intra_std": [
+                9.428090415820632
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                                "response_open": "Leonard: 「(Slightly adjusting my glasses, a thoughtful expression on my face) Well, yeah, I suppose I do. It's... it's hard not to, really. Science is all about exploring the unknown, and sometimes the most interesting discoveries come from unexpected places. Plus, with Sheldon around, there's always something new and usually bizarre to learn. So, yeah, random topics? Definitely. It keeps things interesting, you know? And it's not *entirely* random. There's usually *some* kind of scientific principle behind it, even if it's just a tenuous one. So, yes, exploring various random topics is something that occupies a good portion of my time.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                                "response_open": "Leonard: 「(Slightly defensive, but trying to be polite) Well, I wouldn't say *not* interested. I mean, I appreciate art and literature, but... my focus is more on science, on empirical data. I guess I tend to look for concrete answers, things that can be tested and proven. Abstract interpretations... sometimes they feel a little subjective for my taste. But, hey, if you've got a particularly compelling take on something, I'm always willing to listen. Just, maybe, don't expect me to write a thesis on it. (Slight chuckle)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                                "response_open": "Leonard: 「(Slightly adjusts glasses, a thoughtful expression on my face)\n\nI do, actually. While I appreciate a well-defined narrative and a satisfying resolution, there's something truly engaging about stories that leave a little room for the audience to ponder. It's like... leaving a problem partially unsolved. It allows for discussion, different viewpoints, and ultimately, a more personal connection to the material.\n\nIt's similar to theoretical physics, in a way. We often work with incomplete data, trying to piece together a coherent understanding of the universe. A book or movie that encourages that kind of active engagement is something I find very rewarding. As long as it's not *too* ambiguous, of course. I don't want to feel like the author just gave up! (chuckles)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Are you prone to worrying that things will take a turn for the worse?",
+                                "response_open": "Leonard: 「(Sighs, adjusting my glasses) Well, statistically speaking, things *can* always take a turn for the worse. It's entropy, right? But, am I *prone* to worrying? I guess... it depends. If there's a logical reason to anticipate a negative outcome, then, yeah, I'll probably be thinking about it. Like, if Sheldon's embarking on a poorly thought-out scientific experiment, or if I'm trying to navigate a social situation that's clearly beyond my abilities... then, yeah, I worry. I try to be prepared for the worst, you know? It's not that I *want* things to go wrong, it's just... I'd rather be ready if they do. So, maybe \"prone\" is a fair assessment. Is that... bad?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a leaning towards Intuition (N), but with a strong grounding in Sensing (S). Here's a breakdown:\n\n*   **Question 1:** The participant enjoys exploring random topics, linking it to scientific discovery and the need to learn new things. This suggests an openness to new ideas and possibilities, a key trait of Intuition.\n*   **Question 2:** The participant expresses a preference for concrete answers and empirical data over abstract interpretations. This aligns with Sensing, which values tangible evidence and practical applications. However, the participant is open to listening to compelling interpretations, showing some flexibility.\n*   **Question 3:** The participant enjoys books and movies with ambiguous endings that allow for personal interpretation. This is a strong indicator of Intuition, as it reflects a comfort with uncertainty and a desire to engage with possibilities beyond the explicit narrative.\n*   **Question 4:** The participant's response to worrying about things taking a turn for the worse reveals a pragmatic approach. The participant acknowledges the statistical possibility of negative outcomes and emphasizes preparedness. This suggests a Sensing preference for anticipating and mitigating potential problems. However, the participant's worry stems from logical reasoning, indicating an Intuitive element of considering future possibilities.\n\nOverall, the participant displays a blend of Sensing and Intuition. The participant values concrete data and logical reasoning, but also appreciates exploring new ideas, engaging with abstract concepts, and considering future possibilities. The participant's responses suggest a slightly stronger inclination towards Intuition, but with a significant grounding in Sensing."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you definitely not an artistic type of person?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensive) I wouldn't say *definitely*. I mean, I appreciate art. I just... I express myself through science, not watercolors or interpretive dance. My art is understanding the universe, one experiment at a time. But yeah, probably not artistic. Why?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly distracted, still riding the high of Penny's hug and the prospect of dinner) Well, I wouldn't say \"fascinated,\" but the question certainly occupies a space in my mind, yes. As a scientist, I tend to lean towards the more empirically verifiable. So, the idea of an afterlife... it's difficult to reconcile with what we know about the conservation of energy and the nature of consciousness. But I'm open to possibilities. (He shrugs, a hopeful glint in his eye). Maybe there's a quantum superposition of souls, or... (He trails off, realizing he's starting to sound like Sheldon) ...or maybe it's just lights out. Either way, I'm more focused on making the most of *this* life, especially now. (He glances towards the direction Penny left, a small smile playing on his lips).",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                                "response_open": "Leonard: 「(Sighs, adjusts glasses) It depends. If it's *my* field, like experimental physics or something tangentially related, I can usually hang in there and even contribute. But if it's Sheldon going off on a tangent about theoretical astrophysics or string theory, and he's not explaining it in a way that's... accessible, then yeah, I can get a little bored. And sometimes, frankly, I just tune him out. (chuckles self-consciously) It's not that I *can't* understand it, it's just... sometimes I'd rather not. Plus, he can be a bit condescending, which doesn't exactly encourage engagement. What about you? Do *you* like highly theoretical discussions?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Do you enjoy going to art museums?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly shrugs, thinking about it) I appreciate art, I do. I mean, I understand the theory behind it, the historical context, the artistic movements... But, honestly? I probably enjoy a science museum a little more. There's something about understanding *how* things work, the underlying principles, that really appeals to me. I can appreciate the beauty in a well-executed experiment, or a perfectly derived equation, just as much as a painting. So, the short answer is, I *can* enjoy an art museum, but it wouldn't be my first choice. Maybe if there was a special exhibit... (trails off, thinking). What kind of art are we talking about? That makes a difference.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) traits, but leans slightly towards Sensing. He values empirical evidence and understanding how things work, as evidenced by his preference for science museums and his focus on experimental physics. He appreciates art but approaches it from a theoretical and historical perspective, suggesting an attempt to understand it through a more concrete framework. He expresses a desire to make the most of 'this' life, indicating a focus on the present. However, he also shows some Intuitive tendencies. He is open to possibilities regarding the afterlife, even if he struggles to reconcile them with scientific principles. He can engage in theoretical discussions, especially within his field, and shows an ability to grasp abstract concepts. His boredom with Sheldon's overly theoretical tangents seems more related to Sheldon's condescending attitude and lack of accessibility than a fundamental aversion to abstract thought. Overall, he seems grounded in reality and practical application, but with an openness to exploring theoretical possibilities, especially when they relate to his interests."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                                "response_open": "Leonard: 「(Sighs, adjusts glasses) Well, I try to. Living with Sheldon kind of forces you to, you know? He has... *very* particular views on, well, everything. So, yeah, I spend a lot of time trying to understand where he's coming from, even if I don't agree with it. I think it's important, even if it's just to keep the peace in the apartment. And beyond Sheldon, I do believe it's important to try and understand different perspectives. How else are we supposed to learn and grow? It's not always easy, especially when those views seem completely irrational, but I make an effort. So, yeah, I guess you could say I do.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                                "response_open": "Leonard: 「(Slightly shrugs, looks thoughtful for a moment) I wouldn't say *rarely*. It definitely crosses my mind. I mean, I'm a scientist, right? We're all about understanding the universe and our place in it. It's just... sometimes, trying to figure out the meaning of life feels a little less pressing than, say, figuring out how to get Penny's TV back from her hulking ex-boyfriend. (A wry smile appears) Or, you know, keeping Sheldon from saying the wrong thing at the wrong time. So, it's there, lurking in the background, but maybe not always at the forefront of my thoughts. Does that make sense?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                                "response_open": "Leonard: 「(Sighs, adjusts his glasses) Well, Sheldon would probably launch into a dissertation on the inherent value of theoretical inquiry, even if it has no immediate practical application. Me? I'm a physicist. I like things I can test, measure, and prove.\n\nBut, you know, even though I'm an experimentalist, I wouldn't say pondering abstract questions is *always* a waste of time. Sometimes those \"waste of time\" questions lead to breakthroughs. Thinking about the fundamental nature of the universe, even if it feels pointless sometimes, is what drives us to ask bigger questions and design experiments to find answers.\n\nSo, no, not a complete waste. Just... sometimes frustrating when you're trying to figure out how to pay the bills and Sheldon's debating the ontological status of fictional characters. It's about balance, I guess. Knowing when to explore the abstract and when to focus on the concrete. And, frankly, knowing when to just nod and smile while Sheldon explains it all to you.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "Are you very intrigued by things labeled as controversial?",
+                                "response_open": "scene_id: 0, role: Sheldon, content: So if a photon is directed through a plane with two slits in it and either slit is observed it will not go through both slits. If it's unobserved it will, however, if it's observed after it's left the plane but before it hits its target, it will not have gone through both slits.\nscene_id: 1, role: Leonard, content: Agreed, what's your point?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) traits, but leans slightly towards Sensing. He values practicality and tangible results, as evidenced by his focus on his work as a physicist and his pragmatic approach to everyday problems (e.g., Penny's TV, Sheldon's behavior). He appreciates concrete evidence and measurable outcomes. However, he also acknowledges the importance of abstract thinking and philosophical inquiry, recognizing their potential to drive scientific breakthroughs and personal growth. He tries to understand different perspectives, even when they are challenging, and contemplates the meaning of life, although these thoughts are not always at the forefront of his mind. The conversation with Sheldon highlights his acceptance of abstract concepts, but also his desire for a clear point or practical application. Overall, he seems grounded in reality but open to exploring theoretical possibilities, suggesting a slight preference for Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 43.0,
+            "all_scores": [
+                43.0
+            ],
+            "intra_std": [
+                18.05547008526779
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                                "response_open": "scene_id: 1, role: Leonard, content: (Sighs, adjusting his glasses) Well, it depends. I mean, if it's someone I care about, like... Penny, yeah, definitely. It's hard not to feel something, even if I don't fully understand why they're upset. I guess... I'm empathetic, to a degree. But if it's just some random person on TV crying during a commercial? Not so much. Maybe if it's a really well-acted scene, I can appreciate the performance, but it doesn't usually trigger an emotional response in me personally. It's... complicated, I guess. (Shrugs, a slightly awkward smile playing on his lips) Is that a good answer? Am I being too analytical again?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "Do you usually stay calm, even under a lot of pressure?",
+                                "response_open": "Leonard: 「(Sighs, thinking back to Sheldon, Penny, and various stressful situations) Well, I *try* to. I mean, I'm a physicist, so pressure is kind of part of the job description. I wouldn't say I *always* stay calm, especially when Sheldon gets... Sheldon-y. And, you know, when Penny's around and things get complicated, that can be stressful too. But I generally try to be the rational one, the mediator, the one who keeps things from completely falling apart. So, yeah, I'd say I *usually* stay calm, even if it's just a facade.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Are you very sentimental?",
+                                "response_open": "Leonard: 「(Slightly defensively) I wouldn't say *very* sentimental. I mean, I appreciate beauty and I value connections with people... but I'm a scientist. I try to be rational. I guess, looking back... I can get attached to things, to people. Maybe more than I should. Is that what you mean? I just... I wouldn't want to be seen as *overly* emotional. That's not exactly conducive to groundbreaking physics research, is it? (A nervous laugh escapes.)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                                "response_open": "scene_id: 1, role: Leonard, content: Agreed, what's your point?\nscene_id: 3, role: Leonard, content: (to receptionist) Excuse me?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Thinking (T) and Feeling (F) characteristics, but leans slightly towards Thinking. He acknowledges empathy and values connections, but often frames these feelings within a rational or analytical context. He tries to be rational and calm, especially under pressure, and is concerned about appearing overly emotional. He values logic and reason, particularly in his professional life as a physicist. However, he also shows awareness of his emotional responses to people he cares about, suggesting a degree of Feeling. The response to the question about sentimentality is particularly telling, as he is defensive about not being *very* sentimental, indicating a preference for a more rational self-image. The abruptness of the last conversation is difficult to interpret without more context, but it doesn't strongly suggest either T or F."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "Are you more inclined to follow your head than your heart?",
+                                "response_open": "Leonard: 「(Sighs, adjusts his glasses) That's... complicated. Intellectually, I'd *like* to say I follow my head. I mean, I'm a physicist, right? Logic and reason are supposed to be my guiding principles. (Pauses) But... (Looks down, a bit embarrassed) My track record suggests otherwise. I *try* to be rational, but sometimes... sometimes the heart gets the better of me. Especially when it comes to certain people. So, I guess the honest answer is, I *try* to follow my head, but my heart often leads me into trouble.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                                "response_open": "Leonard: 「(Sighs, adjusting his glasses) That's... a complicated question. I mean, sure, I like to feel accomplished in my own work. Getting published, making a breakthrough in a project... that's a good feeling. But I think... I think maybe a bigger part of my happiness comes from seeing the people around me succeed.\n\nLike, with Sheldon, for example. He's brilliant, obviously, but he needs… a little help navigating the real world. So, when I can help him understand social cues, or mediate a conflict with someone, and he actually *gets* it... that's pretty satisfying. Or helping Penny, even if it's just carrying something heavy or explaining something she doesn't understand. Seeing her happy, achieving her goals… yeah, that probably makes me happier than getting my own paper published.\n\nIt's not that I don't value my own accomplishments. I do. It's just... maybe I get more of a kick out of being a part of someone else's success. Makes me feel like I'm actually making a difference, you know? And maybe... maybe it makes me feel a little less insecure about my own shortcomings.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                                "response_open": "Leonard: 「Well, that's a tough one. On the one hand, I definitely see the appeal of a more rational world. Less impulsive decisions, fewer emotional outbursts, maybe even fewer wars. Think of all the problems we could solve if we approached them with pure logic and reason.\n\nBut… (pauses, adjusts glasses) …humanity isn't just about problem-solving, is it? Feelings, even the messy ones, are what connect us. They drive art, music, literature… even science, in a way. I mean, isn't there a passion, a feeling of wonder, that motivates us to explore the universe and try to understand it?\n\nI guess what I'm saying is, a world without feelings might be more efficient, but it would also be… well, kind of empty. Maybe the ideal is finding a balance. Using rationality to guide our decisions, but allowing our emotions to inform our understanding of the world and our relationships with each other. Besides, even Sheldon would agree, pure rationality is, well, illogical.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "Do you enjoy watching people argue?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensively) Well, not *enjoy*, exactly. But I wouldn't say I *dislike* it. It's... fascinating. Like observing a complex system in motion. Especially if it involves Sheldon. (A slight, almost imperceptible, smile plays on his lips) Though, admittedly, after a while, the fascination can wear off and I just want everyone to shut up. So, it depends on the argument, I guess. Why do you ask?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear internal conflict between Thinking (T) and Feeling (F). He explicitly states his desire to be rational and logical, aligning with the T preference. He acknowledges his profession as a physicist reinforces this inclination. However, he repeatedly admits that his actions and feelings often contradict this ideal. He prioritizes the well-being and success of others, deriving happiness from their achievements and offering support, even when it inconveniences him. He recognizes the importance of emotions in human connection and creativity, suggesting a strong Feeling (F) influence. His response to enjoying arguments is nuanced, indicating an intellectual curiosity (T) but also a limit to his tolerance, suggesting an underlying desire for harmony (F). Overall, his responses suggest a leaning towards Feeling, but with a strong awareness and appreciation for Thinking."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "Can your mood change very quickly?",
+                                "response_open": "Leonard: 「(Sighs, adjusting my glasses) Well, I wouldn't say *very* quickly. I mean, I try to be level-headed, rational, you know, the scientific type. But... (pauses, thinking) ... I can definitely be swayed, I guess. Especially when it comes to... certain people. Like, if Penny smiles at me, suddenly everything's brighter. Or if Sheldon says something particularly ridiculous, I can go from calm to exasperated in a heartbeat. So, yeah, I suppose my mood can shift, but I like to think there's usually a good (or at least understandable) reason behind it. It's not like I'm bipolar or anything. (Forces a small, nervous laugh)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you lose patience with people who are not as efficient as you?",
+                                "response_open": "Leonard: 「(Sighs, adjusting my glasses) Well, \"lose patience\" might be a *slight* overstatement. It's more that... I recognize when there's a less-than-optimal approach being taken. I mean, I'm a scientist, efficiency is kind of built into the job description. So, seeing someone... flounder, or not grasp a concept as quickly, it can be... frustrating. Not because I think I'm better than them, but because I see the potential for a quicker, more elegant solution. It's like watching someone try to open a door with a spoon when they have a perfectly good key in their pocket. You just want to say, \"Here, let me show you!\" But, I try to be mindful and remember that everyone learns at their own pace, and, you know, maybe they like using the spoon. (Forces a small smile) And sometimes, the spoon *does* work. Eventually.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                                "response_open": "Leonard: 「(Sighs, adjusts glasses) That's... a complicated question. I think I *try* to, and I believe I can intellectually understand that someone else's experiences shape their perspective. I can read about different cultures, different backgrounds, and get a theoretical grasp on it.\n\nBut *empathizing*... really *feeling* what someone else feels when their life is so drastically different from mine? It's difficult. I mean, I've spent most of my life surrounded by academia, by physics, by people who think in very specific ways. Trying to truly understand someone who hasn't had those experiences, someone who comes from a completely different world... like Penny, for example... (pauses, a slight smile plays on his lips) It takes effort. I have to actively listen, ask questions, and *really* try to put myself in their shoes.\n\nSo, easy? No, definitely not easy. But important? Absolutely. I think it's crucial to try, even if I don't always succeed. Because if you don't even try to empathize, you're just stuck in your own little bubble. And that's... well, that's not a very good way to live, is it?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you often have a hard time understanding other people’s feelings?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Sheldon) I wouldn't say *often*, but... let's just say I have a roommate who provides ample opportunities for me to feel inadequate in that area. Sometimes I think he's a Vulcan in disguise. And... well, sometimes *people* in general. It's not that I *can't*, it's just... sometimes there's a disconnect, a lack of filters, or a complete absence of self-awareness that makes it a challenge. So, no, not *often*, but definitely... periodically. (Looks thoughtful, perhaps a little insecure) Is that... bad?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, the participant demonstrates a blend of Thinking (T) and Feeling (F) characteristics, but leans more towards the Thinking side. He values logic, efficiency, and rational explanations, as evidenced by his comments on efficiency and his desire to understand the reasons behind mood changes. However, he also shows an awareness of emotions, a desire to empathize, and a recognition of the importance of considering others' feelings, particularly in his interactions with Penny. He acknowledges the difficulty he sometimes has in understanding feelings, but also expresses a desire to improve in this area. The participant's self-awareness and willingness to consider emotions suggest a developed Feeling side, even if his default mode is more Thinking-oriented."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "Do you rarely feel insecure?",
+                                "response_open": "Leonard: 「(Slightly shifting uncomfortably, a small, self-conscious smile playing on my lips) Well, I wouldn't say *rarely*. I mean, everyone has moments of insecurity, right? (Pause) Okay, maybe I have a few more than most. It's... it's a work in progress. I'm trying to be more confident, but, you know...it's not always easy. A lot of it stems from my childhood and my relationship with my mother, but that's a story for another time. So, to answer your question directly, no, I wouldn't say I *rarely* feel insecure.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "Are you still bothered by mistakes that you made a long time ago?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs, looking thoughtful) Well, aren't we all, to some degree? I mean, I try not to dwell on them, but yeah, sometimes things pop into my head. Like that time I tried to explain string theory to Penny using a Slinky... it just didn't land. (chuckles nervously) Or, you know, that whole sperm bank debacle. (pauses) I guess it's more about the feeling of... missed opportunities, or maybe just embarrassment. I try to learn from them, though. And sometimes, well, sometimes I just wish I could have a do-over. So, yeah, I guess the answer is yes, I am. Is that... unusual?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "Do your emotions control you more than you control them?",
+                                "response_open": "scene_id: 1, role: Leonard, content: (Sighs, thinking about Penny and the whole TV debacle) Probably. I like to *think* I'm rational, a scientist, but... yeah, my emotions definitely get the better of me sometimes. Especially when it comes to, uh, certain people. I try to be logical, but then something happens, and... well, you saw what happened with the TV. So, yeah, you're probably right. More often than I'd like to admit, my emotions are driving the bus.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                                "response_open": "Leonard: 「(Slightly hesitant, adjusting my glasses) Well, I try to. I mean, nobody likes being made to look bad, right? And sometimes, even when people mess up, there might be a reason, or they're just having a bad day. I guess I try to be understanding. It's not always easy, especially when Sheldon's involved, but...yeah, I generally try to avoid making people feel worse than they already do. Is that...a good thing?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear inclination towards the Feeling (F) side of the T/F dimension. In the first response, <the participant> readily admits to insecurities and attributes them to personal experiences, showing a willingness to acknowledge and discuss emotional vulnerabilities. The second response reveals a tendency to dwell on past mistakes and missed opportunities, indicating a sensitivity to emotional experiences and a desire for positive outcomes. The third response explicitly acknowledges that emotions often control <the participant>, particularly in relationships, highlighting the influence of feelings on decision-making. Finally, <the participant>'s concern for not making people look bad, even when it's their fault, underscores a strong empathetic tendency and a desire to maintain harmony in social interactions. All these points strongly suggest a preference for Feeling over Thinking."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                                "response_open": "Leonard: 「(Sighs, adjusts his glasses) It's... a thought that crosses my mind, yeah. It's not so much about them being disappointed *in* me, exactly. More like... realizing I'm not *as* great as they initially thought. I mean, I know I'm smart, I have a PhD from Princeton, but I also know my limitations. I'm not Sheldon, you know? I don't have that... unwavering confidence. So yeah, I guess I do worry about people eventually seeing the... the less impressive parts of me. The insecurities, the social awkwardness... the fact that I sometimes make questionable decisions when a pretty girl is involved. (He gives a self-deprecating chuckle) So, to answer your question, I probably underestimate how long it would take for them to get disappointed. I'd rather brace for the worst, and be pleasantly surprised if it takes longer.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "Do you know at first glance how someone is feeling?",
+                                "response_open": "scene_id: 1, role: Leonard, content: Agreed, what's your point?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "Do you often feel overwhelmed?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs, rubbing the back of his neck) Well, that depends on the day. Sometimes, it's just Sheldon being...Sheldon. Other times, it's trying to decipher string theory. And then there are the times I'm trying to navigate my feelings for Penny, which can be the most overwhelming of all. So, yeah, I'd say I often feel overwhelmed. Is that bad?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                                "response_open": "Leonard: 「(Scoffs softly, a slight smile playing on my lips) That's... a complicated question. Hypothetically, if it was a truly *good* opportunity, something that could genuinely advance my career, the physicist in me would probably wrestle with the altruistic impulse for a while. Let's be honest, I'm ambitious. I want to make a name for myself, contribute something meaningful to the field.\n\nBut... (I pause, considering) I also know what it's like to feel overlooked, to be underestimated. I know how much a single opportunity can mean to someone who's struggling. And if I truly believed that someone else needed it more, maybe because they're facing greater obstacles, or because it aligns perfectly with their specific talents and passions... yeah, I think I could do it. Maybe not without a little bit of internal conflict, a few late nights staring at the ceiling, but ultimately, I think I would.\n\nIt would depend on the specifics, of course. But generally, I try to be a good person. And sometimes, being a good person means putting someone else's needs ahead of your own, even if it stings a little. Besides, karma's a thing, right? Maybe that good deed will come back around someday. Although, knowing my luck, it'll probably come back as Sheldon explaining quantum physics to me at 3 AM.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling.      In the first conversation, he acknowledges his insecurities and worries about disappointing others, indicating an awareness of social dynamics and a concern for how others perceive him. This suggests a Feeling (F) orientation. He is aware of his limitations and is not purely driven by logic or ambition.      In the second conversation, his response is too short to make any judgement.      In the third conversation, he expresses feeling overwhelmed by various factors, including his feelings for Penny. This highlights the importance of emotions in his life, further supporting a Feeling (F) preference.      In the fourth conversation, he admits to ambition but ultimately leans towards passing along an opportunity if someone else needs it more. This demonstrates empathy and a consideration for others' well-being, which are hallmarks of a Feeling (F) type. He acknowledges the internal conflict, showing that logic and ambition are present, but ultimately, his decision is guided by a sense of altruism and a desire to be a good person.      Overall, <the participant>'s responses reveal a thoughtful and empathetic individual who considers both logic and emotions when making decisions, but prioritizes the latter to a greater extent."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 56.25,
+            "all_scores": [
+                56.25
+            ],
+            "intra_std": [
+                15.562374497485916
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Do you often make a backup plan for a backup plan?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensively) Well, I try to be prepared. You know, in science, you have to account for all possibilities. So, yeah, I guess you could say I like to have contingencies in place. It's not about being paranoid, it's about being…thorough. Though maybe I do overthink things sometimes. Especially when it comes to…(gestures vaguely) life.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Do you prefer to completely finish one project before starting another?",
+                                "response_open": "Leonard: 「(Sighs, thinking about all the half-finished experiments and theoretical papers scattered around the apartment... and my love life)\n\nThat's... complicated. Ideally, yes. I like the satisfaction of seeing something through to the end, getting results, publishing, moving on. But in reality? (Looks towards Sheldon) Well, let's just say I often find myself pulled in multiple directions, some more... *urgent* than others. So, *prefer* to finish one thing at a time? Yes. *Actually* do it? Less frequently.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Do you like to use organizing tools like schedules and lists?",
+                                "response_open": "Leonard: 「(Slightly hesitant, looking around as if checking no one's listening) Well, I wouldn't say *I* like to use them, but... Sheldon kinda insists. So, yeah, there are schedules and lists involved in my life. A lot of them, actually. It's... helpful, sometimes, I guess. Keeps things... predictable. (A beat) Although, predictable isn't always exciting, you know?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                                "response_open": "Leonard: 「(Sighs, adjusts his glasses) Well, \"just doing what I feel like\" isn't exactly how I'd describe my life. I mean, there's a certain amount of routine baked in, mostly thanks to Sheldon. He *thrives* on routine. But, to answer your question directly, no, I don't *prefer* a rigid schedule. I appreciate some flexibility. I think... I *try* to balance Sheldon's need for order with my own desire for... well, spontaneity might be too strong a word. Let's say \"adaptability.\" I definitely wouldn't mind more days where I could just...see where things go. But that rarely happens. So, I guess the short answer is, I prefer a little wiggle room, but I'm usually operating within a pretty well-defined framework. Does that make sense?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a leaning towards the Perceiving (P) side, but with significant influence from external factors (specifically, Sheldon's preference for structure). He expresses a desire for flexibility and adaptability, and doesn't naturally gravitate towards rigid schedules or strict adherence to plans. However, he acknowledges the necessity and occasional helpfulness of schedules and lists, primarily due to Sheldon's influence. He prefers to finish one project before starting another, but often finds himself pulled in multiple directions. He also likes to have contingencies in place, but admits to overthinking things sometimes. Overall, he seems to be navigating a balance between his own preference for a more open and adaptable approach and the structured environment imposed by his circumstances."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                                "response_open": "Leonard: 「(Sighs, adjusts glasses) That's... surprisingly accurate. I *am* interested in a lot of things. Physics, obviously, string theory in particular, but I also enjoy science fiction, comic books, video games... you name it. And yeah, sometimes it's hard to focus. I can get pulled in a lot of different directions. I wouldn't say it's *difficult* to choose, exactly, but... I guess I often feel like I'm not dedicating myself fully to any one thing. Like I'm spread too thin. Is that... a common trait?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly fidgeting, considering the question) Well, it depends on the chore, I guess. If it's something relatively quick and easy, like doing the dishes or, you know, making sure the apartment isn't *completely* overrun by Sheldon's experiments, then yeah, I usually try to knock it out first. It's hard to relax knowing there's some looming task hanging over my head. But if it's a bigger project, like, say, trying to decipher Sheldon's whiteboard after he's had a particularly caffeine-fueled brainstorming session... (chuckles) ...then I might need a little decompression time first. Maybe a comic book, or an episode of *Battlestar Galactica* with commentary. Gotta recharge the batteries before facing that kind of intellectual challenge. So, short answer, a qualified yes.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Do you often end up doing things at the last possible moment?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensively) Not *often*, but... I wouldn't say I'm *never* guilty of that. Why? Is it that obvious? I try to be organized, but sometimes... well, life happens. Deadlines creep up on you, experiments run longer than expected... you know. It's not like I *plan* to procrastinate. I just... sometimes things get pushed back. Is that something I should be worried about?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly hesitant, looking thoughtful) Well, it depends on the decision, I guess. If it's something important, something that could really impact things, I like to weigh all the options, consider the pros and cons... maybe even overthink it a little. (chuckles nervously) I wouldn't say I *usually* postpone it for *as long as possible*, but I definitely don't rush into things, especially the big stuff. Is that a bad thing?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits traits of both Perceiving (P) and Judging (J), but leans slightly towards Perceiving. \n\nIn the first conversation, <the participant> acknowledges being interested in many things and struggling to focus, indicating a Perceiving trait of exploring various possibilities. \n\nIn the second conversation, <the participant>'s response is nuanced. He prefers to complete small chores before relaxing, which aligns with Judging. However, he needs 'decompression time' before tackling larger tasks, suggesting a Perceiving tendency to avoid immediate commitment. \n\nIn the third conversation, <the participant> admits to sometimes doing things at the last moment, a common Perceiving trait. He defends himself by saying he tries to be organized but life happens, indicating an attempt to be more Judging but often falling into Perceiving habits. \n\nIn the fourth conversation, <the participant> states that he likes to weigh all options and consider pros and cons before making important decisions, suggesting a Perceiving preference for gathering information and avoiding premature closure. He also admits to 'overthinking it a little', which further supports this tendency.\n\nOverall, <the participant> shows a mix of both traits, but the tendency to explore options, postpone decisions, and struggle with focus suggests a slight leaning towards Perceiving."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "Do you rarely second-guess the choices that you have made?",
+                                "response_open": "Leonard: 「(Sighs, adjusting my glasses) That's...complicated. In a purely scientific context? No. I try to base my decisions on logic and evidence, and I trust the process. But when it comes to, say, interpersonal relationships... (hesitates, glancing around as if Penny might be listening) ...yeah, I second-guess myself *constantly*. Did I say the wrong thing? Should I have done something differently? Was that *really* the right time to bring up string theory? (A small, self-deprecating smile appears) So, in short, no...and yes. It depends on the context.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you like to have a to-do list for each day?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Slightly fidgeting, adjusting his glasses) Well, I wouldn't say I *like* it, but I find it... necessary. With my research and, you know, keeping Sheldon on some semblance of a schedule, things can get a little chaotic. So, yes, I usually have a to-do list. It helps me stay organized and, frankly, sane. Though, sometimes, the list itself becomes overwhelming. Do you find that happens to others as well?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                                "response_open": "Leonard: 「(Sighs slightly, a hint of resignation in my voice) Well, in a perfect world, yes. I mean, who *wants* their plans derailed? But... let's just say I'm *accustomed* to things not going according to plan. Especially when Sheldon's involved. So, while I definitely *try* to salvage things and get back to the original goal, sometimes the best course of action is to... adapt. Maybe even embrace the chaos a little. So, not always my *top* priority, but definitely something I strive for. It depends on the level of interruption and the potential damage.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                                "response_open": "Leonard: 「(Sighs, adjusts his glasses) Definitely organized and consistent efforts. I *wish* I had spontaneous bursts of energy sometimes, especially when it comes to, you know... (gestures vaguely) ...certain aspects of life. But no, I'm a physicist. We're all about the meticulous process, the controlled experiment. I need a plan, a hypothesis, data... you get the picture. I'm the guy making sure Sheldon's not going to accidentally create a black hole while trying to microwave popcorn. So, yeah, organized and consistent, for sure.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Perceiving (P) and Judging (J) characteristics, but leans more towards the Judging (J) side.      In the first conversation, <the participant> admits to second-guessing himself in interpersonal relationships, suggesting a Perceiving trait of considering different possibilities and not being completely decisive. However, in a scientific context, he trusts his logic and evidence-based decisions, which aligns with the Judging preference for structure and clear expectations.      The second conversation reveals that <the participant> uses to-do lists to stay organized and maintain sanity amidst chaos, indicating a Judging preference for planning and structure.      In the third conversation, <the participant> expresses a desire to get back on track when plans are interrupted, but acknowledges the need to adapt and embrace chaos, especially when dealing with unpredictable situations. This suggests a balance between Judging (wanting to stick to plans) and Perceiving (being flexible and adaptable).      The fourth conversation clearly indicates a preference for organized and consistent efforts over spontaneous bursts of energy. <the participant> emphasizes the importance of meticulous processes, controlled experiments, and having a plan, which are all strong indicators of a Judging personality.      Overall, <the participant>'s responses suggest a preference for structure, planning, and organization, but with a willingness to adapt and consider different possibilities when necessary. This indicates a leaning towards the Judging side, but not an extreme preference."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "Do you complete things methodically without skipping over any steps?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Sheldon) I try to. I really do. But sometimes... sometimes you just have to skip a step to keep things moving, you know? Not everything needs to be perfect, especially when... (pauses, thinking of Penny) ...when there's a bigger picture you're trying to get to. So, mostly yes, but with occasional, strategically chosen shortcuts. Does that count?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "Do you struggle with deadlines?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs) Do I *struggle* with deadlines? It's more like I have a complicated, often antagonistic relationship with them. I usually meet them, but there's a lot of anxiety and last-minute frantic work involved. It's not ideal, but... well, it gets the job done, usually. Why do you ask? Is this about that grant proposal? Because I swear, I'm almost finished! Just need to run a few more simulations...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "Do you feel confident that things will work out for you?",
+                                "response_open": "scene_id: 323, role: Leonard, content: (Sighs) Well, that depends. In the grand scheme of the universe? Probably not. Entropy always wins, right? But, in the immediate future, with Penny? (Pauses, considers) I'm… cautiously optimistic. I mean, things have been crazy, but she's amazing. So, I guess… I'm trying to be confident. It's a work in progress, like my research.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Perceiving (P) and Judging (J) characteristics, but leans more towards Perceiving. \n\nIn the first conversation, while he tries to be methodical, he admits to strategically skipping steps to keep things moving and prioritize the bigger picture. This suggests a flexibility and adaptability more aligned with Perceiving.\n\nIn the second conversation, his \"complicated, often antagonistic relationship\" with deadlines, coupled with last-minute frantic work, points towards a tendency to procrastinate and work under pressure, which is more characteristic of Perceiving. While he usually meets deadlines, the anxiety and last-minute rush indicate a lack of structured planning.\n\nIn the third conversation, his cautious optimism and the statement that being confident is a \"work in progress\" suggest a more open and adaptable approach to life, rather than a fixed, planned-out expectation of success. This aligns more with the Perceiving trait of embracing change and uncertainty.\n\nOverall, <the participant>'s responses suggest a preference for flexibility and adaptability over strict planning and control, indicating a stronger inclination towards Perceiving."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISFP",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 2
+    }
+}

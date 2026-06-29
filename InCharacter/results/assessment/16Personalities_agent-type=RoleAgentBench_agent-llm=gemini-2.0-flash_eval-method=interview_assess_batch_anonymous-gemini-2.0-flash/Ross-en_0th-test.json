@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 25.0,
+        "intra_std": 8.660254037844387,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Do you regularly make new friends?",
+                        "response_open": "scene_id: 273, role: Ross, content: Oh, uh, regularly? Hmm. Well, I have a pretty solid group of friends already, you know? Monica, Chandler, Joey, Phoebe... and Rachel, of course. So, I guess I don't actively *try* to make new friends all the time. I mean, I'm pretty happy with the ones I have. But I'm always open to meeting new people, you know, if the opportunity arises. It's just... life can be a little... complicated, lately. So, probably not \"regularly,\" no. Is that...bad? *nervously adjusts glasses*",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Sighs, adjusting his glasses) Well, it's not that I *rarely* try...it's more that... (He fidgets a bit, looking around) ...social events, especially with new people, can be a bit... overwhelming. I mean, what if I say the wrong thing? Or start talking about, you know, paleontology, and everyone's eyes just glaze over? (He chuckles nervously)\n\nSo, yeah, I tend to gravitate towards the familiar faces. Monica, Chandler, Joey, Phoebe... they understand me, even when I'm being... myself. (He winces slightly) They get my jokes, even the ones about sedimentary rock layers. It's just...easier. Less chance of, you know, complete social disaster. (He gives a small, self-deprecating smile)\n\nSo, to answer your question directly, yes, I suppose that's mostly true. Is that... bad?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\nscene_id: 26, role: Ross, content: No, no don't! Stop cleansing my aura! No, just leave my aura alone, okay? I'll be fine, alright? Really, everyone. I hope she'll be very happy.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introversion. In the first response, he emphasizes his satisfaction with his existing friend group and doesn't actively seek new friendships. While open to meeting new people, he doesn't prioritize it. The second response reveals his discomfort in social events with new people, citing fear of saying the wrong thing and a preference for familiar faces who understand him. He finds comfort and ease in interacting with his established friend group. The third response, though fragmented, strongly suggests discomfort with approaching someone new, indicated by his mortified reaction and desire to be left alone. All these points suggest a tendency towards introversion."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "Do you enjoy participating in group activities?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Slightly hesitant, adjusting his glasses) Well, it depends on the activity. I enjoy collaborating with colleagues on paleontological digs, for example. Sharing knowledge and discoveries is very rewarding. But, um, large social gatherings can be a bit… overwhelming. I sometimes feel a little awkward in those situations, you know? It depends on the people, too. If it's with my friends, like Monica, Chandler, Joey, Phoebe, and Rachel... then, yes, I enjoy group activities, even if I occasionally get a little... competitive. (Forces a small smile) So, it's complicated.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "Do you avoid leadership roles in group settings?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Scoffs slightly, looking down and then back up, a bit defensively) Avoid? Well, I... I wouldn't say *avoid*. I mean, I'm a doctor, I'm a paleontologist! I've led digs, I've presented papers... (pauses, thinking) ...It depends on the group, I guess. If it's something I'm truly passionate about, something in my field, then sure, I'm happy to take the lead. But... (hesitates) ...sometimes... sometimes it's just easier to let someone else handle it. You know, less... pressure. And honestly, in some of those group settings, with *certain* people... (glances around nervously, perhaps remembering past experiences with his friends)... well, let's just say my ideas might not always be... appreciated. (Forces a small, slightly awkward smile). So, no, I wouldn't say *avoid*. More like... strategically defer.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you tend to avoid drawing attention to yourself?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Scoffs slightly, then adjusts his glasses) Well, I wouldn't say *avoid*...exactly. It's more that, you know, some people are just naturally... louder. I'm a paleontologist. My work is often about meticulously uncovering things, carefully analyzing them. It's not exactly a field where you need to be the center of attention. Besides, sometimes... (He hesitates, thinking about Carol and the divorces) ...sometimes attention can be...unpleasant. So, I suppose I’m comfortable observing, being... present, without necessarily feeling the need to be *seen*. Does that make sense?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the participant's responses, there's a clear leaning towards introversion, but with some caveats. He expresses enjoyment in collaborative activities related to his passion (paleontology), suggesting an extraverted tendency when deeply engaged. However, he also admits to feeling overwhelmed in large social gatherings and strategically deferring leadership roles to avoid pressure and potential conflict. His discomfort with drawing attention to himself, stemming from past experiences, further reinforces the introverted inclination. The participant's responses are nuanced, indicating a preference for focused, meaningful interactions over broad social engagement. He seems to derive energy from his work and close relationships, but finds large, unstructured social situations draining."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "Is a lively social event just what you need after a long and exhausting week?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\n\nscene_id: 26, role: Ross, content: No, no don't! Stop cleansing my aura! No, just leave my aura alone, okay? I'll be fine, alright? Really, everyone. I hope she'll be very happy.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "Do you avoid making phone calls?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Slightly defensive) Well, I... I try to. You know, with the paleontology and everything, I get pretty busy. But I do make an effort. I mean, sometimes it feels like I'm the only one keeping the group together after... everything. (Sighs) But yeah, I do reach out. I mean, who else is going to suggest a trip to the museum of natural history? Or, you know, a night in watching a dinosaur documentary? Okay, maybe not everyone's first choice, but still! I try!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "Would you love a job that requires you to work alone most of the time?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the provided conversations, <the participant> displays a mix of introverted and extraverted tendencies, but leans more towards introversion. The responses to direct questions about social interaction are often hesitant or negative. The participant expresses discomfort with a 'lively social event' and avoids phone calls. However, the participant also indicates an effort to maintain social connections and initiate activities, albeit with a focus on interests that might not be universally appealing. The defensiveness in response to the question about initiating activities suggests a desire to be seen as socially engaged, even if it's not entirely natural. The participant's mortified response to multiple questions also suggests a discomfort with being the center of attention, which is more characteristic of introverts. The participant's preference for paleontology and dinosaur documentaries also suggests a leaning towards solitary or small-group activities centered around specific interests, rather than large social gatherings."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\nscene_id: 22, role: Ross, content: I just feel like someone reached down my throat, grabbed my small intestine, pulled it out of my mouth and tied it around my neck...",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Scoffs slightly, adjusts his glasses) Rarely? Oh, no, no, no. That's... that's not right at all. I mean, I *try* not to, I really do. But, you know... (gestures vaguely) ...first impressions are important! It's, like, a primal thing. People size you up instantly! Are you a threat? Are you...are you dateable? (winces) I mean, uh, approachable. So, yeah, I... I probably worry about it more than I should. Especially since, you know... (trails off, thinking about his history with relationships) ...well, let's just say things haven't always gone smoothly in that department. So, no. \"Rarely\" worry? Definitely not. Maybe constantly. But I'm working on it! (Forces a smile, a little too brightly)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Do you usually prefer to be around others rather than on your own?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the limited conversation snippets, it's difficult to definitively assess the participant's E/I preference. However, some clues point towards a slight leaning towards Introversion. \n\nIn the first exchange, the participant's \"MORTIFIED\" reaction and the graphic description of anxiety suggest discomfort in the given situation. This could indicate a preference for less stimulating environments, which aligns with Introversion.\n\nIn the second exchange, the participant's detailed and somewhat anxious response about making a good impression suggests a concern with social perception. While Extraverts also care about social impressions, the level of self-consciousness and the internal struggle described here are more characteristic of Introverts who are often more aware of their internal state and how they are perceived.\n\nThe third exchange is identical to the first, and thus provides no new information.\n\nOverall, the limited data suggests a slight inclination towards Introversion, but more information is needed for a confident assessment."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 48.333333333333336,
+        "intra_std": 30.64129385141706,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                        "response_open": "Ross: 「(Sighs dramatically) Well, I wouldn't say *not* interested. I mean, interpretation is key to understanding *anything*, right? It's how we make sense of the world. It's just... sometimes, these interpretations can get a little... *out there*. You know? Like Phoebe trying to cleanse my aura after Carol moved out. (Shudders slightly)\n\n(Adjusts imaginary glasses)\n\nIt all depends on the source material, of course. If we're talking about interpreting, say, the fossil record, that's one thing. There's a scientific method, evidence, a framework. But if we're talking about interpreting, I don't know, a modern dance performance... (Makes a face) Then it gets a bit more subjective, wouldn't you agree? And subjectivity, well, it can be a slippery slope.\n\n(Pauses, thinking)\n\nBut, yes, I am interested. I just prefer interpretations that are... well, grounded. In reality. And preferably involving dinosaurs. Or at least, you know, some kind of tangible evidence. What kind of creative works are we talking about, anyway? (Looks around nervously) As long as it doesn't involve anyone leaving me, I guess.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Are you prone to worrying that things will take a turn for the worse?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\nscene_id: 22, role: Ross, content: I just feel like someone reached down my throat, grabbed my small intestine, pulled it out of my mouth and tied it around my neck...",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "The participant's responses suggest a leaning towards Sensing (S) but with some openness to Intuition (N). In the second conversation, the participant emphasizes the importance of interpretation but prefers interpretations that are \"grounded\" and based on \"tangible evidence.\" This aligns with the Sensing preference for concrete and practical information. The reference to the scientific method and dinosaurs further reinforces this preference for tangible and evidence-based understanding. However, the participant also acknowledges the importance of interpretation in general, indicating some openness to abstract thinking, which is a characteristic of Intuition. The participant's discomfort with overly subjective interpretations suggests a preference for the concrete and verifiable, which is a hallmark of Sensing. The other conversations are not helpful for the analysis."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you definitely not an artistic type of person?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Do you enjoy going to art museums?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Adjusts his glasses) Well, that depends. Are we talking about the Paleontology wing of the Natural History Museum? Because if so, then absolutely! I could spend hours there, just… lost in the Mesozoic Era. But, uh, if you mean *art* museums… (He hesitates, a slightly awkward expression on his face) I appreciate art, I really do! I mean, the Impressionists, for example, Monet, Renoir... they're lovely. But sometimes, I find myself, I don't know... a little overwhelmed? There's just so much… *interpretation* involved. And, you know, sometimes I worry I'm missing something, that everyone else \"gets\" it and I'm just… standing there, looking at a canvas with a bunch of splattered paint and wondering if it's secretly a dinosaur. (He chuckles nervously) So, yeah, I enjoy them… in moderation. And preferably with someone who can explain things to me. Monica's pretty good at that, actually.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "The participant's response to the art museum question provides some insight into their S/N preference. While they express appreciation for art, particularly Impressionists, they also admit to feeling overwhelmed by the interpretation involved. This suggests a potential preference for concrete understanding over abstract interpretation. Their enthusiasm for the Paleontology wing of the Natural History Museum, where tangible artifacts and factual information are abundant, further supports a leaning towards Sensing. The participant's concern about 'missing something' in art and needing someone to explain it indicates a discomfort with ambiguity and a desire for clear, understandable information. The joke about the 'splattered paint' and wondering if it's a dinosaur reinforces this preference for concrete, tangible connections."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Sighs dramatically) Oh, absolutely. Constantly. I mean, as a paleontologist, I'm literally digging up the past, trying to understand our origins. It's hard *not* to think about the big questions, you know? Where do we come from? Where are we going? And why are there so many different kinds of dinosaurs, but only one kind of human left? (Pauses, lost in thought) It's a lot to process. Especially after... everything.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "Are you very intrigued by things labeled as controversial?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "The participant's response in scene 273 strongly suggests an Intuitive (N) preference. The participant explicitly states they constantly contemplate the reasons for human existence and our origins, linking it to their profession as a paleontologist. They delve into abstract questions about the past, present, and future of humanity and even ponder the diversity of dinosaurs versus the singularity of humans. This demonstrates a clear inclination towards abstract thinking, exploring possibilities, and seeking deeper meaning, all hallmarks of the Intuitive (N) type. The other responses are irrelevant."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 17.0,
+        "intra_std": 10.295630140987,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Sighs, rubbing his forehead) Oh, absolutely. I... I'm a pretty empathetic person, I guess. I mean, seeing someone else upset, especially crying... it just gets to me. It's like, I can *feel* their pain, almost. And yeah, it definitely makes me want to cry too. Sometimes I *do*. I'm not afraid to admit it. (Looks around a little self-consciously) Is that... weird?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "Do you usually stay calm, even under a lot of pressure?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Are you very sentimental?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Slightly defensive, maybe a little embarrassed) Well, I... I wouldn't say *very*. I appreciate things, you know? Moments. (Gestures vaguely) Life! I mean, who *isn't* sentimental? (Pauses, thinking) Okay, maybe I keep a few things... like, Carol and I's song... and okay, maybe a pressed flower from our first date... but it's not like I'm *obsessed* or anything! It's just... memories are important, you know? Especially now... (Trails off, a little sad). So, yes... I suppose I am sentimental. A little. Okay, maybe more than a little.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "Based on the provided conversations, <the participant> leans heavily towards the Feeling (F) side of the T/F dimension. In the first conversation, <the participant> explicitly states being an empathetic person and readily admits to feeling the pain of others and even crying along with them. This demonstrates a strong emotional connection and a tendency to be influenced by the feelings of others. The third conversation further reinforces this, as <the participant> acknowledges being sentimental and valuing memories, even if initially hesitant to admit the extent of it. The defensiveness and slight embarrassment suggest a vulnerability and sensitivity often associated with Feeling types. The responses in the second and fourth conversations are irrelevant to the T/F dimension."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "Are you more inclined to follow your head than your heart?",
+                        "response_open": "scene_id: 273, role: Ross, content: Oh, boy. That's... that's a tough one. I *want* to say my head. I mean, I'm a scientist, a paleontologist. Logic, reason, the scientific method... that's my bread and butter, you know? Fossils don't lie, they tell a story based on observable facts.\n\nBut... (Pauses, fiddling with his hands)\n\n...the thing is, I'm also incredibly sentimental. I get attached to things, to people, to... well, to the idea of things. And sometimes, those feelings, those *heart* things, really get in the way of the logic. They kind of... cloud the judgment.\n\nSo, I guess... I *try* to follow my head, but my heart often has a really loud voice. A really loud, often inconvenient, voice. And sometimes, it wins. So... maybe it's more of a constant, internal struggle between the two. A very, very awkward struggle. Is that an answer? Is that even a coherent answer? (Looks around nervously)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                        "response_open": "Ross: 「(Sighs, adjusting his glasses)\n\nWell, that's a... complicated question. As a paleontologist, I derive a great deal of satisfaction from my work, from making discoveries, from... you know, unearthing a fossil that sheds new light on the history of life on Earth. That's a personal accomplishment, and it feels... significant.\n\n(Pauses, thinking)\n\nBut... I think... I think maybe you're onto something. Seeing Monica succeed, seeing her become a head chef, that makes me incredibly proud. And Rachel, you know, watching her figure out what she wants and go after it, even though it's been... well, a process... that makes me happy too. And, and even with my friends, if I can use my knowledge, or even just… be there for them…\n\n(Gestures vaguely)\n\nSo, yeah, maybe... maybe helping others achieve their goals does bring me a different kind of happiness. Perhaps a… deeper one? I don't know, is there a name for that? Some kind of… altruistic satisfaction index? I should look that up.\n\n(Trails off, muttering about research papers and the definition of happiness)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                        "response_open": "Ross: 「(Sighs heavily, adjusting his glasses)\n\nWell... that's a complicated question. On the one hand, as a scientist, I deeply value rationality and logic. The world *should* be a more efficient and predictable place if everyone approached problems with a clear, objective mind. We could solve so many problems! Climate change! Resource allocation! The proper classification of dinosaurs! (He gets a little animated for a moment)\n\nBut... (He pauses, looking thoughtful) ...feelings are also important. They drive us, they connect us. Without empathy, without love, without even... sadness, what would be the point? Would we even *want* to solve those problems if we didn't care about the people they affected?\n\nI mean, look at my own life. Okay, maybe not the *best* example right now. (He winces, thinking of Carol). But seriously, if I'd relied purely on logic, would I have ever pursued paleontology? Probably not. There are more... *rational* career choices. But it's my passion! It makes me happy!\n\nSo, I think a balance is key. We need rationality to guide us, but we need feelings to give us direction and meaning. Too much of either one, and we're... well, we're either robots or completely lost. And nobody wants that, right? (He looks at you hopefully).」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "Do you enjoy watching people argue?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear internal conflict between Thinking (T) and Feeling (F). He identifies strongly with logic and reason, emphasizing his scientific background and the importance of objective facts. However, he also acknowledges the significant role of emotions in his life, admitting to sentimentality and the influence of his heart on his decisions. He values helping others and recognizes the importance of feelings for motivation, connection, and meaning. He explicitly states the need for balance between rationality and emotions. The final question reveals his aversion to conflict, which is a common trait of Feeling types. Overall, while he appreciates logic, his responses suggest a stronger leaning towards Feeling."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "Can your mood change very quickly?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Sighs deeply, running a hand through his hair) Well, I... I try to be even-keeled. I really do. But, uh... (hesitates) events, you know? Things can... *trigger* things. Carol, for example. Or... you know, feeling like I'm being perceived as just Monica's brother. Or the whole... dinosaur thing. It's not that I'm *volatile*, it's just... I care. I care a lot. (Looks around nervously) So, yes, I suppose my mood can shift quickly, especially when it involves things I'm passionate about or... or, well, loss. Is that... bad?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you lose patience with people who are not as efficient as you?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\nscene_id: 22, role: Ross, content: I just feel like someone reached down my throat, grabbed my small intestine, pulled it out of my mouth and tied it around my neck...",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you often have a hard time understanding other people’s feelings?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "The participant's responses, though brief, strongly suggest a Feeling (F) preference. In the first response, the participant emphasizes caring deeply and being passionate, and links mood shifts to personal values and experiences like loss. This highlights the importance of emotions in their reactions. The subsequent responses of \"(MORTIFIED) Hi\" and the visceral description of emotional distress further indicate a strong connection to feelings and empathy. The lack of responses directly addressing efficiency or understanding others' feelings makes it difficult to assess the Thinking (T) aspect, but the overall tone and content lean heavily towards Feeling."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "Do you rarely feel insecure?",
+                        "response_open": "scene_id: 20, role: Joey, content: This guy says hello, I wanna kill myself.\nscene_id: 22, role: Ross, content: I just feel like someone reached down my throat, grabbed my small intestine, pulled it out of my mouth and tied it around my neck...\n\n(Pauses, considers the question with a slightly furrowed brow, then sighs, running a hand through his hair)\n\nWell... rarely? I wouldn't say *rarely*. I mean, look, I'm a paleontologist. I study dinosaurs. That's pretty cool, right? But even *dinosaurs* are extinct. And then there's... you know... Carol. And... well, life.\n\n(He shifts uncomfortably)\n\nSo, no. I'd say I have my moments. A lot of moments, actually. I mean, everyone feels insecure sometimes, right? It's... human. I just... maybe I feel it a little *more* than others. I overthink things. I'm a bit... neurotic. But I'm working on it! Trying to be more... secure.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "Are you still bothered by mistakes that you made a long time ago?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "Do your emotions control you more than you control them?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                        "response_open": "scene_id: 204, role: Ross, content: I assume we're looking for an answer more sophisticated than 'to get you into bed'.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 15.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> leans significantly towards the Feeling (F) side of the T/F dimension. Here's why:\n\n*   **Vulnerability and Self-Awareness:** In response to the first question, <the participant> openly admits to feeling insecure, even elaborating on the reasons behind it. This willingness to acknowledge and express vulnerability is a strong indicator of someone who is in tune with their emotions and not afraid to show them. The self-deprecating humor and admission of being \"neurotic\" further support this.\n*   **Emotional Response:** The \"(MORTIFIED) Hi\" response to questions about past mistakes and emotional control suggests a strong emotional reaction and a potential tendency to dwell on negative feelings. While brief, it hints at a sensitivity and emotional depth.\n*   **Consideration for Others (Implied):** The final response, while sarcastic, implies an awareness of social dynamics and a desire to avoid making others look bad. The participant is trying to be witty and engaging, suggesting a concern for how they are perceived and a desire to connect with others.\n\nOverall, the responses demonstrate a high degree of emotional awareness, vulnerability, and a concern for social dynamics, all of which are characteristic of the Feeling (F) preference."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                        "response_open": "Ross: 「(Sighs deeply, adjusting his glasses) Oh, boy. That's... that's a question, isn't it? It's not exactly the kind of thing you think about every day, but... yeah. It's crossed my mind.\n\n(He pauses, looking down at his hands)\n\nI guess... I guess it depends on the person. Some people are more understanding than others. Monica, for example, she's pretty supportive, even when I'm being, well, me. But then there's... (He hesitates) ...other people. People who expect you to be something you're not. Perfect, I guess. And when you're not, well...\n\n(He shrugs, a little defeated)\n\nI don't know. Maybe a week? Maybe less? It's hard to live up to expectations, especially when they're based on some idealized version of you. It's like... it's like finding a perfectly preserved fossil, only to chip a tooth off the first time you try to dust it off. The potential was there, but... well, you know.\n\n(He offers a weak smile)\n\nSo, yeah. I worry about that. A lot, actually. Thanks for bringing it up. (He chuckles nervously) Want to talk about dinosaurs? They're much less emotionally complicated. Mostly.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "Do you know at first glance how someone is feeling?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\nscene_id: 26, role: Ross, content: No, no don't! Stop cleansing my aura! No, just leave my aura alone, okay? I'll be fine, alright? Really, everyone. I hope she'll be very happy.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "Do you often feel overwhelmed?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the provided conversations, the participant leans towards the Feeling (F) side of the T/F dimension. Here's why:\n\n*   **Question 1: Disappointment:** The participant's response to the question about disappointing others reveals a deep concern for how his actions affect others' perceptions of him. He considers the expectations of others, acknowledges the difficulty of meeting those expectations, and expresses worry about letting people down. This sensitivity to others' feelings and the desire to avoid disappointing them is a strong indicator of Feeling.\n*   **Question 2: Knowing how someone is feeling:** The participant's response is \"(MORTIFIED) Hi.\" and \"No, no don't! Stop cleansing my aura! No, just leave my aura alone, okay? I'll be fine, alright? Really, everyone. I hope she'll be very happy.\" This shows that the participant is very sensitive to the feelings of others, and is willing to put his own feelings aside to make others happy.\n*   **Question 3: Feeling overwhelmed:** The participant's response is \"(MORTIFIED) Hi.\" This shows that the participant is very sensitive to the feelings of others, and is easily overwhelmed.\n*   **Question 4: Passing along a good opportunity:** The participant's response is \"(MORTIFIED) Hi.\" This shows that the participant is very sensitive to the feelings of others, and is easily overwhelmed.\n\nWhile the limited data makes a definitive assessment challenging, the emphasis on emotional impact and interpersonal harmony suggests a stronger inclination towards Feeling than Thinking."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 45.0,
+        "intra_std": 26.22022120425379,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Do you often make a backup plan for a backup plan?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Scoffs slightly, adjusting his glasses) Well, Chandler would say I'm the king of over-planning. And, okay, maybe there's *some* truth to that. Look, you never know what curveballs life's going to throw at you. I mean, Carol… well, you know. So, yes, I suppose I do tend to… prepare. For every eventuality. If I'm going on a dig, I have backup tools, backup maps, backup permits… even a backup theory, just in case the fossils don't cooperate. And, yes, sometimes that leads to… a backup plan for the backup plan. It's just… responsible. Isn't it? (Looks around nervously, hoping for validation). It's not like I *want* things to go wrong, I just… I want to be *ready* if they do. Is that so bad?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Do you prefer to completely finish one project before starting another?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Do you like to use organizing tools like schedules and lists?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the provided conversation, particularly the first response, the participant exhibits a strong preference for planning and preparation. The detailed description of having backup plans, even for backup plans, and the justification of it as 'responsible' strongly suggests a Judging (J) preference. The participant's anxiety about things going wrong and the desire to be ready for any eventuality further reinforces this. The other responses are not helpful for the analysis."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                        "response_open": "scene_id: 273, role: Ross, content: Well, it depends. I mean, if I have a very important paper to finish on the Cretaceous-Paleogene extinction event, then the dishes might have to wait. But generally, yes, I feel much more relaxed and focused if I've taken care of the necessary tasks first. A clean workspace, a clear mind... it's all connected, you know? It's hard to concentrate on fossil records with a sink full of dirty dishes looming over you. It's...it's a whole system.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Do you often end up doing things at the last possible moment?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\nscene_id: 26, role: Ross, content: No, no don't! Stop cleansing my aura! No, just leave my aura alone, okay? I'll be fine, alright? Really, everyone. I hope she'll be very happy.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the limited conversation, it's difficult to definitively assess <the participant>'s P/J preference. However, we can make some inferences. The response to the question about chores suggests a preference for completing tasks before relaxing, which leans towards Judging (J). The participant mentions a 'system' and the importance of a clean workspace for focus, indicating a structured approach. The responses of 'Hi' and 'No, no don't! Stop cleansing my aura! No, just leave my aura alone, okay? I'll be fine, alright? Really, everyone. I hope she'll be very happy.' are irrelevant to the question and do not provide any information about the P/J dimension. Therefore, based on the available data, there's a slight inclination towards Judging, but more information is needed for a confident assessment."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "Do you rarely second-guess the choices that you have made?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you like to have a to-do list for each day?",
+                        "response_open": "Ross: 「(Scoffs slightly, adjusting my glasses)\n\nWell, \"like\" is a strong word. Let's just say the *concept* of a to-do list is appealing. The *idea* of organizing my day, prioritizing tasks, achieving a sense of accomplishment... it's theoretically sound. It speaks to my, shall we say, *organized* nature.\n\n(Pauses, fidgeting a bit)\n\nThe *execution*, however, is often... less than ideal. You see, sometimes things come up. Unforeseen circumstances. Like, say, a fossil exhibit needing last-minute attention, or... well, or just, you know, *life*. And then the to-do list becomes a source of anxiety, a reminder of all the things I *haven't* done. Which, frankly, is not conducive to a productive day.\n\nSo, yes, I appreciate the *idea*. But whether I *actually* have a to-do list on any given day, and whether I *actually* adhere to it... well, that's a whole other paleontological dig. There's a lot of layers to unpack there.\n\n(Forces a small, slightly awkward smile)\n\nDoes that... answer your question?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "The participant's response to the to-do list question is quite telling. While they appreciate the *idea* of a to-do list and acknowledge its theoretical benefits for organization and productivity (leaning towards J), they also admit that the *execution* is often problematic due to unforeseen circumstances and the anxiety it can create when not followed (leaning towards P). The participant's emphasis on 'unforeseen circumstances' and the difficulty in adhering to the list suggests a preference for flexibility and adaptability, which are hallmarks of the Perceiving (P) personality type. The detailed explanation and slight discomfort in answering directly also suggest a more nuanced and less rigid approach to planning than a typical Judging (J) type might exhibit. The other questions were not answered by the participant."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "Do you complete things methodically without skipping over any steps?",
+                        "response_open": "scene_id: 19, role: Ross, content: (MORTIFIED) Hi.\n\nscene_id: 26, role: Ross, content: No, no don't! Stop cleansing my aura! No, just leave my aura alone, okay? I'll be fine, alright? Really, everyone. I hope she'll be very happy.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "Do you struggle with deadlines?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Scoffs slightly) Struggle? No. Well, sometimes. It depends. Is it a *real* deadline, like, the kind where grant money disappears if I miss it? Or is it a...suggested...deadline? Because there's a difference, a *huge* difference. And what are the stakes, really? Are we talking about the fate of my research on the evolutionary development of... (trails off, realizing he's rambling) ...Sorry. The point is, it's complicated. I mean, I *strive* for punctuality, but sometimes, you know, the fossil record throws you a curveball. Or, you know, life. Carol. (sighs) Anyway, to answer your question...it's situational. Very situational.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "Do you feel confident that things will work out for you?",
+                        "response_open": "scene_id: 273, role: Ross, content: (Sighs heavily, stirring his coffee) Confident? Well, that's a loaded question, isn't it? I *want* to be confident. I mean, logically, statistically, things *should* work out eventually, right? The odds have to turn in my favor at some point. But... (He trails off, looking down at his coffee.)\n\nCarol... the divorces... the fact that I'm still putting together furniture from IKEA that should have been assembled three weeks ago... it doesn't exactly inspire a lot of confidence, you know? I *try* to be optimistic, I really do. But sometimes it feels like the universe has a personal vendetta against me.\n\nSo, to answer your question... no. Not really. Not right now. But I'm working on it. I'm trying to... grab a spoon, as Joey would say. (He offers a weak smile).",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> exhibits characteristics leaning towards the Perceiving (P) side of the P/J dimension. \n\nIn the first conversation, the participant seems to be avoiding the question, which is not very informative.\n\nIn the second conversation, <the participant>'s response to the deadline question is a clear indicator of a Perceiving (P) preference. The lengthy, nuanced answer, the distinction between 'real' and 'suggested' deadlines, and the acknowledgment of situational factors all point to someone who doesn't rigidly adhere to schedules. The mention of 'the fossil record throwing a curveball' and 'life' further emphasizes a flexible, adaptable approach. The participant strives for punctuality but acknowledges that unforeseen circumstances often disrupt plans.\n\nIn the third conversation, <the participant>'s lack of confidence and the mention of personal setbacks (Carol, divorces, IKEA furniture) suggest a difficulty in maintaining a structured, goal-oriented mindset. While he tries to be optimistic, he acknowledges that things don't always work out as planned, further supporting a Perceiving (P) preference."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 9
+    }
+}

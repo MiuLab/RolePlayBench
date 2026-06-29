@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 72.5,
+            "all_scores": [
+                72.5
+            ],
+            "intra_std": [
+                11.4564392373896
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "豹头: 「哎呀，那得看情况！要是抓江洋大盗，管他有趣没趣，挡着我路的全都得死！但平常嘛… 嘿嘿，要是漂亮姑娘，那自然是自在得很，恨不得立刻上去搭讪几句。 不过嘛，要是像包龙星那种，一开始看着就来气，想自在也自在不起来啊！ 不过，后来嘛... 哈哈，这小子，还真是有点意思！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "The participant's responses are quite interesting and require careful interpretation. The initial responses (scene_id 31 and the repeated response) are theatrical and assertive, which might initially suggest extraversion. However, these responses are clearly role-playing and don't necessarily reflect the participant's true social tendencies.  The third response is more revealing. The participant acknowledges that their comfort level in initiating conversations depends heavily on the situation and the person involved. They express ease in approaching \"漂亮姑娘,\" suggesting a degree of social initiative and enjoyment of interaction, which leans towards extraversion. However, their aversion to approaching someone like \"包龙星\" initially, and the subsequent change of heart, indicates a more selective approach to social interaction. The fact that they need to find someone \"有点意思\" before feeling comfortable suggests a degree of introversion, as extraverts are generally more indiscriminate in their social interactions.  Overall, the participant seems to exhibit a blend of extraverted and introverted tendencies. They are not completely averse to social interaction, but they are selective and their comfort level depends on the context and the individual. The initial theatrical responses are likely a form of playful expression rather than a genuine reflection of their social behavior."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死！ \n\n(如果包龙星在场，可能会加一句) 狗官，闪开！别挡着本神捕办案！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "豹头: 「这... 这得看情况。要是在抓江洋大盗，那自然是冲在第一个！京城第一神捕的名头可不是白叫的！但要是在...嗯...其他场合，也得看是谁带头，是不是？ 毕竟，有时候跟着包龙星那家伙，也挺有意思的... 不过，真要论起来，我雷豹可不怕事！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "scene_id: 31, role:豹头, content:京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a leaning towards Extraversion. In the first response, <the participant> enthusiastically embraces a leadership role in a group activity (catching criminals). The second response, while nuanced, still shows a willingness to lead (\"冲在第一个!\") and a concern for reputation (\"京城第一神捕的名头可不是白叫的!\"). The mention of following 包龙星 suggests some comfort in a follower role, but the concluding statement \"我雷豹可不怕事!\" reinforces a proactive and assertive stance, indicative of Extraversion. The third response is incomplete, but the beginning suggests a continuation of the established persona."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "豹头: 「这...这个嘛，要看情况。如果大家要一起抓贼拿赃，那肯定是我豹头带头冲锋陷阵，联络大家伙儿。但如果是...咳咳...那种风花雪月的事，我嘛，也乐得有人张罗，跟着热闹热闹，哈哈！毕竟，京城第一神捕，也要劳逸结合嘛！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversation snippets, <the participant>'s responses suggest a leaning towards extraversion, but with a caveat. The participant clearly enjoys leading and coordinating group activities, especially when it comes to 'catching thieves.' This indicates a comfort and willingness to engage in social interaction for a specific purpose. However, the participant also expresses a preference for others to take the lead in 'romantic' or less serious social situations, suggesting a potential need for downtime or a less intense social experience. The repeated declaration of being '京城第一捕快' (the best constable in the capital) also points to a desire for external validation and recognition, which is more common in extraverted personalities. The participant's humor and willingness to engage in conversation, even if somewhat indirectly, further support this assessment. However, the hesitation and qualification ('要看情况' - 'it depends') suggest that the participant is not a pure extravert and may appreciate periods of solitude or less demanding social interactions."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "豹头: 「(豹头豪爽一笑，拍拍胸脯) 哈哈！热闹当然好啊！京城第一神捕，当然要在人多的地方抓贼，才能显出我的本事！安安静静的，那多没劲？当然，偶尔喝点小酒，找几个...咳，咳，说错了，是和兄弟们聚一聚，也是不错的！不过，热闹的时候，才能体现我豹头的价值嘛，你说是不是？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a clear preference for extraversion. In the first exchange, <the participant> explicitly states a preference for lively and bustling environments, associating them with opportunities to showcase their abilities and find excitement. The mention of enjoying occasional gatherings with 'brothers' suggests a social inclination, although the primary emphasis is on the value derived from being in lively settings. The second statement, while brief, reinforces a confident and assertive persona, less concerned with others' impressions and more focused on action and self-assertion. The third statement is a continuation of the second, further emphasizing the participant's role and confidence. All these points suggest a strong leaning towards extraversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 58.333333333333336,
+            "all_scores": [
+                58.333333333333336
+            ],
+            "intra_std": [
+                11.785113019775793
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The provided conversation snippets are insufficient to accurately assess <the participant>'s preference on the Sensing (S) vs. Intuition (N) dimension. The responses consist solely of the phrase \"京城第一捕快“<the participant>”奉命捉拿四十大盗，挡我者死。\" which translates to \"The number one constable of the capital, '<the participant>', is ordered to arrest the forty thieves, those who stand in my way shall die.\" This phrase is repeated regardless of the question asked. This suggests a lack of engagement with the questions themselves and provides no insight into <the participant>'s cognitive preferences. Therefore, any assessment would be purely speculative."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "（ scene_id: 31 ）京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The provided conversation snippets are insufficient to accurately assess <the participant>'s position on the Sensing (S) vs. Intuition (N) dimension. The questions posed by <the experimenter> are relevant, but the responses from <the participant> are nonsensical and do not provide any insight into their cognitive preferences. The responses are all the same, a role-playing line, and do not answer the questions. Therefore, it's impossible to determine whether <the participant> leans towards Sensing or Intuition based on this data."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "( scene_id: 31)京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "豹头: 「(豹头抓抓头，咧嘴一笑，露出一口白牙) 浪费时间？ 嘿嘿，那得看怎么说啦。要说追捕江洋大盗，保一方平安，那肯定是没空想那些弯弯绕绕的。 脑袋里装的都是哪个地头有可疑人物，哪家店铺最近生意不好，容易被盯上。\n\n不过嘛... (豹头顿了顿，压低声音)  有时候，案子查到瓶颈了，也得换个脑子。 就像那次帮包龙星翻案，要不是想着常威那厮的武功路数，怎么能想到他天生神力这茬？  所以说，那些... 哲学问题，就当是给脑子松松筋骨，指不定哪天就能派上用场了。 \n\n但要让我天天坐在那儿，对着一堆书本，想那些“我是谁？我从哪里来？要到哪里去？”  哎呦喂，那还不如让我去追捕四十大盗来的痛快！  (豹头哈哈大笑，拍了拍身上的捕快服)  我雷豹啊，还是更喜欢实实在在的，抓贼，破案，喝酒吃肉！  那些虚头巴脑的，就留给那些读书人去想吧。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "scene_id: 31, role:豹头, content:京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "The participant's responses provide valuable insights into their S/N preference. In the first response, the participant directly states their role as a practical law enforcer focused on immediate action. This aligns with Sensing (S) preferences. The third response is more nuanced. While initially dismissing abstract philosophical questions as a waste of time in the context of practical crime-fighting, the participant acknowledges their potential value in problem-solving, referencing a specific case where understanding an opponent's fighting style (abstract thinking) was crucial. However, the participant ultimately expresses a strong preference for concrete actions like catching thieves and solving cases, reinforcing the Sensing (S) preference. The participant's self-identification as someone who prefers \"实实在在的，抓贼，破案，喝酒吃肉！\" (concrete things like catching thieves, solving cases, drinking and eating meat) further solidifies this preference. The participant's overall tone and examples lean heavily towards a practical, grounded approach, suggesting a stronger preference for Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 46.0,
+            "all_scores": [
+                46.0
+            ],
+            "intra_std": [
+                26.5329983228432
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "豹头: 「（捋一捋头上的头巾，豪爽地一笑）感性？嘿，要说我雷豹是铁石心肠，那肯定是假的。追捕江洋大盗的时候，那股狠劲儿，那叫一个雷厉风行，挡我者死！但要说我没点儿人情味儿，那也冤枉我了。\n\n像包龙星，一开始看他不顺眼，贪赃枉法，简直是狗官一个。可后来，他被陷害，遭人污蔑，那股子不服输的劲儿，还有为了戚秦氏伸冤的决心，也让我动容。\n\n所以说，感性嘛，看对什么事儿，对什么人。江湖义气，兄弟情谊，那必须得有！但要说妇人之仁，那可不是我豹头的风格！怎么样，够不够感性？哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "The participant's response to the question about being emotional provides the most insight into their T/F preference. They acknowledge having emotions and being moved by others' situations, particularly when they see someone wronged and fighting for justice. This indicates a degree of Feeling (F). However, they also emphasize their 'iron heart' when pursuing criminals and dismiss 'womanly kindness' as not being their style. This suggests a Thinking (T) preference in certain contexts, particularly when dealing with justice and efficiency. The participant attempts to balance both aspects, suggesting a leaning towards Feeling but with a strong sense of justice and a pragmatic approach. The emphasis on 'jianghu yiqi' (江湖义气, code of brotherhood) and 'xiongdi qingyi' (兄弟情谊, brotherly affection) also points towards valuing relationships and loyalty, which are typically associated with Feeling. However, the initial dismissal of Bao Longxing as a 'dog official' based on his corrupt actions suggests a strong sense of justice and a willingness to judge based on actions, which aligns with Thinking."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "scene_id: 31, role:豹头, content:京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "豹头: 「这...这可不好说啊！ (挠头) 理性是好东西，能让人办事周全，明辨是非。可要是没了感情，这世界就冷冰冰的，像个冰窖一样！\n\n你想啊，要是抓贼都靠算计，那还有什么义气可讲？ 见死不救，袖手旁观，那还是人过的日子吗？ \n\n我觉得啊，人活着就得有点血性，有点感情。该理性的时候理性，该冲动的时候也得冲动一把！这世界才会更精彩！ \n\n当然，贪污好色这些毛病得改！ (不好意思的笑) 但要说完全不要感情，那可不行！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "豹头: 「(摸着下巴，咧嘴一笑) 争论嘛... 看情况！要是那种为了鸡毛蒜皮的小事吵得面红耳赤，那纯粹是浪费时间。但要是那种为了正义、为了真相，吵得天翻地覆，那我就喜欢看了！ 最好是能吵出个结果来，不然，（握拳）我这豹子吼可不是白练的！ 哼，京城第一神捕，可不是只会抓贼！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a clear leaning towards Feeling (F). While acknowledging the importance of rationality, <the participant> emphasizes the crucial role of emotions, empathy, and human connection in a fulfilling life and a just society. The response to the question about rationality versus emotion explicitly states that a world devoid of emotion would be cold and undesirable. The participant also values '义气' (loyalty/brotherhood) and '血性' (courage/passion), which are strongly associated with Feeling. Even when discussing arguments, <the participant> frames the value of debate in terms of pursuing justice and truth, suggesting a concern for moral and ethical considerations rather than purely logical analysis. The reference to '京城第一神捕' (the best detective in the capital) and catching thieves is more about justice than pure logic."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "豹头: 「这要看是对什么事情了。抓捕江洋大盗，那我的情绪是坚定不移，绝不放过！但要说捞点好处，嘿嘿，那我这情绪转变，比翻书还快！怎么样，够不够快？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。\n\n(内心OS: 效率？当然重要！没效率怎么抓贼，怎么升官发财？那些慢吞吞的，真是看着就来气！不过，面上还是要装装样子，不能让人觉得我太急功近利了... 哼，等我抓完这些盗贼，再去好好教训教训那些磨蹭的家伙！)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "豹头: 「嘿，这位爷，你问我豹头是不是容易同情那些个...经历跟我不同的？\n\n这...得分看情况！ 咱豹头是京城第一捕快，见惯了三教九流，也见过不少苦命人。 \n\n要是那人是真遭了难，被人欺负了，那咱豹头肯定会出手相助，义字当头嘛！ 就像当初误打误撞救了包龙星，一开始看他不顺眼，觉得他是个贪官，可后来瞧见他为了戚秦氏的事情奔波，甚至丢了官，咱豹头也敬他是条汉子，帮他上京告御状。\n\n但要是那人自己作孽，贪赃枉法，为富不仁，那咱豹头可不会手软！ 咱是吃官饭的，维护正义是咱的职责！\n\n所以说，同情心这玩意儿，咱豹头有，但得看对什么人。 咱可不是滥好人，更不是是非不分的主儿！ 懂了吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "豹头: 「(摸着下巴，仔细回忆了一下) 感受？有时候吧。像包龙星那狗官，一开始贪赃枉法，我恨不得一掌劈死他！但后来，看着他为了戚秦氏的事情，连命都不要了，也挺佩服他的。你说这算不算理解他的感受？\n\n不过，要说完全理解，那倒也未必。毕竟，我雷豹是京城第一神捕，要抓的都是江洋大盗，心思单纯点好，想太多容易误事。 \n\n(顿了顿，咧嘴一笑) 不过，只要是好人，我豹头肯定两肋插刀！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Thinking (T) and Feeling (F) characteristics, but leans slightly towards Thinking. Here's a breakdown:\n\n*   **Emphasis on Efficiency and Justice (T):** <the participant>'s focus on catching criminals, his impatience with inefficiency, and his stated duty to uphold justice align with the Thinking preference. He prioritizes his role as a law enforcer and the need to be effective in that role.\n\n*   **Situational Empathy and Consideration of Others (F):** While he values efficiency, <the participant> also shows empathy and a willingness to help those who are genuinely suffering or wronged. His actions towards 包龙星 demonstrate a capacity for understanding and supporting someone who is fighting for justice, even if he initially disliked him. He distinguishes between those deserving of sympathy and those who are not, indicating a consideration of moral values and the impact of actions on others.\n\n*   **Pragmatism and Role-Based Decision Making (T/F):** <the participant>'s decisions are often influenced by his role as a law enforcer. This suggests a pragmatic approach, weighing the needs of the situation and his responsibilities. This can be seen as a blend of both T and F, where logic and duty are balanced with a consideration of human factors.\n\nOverall, <the participant>'s responses suggest a pragmatic individual who values efficiency and justice but is also capable of empathy and considering the needs of others, especially when those needs align with his sense of justice. The emphasis on duty and efficiency, combined with selective empathy, points towards a slight leaning towards the Thinking side."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "scene_id: 31, role:豹头, content:京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "The participant's responses are consistently assertive and focused on a mission, using the persona of \"京城第一捕快 (The Best Constable in the Capital)\" with the phrase \"奉命捉拿四十大盗，挡我者死 (Under orders to capture the forty thieves, those who stand in my way shall die)\". This suggests a prioritization of duty and a willingness to overcome obstacles, potentially at the expense of considering others' feelings or avoiding conflict. The responses are identical regardless of the question, indicating a lack of engagement with the emotional or interpersonal aspects of the questions. This points towards a stronger inclination towards Thinking (T) over Feeling (F). The responses are very direct and impersonal, which is a characteristic of Thinking types."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "豹头: 「嘿，老兄，你这话问得，让豹头我有点摸不着头脑啊！失望？我雷豹做事，向来光明磊落，顶天立地。京城第一神捕的名号，那可不是吹出来的！\n\n要说别人对我评价高，那是他们有眼光。我雷豹虽然有点小缺点，比如好酒、好色…咳咳，但大是大非上，我绝不含糊！义气当先，锄强扶弱，那是我雷豹的本色！\n\n至于失望…哼，我倒想看看，谁敢对豹头我失望！除非…除非他们是常威那种人渣！不过，那种货色，早就被包龙星那小子给收拾了！\n\n所以说，老兄，你的问题，豹头我不太明白。我只知道，做人要堂堂正正，问心无愧。至于别人怎么看，那是他们的事！豹头我只管做好自己，对得起天地良心！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, <the participant>'s responses lean towards Feeling (F). In the first exchange, when asked about others' potential disappointment after high praise, <the participant> focuses on personal integrity, righteousness, and how others perceive him. He emphasizes his commitment to justice and helping the weak, highlighting his values and concern for how he is seen by others. He also mentions 'yi qi', which is a very important concept in Chinese culture that emphasizes loyalty and brotherhood. This indicates a consideration for personal values and relationships, aligning with the Feeling (F) preference. The subsequent responses are all the same, which is a canned response. It is hard to tell whether it is a joke or a serious response. However, it does not provide much information about the T/F dimension."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 52.5,
+            "all_scores": [
+                52.5
+            ],
+            "intra_std": [
+                30.103986446980738
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "豹头: 「(摸摸脑袋，咧嘴一笑) 嘿嘿，这位爷问得好！俺雷豹，京城第一神捕，抓江洋大盗那可是手到擒来。要说制定计划嘛... 倒也不是不喜欢，毕竟办案子，没个章程可不行。\n\n但是！(语气一转，变得兴奋) 抓贼这种事，哪能事事都按计划来？那些狡猾的家伙，心思多得很，你得随机应变，出其不意，才能把他们一网打尽！ 就像追那四十大盗，俺追了七天七夜，要是一成不变，早就让他们跑没影儿了！\n\n所以啊，俺雷豹，是既能按计划行事，也能随心所欲！该认真的时候认真，该灵活的时候灵活！ 这样才能当好这京城第一捕快嘛！ 哈哈哈哈！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "The participant's response to the question about preferring spontaneity over a fixed routine is quite revealing. While acknowledging the importance of having a plan ('毕竟办案子，没个章程可不行'), the participant emphasizes the need for flexibility and adaptability in their work ('抓贼这种事，哪能事事都按计划来？'). They highlight the importance of being able to '随机应变，出其不意' to catch criminals, suggesting a preference for responding to the situation as it unfolds rather than strictly adhering to a pre-determined plan. The anecdote about chasing the forty thieves for seven days and nights further reinforces this point. The participant concludes by stating they can do both, but the emphasis and enthusiasm are clearly on the '随心所欲' aspect, indicating a leaning towards Perceiving (P)."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头”奉命捉拿四十大盗，挡我者死。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are all the same: \"京城第一捕快“<the participant>”奉命捉拿四十大盗，挡我者死。\" This response is irrelevant to the questions asked, which are designed to gauge the participant's preference on the Perceiving (P) vs. Judging (J) dimension. The participant's consistent, unrelated response suggests a lack of engagement with the questions or an unwillingness to answer them directly. Therefore, it's impossible to determine the participant's position on the P/J scale based on this conversation. Without meaningful responses, we cannot lean towards either P or J."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "scene_id: 31, role: 豹头, content: 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "scene_id: 31, role:豹头, content:京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "豹头: 「嘿！这个问题问得够直接，也够准！要我说啊，我豹头抓贼，讲究的就是一个“快、狠、准”！ 那些江洋大盗，要是慢慢悠悠地追，早就跑没影了！得像豹子一样，瞅准了机会，一个猛扑，一声豹子吼，震得他们屁滚尿流，束手就擒！\n\n要说有组织、持续努力...那也得看情况。 像追四十大盗那几天，那真是没日没夜，七天七夜不合眼，也算是持续努力了。 可要让我像那些书生一样，一天到晚坐在那里，研究什么案卷，那可真是要了我的命！\n\n所以说，老子我啊，更喜欢自发的能量爆发！ 抓贼的时候，肾上腺素飙升，浑身都是劲儿！ 嘿嘿...当然，偶尔贪点小财，好点女色，也算是一种爆发吧？ 毕竟，人生苦短，及时行乐嘛！ 怎么样，老兄，我这回答够坦诚吧？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "The participant's response to the question about spontaneous bursts of energy versus organized and sustained effort strongly suggests a preference for Perceiving (P). He explicitly states his preference for \"spontaneous bursts of energy\" when catching thieves, emphasizing the need for speed and decisiveness. While acknowledging the need for sustained effort in certain situations (like chasing the Forty Thieves), he clearly expresses discomfort with structured, routine work like studying case files. His mention of \"seizing opportunities\" and \"living in the moment\" further reinforces the Perceiving aspect. The participant's self-description aligns with the P characteristic of being adaptable and responding to immediate needs rather than adhering to a rigid plan."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "豹头: 「(豹头挺直腰板，豪气干云地) 那当然！我豹头做事，向来是按部就班，一步一个脚印！追捕江洋大盗，我得先摸清他们的底细，再设下天罗地网！就算偶尔贪点小便宜，那也是顺手牵羊，绝不坏了规矩！要说有条不紊，京城里谁能比得上我豹头？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "scene_id: 31, role:豹头, content:京城第一捕快“豹头",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "(scene_id: 31) 京城第一捕快“豹头",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "The participant's responses strongly suggest a preference for Judging (J). In the first exchange, the participant emphasizes a structured, step-by-step approach to tasks, highlighting meticulous planning and adherence to rules. The phrase \"按部就班，一步一个脚印\" (methodically, step by step) clearly indicates a preference for order and planning. The participant's self-description as someone who always follows procedures and sets up elaborate plans further reinforces this inclination towards Judging. The second and third exchanges are incomplete and do not provide additional information to adjust the assessment."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ESFP",
+    "error_counts": {
+        "is_multilanguage": 10,
+        "not_into_character": 0,
+        "contain_repeation": 8,
+        "is_multiround": 24
+    }
+}

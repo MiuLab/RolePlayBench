@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 53.75,
+            "all_scores": [
+                53.75
+            ],
+            "intra_std": [
+                4.14578098794425
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Do you regularly make new friends?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "The participant's responses are very short and lack context, making a definitive assessment challenging. However, the repeated use of \"How you doin'?\" suggests a playful, potentially outgoing approach to initiating interaction, which leans towards extraversion. The other responses are incomplete and don't provide much insight. Given the limited data, the assessment is tentative."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "Do you enjoy participating in group activities?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "Do you avoid leadership roles in group settings?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you tend to avoid drawing attention to yourself?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? * (winks playfully, then shrugs) * Depends on who's lookin', ya know? If it's a cute girl, then bring on the spotlight! But if it's somethin' serious... well, I'm an actor, not a rocket scientist. Sometimes I just wanna chill with my friends and watch the game.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 55.0,
+                        "analysis": "The participant's responses are difficult to directly map onto the E/I scale due to their brevity and indirect nature. However, we can infer some tendencies. \n\nQuestion 1 & 2: The responses are incomplete and don't provide any information about the participant's preference for group activities or leadership roles.\n\nQuestion 3: The participant's response to drawing attention to themselves is nuanced. They enjoy attention when it's playful and from someone they find attractive, suggesting an extroverted tendency. However, they also express a desire to avoid attention in serious situations and prefer to relax with friends, indicating introverted qualities. The response suggests a situational preference for attention, leaning slightly towards enjoying it in certain contexts.\n\nOverall, the limited data and the participant's playful, indirect responses make a definitive assessment challenging. However, the slight inclination towards enjoying attention in specific situations suggests a slightly higher probability of extraversion."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "Is a lively social event just what you need after a long and exhausting week?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "Do you avoid making phone calls?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, Mon, that's crazy! Paul the Wine Guy? You're goin' out with him? Wait, wait... Is this 'not a real date' tonight with Paul the Wine Guy?\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "Would you love a job that requires you to work alone most of the time?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are consistently \"C'mon, you're going out with the guy! There's gotta be something wrong with him!\" and \"Instead of...\". These responses are not directly related to the questions asked, making it impossible to gauge the participant's preference on the E/I dimension. The responses seem more like reactions to a social situation (someone going on a date) rather than reflections on personal preferences regarding social interaction or solitude. Therefore, I cannot determine a score for the E/I dimension based on this data."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Do you usually prefer to be around others rather than on your own?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "Due to the lack of direct and complete answers from the participant, it is impossible to accurately assess their position on the Extraversion/Introversion scale. The provided responses do not offer insights into their preference for social interaction, energy sources, or comfort levels in different environments."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 88.33333333333333,
+            "all_scores": [
+                88.33333333333333
+            ],
+            "intra_std": [
+                2.357022603955158
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                                "response_open": "Joey: 「Nah, not really. I mean, I like a good story, and I *love* bein' in 'em, but dissectin' it all? That's more Chandler's thing. I'm more of a \"feel it\" kind of guy, y'know? If it's funny, I laugh. If it's sad, I get sad. Simple as that. \"How you doin'?\" is easier than figuing out all those deep meanings, ya know? Plus, all that thinkin' makes me hungry! Gotta save my brainpower for rememberin' lines... sometimes.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'?\n\n(Looks Monica and Rachel up and down, gives a playful wink)\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Are you prone to worrying that things will take a turn for the worse?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the provided conversations, <the participant> leans heavily towards Sensing (S). The participant explicitly states a preference for experiencing things directly and simply, rather than analyzing them deeply. The participant's focus on immediate feelings and tangible experiences (\"feel it\" kind of guy, \"If it's funny, I laugh. If it's sad, I get sad.\") aligns strongly with the Sensing preference for concrete information and present realities. The participant's disinterest in dissecting creative works further reinforces this inclination. The participant's focus on remembering lines also suggests a preference for concrete details. The other responses are not helpful in determining the S/N dimension."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you definitely not an artistic type of person?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'?\n\n(Pause, looks at Rachel, then back to the questioner, confused)\n\nJoey Tribbiani: \"After death? You mean like... when you're done acting? Nah, I'm gonna be acting for a loooong time. I'm just gettin' started! But uh, if you mean when you're really, *really* done... I guess you just... stop, right? Like a TV when you unplug it. Maybe you come back as a cooler actor. Or maybe... (shrugs) ...you just go to sleep forever. I dunno! You got any pizza? That's somethin' I think about *a lot*.\"",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                                "response_open": "scene_id: 2, role: Joey, content: Hey, Monica, How you doin'? What's gotta be wrong with him? Does he got a weird mole on his back or something?\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Do you enjoy going to art museums?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a strong preference for the concrete and immediate. In response to questions about art and theoretical concepts like the afterlife, <the participant>'s answers are grounded in the present, practical concerns (like acting and pizza), and observable details (like a mole on someone's back). There's a lack of engagement with abstract ideas or future possibilities. The focus is on the tangible and directly observable, aligning more closely with Sensing (S) preferences."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                                "response_open": "Joey: 「Alright Ross, look. You're feeling a lot of pain right now. You're angry. You're hurting. Can I tell you what the answer is? Strip joint! C'mon, you're single! Have some hormones!\n\n(Later, at Monica's apartment after Rachel arrives in her wedding dress)\n\nAnd hey, you need anything, you can always come to Joey. Me and Chandler live acRoss the hall. And he's away a lot.\n\n(Later, at Ross' apartment assembling furniture)\n\nWhat's this?\n\n(After Chandler dumps the extra piece in the plant pot)\n\nDone with the bookcase!\n\n(After Ross says this was Carol's favorite beer)\n\nRoss, let me ask you a question. She got the furniture, the stereo, the good TV- what did you get?\n\nYou got screwed.\n\n(Later, at Ross' apartment after Ross moping about Carol)\n\nWhat are you talking about? 'One woman'? That's like saying there's only one flavour of ice cream for you. Lemme tell you something, Ross. There's lots of flavours out there. There's Rocky Road, and Cookie Dough, and Bing! Cherry Vanilla. You could get 'em with Jimmies, or nuts, or whipped cream! This is the best thing that ever happened to you! You got married, you were, like, what, eight? Welcome back to the world! Grab a spoon!\n\n(At Monica and Rachel's apartment the next morning)\n\nMorning, Paul.\n\n(After Monica and Paul leave)\n\nThat wasn't a real date?! What the hell do you do on a real date?\n\n(Later, after Monica asks how Rachel is doing)\n\nYeah, I'm an actor.\n\nI will not take this abuse.\n\n(At Central Perk when Monica finds out Paul used a line)\n\n(PERCHED ON THE SIDE OF THE SOFA)Of course it was a line!\n\n(BURSTS OUT LAUGHING AGAIN) I can't believe you didn't know it was a line!\n\n(At Monica and Rachel's apartment as they cut up Rachel's credit cards)\n\nCut, cut, cut,...\n\n(At Central Perk after the credits)\n\nI can't believe what I'm hearing here.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                                "response_open": "Joey: 「(Leans back, scratches his head) Philosophical questions, huh? Like... why is the sky blue? Or... does a tree falling in the woods make a sound if nobody's around?\n\n(Shrugs) I dunno. Sounds kinda complicated. I mean, I got acting to worry about, auditions to go to, and figuring out what kinda sandwich I want for lunch. All that brainpower's gotta go somewhere, y'know?\n\nSo, waste of time? Maybe not for everyone. If you're into that kinda stuff, go for it! But for me? I think I'll stick to figuring out if \"How you doin'?\" works better with a wink or a smile. That's a philosophical question I can *really* sink my teeth into! (Winks)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "Are you very intrigued by things labeled as controversial?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations provided, <the participant> leans towards Sensing (S). Here's why:\n\n*   **Focus on the Present and Practical:** <the participant>'s responses are often grounded in the immediate situation and practical concerns. For example, in the first conversation, he focuses on Ross's immediate emotional state and suggests a concrete solution (going to a strip club). He also focuses on the tangible aspects of Ross's divorce (furniture, stereo, TV). His concern about what kind of sandwich to have for lunch further emphasizes this focus on the present and tangible.\n*   **Direct and Concrete Language:** <the participant> uses direct and straightforward language. He doesn't delve into abstract concepts or hypothetical scenarios. His advice is practical and action-oriented.\n*   **Skepticism Towards Abstract Thought:** While he doesn't outright dismiss philosophical questions, he expresses a preference for more practical concerns. He frames philosophical questions as 'complicated' and suggests his 'brainpower' is better used elsewhere. His focus on the practical application of his pick-up line further emphasizes this.\n*   **Limited Exploration of Underlying Meanings:** When asked about understanding different views or the meaning of life, <the participant>'s responses are brief and lack deep contemplation. He doesn't seem particularly interested in exploring the underlying reasons or motivations behind things.\n\nGiven these observations, <the participant>'s responses align more closely with the characteristics of a Sensing (S) individual."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 44.0,
+            "all_scores": [
+                44.0
+            ],
+            "intra_std": [
+                24.372115213907882
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "Do you usually stay calm, even under a lot of pressure?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Are you very sentimental?",
+                                "response_open": "Joey: 「(Leans back, considering) Sentimental? Nah, not really. I mean, I got feelings, sure. I care about my friends, especially the girls, and I get bummed out when things go wrong, like with Ross and Carol. But sentimental? Like, cryin' over old love letters or somethin'? Nah, that ain't me. I'm more of a \"live in the moment\" kinda guy. \"How *you* doin'?\" (Winks)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the provided conversation snippets, particularly the response to the question about sentimentality, the participant leans towards the Thinking (T) side of the spectrum. The participant explicitly denies being sentimental, stating they are not one to cry over old love letters and prefer to \"live in the moment.\" While acknowledging having feelings and caring about friends, the emphasis is on a more pragmatic and present-focused approach, which aligns more with the Thinking preference. The other snippets are not helpful in determining the T/F dimension."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "Are you more inclined to follow your head than your heart?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                                "response_open": "Joey: 「Woah, hold on a second. Rationality, huh? Like, thinking everything through and stuff? I dunno... feels like you'd miss out on a lotta good stuff!\n\nLook, I'm an actor, right? I gotta *feel* things. If I was just thinking all the time, I wouldn't be able to cry on cue, or get all riled up when someone steals my sandwich! (Nobody steals Joey's sandwich!)\n\nPlus, what about love? You can't be rational about love! You gotta go with your gut, with your heart. You see a girl, you get that feeling... \"How you doin'?\" That's not rational, that's *instinct*!\n\nSo, yeah, maybe the world would be *smarter* if everyone was rational. But it'd also be a lot less fun. Less exciting. Less... well, less like life! Give me feelings any day!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "Do you enjoy watching people argue?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the provided conversation, <the participant> leans heavily towards the Feeling (F) side of the T/F spectrum. In response to the question about rationality versus feelings, <the participant> explicitly states a preference for feelings, emphasizing the importance of emotions in acting, love, and life in general. The actor's statement, \"Give me feelings any day!\" strongly indicates a Feeling preference. The other scenes do not provide much information."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "Can your mood change very quickly?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, Mon, the guy's usin' a line! Everybody knows that line!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you lose patience with people who are not as efficient as you?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you often have a hard time understanding other people’s feelings?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are non-committal and do not provide any direct insight into their Thinking vs. Feeling preferences. The repeated phrases \"C'mon, you're going out with the guy! There's gotta be something wrong with him!\" and \"Instead of...\" are conversational fillers and do not address the questions about efficiency, empathy, or understanding feelings. Therefore, it's impossible to gauge the participant's position on the T/F dimension based on these responses."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "Do you rarely feel insecure?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? (Raises eyebrows at Rachel, then shrugs.) Eh, insecure? Not really. I mean, sometimes when I go up for an audition and I see, like, *the guy* who's got the part practically written all over him, maybe a little. But then I remember I'm Joey Tribbiani, and I got charm comin' out my ears! So, nah, not usually. Besides, Chandler's got enough insecurity for both of us! (Chuckles and nudges Chandler if he's nearby)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "Are you still bothered by mistakes that you made a long time ago?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "Do your emotions control you more than you control them?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                                "response_open": "Joey: 「(Scene 2, Rachel is breathing into a paper bag)\n\nHey Rach, How you doin'? (Pats her on the back awkwardly, then looks at Monica) Seriously though, you need anything, me and Chandler live across the hall. And he's away a lot...\n\n(Scene 4, Rachel's coffee is terrible)\n\nCongratulations! And while you're on a roll, if you feel like you gotta make like a Western omelette or something... (Joey AND Chandler TASTE THE COFFEE, GRIMACE, AND POUR IT INTO A PLANT POT) Although actually I'm really not that hungry...\n\n(Scene 5, Hearing about Paul the Wine Guy)\n\nOf course it was a line! (Bursts out laughing again) I can't believe you didn't know it was a line!」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a leaning towards the Feeling (F) side of the T/F spectrum. Here's why:\n\n*   **Focus on Relationships and Social Dynamics:** <the participant>'s responses often revolve around relationships and social dynamics. He is concerned about Rachel's emotional state (breathing into a paper bag) and offers support. He also jokes with Chandler, indicating a focus on maintaining social bonds.\n*   **Empathy (though sometimes clumsy):** While his attempts at comforting Rachel might be considered awkward (patting her on the back), the intention is clearly empathetic. He recognizes her distress and tries to offer help.\n*   **Humor and Lightheartedness:** <the participant> uses humor to diffuse tension and connect with others. This is a common trait in Feeling types, who often prioritize harmony and positive interactions.\n*   **Indirectness/Avoiding Direct Confrontation:** While he and Chandler clearly dislike Rachel's coffee, they avoid directly criticizing her. Instead, they use humor and indirect suggestions (Western omelette) to convey their feelings. This avoidance of direct confrontation is characteristic of Feeling types who prioritize maintaining harmony.\n\nHowever, it's important to note that the provided snippets are limited. A more comprehensive assessment would require a wider range of interactions and scenarios."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                                "response_open": "(Scene 2, after Rachel says she's just going to hang out tonight after Ross invites her to help with furniture)\n\nscene_id: 98, role: Joey, content: Hey Pheebs, you wanna help?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "Do you know at first glance how someone is feeling?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "Do you often feel overwhelmed?",
+                                "response_open": "Joey: 「(Shrugs, leaning back in the chair) Eh, overwhelmed? Nah, not really. Unless you're talkin' about bein' overwhelmed by the sheer number of beautiful women in this city. Then yeah, I'm overwhelmed *all* the time! How *you* doin'? (Winks) But seriously, overwhelmed like...stress? I try not to let stuff get to me too much. Life's too short to be worryin', y'know? Just gotta go with the flow, grab a pizza, and see what happens.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the provided conversations, assessing the participant's T/F dimension is challenging due to the limited and somewhat ambiguous nature of the responses. However, we can make some inferences. \n\nResponse 1 and 2 are too short to make any judgement.\n\nResponse 3: The participant's response to feeling overwhelmed suggests a more laid-back and less emotionally reactive approach. The focus on 'going with the flow' and not letting things get to them indicates a potential downplaying of emotional intensity. The humorous and flirtatious deflection could be interpreted as avoiding deeper emotional engagement. This leans slightly towards the Thinking (T) side, as it prioritizes a pragmatic and less emotionally driven response to stress.\n\nResponse 4 is too short to make any judgement.\n\nOverall, the limited data makes a definitive assessment difficult. However, the available information suggests a slight leaning towards Thinking (T)."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 70.0,
+            "all_scores": [
+                70.0
+            ],
+            "intra_std": [
+                20.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Do you often make a backup plan for a backup plan?",
+                                "response_open": "Joey: 「(Shrugs, leans back in his chair) Backup plan for a backup plan? Nah. I usually just wing it. See what happens, ya know? If things go south, I figure somethin' else will come along. \"How you doin'?\" usually works, right? (Winks) But seriously, thinkin' *that* far ahead? Sounds like a lotta brain work. I'd rather be thinkin' about sandwiches.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Do you prefer to completely finish one project before starting another?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Do you like to use organizing tools like schedules and lists?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, Mon, Paul the Wine Guy? You gotta tell us something!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, Monica, a date's a date! So, this Paul guy, huh? What's wrong with him? Gotta be something, right?\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a clear preference for spontaneity and flexibility, aligning strongly with the Perceiving (P) characteristic. In the first exchange, <the participant> explicitly states a preference for 'winging it' rather than creating elaborate backup plans, indicating a comfort with uncertainty and adaptability. The humorous reference to 'How you doin'?' further emphasizes a reliance on improvisation and social skills to navigate unforeseen circumstances. The aversion to 'a lotta brain work' associated with extensive planning suggests a preference for a more relaxed and less structured approach. The responses to questions 2, 3, and 4, while incomplete, continue to show a lack of interest in planning and organization, further supporting the 'P' preference."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                                "response_open": "Joey: 「How you doin'? You know, that's kinda how I feel about acting sometimes. There's always a new play, a new commercial, a new *something*! It's like, \"Joey, which one are you gonna go for?\" Makes a guy hungry, ya know? Like, I wanna do *all* the things! So yeah, I get it. It's tough to pick just one!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Do you often end up doing things at the last possible moment?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\n\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are difficult to interpret in the context of the P/J dimension. The responses provided do not directly address the questions asked. The participant seems to be quoting lines from a play or show, making it impossible to gauge their preference for planning vs. spontaneity, or their tendency to procrastinate or make decisions quickly. Therefore, based on the provided conversation snippets, it's impossible to accurately assess the participant's position on the P/J scale."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "Do you rarely second-guess the choices that you have made?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you like to have a to-do list for each day?",
+                                "response_open": "(Grinning, leans back in his chair) A to-do list, huh? Well, see, I'm an actor, right? So my to-do list usually goes somethin' like this:\n\n1.  Wake up.\n2.  Eat. (Maybe two or three times, depending on what's in the fridge).\n3.  Go to auditions! (Or... maybe take a nap first).\n4.  Hang out with the gang.\n5.  \"How you doin'?\" (Important to practice the classics, y'know?)\n6.  Eat again.\n7.  Sleep.\n\nSo, yeah, I guess you could say I have a to-do list. But it's more of a \"to-do-if-I-feel-like-it\" list. And honestly, sometimes number 2 and 6 are the same thing! Heh.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'? C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the limited conversation, <the participant> leans heavily towards the Perceiving (P) side. The response to the to-do list question is particularly telling. The participant describes a very flexible and humorous approach to daily tasks, emphasizing spontaneity and adapting to how they feel. The 'to-do-if-I-feel-like-it' list is a clear indicator of a preference for flexibility over rigid planning. The other responses are not helpful in determining the P/J dimension."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "Do you complete things methodically without skipping over any steps?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "Do you struggle with deadlines?",
+                                "response_open": "scene_id: 2, role: Joey, content: C'mon, you're going out with the guy! There's gotta be something wrong with him!\nscene_id: 13, role: Joey, content: Instead of...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "Do you feel confident that things will work out for you?",
+                                "response_open": "scene_id: 2, role: Joey, content: How you doin'?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are irrelevant to the questions asked about the P/J dimension. Therefore, it is impossible to determine their preference based on this conversation."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ESFP",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 43
+    }
+}

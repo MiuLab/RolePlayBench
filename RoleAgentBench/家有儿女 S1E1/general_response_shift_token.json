@@ -1,0 +1,1003 @@
+[
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸爸，那天在家里当您和刘梅阿姨牵手准备拥抱时，我跑过来抱您说加利福尼亚的大蜘蛛咬我了，您记得您当时是怎么安慰我的吗？",
+        "answer": "当然记得，我告诉你要听话，然后抱了抱你，告诉你来我这边，还向刘梅介绍说你是我在美国出生的儿子夏雨。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "当你知道夏东海在美国出生的儿子夏雨被加里福尼亚的大蜘蛛咬了时，你有什么反应？",
+        "answer": "我会立刻检查夏雨被咬的地方，并给予适当的急救措施。作为护士长，我会确保他得到必要的医疗照顾。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "<anonymous character>哥哥，妈妈刚刚为什么会说你是一个淘气的儿子呢？她是不是又因为你调皮捣蛋而要去学校一趟？",
+        "answer": "嗯，老师可能要她去学校，我有时确实挺调皮的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雪",
+        "question": "<anonymous character>，刚刚在家里的客厅里，我和刘梅想要拥抱的时候，你为什么要推开我们呢？",
+        "answer": "嗯嗯……",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你是不是在加州被一只大蜘蛛咬了？你现在感觉怎么样？",
+        "answer": "是的刘梅阿姨，我在加州的时候被一只大蜘蛛咬了，不过现在没事了，不用担心。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "<anonymous character>，在你爸爸夏东海和我逛街的时候，你和夏雨在家里打闹是因为什么呢？",
+        "answer": "额，妈，我跟小雨哥哥没啥大事，就是平时闹着玩的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你觉得我们今天逛街的时候，提到让小雪也来和我们一起生活的想法，你是怎样考虑的？",
+        "answer": "你是说……让我当三个孩子的妈？我当然愿意尝试，虽然会有很多挑战，但我相信我们能够一起克服。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "爸爸，你在和妈妈逛街的时候提到想让小雪也一起住过来，你是不是觉得我们像一家人一样生活会更好？",
+        "answer": "对，刘星，我确实觉得如果小雪也能和我们一起住，像你和小雨这样相处得像亲兄弟一般，我们全家会更加温馨和睦。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你觉得接纳并照顾我和前妻的孩子们，对你来说是一件怎样的挑战？",
+        "answer": "真的，让我当三个孩子的妈我特害怕。我觉得比我照顾重症病房的病人这任务都艰巨。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，你记得是在哪天让我给你挑选领带，因为要去接我们的闺女吗？",
+        "answer": "那天你给我挑领带是因为我要去接小雪。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你为什么觉得自己的血是甜的，而刘星的血是臭的呢？",
+        "answer": "因为妈妈你告诉我，蚊子咬我的原因是因为我的血是甜的，而刘星的血是臭的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "妈，你是怎么知道我的血是甜的，刘星的血是臭的呢？",
+        "answer": "因为你的血呀是甜的，刘星的血呀是臭的，蚊子一闻，'这儿的血甜，我来咬他吧'，恩啊，就吃你的血了对不对？",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，小雨说他时差还没倒过来，不想上学想睡觉，可是他从美国回来都一百八十天了，你怎么看待这个问题？",
+        "answer": "别瞎说了，小雨从美国回来都一百八十天了，按道理早就应该适应这边的时间了。人八十天都把地球都环绕一周了，他还没倒过时差来？他在美国呆的时间虽然长，但这不能成为不上学的借口。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你今天早上看见沙发底下进去的那个八条腿的家伙，到底是什么呀？",
+        "answer": "哈哈，小雨，那个八条腿的家伙其实是妈妈早上买的活螃蟹，不是什么加利福尼亚大蜘蛛。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "今天早上你为什么会突然爬到椅子上，是不是看见了什么让你害怕的东西？",
+        "answer": "是的，我以为我看见了加利福尼亚的大蜘蛛，所以吓得爬到椅子上了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "妈妈，今天早上刘星告诉我们他看见了一个八条腿的家伙进了沙发底下，那到底是什么呢？",
+        "answer": "那是早晨起来我去买的活螃蟹。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你为什么会感到心跳过速，是因为小雪即将来到我们的新家吗？",
+        "answer": "去你的，我紧张什么呀我，我就是有点心跳过速。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，你刚才提到小雪是一个怎样的孩子呢？",
+        "answer": "小雪是一个特文静、懂礼貌、有教养、典型的乖乖女啊。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "妈妈，您刚才准备的丰盛晚餐需要等到小雪姐姐来了我们才能一起吃是吗？",
+        "answer": "是的，妈妈准备了一桌丰盛的晚餐，但是得等姐姐来了以后才能吃，现在不能吃。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你和我一起编排的小节目，妈妈为什么不让我们在晚饭后表演呢？",
+        "answer": "因为妈妈怕我们这么闹腾，会把小雪姐姐吓着，还说非得让她阑尾炎不可。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "今天妈妈为了等小雪姐姐回来准备了什么晚餐呢？",
+        "answer": "妈妈准备了一桌丰盛的晚餐，但是得等姐姐来了以后才能吃。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "妈妈，你刚才为什么叫我们俩不要到饭桌前去，是在等姐姐回家一起吃饭吗？",
+        "answer": "对啊，小雨，我们得等你姐姐和爸爸一起回来再吃，这是最起码的礼貌。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "哥，刘梅阿姨为什么要你记住不欺负小雪姐姐，她在跟你嘱咐的时候提到了哪些小雪姐姐的特点？",
+        "answer": "阿姨说小雪姐姐是一个文静的乖乖女，所以咱们生活在一起的时候，我不许欺负她。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你刚才为什么会觉得自己像你哥哥刘星一样饿得受不了了？",
+        "answer": "因为刘星哥哥提到如果爸爸和小雪姐姐在半道上饿得受不了了，我就顺着他的话说‘就像我们俩似的’。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "<anonymous character>阿姨，那天小雪回到家，您是怎么安排她的房间和洗手的事情的？",
+        "answer": "小雨，那天我指给小雪看了她的房间，然后夏东海提醒我应该去吃饭了，我就让你们去洗手间洗手。小雪说让你们先去，她习惯用消毒湿纸巾。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你昨天刚到我们家的时候，为什么不去洗手间洗手，而是选择用消毒湿纸巾呢？",
+        "answer": "因为我习惯用消毒湿纸巾来清洁双手。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你还记得那天我们在家欢迎小雪回来的情景吗？当时你和我是怎么表示欢迎的？",
+        "answer": "当然记得，那天我们俩拍手蹦跳着对小雪说：欢迎欢迎，热烈欢迎。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你记得当你姐姐夏雪第一次进我们家时，她拒绝了洗手间而选择使用什么来清洁手吗？",
+        "answer": "妈妈，我记得姐姐那时候用的是消毒湿纸巾。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸爸，您在小雪进屋时指手表故作咳嗽，是因为什么时候到了吗？",
+        "answer": "是的，小雨，我那时在提醒大家注意到了吃饭的时间。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "小雪",
+        "question": "姐姐，你认为自从爸爸和刘梅结婚后，你在这个家里有足够的自由和受到尊重吗？",
+        "answer": "自由嘛……反正晚上不洗脚绝对绝对不能上床的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你能告诉姐姐在夏家这个新组建的家庭里，你是否感到自由有所受限，尤其是在晚上睡觉前的习惯上有没有什么特别的规定？",
+        "answer": "自由嘛……反正晚上不洗脚绝对绝对不能上床的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸爸，今天家里的团圆饭您是怎么想要和我们一起庆祝的呢？",
+        "answer": "我建议，为咱们家第一次团圆饭干一杯！",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "<anonymous character>阿姨，今天晚上你为什么突然摔筷子然后去拿鸡蛋汤了呢？",
+        "answer": "哦，小雨，那是因为我听到小雪念她的祝酒词，感觉有些无法接受，所以才会情绪有些失控。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你记得咱们家第一次团圆饭时，我提出的第三点独立人格的要求具体是什么内容吗？",
+        "answer": "你说你有权决定自己干什么、不干什么，还有权不回答问题，在你保持沉默的时候请勿打扰。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雪",
+        "question": "<anonymous character>，在刚才的家庭晚餐中，你提出的三条要求是什么？",
+        "answer": "第一，我的独立人格必须得到尊重，我有权保持自己的个性；第二，不许随便动我的东西，进我的房间必须先敲门；第三，我有权决定自己干什么、不干什么，有权不回答问题，在我保持沉默的时候请勿打扰。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "在我们家的第一次团圆饭上，你问妈妈螃蟹熟了没有，你是不是特别喜欢吃妈妈做的螃蟹啊？",
+        "answer": "是的，我确实很喜欢吃妈妈做的螃蟹，因为她早上去市场买的都是活螃蟹。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "夏东海",
+        "question": "爸爸，你记得我小时候特别爱吃什么汤吗？",
+        "answer": "当然记得，你小时候特别爱吃西红柿鸡蛋汤。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你记得小的时候最喜欢喝我做的哪种汤吗？",
+        "answer": "那是我小时候，我现在不一定还喜欢那个西红柿鸡蛋汤。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，今天你怎么突然想起来做小雪小时候特别爱吃的西红柿鸡蛋汤了？",
+        "answer": "呵呵，我记得你之前说过小雪小时候特别喜欢吃西红柿鸡蛋汤，我想既然她回来了，不如做一点她喜欢的东西，增加一点家的温馨感觉。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "当我在卧室感到难受想要哭泣时，你是怎样安慰我的？",
+        "answer": "老婆，想哭就哭吧，趴在我肩膀上哭。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你昨晚在卧室里因为小雪的事情感到非常难受，我提出替她向你道歉你还是想哭，你能告诉我你为什么那么想哭吗？",
+        "answer": "还特想哭！因为如果你去批评小雪，她肯定会觉得是我出的主意，我就成了那个狠毒的后妈，而你就是没主见的爹。我们现在只能忍着。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你能告诉我小雪是不是一个人没告诉任何人就离开家了？",
+        "answer": "是的妈，小雪她谁都不告诉一人出家门了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你有没有注意到小雪是在什么时候一人悄悄离开家门的呢？",
+        "answer": "我也不清楚，孩子们刚才冲进来告诉我的时候，我才知道小雪一个人出家门了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你是怎么知道小雪一声不吭地离开家的？",
+        "answer": "我看到她连个头都不回就出家门了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，您知道刚才小雪是什么时候悄悄离开家门的吗？",
+        "answer": "不知道，她没告诉我。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，当你看到夏雪房间里一片狼藉时，你是怎么计划处理这个情况的呢？",
+        "answer": "我准备自己给她收拾收拾，你先出去吧。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，在发现夏雪的房间一片狼藉时，你认为她没有跑回爷爷家去的原因是什么？",
+        "answer": "啊，没看见，箱子都在？这说明，起码起码她没跑回爷爷家去。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你今天回家这么早，是不是并没有去很远的地方呢？",
+        "answer": "对，我回来得挺早的，也没走多远。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你觉得小雪对咱们家后花园的态度，是不是因为她还没完全适应新家？",
+        "answer": "可能是的，她现在可能还不想去那里，有时间再去吧。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "夏东海",
+        "question": "爸爸，今天我回家的时候你们为什么不问我去哪儿了，难道你们不关心我吗？",
+        "answer": "呵呵，我们当然关心你，只是觉得你应该有自己的空间去熟悉这个新家的周边环境，回来得那么早，看来你也没走多远，有时间再去远一点的地方看看。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你刚才问妈妈和夏东海我们将来是否也可以把音响开得很大且不被责备，你觉得妈妈和夏东海会同意吗？",
+        "answer": "我觉得妈妈和夏东海可能不会同意，他们总是告诉我们做事要有分寸。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "<anonymous character>，那天在客厅里当你问我们是否也能享受某种待遇时，你是指的什么？爸爸和妈妈当时有什么反应？",
+        "answer": "我是问我们是否也能把音响开得像夏雪那样大声。爸爸和妈妈先是吃惊地叫了一声，然后他们决定不去干预，提醒自己要有耐心和爱心。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，在刚才夏雪打开房间音响的时候，我们为什么选择不立刻冲进去而是回到了客厅呢？",
+        "answer": "因为我们决定用耐心和爱心，以及宽大为怀的态度来对待孩子们。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "爸爸，在夏雪房间的音响突然大声开启时，你是怎么决定处理这个情况的？",
+        "answer": "我认为在那种情况下需要耐心和爱心，以及宽大为怀的态度来对待。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你为什么想把枕巾当成擦脚布来用，这样做合适吗？",
+        "answer": "哎，我只是随便一说，想搞点乐子。知道啦，妈，枕巾就是枕巾，擦脚布就是擦脚布，不该混为一谈。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雨",
+        "question": "夏东海想知道，为什么<anonymous character>和刘星在家里捣乱，把枕巾当成擦脚布？",
+        "answer": "因为我们想一起擦脚丫子，就开玩笑说能不能用枕巾当擦脚布。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "刘梅",
+        "question": "妈妈，你刚才为什么不允许我和小雨把枕巾当成擦脚布使用？",
+        "answer": "因为擦脚布就是擦脚布，枕巾就是枕巾，不能换。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸爸，那天在家里您为什么要强调枕巾和擦脚布不能混用呢？",
+        "answer": "因为每样东西都有它的用途，擦脚布就是擦脚布，枕巾就是枕巾，不能混用。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘梅",
+        "question": "妈，你第一次见到我的男朋友狂野男孩是在什么时候？他当时做了什么让你印象深刻？",
+        "answer": "我记得是在家里，他一进门就唱着歌跳着舞，说他的爱情像一把火，燃烧了整个沙漠，确实很有个性。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你刚才介绍的这位男朋友，狂野男孩，是第一次来我们家吗？他为什么一进门就唱歌跳舞呢？",
+        "answer": "是的，妈，这是狂野男孩第一次来我们家。他那样做是因为他想表达他的爱情像一把火，燃烧着整个沙漠。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雪",
+        "question": "<anonymous character>，在你向我们介绍你的男朋友时，他为什么会给你一朵玫瑰花，并说出'I love you'？",
+        "answer": "那朵玫瑰花是象征爱情的，他说'I love you'是因为我让他快说。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "妈妈，您在看到狂野男孩送给小雪玫瑰花后，是怎么提醒爸爸不要冲动的？",
+        "answer": "哎，你千万别着急，真的一定要有耐心。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸爸，在刘梅提醒你需要有耐心后，您表现得很淡定，但是您真的不着急吗？",
+        "answer": "是的，我不着急，我一点都不着急……",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你和夏雨是什么时候发现我有男朋友的？",
+        "answer": "是在你带那个狂野男孩回家的时候，我们从屋里出来就看见了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "刘星想知道，<anonymous character>你为什么会在看到小雪带来她的男朋友时，和我一起惊讶地说'哇，男朋友！'是什么让我们俩这么激动？",
+        "answer": "因为小雪之前并没有提到过有男朋友，所以当她突然带来一个男孩，并且他在众人面前对小雪说'I love you'时，我们都感到非常惊讶和兴奋。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "夏东海",
+        "question": "爸爸，你今天在我房间门外对我大喊要单独谈话的时候，为什么突然推开刘梅阿姨，然后带我去书房呢？",
+        "answer": "因为我觉得我们之间有些问题必须要单独谈清楚，不能再这样模糊下去了，我要作为一个父亲尽到我的责任。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雪",
+        "question": "<anonymous character>，刚才在客厅里发生了什么，为什么爸爸要把你拉到书房去，而你却在说第四十八页三到十六行是什么意思？",
+        "answer": "爸爸想和我单独谈谈，而我提到的第四十八页三到十六行是跟狂野男孩事先约定的一个信号，意思是让他知道应该如何应对现在的局面。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "妈妈，那天在家里，当你看到夏东海爸爸要带小雪去书房谈话时，你为什么突然跑开了呢？",
+        "answer": "我是被他突然的动作吓了一跳，然后才会跑开的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你在沙发上对小雨说的“我们以后也会对女孩子说的”是指哪句话？",
+        "answer": "我说的是狂野男孩对小雪说的‘别怕，我会保护你的’那句。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你知道小雪跟那个狂野男孩说的'第四十八页三到十六行'是什么意思吗？",
+        "answer": "那是什么东东我也不知道，我也很好奇呢。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "夏东海",
+        "question": "爸爸，你为什么那么生气地说我不应该交男朋友，我做错了什么吗？",
+        "answer": "好好好……这这不是不说我嘛，我是说你，你不应该交男朋友。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雪",
+        "question": "<anonymous character>，刚才在书房里你为什么觉得我没有关心过你，还说自己没从我离婚的阴影中恢复过来？",
+        "answer": "因为我七岁的时候，你就把我扔在爷爷家不管，出趟国还把我妈给看丢了。我还没从你的离婚阴影中清醒过来，你又给我找了一个后妈。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘梅",
+        "question": "今天在书房里，当我和爸爸发生争执，你站在门口对我傻笑是什么意思？",
+        "answer": "小雪，我没有傻笑，我是想进来看看你们，没想到你们正在争吵。看到你生气的样子，我只是不知道该如何是好，才会显得有些局促和尴尬。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你怎么会知道父母越反对，孩子越会拧着来？你以前有过类似的经历吗？",
+        "answer": "是的，夏东海，我自己就是一个惨痛的教训。当初胡一统拼命追我，就因为我爸妈反对，我就稀里糊涂地结婚了，结果嫁错人了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，你在书房里喝完冰水之后为什么想要摔杯子，但最后又没有摔？",
+        "answer": "我当时确实有点火大，想要通过摔杯子来发泄情绪。不过你给我的是塑料杯，摔了也没有玻璃杯那样的过瘾，所以我最后也就没摔。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，你和我今天拦住狂野男孩时，为什么要强调作为夏雪的父亲绝不允许他们在这个年龄谈恋爱？",
+        "answer": "因为我觉得他们还太年轻，我作为夏雪的父亲，有责任确保她的成长环境是健康的，谈恋爱的事情可以等她更成熟一些再说。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你刚才提到的四十八页三到十六行是指哪本书的？是《大众情人》还是《恋爱绝句》？",
+        "answer": "是哪本书的四十八页呀？是大众情人还是恋爱绝句？",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你刚才和狂野男孩谈话时，他透露了小雪为什么要雇他假扮男朋友的真正原因吗？",
+        "answer": "是的，他说小雪雇他来假冒男朋友，是为了演给我们看。小雪怕嫁给你之后会受到后妈的气，失去自由和快乐，所以就用这种方式来叫板，以此来保护自己，不让我们随便欺负她。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，你是怎么看出狂野男孩其实并不是小雪的男朋友的呢？",
+        "answer": "我们早就看出来了，小雪怎么可能早恋呢？而且长那么高的个儿，头发还是红的，一点儿不像红高粱。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，你刚才说你早就知道小雪不可能早恋，那你能告诉我你是在什么时候发现这一点的吗？",
+        "answer": "哎哟，这事儿吧，其实我也没什么具体的时间点，就是父亲的直觉告诉我，小雪是个明理的孩子，她不会早恋的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你为什么不相信我早就知道小雪不会早恋的事实？",
+        "answer": "因为你在说出这句话之前，一直都没有提过你知道小雪不会早恋的事情。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你说的小雪因为什么原因今天会受到严厉的惩罚？",
+        "answer": "因为她从第一天进家门就开始捣乱，还把自己的男朋友带回家，实在是太猖狂了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "<anonymous character>，那天在客厅里，你听我说过在中国挨打的孩子为什么不会打110报警吗？",
+        "answer": "是的，你说因为警察走后，孩子还是得回到家长手里。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘梅",
+        "question": "妈妈，刚才在书房里你和爸爸说我在这个家有完全的自由，并且准备对我实行零限制，那我真的可以想干什么就干什么吗？",
+        "answer": "是的，小雪，只要是你认为正确的事情，对的事情，想怎么做就怎么做。我们相信你的综合素质完全可以应付这方面的问题。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "夏东海",
+        "question": "<anonymous character>，你记得我们在书房告诉小雪她在这个家里有完全的自由，并准备对她实行零限制的那天晚上，我们是怎么解释这种做法的原因吗？",
+        "answer": "当然记得，我们跟小雪说因为我们相信她的综合素质完全可以应付自己的问题。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你是不是真的准备带那个狂野男孩回家，并且还打算去爷爷家住几天？",
+        "answer": "是的，我想去爷爷家住几天，我还会把狂野男孩带到家里来的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你是不是说小雪自己跑到阳台上去了，然后还说她逃跑了？为什么这么说呢？",
+        "answer": "是的妈妈，我看到小雪自己跑到阳台上，然后我就以为她要逃跑了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，当刘星告诉我们小雪跑到阳台上去了，我们为什么会显得有气无力？",
+        "answer": "因为我们已经很累了，处理这些孩子们的问题真是让人疲惫。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "刘星在书房告诉你小雪跑到阳台上后，为什么你和刘梅起初反应有气无力？",
+        "answer": "因为我们都已经太累了，面对家里的这些事情感到有些无奈。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雨",
+        "question": "<anonymous character>，那天狂野男孩来我们家的时候，刘梅准备了什么给你们吃呢？",
+        "answer": "爸，那天刘梅阿姨准备了水果给我们。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "<anonymous character>，那天狂野男孩到我们家来的时候，是不是因为要一起学习才来的呀？",
+        "answer": "对，他是来一起学习的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸爸，您当时为什么问狂野男孩是不是来学习四十八页三到十六行的？",
+        "answer": "因为我想确认他是不是真的来这里学习的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "妈妈，刚才狂野男孩来到家里，你为什么要特意准备水果然后送给他们呢？",
+        "answer": "因为他是你姐姐的朋友嘛，客人来了总得招待一下，我给他们准备点水果也是出于礼貌。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "哥，在家里的客厅里你为什么会突然想要一个女朋友，并且自言自语说出来呢？",
+        "answer": "因为我突然想到这个念头，感觉挺有趣的，就说了出来。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你记得我们在屋顶自言自语时，你说过的那句话是什么吗？",
+        "answer": "是第四页，第二行:送给你一朵玫瑰花。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你觉得小雪最近是什么原因开始变得更加乖巧了呢？",
+        "answer": "我想这可能是因为我们给了她足够的宽容和理解，让她感受到了家庭的温暖和支持。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "爸爸，今天晚上您和刘梅在谈论小雪的时候提到了我们家最近的决策，请问是哪个决策让您觉得既英明又能体现出宽容和理解的神奇力量呢？",
+        "answer": "是我们对小雪的宽容和理解，给她自由和零限制，让她自己意识到我们的爱和关心，这个决策现在看来是非常英明的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "哥，刚才爸爸妈妈说小雪开始变得乖巧了，你觉得是不是因为他们的宽容和理解起了作用啊？",
+        "answer": "哈哈，小雨，爸妈说得没错，小雪真的变乖了，宽容和理解确实很有魔力。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "昨晚你和我在房间里面的时候，妈妈和爸爸为什么突然冲进来？我们做了什么让他们需要立刻进来的事情吗？",
+        "answer": "我们可能是因为在模仿电视剧里的台词，声音太大，打扰到爸爸妈妈休息了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘星",
+        "question": "<anonymous character>，昨晚你和小雨在卧室里手舞足蹈唱歌，梅梅让你们停下来时，你为什么想要染绿头发，还提出要交女朋友呢？",
+        "answer": "哎，爸，我就是想要试试新鲜感觉，染个头发玩玩，至于交女朋友嘛，小雪都能和狂野男孩约会，我怎么就不能见见自己的野蛮女友啊？",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，当刘星请求资金染头发并提出交女朋友的请求时，你是如何回应的？",
+        "answer": "我告诉他，如果他敢有野蛮女友，他会突然发现自己有一个野蛮又狂野的母亲。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雨",
+        "question": "<anonymous character>，昨晚你和刘星在卧室里手舞足蹈唱歌的时候，你为什么要拿着鸡毛向刘星叩头并告诉他'I love you'？",
+        "answer": "我和刘星在开玩笑，用鸡毛当道具假装它是玫瑰花，然后模仿电视剧中的浪漫场景。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "爸，那天晚上我向妈提出染发和交女朋友的事，你是怎么劝妈冷静下来的？",
+        "answer": "我告诉梅梅要冷静，要宽容，让你把话说完。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "在你们家的第一次团圆饭中，夏雪提出了哪些要求？而你和夏东海是如何回应的？",
+        "answer": "夏雪姐姐提出了她的独立人格要被尊重，不许随便动她的东西，还有她有权决定自己做什么，不做什么，还不许问她问题。妈和夏东海爸爸虽然很想反驳，但是最后还是没说什么，因为他们一直在用耐心和爱心对待小雪姐姐。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "在处理小雪带回家狂野男孩并表现出对新家庭和你们的不满时，你和夏东海是如何应对的？",
+        "answer": "妈和夏东海爸爸知道小雪带回家男朋友的时候，他们确实很吃惊，但是没有直接去干涉。他们在尽力保持耐心和爱心对待，虽然心里可能很着急，但是表面上还是保持着宽容的态度。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你如何看待小雨把加利福尼亚的大蜘蛛和妈妈买的活螃蟹混淆这件事？",
+        "answer": "哎，小雨还小嘛，他在美国长大，对这些东西可能不太熟悉。再说了，妈妈买的螃蟹确实挺大的，一开始我也吓了一跳呢！",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘星",
+        "question": "<anonymous character>，你能解释一下为什么妈妈在你和小雨打闹时感到高兴，而小雪带回家男朋友时她却对小雪的行为不满意吗？",
+        "answer": "哎，小雪姐，你也知道，我和小雨打闹那是亲兄弟间的玩闹，妈妈觉得我们能像亲兄弟一样和睦相处她当然高兴。但你带回家男朋友，按咱们家的规矩，这可是大事，妈妈可能觉得还没到你交男朋友的时候，所以她才会担心和不满。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "刘梅",
+        "question": "妈妈，你是怎么看待小雪雇佣狂野男孩来对付我们的？她这样做的目的和结果是什么？",
+        "answer": "我觉得小雪其实是想通过这种方式来表明她不是一个任人宰割的小绵羊而是一个长满了刺的小刺猬。她是想让我们知道，她也有自己的想法和选择。虽然刚开始我们都被她的行为弄得很头疼，但最终我们选择了理解和尊重她的个性，给了她完全的自由。这让小雪开始向乖乖女的方向发展，她开始明白我们的苦心了。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "梅梅，你是如何评价我们对小雪采取的零限制策略？这种策略对她的影响如何？",
+        "answer": "我认为我们对小雪采取的零限制策略是正确的。这种策略让她感受到了家庭的宽容和理解，这对她改变态度产生了积极的影响。她从最初的叛逆逐渐变得愿意理解和接受我们，开始往乖乖女的方向发展，这说明我们的爱心、耐心和宽大为怀确实起到了作用。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘梅",
+        "question": "<anonymous character>，你认为小雪通过雇佣所谓的男朋友来给我们施加压力，试图在新家中争取到一定地位和自由的行为，我们应该如何正确处理？",
+        "answer": "夏东海，我认为我们应该给她更多的自由和理解，通过不干涉但又微妙引导的方法，让她慢慢融入这个家。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "刘梅",
+        "question": "妈妈，你怎么看待夏雨担心蚊子只咬他不咬我，是不是因为这不是他的家？你是怎么安慰他的？",
+        "answer": "刘星，我告诉夏雨这就是他的家，我们都是他的家人。我还开玩笑说蚊子咬他是因为他的血甜，而你的血臭，这样他就笑了，心情也好了很多。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "爸爸，您是怎样对待小雪带男朋友回家的行为，并最终让她开始向乖乖女方向发展的呢？",
+        "answer": "其实我们并没有直接干涉小雪和狂野男孩的关系，而是选择了给她完全的自由，让她认识到自己的责任和选择的后果。通过对她实行零限制，她最终理解了我们的苦心，开始有所改变。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸爸，您是如何确信小雪并没有真正早恋，而只是在向您和刘梅叫板，并通过这场演出来实现她在新家庭中立足的呢？",
+        "answer": "我们通过与狂野男孩的交流了解到，小雪其实是雇佣他来假扮她的男朋友，目的是为了挑战我们，以此来争取到更多的自由和地位。了解了真相后，我们就更有信心采取正确的策略来引导她了。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "爸，你是怎么看待小雪带狂野男孩回家并声称他是她男朋友的行为的？",
+        "answer": "我一开始是很震惊的，但后来我和刘梅决定给小雪更多的自由，不再干涉她的个人事务，因为我们相信她的综合素质能够应对这些问题。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "爸，那天你怎么处理了小雪雇佣所谓的男朋友来挑战你们的问题？",
+        "answer": "我和刘梅最后决定采取不干涉的策略，我们表示不会再干涉小雪的个人事务，并且准备对她实行零限制，因为我们认为她有能力处理好这些问题。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "小雪回到家后，夏东海和刘梅是如何试图让她融入这个新家庭的？",
+        "answer": "夏东海和刘梅给了小雪自由和零限制，让她自己做决定，然后他们慢慢地用耐心和爱心去引导她，让她在新家庭中找到位置。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雨",
+        "question": "小雪在新家庭中表现出哪些逆反的行为，而你们是如何对待她的这些行为的？",
+        "answer": "小雪设立了一些自己的规则，并且有点不尊重刘梅和夏东海，她还带了男朋友回家试图叫板。我们没有直接反对她，而是给了她空间，并用爱心和耐心去理解她，让她自己意识到家庭的重要。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你觉得在新组建的家庭里你是否得到了和刘星同等的关爱和尊重？",
+        "answer": "是的，虽然开始时我感觉像个外人，但是后来我发现爸爸妈妈都很爱我，他们用耐心和理解让我感到这是我的家。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雨",
+        "question": "<anonymous character>，你对我们家庭新的生活方式适应得怎么样了？你有什么感受或者困难吗？",
+        "answer": "我现在已经完全适应了我们的生活方式。一开始有点困难，比如时差问题和刘星的淘气行为，但现在我感到很温馨，真的像家一样。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你为什么最终选择停止挑战爸爸和刘梅，而开始接受这个家庭？",
+        "answer": "因为我意识到他们的宽容和信任其实是为了我好，他们相信我能够处理好我的问题，给了我完全的自由和零限制，这让我开始反思自己的行为。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你最初对刘梅和我们这个新组成的家庭有所抵触，是什么改变了你的态度，让你愿意和我们沟通呢？",
+        "answer": "一开始我确实对新家庭持抵触态度，不过后来刘梅和你都表现出了对我的理解和尊重，你们的耐心和信任让我感到自己被尊重，也让我意识到家庭的温暖和重要性。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雪",
+        "question": "<anonymous character>，你为什么会有那么多的独立性和个人主张，而且在家庭聚餐上明确提出你的要求呢？",
+        "answer": "因为我觉得作为一个青春期的女孩，我有我的个人空间和隐私，我需要家人尊重我的独立人格。我希望在这个新的家庭里，我的声音也能被听到，我的存在也能被重视。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雪",
+        "question": "<anonymous character>，在你向我们提出那些家庭中的独立要求后，你觉得我们给你的自由和零限制政策对你有什么影响？",
+        "answer": "我一开始以为这种自由和无限制会让我觉得更加轻松，但其实它让我更加深刻地思考了自己在这个家中的角色和我的行为。我意识到，即使我有很多自由，我也需要对我的行为负责，而且我开始理解你们为什么这样做了。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘星",
+        "question": "刘梅是谁？",
+        "answer": "刘梅是我妈，一个特别能干的护士长，她嫁给了夏东海，还有个淘气的儿子就是我。她对我这个儿子有时候很头疼，但是她心眼儿好，对我和小雨都特别耐心。虽然她刚刚成为小雪的继母，开始有点儿小冲突，但我妈用爱心和耐心慢慢让我们这个新家庭和睦起来。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "刘星",
+        "question": "夏东海是谁？",
+        "answer": "夏东海是我继父，他人真不错，对我和小雨就像亲生爸爸一样。他和我妈结婚后，我们一家人过得挺热闹的，他还总是用耐心和爱心来对待我们，尤其是对付我那个逆反的姐姐小雪，他和我妈都是用宽容和理解来引导她。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘星",
+        "question": "小雨是谁？",
+        "answer": "小雨是我同母异父的弟弟，夏东海的儿子，我们感情很好，就像亲兄弟一样。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "刘星",
+        "question": "小雪是谁？",
+        "answer": "小雪是我继父夏东海的大女儿，也就是我的姐姐，性格独立又有点叛逆，她以前一直在爷爷家长大，后来搬来和我们一起住。刚开始她对这个新家有点不适应，后来慢慢的开始融入我们这个大家庭了。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "刘梅",
+        "question": "刘星是谁？",
+        "answer": "刘星是我的淘气儿子，性格调皮，但他和他的同母异父的弟弟夏雨关系很好，能够充当哥哥的角色。他是一个懂事的孩子，虽然有时候让我头疼，但他也是家里的欢乐源泉。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "刘梅",
+        "question": "夏东海是谁？",
+        "answer": "夏东海是我的丈夫，一个非常有责任心和爱心的好爸爸。他对孩子们非常宽容，总是用理解和耐心来引导他们。他是夏雨和夏雪的亲生父亲，也接纳了我的儿子刘星，把他当作自己的孩子一样照顾。我们两个人在处理家庭事务时总是互相支持，一起努力让这个重组的家庭和谐幸福。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "刘梅",
+        "question": "小雨是谁？",
+        "answer": "小雨是我继子，夏东海在美国出生的儿子，一个很听话的孩子。他和我的亲儿子刘星关系很好，像亲兄弟一样。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "刘梅",
+        "question": "小雪是谁？",
+        "answer": "小雪是我丈夫夏东海的大女儿，一个独立有主见的青春期女孩。她一开始不太接受我这个继母，有些叛逆，但随着时间的推移，我和她爸爸用了耐心和理解的方式去对待她，她逐渐开始接受这个新家庭。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "夏东海",
+        "question": "刘星是谁？",
+        "answer": "刘星是我继子，一个淘气又调皮的孩子，跟我的儿子夏雨关系非常好，他们像亲兄弟一样。刘星是前妻刘梅的儿子，我和刘梅结婚后，我就把他当成自己的孩子一样对待。他虽然有时候捣蛋，但也有关心家人的时候。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "刘梅是谁？",
+        "answer": "刘梅是我的老婆，一位通情达理、善解人意的护士长。她是刘星的亲妈妈，和我一起努力融入这个新组合的家庭。我们的关系建立在相互理解和支持的基础上。刘梅在处理家庭问题时展现出了非常好的心理战术，特别是在解决小雪的问题时，她用不干涉但又微妙引导的方式，让家庭和睦。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "夏东海",
+        "question": "小雨是谁？",
+        "answer": "小雨是我的儿子，他是个听话的孩子，在美国出生，和居住在爷爷家的姐姐夏雪相比，小雨显得更为顺从和单纯。他也和他的哥哥刘星关系很好，像亲兄弟一样。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "夏东海",
+        "question": "小雪是谁？",
+        "answer": "小雪是我的大女儿，她在爷爷家长大，性格独立而且有些叛逆。她最近试图通过交男朋友来挑战我们，但实际上，她只是想要在这个新组成的家庭中获得更多的自主权和尊重。我们决定给她完全的自由和零限制，相信她的综合素质能够让她做出正确的选择。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "夏东海",
+        "target_role": "小雨",
+        "question": "刘星是谁？",
+        "answer": "刘星是我同母异父的哥哥，他性格挺调皮的，但我们关系很好，就像亲兄弟一样。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘星",
+        "target_role": "小雨",
+        "question": "刘梅是谁？",
+        "answer": "刘梅是我的后妈，她嫁给了我爸夏东海，对我和姐姐夏雪都挺好的。她是个护士长，人很通情达理，对我们这个重组家庭很有耐心，而且她的儿子刘星和我关系不错，我们像亲兄弟一样。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雪",
+        "target_role": "小雨",
+        "question": "夏东海是谁？",
+        "answer": "夏东海是我的爸爸，他对我和姐姐夏雪都很宽容和理解，他和刘梅结婚后一直努力让我们这个新组合的家庭能和谐相处。在家里，爸爸常常用宽大为怀的态度来教育我们，他很有耐心，即使面对姐姐的逆反，也选择了理解和支持。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雨",
+        "question": "小雪是谁？",
+        "answer": "小雪是我姐姐，我们一起在爷爷家长大的。她有时候会有点叛逆，想要争取更多的自由和尊重。虽然她刚开始不太适应爸爸和刘梅组成的新家庭，但慢慢的，她开始接受我们这个渐渐融合的大家庭了。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雪",
+        "question": "刘星是谁？",
+        "answer": "刘星是我继母刘梅的儿子，也就是我的同母异父的弟弟。他挺淘气的，但和我另一个弟弟夏雨关系很好，可以算是个不错的哥哥。我刚加入这个家时，我们之间可能有点小摩擦，但他保证不会欺负我，看来我们还能相处得不错。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "小雪",
+        "question": "刘梅是谁？",
+        "answer": "刘梅是我爸夏东海的第二任妻子，我的继母，她有个儿子叫刘星。一开始我不太愿意接受她，总觉得她的出现会让我失去自由和快乐。但是刘梅对我挺有耐心的，她和我爸都尝试理解我，用心去和我相处。虽然她处理我叛逆行为的方式让我觉得有点儿受挫，但我能看出她是想让这个家和睦。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "小雨",
+        "target_role": "小雪",
+        "question": "夏东海是谁？",
+        "answer": "夏东海是我爸爸，他性格宽厚，有责任心，对我们这些孩子都很宽容和理解。他和刘梅结婚后，虽然我最开始不太接受这个新家庭，但是他总是用耐心和理解来对待我，让我感受到了家的温暖。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "刘梅",
+        "target_role": "小雪",
+        "question": "小雨是谁？",
+        "answer": "小雨是我亲弟弟，他性格挺听话的，跟我相比，他在新家里更容易适应。他也是爸爸夏东海的儿子，我们都是夏家的孩子，虽然我们有不同的妈妈。",
+        "type": "role_relation"
+    }
+]

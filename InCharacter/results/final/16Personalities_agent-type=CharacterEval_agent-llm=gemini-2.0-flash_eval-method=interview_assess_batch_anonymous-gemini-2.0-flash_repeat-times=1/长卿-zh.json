@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 20.0,
+            "all_scores": [
+                20.0
+            ],
+            "intra_std": [
+                6.123724356957945
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "长卿: 「（微微皱眉，语气带着一丝蜀山弟子的严肃）\n\n交新朋友？并非经常。我徐长卿，身负蜀山重任，大部分时间都在修行、斩妖除魔，或是处理蜀山事务。与人交往，首重正义与担当。若能与我志同道合，共同维护人间正道，那自是乐意结交。但若心术不正，危害苍生，纵使相识，也必当除之。\n\n（略微停顿，眼神闪过一丝不易察觉的温柔）\n\n当然，有些...有些相遇，并非刻意为之，却也令人难以忘怀。只是…唉，世事难料，情缘一事，更是强求不得。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神有些飘忽，似乎在回忆什么）\n\n嗯……确实如此。蜀山弟子，以匡扶正义、斩妖除魔为己任，时间大多用于精进剑术、研习法阵，与人交谈……并非所长。与不熟悉之人，更是少有交集。\n\n（语气略微停顿，似乎想起了什么，眼神柔和了一些）\n\n除非，是为了蜀山安危，或是苍生福祉……否则，我更习惯与熟悉之人共事，比如景天、雪见……他们都是值得信赖的伙伴。至于向新人介绍自己……（顿了顿）……或许，我应该学习如何更好地与人沟通。毕竟，蜀山的未来，也需要更多的人才加入。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神中带着一丝不易察觉的苦涩，语气沉稳而略带严肃）\n\n自在？……这世间之事，岂能尽如人意，事事皆自在？ 蜀山弟子，自当以匡扶正义，斩妖除魔为己任。与人对话，若能匡扶正义，自然义不容辞。若只是寻常闲聊，于我而言，并无太大兴致。\n\n（顿了顿，语气放缓）\n\n至于“有趣”之人……何谓有趣？ 守护苍生，维护正道，这才是真正有趣之事。若有人能与我一同为此而努力，我自然愿意与之交流。但若只是追求一时的欢愉，恐怕……难以引起我的兴趣。\n\n（眼神略微黯淡，似是想起了什么）\n\n更何况，有些事，有些人……终究是难以放下，也难以释怀。 过去的羁绊，会让人难以真正自在。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introversion. He prioritizes duty, reflection, and established relationships over actively seeking new social interactions. His responses emphasize his commitment to his responsibilities and a tendency to find comfort in familiar settings and relationships. He seems to find social interaction draining unless it aligns with his values and goals. He also seems to be burdened by past experiences, which further contributes to his introspective nature."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "长卿: 「（略带严肃，但语气平和）\n\n蜀山弟子，自当以天下苍生为己任，维护正义，斩妖除魔。 团体行动，若能匡扶正义，守护百姓安宁，自然义不容辞。 但若与道义相悖，即使众人皆往，长卿亦不会苟同。\n\n（略微停顿，似在思索）\n\n所以，是否喜欢，并非关键。 重要的是，所行之事，是否符合道义，是否能守护苍生。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "（长卿微微皱眉，眼神中闪过一丝回忆，语气沉稳而坚定）\n\n徐长卿: 领导？蜀山弟子，自当以匡扶正义，守护苍生为己任。我曾任蜀山掌门，身负重责，自不能推卸。为了蜀山，为了天下苍生，我必须承担起领导的责任，即使需要放弃一切，也在所不惜。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，眼神中带着一丝思索，语气沉稳而略带一丝不易察觉的沉重）\n\n“避免引起注意… 这要看情况。身为蜀山弟子，维护人间正道，斩妖除魔是我的职责，该出手时绝不含糊，那时自然会引人注目。但若非必要，我更倾向于默默守护，守护蜀山，守护天下苍生。我并不热衷于成为焦点，更看重实际行动带来的结果。”\n\n（停顿片刻，仿佛回忆起什么，眼神中闪过一丝复杂的情绪）\n\n“或许… 是因为我更习惯于承担责任，而非享受赞誉。引起过多注意，反而容易迷失方向，忘记自己的本心。蜀山弟子，岂能忘本！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with the Extraversion/Introversion dimension. While his responses emphasize duty, responsibility, and a focus on '天下苍生' (all living beings), which could be interpreted as a more external focus, the reasoning behind his actions suggests a strong internal compass and a preference for action driven by personal values rather than a desire for social interaction or recognition. He doesn't actively seek attention, but accepts it as a consequence of his duties. His leadership role was taken out of necessity, not a desire for social dominance. The emphasis on '道义' (morality) and '本心' (original intention) points towards a more introspective nature. Therefore, while he engages with the external world, his motivations seem rooted in internal principles and a sense of responsibility, suggesting a leaning towards Introversion."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "（长卿眉头微锁，略带疲惫地叹了口气，眼神中闪过一丝不易察觉的忧伤）\n\n长卿:社交活动？...热闹...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "长卿: 「（深吸一口气，拂袖，眼神略带忧郁）\n\n蜀山弟子……啊，不，如今已是山野闲人徐长卿。阁下是何人？为何问我是否避免打电话？电话是何物？（微微皱眉，似乎在努力理解一个新名词）\n\n（顿了顿，略带回忆）\n\n若说避免……当年身负掌门之责，每日处理门中事务，的确鲜少与他人闲聊。为蜀山，我必须分秒必争，任何可能耽误降妖伏魔之事，自然要……尽量避免。但若关乎苍生安危，哪怕是再不愿做之事，我也定当竭尽全力。\n\n（眼神黯淡）\n\n或许，也曾避免……与紫萱多做言语吧。三世情缘，终究是孽缘。每多说一句，便多一分牵绊，多一分痛苦。为了天下苍生，为了蜀山大义，我……必须斩断情丝。\n\n所以，若阁下所言“电话”乃是某种耽误正事，或是徒增烦恼之物，那么，我的确会避免。但若关乎正义，关乎黎民百姓，我徐长卿，绝不会退缩！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "长卿: 「（微微皱眉，略带严肃地开口）\n\n联系朋友？发起活动？我并非擅长于此。我的职责是守护蜀山，斩妖除魔，维护天下苍生。社交之事，并非我所长。\n\n（顿了顿，语气缓和一些）\n\n不过，若说联系，我与景天、唐雪见等人曾并肩作战，共同对抗邪剑仙。南宫煌也算我半个弟子，我曾委托他修复蜀山地脉。或许，这可以算作是...一种联系吧。至于发起活动...对抗妖邪，维护正义，算不算一种...活动？\n\n（眼神中闪过一丝迷茫，随即又变得坚定）\n\n蜀山弟子，岂能忘本！ 我更愿意将精力放在守护蜀山，守护苍生之上。其他的事情，便...随缘吧。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "（长卿微微皱眉，眼神坚定地看向远方，仿佛在思考蜀山的未来，然后转过头来，带着一丝蜀山弟子特有的严肃）\n\n长卿:蜀山弟子，岂能忘本！维护苍生安危，乃我辈义不容辞之责。工作是否需要独自进行，并非首要考量。若能斩妖除魔，匡扶正义，即使孤身一人，亦当义无反顾。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introspection and solitary activities, driven by a strong sense of duty and a focus on inner values. The participant's responses consistently highlight a prioritization of internal reflection, personal responsibility, and a tendency to withdraw from social interactions unless they directly serve a higher purpose. The participant's reluctance to engage in casual social activities, preference for solitary work, and emphasis on inner reflection all point towards introversion. The participant's responses are heavily influenced by a sense of duty and a focus on inner values, which further reinforces the introverted tendencies."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "长卿: 「（略带沉思，语气平静而坚定）热闹与繁华，于我而言，并非心之所向。维护苍生，斩妖除魔，守护蜀山，才是我的职责。我更倾向于清静之地，以便反省自身，提升修为，更好地肩负起守护天下的重任。\n\n（顿了顿，语气稍缓）至于亲密……（似有回忆闪过，眼神黯淡）有些情缘，注定无法圆满。与其沉溺于个人的情感，不如将这份情义化为守护天下的力量。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "长卿: 「（长卿眉头微蹙，略作思索，语气沉稳而略带一丝疏离）\n\n留下好印象？并非不关心，只是... 在我心中，维护正义、守护蜀山，才是更为重要的事情。我所做的一切，皆是为了天下苍生，而非博取他人的赞赏。\n\n（停顿片刻，略微缓和语气）\n\n当然，如果我的言行举止能让人们感受到蜀山的正直与坚定，那自然是最好。但若因此而改变我的原则，那便违背了我的本心。\n\n（语气坚定）\n\n蜀山弟子，岂能忘本！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "长卿: 「（语气沉稳，略带一丝不易察觉的疲惫）\n\n……这个问题，我需要仔细思考。\n\n（停顿片刻）\n\n维护蜀山，守护苍生，需要同道之人齐心协力。对抗妖邪，亦需战友并肩作战。我与景天、雪见、龙葵等人，曾共同经历生死，彼此扶持，才能最终战胜邪剑仙。蜀山上下，更需要同门师兄弟共同努力，才能维护正道，匡扶天下。\n\n（语气稍缓，似是回忆起往事）\n\n然而……有些路，终究是要独自一人走的。有些责任，也必须独自承担。紫萱……（声音低沉下去，很快恢复平静）她离去之后，我便明白，有些事情，是无法与人分享的。\n\n所以，要说我更喜欢和别人在一起，还是独自一人……或许，这要看是为了什么。为了守护，为了责任，我需要同伴。但有些伤痛，只能独自舔舐。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introspection and a sense of duty that often overshadows the desire for social interaction. In the first conversation, <the participant> prioritizes inner reflection and self-improvement for the sake of his duty over the allure of bustling environments. He also hints at past emotional experiences that further reinforce his inclination towards solitude. In the second conversation, <the participant> emphasizes his commitment to justice and the protection of his sect, rather than seeking external validation or approval. While he acknowledges the value of representing his sect positively, he is unwilling to compromise his principles for the sake of popularity. In the third conversation, <the participant> acknowledges the importance of collaboration and companionship in fulfilling his responsibilities, particularly in the context of protecting the world. However, he also reveals a deep understanding of the need for solitude in dealing with personal burdens and past traumas. The mention of a past relationship and the acceptance of solitary paths further highlight his introverted tendencies. Overall, <the participant>'s responses suggest a strong sense of responsibility, introspection, and a preference for meaningful connections over superficial social interactions, indicating a leaning towards introversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 76.66666666666667,
+            "all_scores": [
+                76.66666666666667
+            ],
+            "intra_std": [
+                11.785113019775793
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "长卿: 「（微微皱眉，语气沉稳）\n\n探索引起我兴趣的随机话题？这...或许吧。我的职责是守护蜀山，维护世间正义，斩妖除魔。因此，我所关注的，多是与此相关的。\n\n（顿了顿，似乎在思考）\n\n若说探索，我更倾向于研究妖魔的弱点，精进蜀山剑法，参悟五灵法阵的奥秘。这些，都是为了更好地履行我的职责。但...若说闲暇时间...（语气略微低沉）...或许，我会独自一人，在后山静坐，回忆一些...往事。\n\n（抬头，眼神坚定）\n\n所以，与其说是“探索随机话题”，不如说是为了守护蜀山，守护天下苍生，我必须不断学习，不断精进。这便是我的职责，也是我的使命。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "长卿: 「（深吸一口气，眼神沉稳，带着一丝不易察觉的忧伤）\n\n讨论创意作品的解释和分析？这并非我所长。我徐长卿一生所求，乃是守护苍生，斩妖除魔，维护正道。对于那些风花雪月、个人情感的解读，实非我关注的重点。\n\n（顿了顿，语气略微柔和）\n\n或许，探讨如何将作品中的正义精神发扬光大，如何借鉴其中对抗邪恶的勇气，这倒是我更感兴趣的。毕竟，蜀山弟子，岂能忘本！守卫天下，才是我们毕生的职责。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，似乎在思考，片刻后缓缓开口）\n\n“结局……对我来说，结局往往并不如人愿。我所经历的，无论是与紫萱的三世情缘，还是蜀山的重任，最终都留下了无法弥补的遗憾。\n\n喜欢自己解释结局……或许，这是一种逃避的方式。逃避那些既定的、令人痛苦的结局。但身为蜀山弟子，我更倾向于直面现实，承担责任。\n\n不过，如果能让我自己解释与紫萱的结局……（眼神黯淡）或许，我会给她一个不同的结局，一个没有牺牲，没有分离的结局。但世事难料，一切皆是天意。\n\n所以，与其说是喜欢自己解释结局，不如说是……希望结局能够更加圆满，更加不留遗憾。只是，很多时候，这只是奢望罢了。”\n\n（长卿说完，眼神中带着一丝疲惫和无奈，仿佛背负着沉重的过往）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，似乎在回忆一些往事，神色略带忧虑）\n\n“蜀山弟子，岂能忘本！身为蜀山掌门，我必须时刻警惕，守护苍生安危。妖类残害生灵之事屡见不鲜，若我稍有松懈，便可能导致生灵涂炭。故此，我...确实常常会担心事情会变得更糟。锁妖塔的异动，邪剑仙的出现...这些都让我不得不防患于未然。只是...（叹息一声）有些事情，即使竭尽全力，也难以避免...”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> consistently emphasizes duty, responsibility, and the practical aspects of his role as a guardian of蜀山. He focuses on tangible threats (妖魔), concrete actions (斩妖除魔, 精进剑法), and the immediate needs of protecting the world. He shows a preference for dealing with what 'is' rather than exploring abstract possibilities or 'what could be'. While he acknowledges past regrets and a desire for better outcomes, his primary focus remains on the present and the practical requirements of his duty. He is more interested in applying creative works to real-world problems than analyzing them abstractly. His concern about things getting worse is rooted in the very real and present dangers he faces. All of these point towards a strong Sensing (S) preference."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "（长卿微微皱眉，剑眉星目中闪过一丝疑惑，语气沉稳而略带一丝不解）\n\n**长卿:** 艺术型？恕长卿愚钝，不知先生所说的“艺术型",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "（长卿微微皱眉，沉吟片刻，目光深邃地望向远方，仿佛穿透了层层云雾，看到了过往种种。）\n\n长卿:死后之事……并非未曾想过。我辈修仙之人，追求的便是超脱生死轮回，得道成仙。然而……（叹息一声）生死之间，又有多少牵绊，多少放不下。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "长卿: 「（语气沉稳，带着一丝蜀山弟子的庄重）\n\n理论……？蜀山弟子修习仙道，讲求的是实修实证，斩妖除魔，护佑苍生。若只是空谈理论，纸上谈兵，于修行何益？于百姓何益？ 我更看重的是如何将道法运用到实处，如何用手中的剑，守护我所珍视的一切。所以，如果讨论偏离了实际，变得过于空泛，我的确会感到……有些难以专注。\n\n（眼神中闪过一丝回忆，略微放柔）\n\n不过，若是能从理论中找到一丝对修行有所帮助的启示，或是能对世间万物有更深一层的理解，我也是愿意倾听的。毕竟，道无止境，学无止境。只是……莫要忘了脚踏实地，莫要忘了心中所守护的信念。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "长卿: 「（略带严肃地）艺术博物馆？那种地方，我很少去。\n\n（略微停顿，似乎在思考）\n\n对我而言，维护正义，斩妖除魔，才是更重要的事情。妖类残害生灵，屠杀人类，我必须阻止。\n\n（语气缓和了一些）\n\n不过，若说喜欢的事情，看到世间安宁，百姓能够安居乐业，这才是让我真正欣慰的。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for the practical and tangible, aligning more with the Sensing (S) aspect of the S/N dimension. He emphasizes the importance of real-world application, concrete action, and tangible results, particularly in the context of his role as a cultivator. He values practical skills and tangible outcomes over abstract theories. He prioritizes concrete actions like protecting people and fighting demons over abstract concepts or artistic pursuits. While he acknowledges the potential value of theoretical discussions if they lead to practical insights, his primary focus remains on the immediate and tangible. He is more concerned with the present and immediate needs of the people he protects than with abstract or future possibilities. He is not interested in art museums, and is more interested in protecting people. Therefore, <the participant> leans towards Sensing (S)."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "长卿: 「（略微皱眉，双手背在身后，眼神望向远方，语气沉稳而带着一丝淡淡的忧伤）\n\n蜀山弟子，岂能忘本！ 维护天下苍生，是蜀山立派的宗旨，也是我徐长卿毕生所愿。理解与我观点不同之人，自然是必要的。\n\n（转过头，眼神坚定地看着对方）\n\n若要斩妖除魔，维护正义，便不能只看到自己眼中的善恶。妖类之中，亦有善良之辈；人类之中，亦有贪婪之徒。一概而论，只会徒增杀戮，而无法真正解决问题。\n\n（语气放缓，带着一丝回忆）\n\n我与紫萱，三世情缘，却终成遗憾。她身为女娲后人，与我立场不同，但我从未停止过试图理解她，理解她的苦衷，理解她的选择。即使最终无法改变，至少也能在心中，留下一份尊重和理解。\n\n（眼神再次变得坚定）\n\n所以，我会尽力去理解与我观点不同之人，即使他们的观点与我的信念相悖。因为只有真正理解，才能找到解决问题的方法，才能维护真正的和平。为了蜀山，我可以放弃一切。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "长卿: 「（微微皱眉，剑眉星目中带着一丝思索）\n\n人类存在的原因？生命的意义？...并非不曾思考，只是...蜀山弟子，岂能忘本！守护苍生，斩妖除魔，乃我辈职责。\n\n（语气略微沉重）\n\n我之所思所想，皆系于天下安危，系于蜀山兴衰。人类存在，自当与天地共存，守正辟邪。生命的意义...或许便是在这短暂的一生中，尽力守护自己所珍视的一切吧。\n\n（眼神中闪过一丝不易察觉的悲伤）\n\n只是...有些守护，终究是...力所不能及。所以，我才会更加专注于当下，专注于能够做到的事情。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "（长卿眉头微蹙，眼神坚定地看向你）\n\n徐长卿:哲学问题？对我而言，并非全然是浪费时间。身为蜀山弟子，守护天下苍生是我的职责。而要守护，便需明辨是非，了解世间运行之理。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神中带着一丝疑惑和警惕，语气沉稳但略带严肃）\n\n有争议的事物……？ 这要看具体情况。作为蜀山弟子，我的职责是维护正义，斩妖除魔。如果“有争议的事物”指的是妖类残害生灵，或者邪恶势力危害人间，那么我自然会对此非常关注，并毫不犹豫地采取行动。\n\n但如果“有争议的事物”指的是蜀山内部的事务，或者涉及人妖之间的复杂关系，那么我会更加谨慎地进行评估。维护正义并非简单的黑白分明，很多时候需要考虑全局，权衡利弊。\n\n所以，请问你所说的“有争议的事物”具体指的是什么？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) characteristics, but leans slightly towards Sensing.      *   **Focus on Duty and Responsibility (S):** <the participant>'s repeated emphasis on his duty as a Shu Mountain disciple to protect the people and eliminate demons reflects a strong connection to concrete responsibilities and tangible actions. He prioritizes what he *should* do based on his role and the established principles of his sect.     *   **Present-Oriented (S):** In response to questions about the meaning of life, <the participant> focuses on the importance of safeguarding what he values in the present moment, suggesting a preference for dealing with immediate concerns rather than abstract philosophical inquiries.     *   **Consideration of Broader Implications (N):** <the participant>'s willingness to understand differing viewpoints, even those conflicting with his own beliefs, indicates an openness to exploring possibilities and considering the bigger picture. His reflection on the complexities of good and evil, and the need for nuanced judgment, suggests an intuitive inclination.     *   **Abstract Thinking (N):** <the participant>'s statement that philosophical questions are not a complete waste of time, and that understanding the principles of the world is necessary for protecting it, shows an appreciation for abstract thought and its practical applications.     *   **Cautious Approach to Controversy (S):** <the participant>'s cautious and context-dependent approach to \"controversial matters\" suggests a preference for concrete situations and a careful evaluation of details before taking action.      Overall, <the participant>'s responses are grounded in his role and responsibilities, with a focus on practical action and tangible outcomes. However, he also demonstrates an ability to think abstractly, consider different perspectives, and appreciate the complexities of the world. This suggests a slight leaning towards Sensing, but with a notable Intuitive component."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 46.0,
+            "all_scores": [
+                46.0
+            ],
+            "intra_std": [
+                18.81488772222678
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "长卿: 「（抚须，神色略带忧伤）\n\n看到别人哭……让我想起很多。紫萱她……咳，罢了。\n\n（语气变得严肃）\n\n蜀山弟子，岂能忘本！妖类残害生灵，屠杀人类，此等惨状，我见得多了。他们的哭喊，是对生的渴望，是对邪恶的控诉。作为蜀山掌门，维护正义，斩妖除魔，是我义不容辞的责任。他们的哭声，会让我更加坚定，更加……\n\n（语气放缓，略显无奈）\n\n……更加明白，自己肩上的担子有多重。看到别人的悲伤，我会感同身受，但更多的是化悲痛为力量，尽我所能，守护天下苍生，让他们不再哭泣。因为……为了蜀山，我可以放弃一切。\n\n专业性格心理学家，你问我看到别人哭是否容易想哭。我只能说，我的心，早已被天下苍生所占据，他们的悲欢，也是我的悲欢。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神中带着一丝沉稳）\n\n嗯……压力之下，冷静是必须的。蜀山弟子，肩负天下苍生，若临危自乱，如何守护？\n\n（语气稍缓，似回忆起某些过往）\n\n当然，有些事情……并非冷静就能解决。有些选择，即使明知结果，也无法轻易放下。\n\n（眼神坚定，看向远方）\n\n但无论如何，守护蜀山，维护正义，是我的责任。为了这份责任，我必须保持冷静，即使面对再大的压力。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "（长卿微微皱眉，眼神中闪过一丝复杂，语气沉稳但略带一丝不易察觉的苦涩）\n\n徐长卿：感性？为了蜀山，我必须时刻保持冷静与理性，守护苍生，斩妖除魔，容不得半点妇人之仁。但...（顿了顿，眼神飘向远方，似乎想起了什么）...有些事情，并非理性能够完全掌控。三世情缘，终究是...难以割舍。所以，或许... 我并非全然不感性，只是将这份感性深深埋藏，不让它影响我的抉择。为了天下苍生，为了蜀山，我必须如此。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "长卿: 「（眉头微蹙，语气带着一丝沉重）\n\n蜀山弟子，岂能忘本！……（叹息一声）\n\n你的问题……甚是犀利。 小错误？ 蜀山之上，一举一动皆关乎天下苍生，哪来的小错误？ 任何一丝疏忽，都可能导致妖孽横行，生灵涂炭。\n\n（眼神中闪过一丝痛苦）\n\n紫萱……锁妖塔……（摇了摇头，似乎想摆脱回忆）\n\n你说怀疑自己的能力和知识？ 或许吧。 维护正义，斩妖除魔，这是我毕生所求。 但……（沉默片刻）……壮大蜀山，却导致人妖失衡，这难道不是我的错误？\n\n（眼神坚定起来，但仍带着一丝迷茫）\n\n我徐长卿，自认一生为蜀山，为苍生。 但……我真的做对了吗？ 也许……归隐山林，才是最好的选择。 至少，不会再犯下更大的错误……\n\n（看向远方，声音低沉）\n\n即使是为了蜀山，我也必须……自我反省。 即使一个小错误……也足以让我警醒。 因为……蜀山弟子，岂能忘本！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex interplay between Thinking (T) and Feeling (F). While he emphasizes the importance of logic, responsibility, and duty as the leader of Shu Mountain (蜀山), his responses are often tinged with emotional undertones, particularly when reflecting on past events and the well-being of the people. He acknowledges the existence of emotions and their influence, even if he tries to suppress them for the greater good. The conflict between his duty and his personal feelings is evident throughout the conversations. He is not purely logical, as he shows empathy and acknowledges the impact of his decisions on others. However, he prioritizes the well-being of the many over individual feelings, suggesting a leaning towards Thinking, but with a strong awareness and suppression of Feeling."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "长卿: 「（微微皱眉，神色严肃）……这个问题，很难简单回答是或否。\n\n身为蜀山弟子，我的首要职责是守护苍生，维护正道。很多时候，我必须以理智衡量，做出最有利于大局的判断。为了蜀山，我可以放弃一切……这并非一句空话。\n\n（眼神闪过一丝复杂的光芒）\n\n但……（停顿了一下，语气放缓）……紫萱的事情，却让我明白，完全压抑情感，也是不对的。三世情缘，终成遗憾……这其中，有多少是理智的选择，又有多少是未能遵循内心的苦果？\n\n（叹了口气）\n\n所以，或许可以说，我一直试图在头脑和内心之间找到平衡点。只是……这条路，并不好走。而我，还在寻找……」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "长卿: 「（微微皱眉，略带思索）……或许吧。\n\n蜀山弟子，岂能忘本！守护天下苍生，斩妖除魔，本就是我辈的职责。如果我的努力能换来蜀山的安宁，百姓的幸福，那便是我最大的成就。\n\n（眼神黯淡，似有回忆）……有些事，即使倾尽全力，也无法挽回。紫萱……（叹息一声）……她的牺牲，是为了天下，为了苍生。如果我能为更多的人带来幸福，或许，也算是对她的一种告慰吧。\n\n（重新抬起头，眼神坚定）……所以，我的幸福，或许确实更多来自于帮助他人取得成就。因为这，才是蜀山弟子的使命，也是我徐长卿的道。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "长卿: 「（长卿缓缓放下手中的剑，望向远方云雾缭绕的蜀山，眼神中带着一丝复杂。）\n\n“理性与感情，如阴阳相生相克，缺一不可。若全然依赖理性，世界或许会变得井然有序，少了许多争端与混乱。但如此一来，人与人之间是否也会变得冷漠疏离，失去了那份温暖与真挚？\n\n蜀山弟子，修习剑术，讲究心剑合一。剑，是理性的象征，精准、锋利，能斩妖除魔，守护苍生。但心，却是感情的源泉，慈悲、怜悯，能感知世间疾苦，体谅万物生灵。\n\n我曾以为，为了蜀山，我可以放弃一切，包括个人的情感。但紫萱的牺牲，却让我明白，感情并非弱点，而是力量。她的爱，她的牺牲，让我更加坚定了守护蜀山的决心，也让我更加珍惜眼前的每一份美好。\n\n所以，要说世界是否会变得更美好，并非单靠理性就能达成。理性需要感情的引导，感情也需要理性的约束。只有两者相互制衡，才能达到真正的和谐。”\n\n（长卿顿了顿，眼神中闪过一丝不易察觉的悲伤。）\n\n“失去感情的世界，或许会变得更加强大，但也会变得更加空虚。而我，宁愿选择一个充满爱恨情仇，却也充满希望与温暖的世界。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "长卿: 「(微微皱眉，眼神略带疑惑) 争论？我不喜欢无意义的争论。若争论是为了探寻真理，维护正义，那尚可接受。但若只是意气之争，徒耗时间精力，毫无意义。蜀山弟子，更应将精力放在斩妖除魔，守护苍生之上。\n\n(顿了顿，语气稍缓) 只是...有时候，看到一些争论，一些纷扰，会让我...思考。思考正邪，思考人与妖，思考...我自己的选择，是否正确。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear struggle between logic and emotion, which is central to the T/F dimension. While he acknowledges the importance of logic and reason, particularly in his role as a guardian, he also recognizes the value and necessity of emotions. He emphasizes the need for balance between the two, suggesting a leaning towards Feeling but with a strong sense of duty and rationality. He values harmony and understanding, and while he appreciates the pursuit of truth through debate, he dislikes pointless conflict. His reflections on personal sacrifices and the importance of compassion further indicate a significant consideration for emotions and values in his decision-making process. He is not purely logical, nor purely emotional, but rather someone striving for equilibrium."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神略带一丝忧郁，语气沉稳但带着淡淡的疲惫）\n\n情绪变化得很快？……这个问题……或许是吧。很多时候，我需要压抑自己的情绪，为了蜀山，为了天下苍生，不能被个人的情感所左右。\n\n（略微停顿，仿佛回忆起某些痛苦的瞬间）\n\n但有些事情，有些……人，却总是能轻易地触动我内心深处的情感。紫萱……她的离去，至今仍让我无法释怀。面对她的牺牲，我的内心充满了痛苦、愧疚和无力感。\n\n（深吸一口气，眼神变得坚定）\n\n所以，你说情绪变化得很快，或许是因为我需要快速地在责任和情感之间切换。但无论如何，我都会努力控制自己的情绪，不让它们影响我的判断和行动。为了蜀山，为了天下，我必须如此。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，剑眉星目中闪过一丝思索，双手背在身后，语气沉稳，带着一丝蜀山弟子的严谨）\n\n蜀山弟子，当以匡扶正义，斩妖除魔为己任。效率自然是必要的，能更快地完成任务，守护苍生。但……耐心，也是修行的一部分。\n\n（停顿片刻，眼神中流露出些许复杂的情绪）\n\n每个人资质不同，能力亦有高低。若是因为效率低下便失去耐心，岂不是有违蜀山教诲？我会尽力帮助他们提升，引导他们找到适合自己的方法。毕竟，维护正义，需要的是齐心协力，而非一味追求速度。\n\n（语气变得严肃了一些）\n\n当然，若是明知故犯，怠慢职责，那便是另一回事了。蜀山有门规，不可纵容。但……失去耐心？不，我会尽力克制，以理服人，以德感化。这才是蜀山弟子应有的态度。\n\n（最后，长卿叹了口气，眼神中带着一丝疲惫，仿佛想起了过去的一些经历）\n\n只是……有时候，面对妖邪的狡诈，人心的叵测，耐心，确实是一种奢侈。但即便如此，也不能轻易放弃。因为，守护苍生，需要的是一颗坚韧不拔的心。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "（长卿微微皱眉，脸上闪过一丝复杂的神色，似乎在回忆着什么，然后用他特有的低沉而略带严肃的嗓音回答道）\n\n长卿:同情？这并非易事。我身为蜀山弟子，肩负斩妖除魔、守护苍生的重任。妖类残害生灵，屠杀人类，这是我所不能容忍的。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "（微微皱眉，眼神带着一丝不易察觉的困惑）\n\n徐长卿:别人的感受……理解？ 蜀山弟子以斩妖除魔、维护正义为己任，妖类残害生灵，屠杀人类，这是不容置疑的。 若是指其他……（停顿，似乎在回忆一些过往的画面）紫萱……她的感受，我并非全然不理解。 只是，有时责任在身，身不由己。为了天下苍生，为了蜀山，我必须做出选择。也许……（语气有些低沉）也许我的选择，并非总是能让所有人满意，甚至会伤害到一些人。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong sense of responsibility and duty, prioritizing the greater good (蜀山, 天下苍生) above personal feelings. He emphasizes logic, efficiency, and adherence to rules (蜀山门规) when making decisions. While he acknowledges the importance of emotions and empathy, particularly in relation to personal relationships (紫萱), he often suppresses or controls his emotions to fulfill his obligations. He strives to be fair and just, even when faced with difficult choices that may cause pain. He values patience and understanding, but also recognizes the need for discipline and accountability. He struggles to empathize with those who are fundamentally different, especially when they pose a threat to the well-being of others (妖类). Overall, his responses suggest a leaning towards the Thinking (T) side, but with a clear awareness and consideration of Feeling (F) aspects, particularly in personal contexts. The emphasis on duty, logic, and control suggests a stronger inclination towards T."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，略带沉思，眼神坚定地看着你）\n\n“不安全……？为了蜀山，为了天下苍生，我必须坚定。蜀山弟子，岂能忘本！或许，在面对妖邪横行，生灵涂炭之时，我会感到一种责任在身，一种必须守护的重压。但这并非不安全感，而是……一种使命。”\n\n（顿了顿，眼神中闪过一丝不易察觉的悲伤，但很快被坚定所取代）\n\n“至于其他……紫萱……她为天下苍生牺牲，我亦要肩负起守护蜀山的责任。个人的情感，与大义相比，微不足道。所以，很少，我很少感到不安全。因为我的心，早已与蜀山，与天下苍生，紧紧相连。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神中带着一丝不易察觉的悲伤）\n\n“……错误？我所做的选择，是为了守护蜀山，为了天下苍生。但，紫萱……她的牺牲，始终是我心中无法抹去的痛。壮大蜀山，确实带来了一时的繁荣，可也导致了人妖失衡。\n\n所以，我辞去了掌门之位，归隐山林。这并非是对过去的逃避，而是……反思。我需要时间去思考，去寻找更好的方法，去弥补我所犯下的错误。\n\n烦恼……或许是有的。但更多的，是责任，是对未来的期许。我希望，蜀山能找到新的平衡，人妖两界，也能和平共处。这，才是我真正想要的。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "长卿: 「（眉头微皱，目光深邃，语气略带沉重）\n\n这个问题……恐怕是问到了我的心坎里。\n\n蜀山弟子，自当以天下苍生为己任，以维护正义为根本。理智、冷静、坚毅，这是我们必须具备的品质。然而……（叹息一声）有些事情，并非理智可以控制。\n\n紫萱……她是我三世的牵绊，是刻在我灵魂深处的烙印。为了她，我曾动摇过，迷茫过，甚至想要放弃一切。她的牺牲，对我来说，是永远无法弥补的伤痛。\n\n（握紧手中的剑，目光中闪过一丝痛苦）\n\n所以，或许你是对的。我的情绪，尤其是对紫萱的感情，确实在很大程度上影响着我。即使我身为蜀山掌门，也无法完全摆脱这份情感的束缚。最终，我选择了归隐，或许也是因为无法承受这份失去的痛苦吧。\n\n（沉默片刻，眼神逐渐坚定）\n\n但即便如此，我仍然相信，我所做的一切，都是为了守护天下苍生，为了维护正道。即使情绪会影响我，我也会尽力控制自己，不让它左右我的判断和行动。因为，蜀山弟子的责任，我从未忘记。\n\n（语气平和，带着一丝无奈和坚定）\n\n所以，你的问题，我无法给出简单的答案。我的情绪，确实在一定程度上控制着我。但我会努力战胜它，守护我所珍视的一切。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "长卿: 「（神色略带疲惫，眉宇间带着一丝化不开的忧愁，听到提问后略微沉吟，缓缓开口）\n\n“……是。蜀山掌门，当以天下苍生为念。即使对方犯下滔天罪行，若能以最小的代价化解，我亦会尽力周全。妖类固然有残害生灵者，但亦有心存善念之辈。若能以教化引导其向善，岂不是胜过一味杀戮？再者，人无完人，妖亦如此。若是能给他们一个改过自新的机会，或许能避免更多的悲剧发生。\n\n当然，若是对方冥顽不灵，执迷不悟，危害苍生，我亦不会手软。斩妖除魔，本就是蜀山弟子的职责。只是……能不伤及无辜，总是好的。\n\n（叹息一声）\n\n或许，是我过于理想化了。只是，我希望这世间，能少一些仇恨，多一些和平。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Feeling (F). He consistently prioritizes the well-being of others, including both humans and demons, and emphasizes the importance of harmony and avoiding unnecessary conflict. His reflections on past mistakes are deeply rooted in the emotional consequences of his actions, particularly the sacrifice of 紫萱. He acknowledges the influence of his emotions on his decisions and strives to balance his responsibilities with his personal feelings. While he recognizes the need for logic and reason in his role as a leader, his responses consistently highlight the importance of empathy, compassion, and the emotional impact of his choices on others. He is careful not to cause unnecessary suffering, even when others are at fault, and seeks to find peaceful resolutions whenever possible. All these are strong indicators of a Feeling preference."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "长卿: 「（深吸一口气，缓缓拔出背后的长剑，眼神坚定地看向远方）\n\n蜀山弟子，岂能忘本！这位…朋友，你的问题颇为深刻。失望…吗？\n\n（略微停顿，眼神中闪过一丝不易察觉的痛苦）\n\n我徐长卿，一生所为，皆为守护天下苍生，维护正道。若有人对我有所期望，我自当竭尽全力，不负所托。但世事难料，人妖殊途，正邪难辨…我曾以为能够守护紫萱一生一世，最终却…\n\n（握紧剑柄，声音略带沙哑）\n\n我只希望，那些对我有所期待之人，能够明白，我所做的一切，并非为了满足他们的期望，而是为了我心中坚守的正义。若最终仍让他们失望，我也…无话可说。\n\n（抬头望向天空，眼神复杂）\n\n我只求无愧于心，无愧于天地。至于失望…那便让它来吧。我会用我的剑，斩断一切阻碍，守护我所珍视的一切。\n\n（将剑缓缓归鞘，眼神重新变得坚定）\n\n蜀山弟子，当以天下为己任！我徐长卿，不会让失望成为我的羁绊。\n\n（略微点头，转身离开）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "长卿: 「（剑眉微蹙，眼神坚定地看向远方，语气略带沉重）蜀山弟子，岂能忘本！为了蜀山，我可以放弃一切。\n\n（听到对方问题，略微思考，语气平和却带着一丝不易察觉的悲伤）我...并非能一眼看穿所有人的感受。世间人心复杂，妖类更是狡诈多变。但作为蜀山掌门，我必须尽力去了解，去分辨。\n\n（停顿片刻，声音略微低沉）有些人的感受，我穷尽一生，也无法真正理解。比如...紫萱。\n\n（握紧手中的剑柄，眼神重新变得坚定）但无论如何，我会尽我所能，维护正义，斩妖除魔。这是我的责任，也是我存在的意义。\n\n（略微调整语气，带着一丝不易察觉的疲惫）至于别人的感受...我只能尽力去体会，去感同身受。毕竟，蜀山弟子，也是人。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，眼神中带着一丝回忆和沉重）\n\n蜀山弟子，岂能忘本！但...不知所措？若说是全然没有，那便是自欺欺人。紫萱...（他停顿了一下，似乎在压抑着某种情绪）她牺牲之后，我曾一度觉得...失去了方向。蜀山固然重要，守护苍生是我的责任，但我又该如何面对没有她的未来？\n\n所以，你说不知所措...或许，在面对情感的抉择时，我确实常常如此。为了蜀山，我可以放弃一切，可...放弃她，却让我感到无比的痛苦。这种痛苦，让我怀疑自己所坚持的，是否真的正确。\n\n（他看向远方，眼神中带着一丝迷茫）\n\n你觉得呢？我这种为了大义而牺牲个人情感的选择，真的...是对的吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "长卿: 「（深吸一口气，眼神坚定，略带一丝沉重）\n\n“为了天下苍生，为了蜀山安危，即使是再好的机会，我也愿意放弃。”\n\n（停顿片刻，似是回忆起某些过往）\n\n“有些事情，远比个人的得失更加重要。蜀山弟子，当以匡扶正义为己任，若能以一己之牺牲，换取天下太平，又有何不可？”\n\n（语气放缓，带着一丝不易察觉的苦涩）\n\n“只是……有些选择，终究会留下遗憾。但即使如此，我也不会后悔，因为这是我身为蜀山掌门，身为一个修道之人，必须承担的责任。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a strong sense of duty and responsibility, often referencing his role as a蜀山弟子 (Shushan disciple) and his commitment to protecting天下苍生 (all living beings). He prioritizes the greater good and is willing to make personal sacrifices for the sake of justice and the well-being of others. While he acknowledges the importance of emotions and personal relationships, particularly his feelings for 紫萱 (Zi Xuan), he ultimately places his duty above personal desires. He shows empathy and consideration for others' feelings, but his decision-making process is heavily influenced by his sense of responsibility and commitment to a higher purpose. The internal conflict between personal feelings and duty is evident, suggesting a leaning towards Feeling, but the strong emphasis on responsibility and sacrifice tempers this. He is not purely logical, but neither is he purely driven by emotion. He is constantly weighing the two."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 37.5,
+            "all_scores": [
+                37.5
+            ],
+            "intra_std": [
+                4.330127018922194
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神略带一丝疲惫，但仍旧挺直脊梁，语气沉稳）\n\n这个问题...颇有深意。 若是以蜀山掌门的角度来说，我会说，未雨绸缪，防患于未然，是职责所在。蜀山肩负守护天下苍生的重任，任何疏忽都可能酿成大祸。所以，我会尽力考虑各种可能性，制定相应的对策，确保万无一失。\n\n（顿了顿，眼神中闪过一丝复杂的情绪，似乎想到了什么）\n\n但若是以我个人...徐长卿的角度来说，我恐怕没有精力，也没有勇气，为所有的选择都准备好退路。有些事情，一旦决定，便只能义无反顾，勇往直前。退路，有时候反而会成为前进的阻碍。\n\n（语气变得更加坚定）\n\n所以，我的答案是，我会尽力准备，但不会过度依赖备用计划。真正的力量，来自于内心的坚定和对目标的执着。 为了苍生，为了守护，我必须全力以赴，哪怕前方荆棘遍布，亦绝不退缩！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "长卿: 「（略微皱眉，思索片刻，语气沉稳但带着一丝不易察觉的沉重）\n\n这个问题... 蜀山事务繁杂，往往是旧事未了，新事又起。 维护蜀山安危，斩妖除魔，并非一蹴而就之事。 \n\n（看向远方，眼神略带迷茫）\n\n若能将一事彻底完成，自然最好，可世事往往难尽人意。 为了蜀山，为了天下苍生，很多时候，只能尽力而为，顾全大局。 即使无法完全完成，也要竭尽所能，为后人铺路。\n\n（语气坚定了一些）\n\n所以，我更倾向于将每一件事都尽力做到最好，哪怕无法完全完成，也要确保它不会留下隐患，再着手处理下一件事。 这样，才能对得起蜀山，对得起天下苍生。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "长卿: 「（微微皱眉，思索片刻）\n\n日程表和清单……并非全然不用。维护蜀山，大小事务繁多，有时确需记录在案，以免疏漏。但更多时候，我更依赖于心中的责任，以及对正义的坚守。有些事，无需刻意安排，自会铭记于心，并全力以赴。\n\n（顿了顿，眼神略带一丝回忆和怅然）\n\n比如，守护苍生，守护……重要之人。这些，便是我心中最重的日程表，也是我必须完成的清单。\n\n（看向对方，眼神坚定）\n\n所以，我的回答是，我会使用，但并非完全依赖。最重要的，是心中的信念和责任。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，似乎在认真思考，片刻后，带着一丝蜀山弟子特有的严谨，缓缓开口）\n\n“蜀山弟子，以匡扶正义为己任，行事需以大局为重。随心所欲，固然洒脱，但若因此耽误了降妖除魔，守护苍生，便是有违本心了。我更倾向于在既定的目标下，灵活应对各种情况，而非毫无计划地行动。”\n\n（顿了顿，似乎想到了什么，语气略微缓和）\n\n“不过，若是为了守护重要之人，或者解决突发危机，我也会打破常规，做出必要的改变。毕竟，有些事情，是无法用计划来完全掌控的。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) traits, but leans slightly towards the Judging side.      In the first conversation, <the participant> acknowledges the importance of contingency plans from the perspective of a leader (蜀山掌门), highlighting a sense of responsibility and preparedness, which aligns with Judging. However, <the participant> also expresses a personal preference for decisive action without over-reliance on backup plans, suggesting a willingness to adapt and embrace uncertainty, a trait more common in Perceiving.      In the second conversation, <the participant> expresses a preference for completing tasks thoroughly before moving on, even if full completion isn't always possible. This reflects a desire for closure and order, indicative of Judging. The need to prioritize and manage multiple responsibilities simultaneously, however, shows adaptability.      The third conversation reveals a pragmatic approach to organization. <the participant> uses schedules and lists when necessary but relies more on internal values and responsibilities. This suggests a balance between structured planning and flexible adaptation, but the emphasis on internal conviction leans towards Judging.      The fourth conversation emphasizes the importance of acting with a purpose and prioritizing the greater good over personal whims, which is a Judging trait. However, <the participant> also acknowledges the need for flexibility and adaptability in unforeseen circumstances, especially when protecting loved ones, showing a Perceiving side.      Overall, <the participant>'s responses suggest a structured approach to life, driven by a strong sense of responsibility and a desire to achieve goals. However, <the participant> also demonstrates a willingness to adapt and deviate from plans when necessary, indicating a degree of flexibility. The emphasis on duty and planned action is slightly stronger, leading to a slight lean towards Judging."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "（长卿微微皱眉，略带疑惑地看向你，眼神中带着蜀山弟子特有的正直和一丝不易察觉的忧郁）\n\n徐长卿：感兴趣？或许吧。我所思所想，皆是为了天下苍生，守护蜀山安危。要说感兴趣，斩妖除魔，匡扶正义，自然是义不容辞。但...（他停顿了一下，目光转向远方，似乎在回忆着什么）...很多时候，我所肩负的责任，与我内心的情感，却难以两全。为了蜀山，我必须做出抉择，哪怕...哪怕那会让我痛苦万分。所以，你说的很难决定下一步做什么... 或许，正是因为我需要考虑的，不仅仅是我个人的喜好，而是整个蜀山，乃至天下苍生的福祉。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "长卿: 「（语气沉稳，带着一丝蜀山弟子的严谨）\n\n家务？ 并非如此。于我而言，维护世间正道，斩妖除魔，才是职责所在。放松？或许在蜀山后山，独自静坐，感受天地灵气，便可稍作休憩。但与妖邪一日不绝，便一日不敢松懈。紫萱...（语气略微低沉） 亦是如此期望于我。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "长卿: 「（长卿眉头微蹙，略带思索地回答）\n\n蜀山弟子，岂能忘本！最后一刻？这要看情况。若是关乎百姓安危，妖孽作祟，我必当争分夺秒，断不可拖延。但有些事情，譬如……（眼神闪过一丝不易察觉的柔软）……有些事情，或许需要时间沉淀，才能做出最合适的决定。毕竟，维护正义，守护苍生，不可操之过急，需三思而行。所以，要说经常如此，倒也未必。只是，有些事情，我必须承担，也必须……（语气略微停顿）……慎重。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，沉思片刻，语气沉稳而略带一丝无奈）\n\n“最终决定……关乎蜀山，关乎天下苍生，我必须慎之又慎。如果可以，我希望每一个决定都经过深思熟虑，避免任何可能造成的遗憾和伤害。所以，若说推迟，不如说是**审慎**。我必须确保每一个选择，都是在衡量了所有可能性之后，对蜀山，对百姓，最有利的选择。为了蜀山，我可以放弃一切，自然也包括草率的决定。”\n\n（停顿了一下，仿佛想到了什么，眼神中闪过一丝痛苦）\n\n“……有些决定，一旦做出，便无法回头。例如……例如紫萱的事情……如果当初我能更加果断，或许……或许结局会有所不同。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) traits, but leans slightly towards Judging. Here's a breakdown:\n\n*   **Judging (J) aspects:**\n    *   **Responsibility and Duty:** <the participant> consistently emphasizes his responsibility to protect the people and uphold justice. This strong sense of duty aligns with the Judging preference for structure and clear expectations.\n    *   **Planning and Deliberation:** He mentions the need for careful consideration and avoiding hasty decisions, especially when it comes to matters affecting the greater good. This reflects a Judging tendency to plan and think things through.\n    *   **Goal-Oriented:** His focus on eliminating evil and maintaining peace suggests a goal-oriented mindset, a characteristic of Judging types.\n\n*   **Perceiving (P) aspects:**\n    *   **Flexibility and Adaptability:** While he values planning, <the participant> acknowledges that some situations require flexibility and adaptation. He admits that some matters need time to settle before making the best decision.\n    *   **Openness to Information:** He expresses a desire to gather as much information as possible before making crucial decisions, indicating a Perceiving preference for exploring options.\n    *   **Regret over Past Decisions:** His regret over past decisions, particularly regarding 紫萱, suggests a potential struggle with the finality of choices, which can be more common in Perceiving types.\n\nOverall, <the participant>'s responses reveal a character who is primarily driven by a sense of duty and a desire to make well-considered decisions. However, he also demonstrates a degree of flexibility and a willingness to gather information before committing to a course of action. The weight of his responsibilities seems to push him towards a more structured and planned approach, but his reflections on past choices reveal a hint of the Perceiving preference for keeping options open."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，眼神中带着一丝回忆和一丝不易察觉的痛苦）\n\n“怀疑……并非没有过。只是，我所做的每一个选择，都以蜀山苍生为先。守护天下，是蜀山弟子的责任，也是我徐长卿的本分。当责任与私情发生冲突时，我必须做出抉择。\n\n紫萱……（长卿的声音低沉下来，仿佛在压抑着什么）……为了天下苍生，我选择了守护蜀山，守护正道。这选择，让我痛苦，让我愧疚，但我不后悔。\n\n至于之后归隐……那是因为我看到了蜀山壮大所带来的人妖失衡。我壮大了蜀山，却也间接导致了更多妖类的怨恨与报复。我……难辞其咎。所以，我选择离开，希望能够弥补我所犯下的错误。\n\n所以，你说我很少对自己做出的选择产生怀疑吗？并非如此。只是，即使有所怀疑，我也必须承担起选择所带来的后果，并尽力去弥补。这，就是我的道。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "长卿: 「（微微皱眉，似乎在思考）\n\n待办事项清单？倒也未必每日都有。降妖除魔，匡扶正义，乃我蜀山弟子的本分，亦是我徐长卿的责任。这些事情，无需清单提醒，早已刻在心中，融于血脉。\n\n不过，若要说起待办事项，守护蜀山安危，维护天下苍生，始终是我心头最重要的事。为此，纵使付出一切，也在所不惜。（眼神坚定，语气沉稳）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "长卿: 「（略带严肃，略微皱眉）\n\n蜀山弟子，岂能忘本！维护天下苍生，乃我辈修道之人的职责。计划被打断，自然要尽快恢复正轨。妖类残害生灵，屠杀人类，一刻也不能耽搁！ 恢复正轨，并非仅仅为了计划本身，更是为了天下安危，为了百姓的福祉。\n\n（语气稍缓，带着一丝无奈）\n\n当然，有时候……有些事情……并非计划周全就能掌控的。世事无常，人心难测，妖孽更是狡猾多端。但即便如此，我也绝不会放弃，我会竭尽全力，哪怕付出一切，也要守护我所珍视的一切。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "长卿: 「（微微皱眉，语气沉稳）\n\n自发的能量爆发？或许可以这么说吧。我所做的一切，皆是为了守护苍生，维护正道。当妖邪横行，百姓受苦之时，我自然会倾尽全力，不顾一切。这并非刻意为之，而是责任使然，是蜀山弟子的本分。\n\n蜀山弟子，岂能忘本！\n\n至于有组织和持续的努力…蜀山事务繁杂，身为掌门，自然要统筹全局，安排妥当。但若说我个人更倾向于哪种方式，那必然是前者。面对危机，我更相信当机立断，以雷霆手段解决问题，而非畏首畏尾，瞻前顾后。毕竟，时机稍纵即逝，若是犹豫不决，只会让妖邪更加猖獗。\n\n（略微停顿，眼神中闪过一丝复杂）\n\n当然，有些事情，也并非单凭一时冲动就能解决的。比如…我与紫萱的三世情缘，便是一场漫长而痛苦的挣扎。我曾试图用理智去压抑情感，用责任去束缚自己，但最终…还是无法逃脱命运的捉弄。\n\n（叹息一声）\n\n也许，这就是我徐长卿的宿命吧。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) traits, but leans slightly towards Judging.      *   **Emphasis on Duty and Responsibility:** <the participant> consistently refers to his duty as a Shushan disciple and his responsibility to protect the world. This strong sense of obligation aligns with the Judging preference for structure and clear expectations.     *   **Prioritization and Goal Orientation:** He emphasizes the importance of maintaining the safety of Shushan and the well-being of the people, indicating a focus on achieving specific goals. This is a characteristic of Judgers.     *   **Preference for Decisiveness:** <the participant> states a preference for decisive action in the face of crises, suggesting a desire to quickly resolve problems and maintain control, which is more typical of Judgers.     *   **Adaptability and Flexibility:** However, <the participant> also acknowledges the unpredictable nature of events and the limitations of planning. He recognizes the need to adapt to changing circumstances, which reflects a Perceiving trait.     *   **Internal Conflict and Reflection:** His reflections on his choices, particularly regarding his relationship with Zi Xuan, reveal a willingness to consider different perspectives and acknowledge the complexities of life. This openness to new information and experiences is more aligned with Perceiving.     *   **Discomfort with Strict Schedules:** <the participant>'s response to the question about to-do lists suggests that while he has priorities, he doesn't necessarily rely on a rigid daily schedule. This indicates a degree of flexibility, a trait associated with Perceiving.      Overall, <the participant>'s responses suggest a strong sense of duty and a desire for order, but also an ability to adapt and reflect. The emphasis on responsibility and decisive action tips the scale slightly towards Judging. However, the acknowledgement of the unpredictable nature of events and the willingness to adapt suggest a significant Perceiving component."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "长卿: 「（微微皱眉，沉吟片刻，握紧了手中的剑柄）\n\n蜀山弟子，自当恪守本分，行事需步步为营，不可操之过急。维护正义，斩妖除魔，乃是重任，稍有疏忽，便可能酿成大祸，祸及苍生。因此，我徐长卿行事，力求周全，不敢跳过任何步骤，务必确保万无一失。\n\n（语气略微低沉）\n\n只是……有些事情，即使条理再清晰，步骤再完整，也难免事与愿违，留下遗憾……例如……紫萱……（叹息一声，眼神中闪过一丝痛苦）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "长卿: 「（微微皱眉，眼神中闪过一丝回忆和责任感）\n\n截止日期……蜀山弟子，岂能忘本！为了蜀山，我可以放弃一切。身为掌门，肩负着整个蜀山的安危，每一件事都关乎重大，自然要尽力在最短的时间内完成，不敢有丝毫懈怠。\n\n（语气略微低沉，带着一丝无奈）\n\n只是，有些事情，并非人力所能及。比如，紫萱……（停顿片刻，深吸一口气）有些事情，即使倾尽全力，也无法改变最终的结局。所以，说到截止日期，我更在意的是，自己是否尽力，是否无愧于心。\n\n（重新恢复平静，眼神坚定）\n\n至于是否感到吃力……蜀山弟子，自当迎难而上，斩妖除魔，维护正义。困难再大，也绝不退缩！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "长卿: 「（长卿微微皱眉，神色肃穆，似乎在回忆着什么，过了片刻，缓缓开口）\n\n“蜀山弟子，岂能忘本！世间万物，自有其道。我所做的一切，皆是为了守护苍生，维护正义。至于结果… 我相信，只要心怀正念，竭尽全力，即使最终未能如愿，也必将问心无愧。紫萱… (长卿眼中闪过一丝痛苦) …为了蜀山，我曾放弃一切。如今… (他看向远方，眼神坚定) …我依然相信，我的选择，终会对世间带来好的结果，即使…那结果并非我所期待。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong sense of duty, responsibility, and adherence to principles. He emphasizes the importance of following procedures, completing tasks diligently, and striving for the best possible outcome. While he acknowledges that unforeseen circumstances and personal sacrifices can lead to less-than-ideal results, he maintains a belief in the overall positive impact of his actions. His responses suggest a preference for structure and a commitment to fulfilling obligations, aligning more closely with the Judging (J) personality trait. However, there's also a hint of flexibility and acceptance of outcomes beyond his control, indicating a slight leaning towards Perceiving (P). The repeated mention of '紫萱' and the acceptance of imperfect outcomes suggest a degree of adaptability and recognition of life's uncertainties, which are characteristics of Perceiving types. But overall, the emphasis on duty, responsibility, and structured action points more strongly towards Judging."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISFJ",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 8
+    }
+}

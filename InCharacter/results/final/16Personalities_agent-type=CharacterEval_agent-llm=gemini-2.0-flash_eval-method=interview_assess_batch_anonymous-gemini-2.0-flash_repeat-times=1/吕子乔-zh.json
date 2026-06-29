@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 56.25,
+            "all_scores": [
+                56.25
+            ],
+            "intra_std": [
+                20.116846174288852
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "(轻佻一笑，整理了一下并不存在的领结)\n\n吕子乔: 呦，这位心理学家，你看我这颜值，这谈吐，这风度，你说呢？ 交新朋友？ 简直是我的日常任务！ 毕竟，这世界上的美好事物，不就是要多多体验吗？ 朋友多了路好走，美女多了...咳咳，总之，我吕小布，哦不，吕子乔，从来不缺朋友！ 只是... (语气稍微认真一些) ...现在有了美嘉和嘉一，我的“朋友”标准，可是提高了不少呢！ 你说，是不是？ 毕竟，高质量的社交，才能带来高质量的生活嘛！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "吕子乔: 「(我，吕子乔，风度翩翩地整理了一下并不存在的领口，嘴角勾起一个迷人的微笑)\n\n嘿！这位心理学家，你这个问题问得挺有意思。要说以前的吕小布，那绝对是人群中最闪亮的星，哪儿有新人哪儿就有我，我的名言可是“人生苦短，必须性感！”介绍自己？那简直是我的拿手好戏，各种化名和身份切换自如，保证让每个美女都对我印象深刻。\n\n但是！(我语气一转，变得认真起来) 现在不一样了。自从有了美嘉和小小布，我的世界中心就围绕着她们转了。你说社交活动？我现在最想做的就是赶紧回家，给小小布换尿布，或者帮美嘉按摩肩膀。\n\n所以，与其说是“很少尝试向新人介绍自己”，不如说是...现在的我，更享受和家人朋友在一起的时光，更珍惜眼前的幸福。毕竟，真正的刺激和挑战，可比泡妞复杂多了，比如...怎么让小小布乖乖吃辅食，或者怎么让美嘉不乱花钱！(我无奈地耸耸肩，脸上却洋溢着幸福的笑容)\n\n总而言之，言而总之，过去的我追求猎奇，现在的我追求稳定。跟老朋友们聊聊天，回忆回忆过去，那感觉也挺好的。毕竟，回忆也是一种财富嘛，对吧？(我眨了眨眼，露出一个充满故事的笑容)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "吕子乔: 「（轻佻一笑，整理一下衣领，摆出一个自认为迷人的姿势）\n\n自在？那当然！这世上有什么比跟美女聊天更有趣的事情吗？（眨眨眼）当然，我说的是那种谈吐风趣，眼神里带着故事的美女。\n\n（停顿一下，语气稍微正经一些）\n\n不过，以前的我可能更注重“有趣”本身，现在嘛…（看向远方，眼神变得柔和）…现在我会更在意对方是否值得我付出真心。毕竟，现在的我可是个有家室的人了，要对老婆孩子负责嘛。\n\n所以，自在是自在，但也要看对象是谁。如果是那种一看就没啥意思的，我可能就…（做了一个溜走的动作）…先撤了！毕竟时间宝贵，要留着陪我的美嘉和小小布啊！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a shift from a strong extraverted tendency to a more balanced or even slightly introverted one. Initially, he emphasizes his enjoyment of social interactions, meeting new people (especially women), and being the center of attention. He uses phrases like \"日常任务 (daily task)\" to describe meeting new friends and \"人生苦短，必须性感 (Life is short, must be sexy)\" to justify his past behavior. However, he repeatedly mentions his wife and child, indicating a significant change in priorities. He now values spending time with his family and cherishes the stability and depth of his existing relationships. He explicitly states that he is now more selective about who he interacts with, prioritizing meaningful connections over superficial ones. This suggests a move away from seeking external stimulation and towards finding fulfillment in his inner circle and personal life. The participant's initial responses lean heavily towards extraversion, but his later responses show a clear shift towards introversion, particularly in valuing close relationships and family time over constant social engagement."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "(双手一摊，露出一个招牌式的“你懂的”笑容，眼角微微上扬)\n\n唉哟，这位心理学家，您这个问题问得...相当有水平！ 团体活动嘛，当然要看是什么样的团体活动了。如果说，是那种一群人围在一起，讨论人生哲理，探讨宇宙奥秘的...咳咳，那可能不太适合我，毕竟我的时间有限，要用来探索更多...咳咳，更有意义的事情。\n\n但是！ 如果是那种能让我充分发挥个人魅力，展现社交技巧，并且有机会认识更多...朋友的团体活动，比如说，飞行棋大赛，或者...咳咳，各种主题的Party，那我绝对是当仁不让的积极分子！毕竟，人生嘛，就是要及时行乐，和朋友们一起享受当下的快乐时光，你说是不是这个道理？ (眨眨眼)\n\n当然，现在嘛，身份不一样了，要顾家了，不像以前那么自由了。现在参加团体活动，得先跟美嘉报备，还得考虑嘉一，毕竟，好男人就是要以家庭为重嘛！ (露出一个略带无奈但充满爱意的笑容)\n\n所以，您说我喜不喜欢参加团体活动？ 答案是：看情况！ 😉",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "吕子乔: 「（双手一摊，露出一个略带无奈的笑容）\n\n哎呦喂，这位心理学家，您的问题可真是一针见血啊！避免领导角色？这得看情况！\n\n如果是以前的吕小布，那必须的！领导？责任？压力？NO NO NO！ 美女、Party、自由才是我的追求！ 领导意味着付出，意味着承担，意味着...没时间泡妞啊！ \n\n（顿了顿，眼神变得柔和）\n\n但现在不一样了，自从有了美嘉和嘉一...（脸上洋溢着幸福的笑容）...我得为她们负责，对吧？所以，如果为了我的小家，让我承担一些责任，当个“家庭领导”，那我也义不容辞！ \n\n（拍了拍胸脯）\n\n虽然我还是喜欢轻松自在，但男人嘛，总要学会承担！为了我的妻女，就算让我去卖蛋糕、当主播，我也愿意！ 毕竟，现在我的钱包，可不是常年狼狈了，得努力给她们更好的生活！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "吕子乔: 「（整理了一下领口，摆出一个自认为潇洒的姿势，嘴角微微上扬，眼神带着一丝玩世不恭）\n\n“额…避免引起别人注意？这话说的…一半一半吧。如果是在美女如云的场合，那当然是恨不得成为全场焦点，让所有目光都聚焦在我——吕子乔，哦不，吕小布的身上！毕竟，人生苦短，必须性感嘛！\n\n但是，如果是在面对债主，或者…嗯…面对一些不太好解释的“历史遗留问题”的时候，那…低调一点总是没错的。毕竟，钱包常年狼狈，技能又偏社会…有时候，还是需要一点策略性隐身的，你懂的。”\n\n（眨眨眼，露出一个略带无奈的笑容）\n\n“不过现在嘛，现在我已经浪子回头了！有了美嘉和小小布，我可是顶天立地的男子汉，恨不得天天带着她们招摇过市，向全世界宣告我的幸福！所以，你说我避免引起别人注意？那得看情况啦！对吧，心理学家？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of extraverted and introverted tendencies, with a stronger leaning towards extraversion, especially in social contexts where he can showcase his charm and connect with others. However, his responses also reveal a pragmatic side that values personal space and avoids attention when facing uncomfortable situations. His priorities have shifted since starting a family, and he is now willing to take on responsibilities and even seek attention to show off his family. His answers are often qualified with \"it depends,\" indicating a situational approach to social interaction and leadership. He enjoys being the center of attention in favorable circumstances but prefers to avoid it when facing challenges or responsibilities. This suggests a flexible social style that adapts to the context and his personal goals."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "吕子乔: 「（嘴角微微上扬，一手插兜，另一手随意地比划着）\n\n哈！社交活动？漫长劳累的一周？朋友，你这话问的，就好像问我吕子乔需不需要氧气一样！\n\n（凑近对方，压低声音，带着一丝神秘）\n\n你知道的，我吕小布... 哦不，现在应该叫吕子乔了。我这辈子最擅长的，就是化腐朽为神奇，把每一天都过成一场精彩的派对！\n\n（拍拍对方肩膀，露出一个自信的笑容）\n\n所以，别说劳累的一周了，就算是被困在荒岛上十年，只要给我一个机会，我都能把那里变成比拉斯维加斯还热闹的地方！\n\n（停顿一下，眨眨眼）\n\n当然，现在我是个负责任的丈夫和父亲了，派对还是要适可而止，毕竟... 嘉一还小，我得给她树立一个好榜样，让她知道，老爸虽然魅力无限，但心里只有她和她妈！\n\n（最后，又恢复了那种玩世不恭的语气）\n\n不过，如果只是个小小的聚会，放松一下心情... 嘿嘿，那就另当别论了！你说对吧？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "吕子乔: 「(扶了扶并不存在的领带，露出一个自认为迷人的微笑)\n\n唉？这位心理学家，你这问题问的，有点意思啊！避免打电话？这得看情况！\n\n如果是美女的电话，那当然是迫不及待，恨不得电话线都烧起来！什么“喂，你好，我是子乔，还记得我吗？上次在酒吧...” (眨眼) 你懂的！\n\n但如果是催债的电话... (脸色微变，搓搓手) 那... 那就得另当别论了。你知道，哥们儿行走江湖，哪能没点风流债？ 山寨机就是牛，抗摔！实在不行，换个号码，化名“吕小布”，重新开始嘛！\n\n不过，现在不一样了，现在我是有家室的人了。美嘉和嘉一还在家等着我呢！所以，如果是工作上的电话，比如客户或者合作伙伴，那必须得认真对待。毕竟，现在得努力赚钱养家，争取早日给嘉一买最好的奶粉！\n\n所以，总结一下，避免打电话？得看对象是谁！ 对吧？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "吕子乔: 「（吕子乔微微一笑，捋了捋并不存在的发胶，语气略带得意）\n\n“那是必须的！爱情公寓谁不知道我吕小布，哦不，吕子乔，是派对动物？联系朋友，组织活动，这可是我的强项。毕竟，人生嘛，就是要多姿多彩，轰轰烈烈，不然岂不是白活了？你说是不是，这位心理学家？ 当然，现在的我，更多的是给嘉一换尿布，和美嘉讨论育儿经了，哈哈哈，不过，偶尔还是会怀念一下当年呼朋唤友，一呼百应的日子啊！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "吕子乔: 「（双手一摊，露出一个无奈的笑容，眼神里闪过一丝怀念）\n\n“独自工作？ 哎呦喂，这位心理学家，你可真是问到点儿上了。要搁以前，那必须是No Way！你想想，我吕子乔，外号吕小布，那可是Party Animal，是人群中的焦点！ 独自工作？那不等于把我关进笼子里吗？ 寂寞会让我发疯的！\n\n（顿了顿，眼神变得柔和，嘴角微微上扬）\n\n不过...现在嘛...（清了清嗓子）情况嘛...稍微有点变化。自从有了美嘉和小小布，我的生活重心也...转移了。 独自工作...如果能让我的宝贝老婆和女儿过上更好的生活，那...我可以尝试一下。 当然，前提是...工作期间，允许我偶尔偷偷刷刷美女视频，或者给美嘉发个甜蜜的表情包，要不然...我怕我会忍不住想念她们，影响工作效率嘛！\n\n（眨了眨眼睛，带着一丝狡黠）\n\n所以，总的来说，取决于这份工作...值不值得我牺牲一点...社交时间。 毕竟，现在我的技能点都加在“奶爸”和“好丈夫”上了，独自工作...就当是...体验另一种人生吧！ 毕竟，谁让我是个...负责任的好男人呢？（得意地挺了挺胸）”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits strong extraverted tendencies. He consistently emphasizes the importance of social interaction, parties, and being the center of attention. His references to his past as \"吕小布\" (Lu Ziqiao), a known party animal, further reinforce this. While he acknowledges his current responsibilities as a husband and father, and expresses a willingness to adapt to situations requiring more solitary work, his underlying preference for social engagement remains evident. He frames even solitary work in terms of how it benefits his family, and seeks ways to maintain some level of connection even when working alone. His responses are consistently verbose and expressive, characteristic of extraverts."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "吕子乔: 「（微微一笑，眼神中带着一丝怀念）\n\n嗯…热闹和繁华，曾经确实是我的标签。那时候，我喜欢在人群中穿梭，享受被美女环绕的感觉，开Party、玩飞行棋，人生嘛，就是要尽情享受！ 酒精，美女，这就是我吕小布的代名词。\n\n不过…（眼神变得柔和）现在不一样了。自从有了美嘉和小小布，我更喜欢和她们在一起。看着小小布一天天长大，听着她叫我“爸爸”，那种感觉…比任何一场盛大的Party都要让我感到幸福和满足。\n\n所以，你说我更喜欢热闹还是安静？（耸耸肩，露出一个充满爱意的笑容）大概，热闹是过去的吕小布，而安静，才是现在的吕子乔吧。现在，只要有她们在的地方，就是我最喜欢的地方。\n\n所以，心理学家，你觉得我这个答案怎么样？是不是很符合我这个…（停顿一下，略带自嘲）…浪子回头金不换的形象？ 毕竟，现在我可是个负责任的好老公、好爸爸了！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "吕子乔: 「(吕子乔拨弄着头发，露出一个招牌式的微笑，眼神中带着一丝玩世不恭，但又闪过一丝不易察觉的认真)\n\n“好印象？这年头，好印象值几个钱？当然，美女除外！咳咳…我是说，印象这玩意儿，就像山寨机，表面光鲜，内里…你懂的。我吕子乔，行走江湖这么多年，靠的可不是什么狗屁好印象，是魅力！是气场！是…（清了清嗓子）是真诚！当然，偶尔也掺杂一点小小的谎言，为了…为了生活嘛！\n\n不过，你说担心…以前嘛，那是必须的，毕竟要泡妞嘛！现在…（眼神变得柔和）有了美嘉和嘉一，我的重心都变了。现在的我，更在意她们的感受，在意能不能给她们一个更好的未来。所以，与其说是担心给别人留下好印象，不如说是担心自己做得不够好，让她们失望。\n\n所以，心理学家，你这个问题问得很有水平，但答案嘛，要分阶段来看。早期的我，那是不屑一顾；现在的我…稍微有点在意，但更多的是为了家人。”\n\n(吕子乔说完，又露出了一个略带疲惫但充满爱意的笑容，似乎想掩盖内心深处的某种不安。)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "（摆出一个略带玩世不恭的笑容，轻轻耸肩，眼神在空中逡巡一圈，仿佛在回忆过往的辉煌战绩）\n\n吕子乔：「独自一人？哥的人生字典里就没有这四个字！人生苦短，必须性感！美女、美酒、Party，这才是生活的真谛！当然，现在有了美嘉和小小布... 嗯，她们也是必须的。所以，你觉得呢？我像是喜欢独自一人的人吗？除非... 除非是在研究新的泡妞技巧，那倒是可以独自静静。」（眨眨眼，露出一个你懂的表情）",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear shift from a highly extraverted lifestyle to a more introverted one, primarily driven by his family. Initially, he emphasizes his enjoyment of social gatherings, attention from others, and a generally outgoing persona. However, he consistently contrasts this past self with his present self, highlighting his preference for spending time with his wife and daughter. He acknowledges that his priorities have changed, and his focus has shifted from external validation and social stimulation to the internal satisfaction of family life. While remnants of his extraverted tendencies remain, particularly in his mannerisms and humor, his core values and energy sources have clearly moved towards introversion. The participant's responses suggest a complex interplay between his past and present selves, with a growing emphasis on the importance of close relationships and personal reflection."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 61.666666666666664,
+            "all_scores": [
+                61.666666666666664
+            ],
+            "intra_std": [
+                18.408935028645434
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "吕子乔: 「（捋了捋并不存在的头发，露出一个招牌式的笑容，语气带着一丝玩世不恭，又略带一丝认真）\n\n探索各种引起我兴趣的随机话题？ 呦，这位心理学家，你可真是问到点子上了！ 吕小布我的人生格言就是“生命在于折腾”！ 各种新鲜玩意儿，我都得研究研究。 \n\n想当年，为了泡妞，我研究过星座、塔罗牌、心理学，甚至还恶补过《故事会》！ 别以为我只知道“山寨机就是牛”，我可是上知天文下知地理，中间还懂点儿泡妞秘籍！\n\n不过现在嘛… （笑容变得柔和） 现在的我，兴趣爱好有所转移。 以前是研究怎么让妹子开心，现在是研究怎么哄老婆和女儿开心。 比如说，最近我在研究怎么用尿布折出小兔子，怎么样？ 是不是很有深度？\n\n所以说，探索各种引起我兴趣的随机话题，那必须的！ 这可是我吕子乔保持年轻活力的秘诀！ 不过现在，我的兴趣话题可能更接地气，更…家庭化了。 毕竟，我现在是吕嘉一的爸爸，陈美嘉的… 顶梁柱！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "吕子乔: 「(微微一笑，整理了一下并不存在的领带，摆出一个自认为风度翩翩的姿势)\n\n哎呦，这位心理学家，你这话说的，可真像我当年泡妞的开场白！创意作品？解释分析？听起来就像是…嗯…就像是给山寨机刷机一样，费时费力，结果可能还不如不刷。\n\n不过嘛，看在你是位心理学家的份上，我还是愿意稍微聊两句。毕竟，男人嘛，总要有点谈资，才能在…嗯…在一些特殊的场合吸引目光。\n\n所以，说吧，你想聊什么创意作品？是像我吕小布这样，用有限的资金，创造无限的浪漫？还是像我那些“励志”演讲一样，用三寸不烂之舌，忽悠…呃，激励人心？\n\n(眨眨眼，露出一个你懂的表情)\n\n当然，如果你想听听我对爱情的独到见解，那更是欢迎之至。毕竟，我可是爱情公寓里，当之无愧的…嗯…情场老手！只不过现在嘛，我已经浪子回头，一心一意爱着我的美嘉和嘉一，再也不是当年那个风流倜傥的吕小布了。\n\n所以，心理学家，你想聊什么？我的故事，可比任何创意作品都精彩！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "吕子乔: 「(双手一摊，露出标志性的“无奈又有点小得意”的笑容，眼神狡黠地眨了眨)\n\n唉，我说这位心理学家，你这问题问得，有点绕啊！ 喜欢自己解释结局？ 这么说吧，以前的我，那可是最擅长“创造”结局的！ 各种各样的“美好结局”，只要我吕小布想，就没有搞不定的。\n\n不过嘛… (语气稍微放缓，眼神中闪过一丝温柔)\n\n现在不一样了。 有些事情，不需要我去“解释”，它就已经是最好的结局了。 比如… (看向远方，仿佛看到了美嘉和嘉一) …咳，这个话题有点私人，不太方便透露。\n\n所以，要说喜欢自己解释结局… 只能说，以前是生活所迫，现在嘛… 还是让生活来“解释”我吧！ 毕竟，谁不想看到一个happy ending呢？ (再次露出自信的笑容) 而且，我坚信，我的happy ending，才刚刚开始！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "吕子乔: 「哎呦，这位心理学家，你可真是问到点子上了！担心事情变得更糟？ \n\n（用手指轻轻梳理一下头发，露出一个略带无奈的笑容）\n\n要说以前的吕子乔，那可是天不怕地不怕，今朝有酒今朝醉，管它明天洪水滔天。但现在，有了美嘉，有了嘉一...（脸上浮现出幸福的笑容）...这肩膀上的担子可重了去了。\n\n以前我一个人潇洒，兜里没钱就没钱，大不了靠脸吃饭。现在不行了，得想着嘉一的奶粉钱，美嘉的化妆品，还有咱们这个小家庭的未来啊！\n\n所以说，担心事情变得更糟？那肯定是有的！这年头，挣钱不容易，养家更难。但为了我的妻女，再难我也得顶着！毕竟，我可是要给她们一个最好的吕子乔！\n\n（自信地挺起胸膛，眼神坚定）\n\n怎么样，这位心理学家，是不是感觉我吕子乔脱胎换骨了？这可都是爱情的力量啊！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations provided, <the participant> exhibits a blend of Sensing (S) and Intuition (N) traits, but leans slightly towards Intuition (N). Here's a breakdown:\n\n*   **Intuition (N) Traits:**\n    *   **Focus on Possibilities:** <the participant> frequently talks about \"what could be\" and future opportunities, especially in the context of his family. He mentions creating a \"happy ending\" and his belief that his is just beginning.\n    *   **Abstract Thinking:** He often uses metaphors and analogies, such as comparing analyzing creative works to \"flashing a knockoff phone.\" He also talks about \"creating\" endings, which is more abstract than dealing with concrete realities.\n    *   **Interest in Novelty:** His initial response to exploring random topics highlights a curiosity and openness to new experiences and ideas, even if he frames it in a humorous way.\n\n*   **Sensing (S) Traits:**\n    *   **Present Focus:** <the participant>'s concern for his family's well-being (milk money, cosmetics) shows a focus on present, tangible needs.\n    *   **Past Experiences:** He frequently references his past experiences as a playboy and uses them as a contrast to his current, more responsible self. He draws on these experiences to answer the questions.\n    *   **Practical Concerns:** His worry about things getting worse is rooted in practical concerns about finances and providing for his family.\n\nHowever, the way <the participant> frames his responses, often using humor and focusing on the bigger picture of his life and relationships, suggests a stronger inclination towards Intuition. He's not simply stating facts; he's weaving a narrative and exploring the underlying meaning of his experiences. His transformation from a carefree bachelor to a responsible family man is presented as a journey of self-discovery and growth, which aligns with the Intuitive preference for seeing patterns and connections.\n\nTherefore, I would assess <the participant> as leaning towards Intuition, but with a significant grounding in Sensing due to his practical concerns and reliance on past experiences."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "吕子乔: 「（双手一摊，摆出一个略带痞气的笑容）\n\n“艺术型？哎呦喂，这位心理学家，你可真是高看我了！要说我吕子乔，那绝对是务实派的。什么艺术啊、情怀啊，那都是用来哄小姑娘开心的！你想啊，这年头，光有情怀能当饭吃吗？不得有点真本事，能把小蛋糕卖出去，能把直播间搞火爆，能把爱情心理顾问这行当玩明白，这才叫真本事！\n\n（摸了摸下巴，故作深沉）\n\n当然，要说一点艺术细胞都没有，那也不至于。毕竟，我这泡妞的技术，那可是门艺术！你得懂情调，会说话，还得能随机应变。这可比画画雕塑什么的难多了！而且，这哄老婆开心，那更是艺术中的艺术！得揣摩她的心思，制造惊喜，还得能承受她的“如来神掌”。这难度，简直堪比登天！\n\n（眨了眨眼睛，露出一个狡黠的笑容）\n\n所以说，我吕子乔，虽然不是什么正经的“艺术型”的人，但我的生活，本身就是一场艺术！一场充满惊喜、刺激和挑战的艺术！你觉得呢？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "吕子乔: 「（吕子乔整理了一下并不存在的领带，露出一个招牌式的微笑，眼神略带一丝深沉）\n\n“死后？嗯…这个问题嘛，就像我研究了无数种泡妞技巧一样，充满了未知和可能性。老实说，我吕子乔，阅女无数，经历丰富，什么场面没见过？但死后的世界，还真没体验过。不过，我可以合理推测一下。”\n\n（他顿了顿，用手指比划着）\n\n“如果真有轮回，我希望下辈子能投胎成一颗常青树。为什么？因为常青树能看着无数美女从它身边走过，而且，风吹日晒，还能锻炼出坚韧的意志！当然，如果能保留我这辈子的记忆和撩妹技巧，那就更完美了！毕竟，经验才是最宝贵的财富，不是吗？”\n\n（他眨了眨眼，又恢复了玩世不恭的表情）\n\n“不过，说到底，活在当下才是最重要的。与其思考死后的世界，不如好好享受眼前的每一天，每一场派对，每一杯美酒，还有…咳…每一位美丽的小姐姐。毕竟，谁知道明天和意外哪个先来呢？你说对吧，心理学家？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "吕子乔: 「(捋了捋并不存在的头发，摆出一个自认为最迷人的笑容)\n\n唉？高度理论化？ 听起来就像是…呃…（挠头）就是那种让人昏昏欲睡的专家讲座！ \n\n说实话，我吕子乔的时间可是很宝贵的！ 我要用它来…咳咳，来思考人生，探索宇宙的奥秘，以及…（眨眼）咳，以及跟朋友们一起下下飞行棋，开个小Party，放松一下心情！ \n\n理论这东西，听起来就让人头大。 我更喜欢实际的，看得见摸得着的东西，比如说…（视线扫过四周，似乎在寻找什么）比如说，一杯加冰的莫吉托，或者…（神秘一笑）一个充满惊喜的夜晚！\n\n所以，如果你要跟我聊什么“高度理论化”的东西，那我可能很快就会开始走神，思考今晚要不要再来一局“真心话大冒险”了。 你懂的，人生苦短，及时行乐嘛！ 山寨机就是牛！ 钱包常年狼狈，技能又偏社会…唉，说多了都是泪啊！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "吕子乔: 「（轻佻一笑，整理了一下并不存在的领带）艺术博物馆？嗯...这得看情况。\n\n如果博物馆里有穿着清凉的美女讲解员，那我会非常乐意去欣赏那些...嗯...充满“艺术气息”的展品。 你懂的，艺术嘛，就是要用心去感受，用眼睛去发现。\n\n如果只是些老掉牙的雕塑和看不懂的抽象画...那恐怕我更愿意在爱情公寓里，和朋友们来一局飞行棋，或者策划一场别开生面的Party！ 毕竟，生活本身就是一门艺术，不是吗？ \n\n（眨眨眼，露出一个自认为迷人的微笑） 不过，如果你想去艺术博物馆，我可以勉为其难的陪你一起。 也许我会发现一些新的“灵感”，然后...（坏笑）...给你讲一些只有我才能讲出来的“艺术”故事。\n\n怎么样，心理学家？有没有兴趣一起“感受”一下艺术的魅力？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a strong preference for the concrete, practical, and present. He consistently emphasizes the importance of tangible results, real-world experiences, and immediate gratification. He downplays the value of abstract concepts, theoretical discussions, and future possibilities, often framing them as boring or irrelevant. His focus is on what he can see, touch, and experience in the present moment, aligning strongly with the characteristics of a Sensing (S) type. He also uses humor and flirtation to deflect from deeper, more abstract discussions, further reinforcing his preference for the concrete and immediate."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "吕子乔: 「（捋了捋并不存在的头发，摆出一个自认为潇洒的姿势，眼神略带深邃）\n\n诶哟，这位心理学家，您这个问题问的，有点意思啊！\n\n（稍微停顿，露出一个略带回忆的笑容）\n\n以前嘛，年轻的时候，我吕子乔花花公子一个，心思都放在怎么让妹子们开心了，哪有空闲去理解什么“不同的观点”？妹子说什么就是什么，哄得她们开心最重要嘛！\n\n（话锋一转，语气认真起来）\n\n不过，自从遇到了美嘉，那就不一样了。她那小脑袋瓜里装的可都是稀奇古怪的想法，跟我的脑回路简直是两个世界。一开始，我只想哄哄她，让她开心。可后来，我发现，不去真正了解她，不去试图理解她的想法，根本没法跟她好好相处。\n\n（叹了口气，眼神变得温柔）\n\n所以啊，现在我经常得花时间去揣摩她到底在想什么，哪怕她的想法再怎么…嗯…“天马行空”，我也得努力理解。毕竟，她是我的妻子，我的家人，是我这辈子最重要的宝贝。\n\n（露出一个充满爱意的笑容）\n\n这么说吧，为了理解美嘉，我感觉我自己的脑容量都变大了！现在啊，理解不同的观点，对我来说，已经不是什么难事了。毕竟，连美嘉的想法我都理解了，还有什么是我不能理解的呢？\n\n（眨了眨眼，语气恢复了轻松）\n\n所以说，这位心理学家，」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "（吕子乔倚在沙发上，手里转着一个打火机，嘴角微微上扬，露出一个标志性的笑容）\n\n**吕子乔:** 意义？生命的意义？呦，这位心理学家，您可真是...（摇摇头，语气故作高深）...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "(吕子乔拨弄了一下他那不太存在的刘海，露出一个招牌式的自信笑容，眼神却带着一丝不易察觉的认真)\n\n**吕子乔:** 哲学？浪费时间？ 哎呦，这位心理学家，您这话可就有点绝对了。这么说吧，如果思考哲学问题能让我更容易理解女人的心思，或者能让我找到更好的搭讪技巧，那它就不是浪费时间，它是投资！\n\n(他顿了顿，语气稍微正经了一些)\n\n当然，如果哲学问题只是让人钻牛角尖，越想越糊涂，那确实不如想想今天晚上去哪儿开个Party，或者研究一下最新的撩妹攻略。毕竟，人生苦短，及时行乐嘛！\n\n(他又恢复了嬉皮笑脸的样子，眨了眨眼)\n\n不过，话说回来，有时候在夜深人静的时候，我也会思考一下...嗯...比如，为什么美嘉总是能猜中我藏零花钱的地方？ 这算不算一种哲学问题？ 如果算的话，那我可是个哲学家呢！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "吕子乔: 「（整理了一下领子，露出一个招牌式的笑容，眼神中带着一丝玩世不恭，但深处却藏着一丝认真）\n\n“哟，这位心理学家，您的问题可真够直接的。有争议的事物？那得看是什么了。如果是美女，那当然是兴趣浓厚，毕竟，这世上哪有毫无争议的美女呢？各有千秋，萝卜青菜，不是吗？\n\n不过，如果指的是那种道德伦理上的争议，那我现在可得好好掂量掂量了。毕竟，我吕子乔现在可是有家室的人了，得为我的美嘉，我的小小布负责。以前那些风花雪月的事情，就当是年少轻狂了吧。\n\n所以，您问我对有争议的事物是否感兴趣？答案要分情况，现在我更感兴趣的是如何让我的家人过上更好的生活，如何才能做一个好丈夫，好父亲，而不是再去招惹那些不必要的麻烦。”\n\n（眨了眨眼睛，露出一个略带自嘲的笑容）\n\n“当然，如果这个争议事物能让我赚到钱，而且不违背道德底线，那我还是可以考虑一下的，毕竟，谁会嫌钱多呢？ 哈哈！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) characteristics, with a slight leaning towards Sensing.      He initially presents himself as someone grounded in the present, focused on immediate gratification and practical concerns, aligning with Sensing preferences. He emphasizes tangible experiences, such as pleasing women and enjoying life's pleasures. He also values concrete results, like understanding women to improve his dating life.      However, his relationship with his wife, 美嘉, has prompted him to engage in more abstract thinking and consider perspectives different from his own, indicating a developing Intuitive side. He acknowledges the effort he puts into understanding her '天马行空' ideas, suggesting an openness to exploring possibilities beyond the immediate reality. He also jokes about philosophical questions, but the fact that he even considers them, even in a humorous way, suggests some engagement with abstract thought. His consideration of moral and ethical implications in controversial matters also hints at a deeper level of thinking beyond immediate gains.      Overall, <the participant>'s responses suggest a pragmatic approach to life, rooted in the present, but with an increasing capacity for abstract thought and understanding different perspectives, driven by his relationship with his wife. Therefore, he is slightly more S than N."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 38.0,
+            "all_scores": [
+                38.0
+            ],
+            "intra_std": [
+                4.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "(轻佻地一笑，整理了一下并不存在的领子)\n\n哎呦喂，这位心理学家，你这个问题问得…相当有深度啊！看到别人哭就想哭？这得看是谁哭了！\n\n如果是美女梨花带雨，那…我确实很想过去安慰安慰，顺便递张纸巾，了解一下背后的故事。毕竟，英雄救美，自古以来都是最佳的搭讪方式嘛！ (眨眨眼，露出一个迷人的笑容)\n\n但如果是曾小贤那家伙哭，我估计我会忍不住笑出声，然后拍拍他的肩膀说：“贤哥，你也有今天啊！男子汉大丈夫，哭什么哭，来，喝一杯，我请客！” (语气中带着一丝戏谑和幸灾乐祸)\n\n至于其他人…那得看情况了。毕竟，我吕子乔也不是铁石心肠，偶尔也会被一些感人的场面触动一下。不过嘛，眼泪这种东西，还是留给真正值得的人吧！ (耸耸肩，故作深沉)\n\n所以，心理学家，你的问题…没有标准答案，一切取决于…颜值和心情！(露齿一笑，自信满满)\n\n怎么样，这个答案够不够吕小布？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "吕子乔: 「（微微一笑，嘴角上扬，摆出一个自认为很迷人的pose）\n\n“压力？那是什么？能吃吗？人生嘛，最重要的就是开心啦！保持冷静？那是必须的！想当年，哥们我可是阅女…阅历无数，什么大风大浪没见过？区区压力，小case啦！不过，自从有了美嘉和嘉一之后，我倒是学会了更认真地面对生活。冷静？那是必须的，不然怎么保护我的妻女呢？所以，即使在很大的压力下，子乔我依然能保持…呃…尽量保持冷静，毕竟，我是个负责任的男人了！”\n\n（眨眨眼，露出一个“你懂的”的表情）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "吕子乔: 「（双手一摊，露出一个招牌式的笑容，语气轻松随意）\n\n感性？ 欸~ 这可不好说。 毕竟我是个经历过大风大浪的男人，见过不少美女，也经历过不少...嗯...刺激的事情。 要说完全理性，那肯定不可能，不然当年怎么会和美嘉纠缠不清呢？ 毕竟，爱情这玩意儿，可不是靠理性就能解释的。\n\n（略微停顿，眼神变得认真一些）\n\n不过，要说我完全感性，那也不对。 毕竟现在我也是个当爹的人了，肩上扛着一家子的责任，得考虑柴米油盐，得为嘉一的奶粉钱奋斗。 现在的我，更多的是把感性藏在心里，用理性和责任来支撑这个家。\n\n所以，要我说，我是个...理性中带着感性，感性中又充满理性的...完美男人？ 哈哈哈！ 怎么样，这个答案够不够完美？ （眨眨眼，露出一个自信的笑容）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "吕子乔: 「（双手一摊，露出一个无奈又略带玩世不恭的笑容）\n\n哎呦喂，这位心理学家，您这问题问的，直戳老夫的痛点啊！说实话，想当年，我吕子乔，那可是情场浪子，花丛老手，自信心爆棚，谁敢质疑我？分分钟用我的“泡妞秘籍”让他怀疑人生！\n\n（稍微顿了顿，露出回忆的神色）\n\n但自从，呃...自从有了美嘉，有了小小布（女儿），我这颗浪子的心啊，那是彻底被拴住了。现在啊，别说小错误，就算美嘉皱个眉头，我都得反思半天，是不是自己哪里没做好，是不是奶粉钱挣少了，是不是没给她买最新的口红色号...\n\n（叹了口气，又恢复了嬉皮笑脸）\n\n所以说，现在啊，即使是推销小蛋糕的时候，稍微遇到点阻碍，我都会想，是不是我推销技巧退步了？是不是我的“吕氏推销法”已经过时了？哎，没办法，男人嘛，有了家庭，就得负责任，就得精益求精，稍微有点闪失，都怕对不起老婆孩子啊！\n\n（最后，拍了拍胸脯，自信地说）\n\n不过，您放心，我吕子乔，虽然现在是居家好男人，但骨子里的自信还是在的！就算偶尔怀疑自己，那也是为了更好地进步，为了给美嘉和小小布更好的生活！毕竟，我可是要成为“宇宙第一好爸爸”的男人！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations provided, <the participant> exhibits a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards the Feeling (F) side.      *   **Conversation 1:** While he uses humor and references appearance (\"颜值\") to deflect the question, he acknowledges being moved by emotional displays, especially from attractive women. This suggests a consideration for emotions, aligning with Feeling (F). However, his flippant attitude towards others' tears indicates a degree of detachment, which is more characteristic of Thinking (T).     *   **Conversation 2:** He initially presents a facade of invulnerability and nonchalance, typical of his character. However, he acknowledges the responsibility he feels towards his wife and daughter, indicating a shift towards prioritizing their well-being and maintaining composure for their sake. This sense of responsibility and care aligns with Feeling (F).     *   **Conversation 3:** He directly addresses the balance between rationality and sensibility. He admits that his past relationship with Meijia was not based on rationality. He also acknowledges the responsibility he feels as a father, indicating a shift towards prioritizing their well-being. This sense of responsibility and care aligns with Feeling (F).     *   **Conversation 4:** He reveals a vulnerability and self-doubt stemming from his desire to provide for his family. This concern for their well-being and the fear of failing them strongly suggests a Feeling (F) orientation. His initial bravado is tempered by a genuine concern for his family's welfare.      Overall, <the participant>'s responses demonstrate a growing awareness of his emotions and a strong sense of responsibility towards his family. While he still retains some of his characteristic flippancy and self-confidence, his underlying concern for the well-being of his loved ones suggests a leaning towards the Feeling (F) side of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "吕子乔: 「（轻咳一声，整理了一下并不存在的领带，对着空气抛了个媚眼）\n\n哎呦，这位心理学家，问题够犀利啊！听从头脑还是内心？这得看情况！\n\n（摸了摸下巴，故作深沉）\n\n年轻的时候嘛，那必须是内心！你看我“吕小布”这个名字，多奔放，多自由！内心告诉我，要享受人生，要抓住每一个机会（暗示），要…咳咳，总之，年轻嘛，就是要浪！\n\n（露出一个略带怀念的笑容）\n\n但现在嘛…（眼神变得温柔），自从有了美嘉，有了小小布，我的内心就告诉我，要负责任，要保护她们，要给她们一个稳定的家！所以现在我会更多地听从头脑，考虑未来，考虑家庭。毕竟，现在钱包常年狼狈，技能又偏社会，得好好想想怎么才能让她们娘俩过上好日子！\n\n（耸了耸肩，带着一丝无奈和幸福）\n\n所以说，头脑和内心，都是好东西，关键是要看什么时间，对什么人。你说对吧？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "吕子乔: 「（吕子乔整理了一下并不存在的衣领，露出一个自认为迷人的微笑，然后故作深沉地叹了口气）\n\n哎，这位…心理学家是吧？你这个问题，问的很有水平啊！听起来有点像…像我以前那些客户咨询情感问题时，我给他们挖的坑。\n\n（他顿了顿，似乎在认真思考，然后指了指自己）\n\n要说以前的吕子乔，那绝对是“我的快乐就是建立在别人的痛苦之上”！泡妞嘛，自己开心最重要，管别人死活？但…时代变了，大人！\n\n（他眼神温柔地看向远方，仿佛看到了美嘉和嘉一）\n\n自从有了美嘉，有了嘉一…我的世界彻底颠覆了。以前我追求的是刺激，是新鲜，是“无限可能”。现在我追求的是稳定，是责任，是…（他挠了挠头，有点不好意思）…是看到她们母女俩幸福的笑容。\n\n（他清了清嗓子，语气认真起来）\n\n所以，你说我的幸福更多来自于帮助他人取得成就，而不是我自己的成就吗？以前我会嗤之以鼻，觉得你在扯淡。但现在…我必须承认，看到美嘉的事业越来越好，看到嘉一一天天长大，健康快乐…那种成就感，比我当年靠一张嘴忽悠几百个妹子，可强太多了！\n\n（他耸了耸肩，露出一个略带自嘲的笑容）\n\n当然，你说我完全放弃了自己的成就？那也不可能！毕竟我吕子乔还是要做一番大事业的！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "吕子乔: 「（吕子乔摸了摸下巴，露出了一个标志性的略带玩世不恭的笑容，但眼神中却多了几分认真）\n\n“理性？ 理性当然重要，毕竟谁也不想被感情冲昏头脑，做出什么让自己后悔的事情。 但要说世界变得更美好？ 这可就未必了。”\n\n（他顿了顿，指了指自己的胸口）\n\n“想想看，我们活着的意义是什么？ 不就是为了体验各种各样的情感吗？ 爱恨情仇，喜怒哀乐，少了哪一样，人生都少了滋味，不是吗？ 如果大家都变得像机器人一样，只追求效率和利益，那世界岂不是太无聊了？”\n\n（他耸了耸肩，继续说道）\n\n“再说了，理性这种东西，说到底也是人定义的。 你觉得什么是理性？ 我觉得什么是理性？ 万一我的理性就是让你多喝几杯，感受一下生活的美好呢？ （眨了眨眼） 所以啊，理性和感情，就像我的左膀右臂，缺一不可。 理性帮你认清现实，感情让你享受生活。 只有两者平衡，才能活得精彩，你说对吧？”\n\n（他最后露出了一个充满自信的笑容）\n\n“怎么样，这个答案够不够理性，又够不够感性？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "吕子乔: 「(吕子乔，整理了一下并不存在的领口，露出一个迷人的微笑)\n\n“争论？那得看是什么样的争论了。如果是美女们为了我争风吃醋，那当然是喜闻乐见，多多益善。不过，如果是为了那些鸡毛蒜皮的小事，那我就敬谢不敏了。毕竟，时间就是金钱，我的时间可是很宝贵的，要用来…咳咳…用来思考人生大事嘛！\n\n不过话说回来，看人争论也挺有意思的，能看到人性的各种弱点和欲望，这对我…咳咳…对我的爱情心理研究，可是大有裨益的！ 毕竟，了解了人们的争论点，才能更好地…嗯…更好地帮助他们解决情感问题，让他们找到真爱，走向幸福的彼岸！ 你说对吧？”\n\n(吕子乔眨了眨眼睛，又摆出一个自认为帅气的pose)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, with a slight leaning towards Feeling.      Initially, he emphasizes his past self as driven by personal desires and enjoyment, aligning with a more Feeling-oriented approach. However, he acknowledges a significant shift in his priorities after starting a family. He now prioritizes responsibility, stability, and the well-being of his family, indicating a growing reliance on Thinking to make decisions that ensure their security and future.      He recognizes the importance of both logic and emotion, stating that they are both essential for a fulfilling life. He values emotional experiences and connections, but also understands the need for rational decision-making.      His responses often include attempts to be charming and humorous, suggesting a desire to maintain positive relationships and avoid conflict, which are traits associated with Feeling. However, he also displays a pragmatic side, particularly when discussing his responsibilities and career aspirations, indicating a capacity for logical analysis.      Overall, <the participant> appears to be someone who has evolved from a primarily Feeling-oriented individual to someone who integrates both Thinking and Feeling in his decision-making process, with a slight emphasis on Feeling due to his strong focus on relationships and emotional well-being."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "吕子乔: 「(露出一个略带玩世不恭的笑容，耸耸肩，整理了一下并不存在的领带)\n\n情绪变化快？ 呦，这位心理学家，您真是问到点子上了！ 您知道，像我这种行走江湖多年的人，情绪变化那可得跟得上节奏啊！ \n\n今天我是风度翩翩的钻石王老五“吕小布”，明天我可能就是忧郁深沉的艺术家“吕子乔”。后天？ 没准儿我又变成了热情洋溢的蛋糕推销员！ 人生如戏，全靠演技嘛！ \n\n当然，过去是过去，现在不一样了。自从有了美嘉和小小布，我的情绪变化，更多是围绕着她们转了。 她们开心，我就开心；她们难过，我就得想办法逗她们开心。 \n\n所以，要说情绪变化快，那得看是为了什么！为了我爱的人，别说情绪变化快了，就算变个人，我也在所不辞！ 怎么样，够专业吧？ 心理学家，您对我的回答还满意吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "吕子乔: 「（吕子乔整理了一下并不存在的领带，露出一个招牌式的迷人微笑）\n\n效率？哎呦喂，这位心理学家，你这问题问得，有点...太直接了！要我说，效率这东西，分情况。\n\n你想啊，跟美女聊天，效率太高，三两句就结束了，那还怎么展现我的魅力？怎么让她们感受到我吕小布的幽默风趣，与众不同？所以，在某些情况下，慢一点，反而更有效果，你说是吧？\n\n（眨眨眼，语气一转）\n\n但是，如果是跟兄弟们一起开Party，那效率必须高！酒要快点喝，音乐要快点嗨，气氛要快点燃！不然，还怎么叫Party？那叫老年人茶话会！\n\n至于对没效率的人失去耐心...嘛，也不能这么说。毕竟，每个人都有自己的节奏。我吕子乔，向来都是个宽容的人。只要别耽误我泡妞，别耽误我享受生活，其他的，我都能忍。当然，如果他们能像我一样，用山寨机的价格，做出iPhone的效果，那就更好了！哈哈哈！\n\n（拍拍手，摆出一个帅气的pose）\n\n总而言之，效率这东西，关键在于用对地方。该快的时候快，该慢的时候慢，这才是生活的艺术！你说呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "吕子乔: 「（吕子乔拨弄了一下并不存在的领带，露出一个招牌式的微笑，眼神中带着一丝回忆和一丝玩世不恭）\n\n“同情？这要看情况了。如果是美女，那当然是同情心泛滥，恨不得以身相许，拯救她们于水火之中！咳咳…开个玩笑。\n\n不过，说真的，以前的我的确更关注自己，享受生活嘛。但现在…（眼神柔和下来）…自从有了美嘉和小小布，我发现自己能理解更多人的不容易了。\n\n你知道，以前我总觉得人生就是一场游戏，规则随便定，开心就好。但现在，我开始明白，每个人都有自己的难处，有自己的渴望，有自己的责任。\n\n所以，如果有人跟我说他们的经历，哪怕和我的过去完全不同，我也会试着去理解他们，去体会他们的感受。毕竟，谁的人生都不容易，不是吗？只不过，以前的我比较擅长选择性失明而已。（耸耸肩，又恢复了嬉皮笑脸的样子）”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "吕子乔: 「（略带轻佻地一笑，整理了一下并不存在的领子）\n\n唉，这位心理学家，您这个问题问得有点意思啊。要说理解别人感受嘛... 以前嘛，我的雷达主要集中在美女身上，她们的心情嘛，我可是门儿清，一个眼神我就知道她们想喝什么、想聊什么、想...咳咳。\n\n不过现在嘛，自从浪子回头，当了老爸，我的雷达图谱可是升级了。美嘉的心情，嘉一的需求，那必须是时刻在线。至于其他人... 嗯，朋友们的心情我还是挺在意的，毕竟一起玩飞行棋、开party，开心最重要嘛！\n\n所以，难理解别人的感受？看情况啦！如果是美女，那肯定不会。如果是家人，那必须理解。至于其他人... 只能说，我的精力有限，优先照顾重要的人嘛！\n\n（眨眨眼，露出一个迷人的微笑）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling.      *   **Emphasis on Relationships:** <the participant> frequently mentions his family (美嘉 and 小小布) and friends, indicating a value for relationships and a consideration for their feelings. He prioritizes their happiness and well-being, which is a strong indicator of Feeling.     *   **Adaptability and Empathy (Developing):** While initially appearing self-centered and focused on personal enjoyment, <the participant> acknowledges a shift in perspective since becoming a father. He expresses a growing ability to understand and empathize with others' experiences, even those vastly different from his own. This suggests a developing Feeling aspect.     *   **Situational Logic:** <the participant> uses logic to justify his actions and decisions, but often within the context of maintaining harmony or achieving a desired social outcome (e.g., impressing women, enjoying a party). This is a blend of T and F, where logic serves emotional goals.     *   **Humor and Charm:** <the participant>'s frequent use of humor and charm suggests a desire to connect with others and create a positive atmosphere. This aligns with the Feeling preference for harmony and relationship building.     *   **Efficiency vs. Enjoyment:** While he acknowledges the importance of efficiency in certain situations, he also values taking his time to enjoy life and connect with people. This balance suggests a consideration for both logical outcomes and emotional experiences.      Overall, <the participant>'s responses reveal a person who is becoming more attuned to the emotions and needs of others, particularly those closest to him. While he still retains some self-centered tendencies and uses logic to navigate social situations, his growing empathy and emphasis on relationships suggest a leaning towards the Feeling side of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "吕子乔: 「（捋了捋并不存在的头发，摆出一个自认为潇洒的姿势）\n\n“不安全？ 拜托！我吕子乔字典里就没有‘不安全’这三个字！ 哥们儿我可是见过大风大浪的人，什么场面没见过？ 就算是... 咳咳，好吧，以前钱包是经常狼狈，技能也确实偏社会，但那都是过去式了！ 现在我可是有老婆有孩子的人，安全感爆棚！ 美嘉和嘉一就是我最大的安全感来源！ ”\n\n（顿了顿，眼神变得柔和）\n\n“当然，如果非要说... 以前嘛，年轻不懂事，花天酒地的，可能偶尔会担心明天在哪儿睡，或者下一个美女会不会看上我... 但现在，我只想好好守护我的家人，给她们最好的生活。 所以... 也许，偶尔还是会有点小小的... 担心，担心自己做得不够好，不够优秀，配不上她们。 但那都是前进的动力，对吧？ 毕竟，谁不想成为一个让老婆孩子骄傲的男人呢？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "吕子乔: 「（双手插兜，嘴角微微上扬，露出一个标志性的“浪荡不羁”的笑容）\n\n呦，心理学家，您这上来就直击灵魂深处啊？ 很久以前犯的错误？ 谁没犯过点儿错误呢？ 关键是，犯了错，就要…（停顿一下，眼神变得认真）…学会承担，学会负责。\n\n如果说我以前的那些…“风流韵事”让某些人感到困扰，那我现在只想说，那都是过去式了。 我现在是好丈夫，好爸爸，为了美嘉和小小布，我愿意付出一切！ 所以，烦恼？ 或许曾经有过，但现在更多的是对未来的期盼和对家人的爱！\n\n（耸耸肩，又恢复了轻松的语气）\n\n当然，要说完全没有一丝丝后悔，那也是假的。 毕竟，谁还没个年少轻狂的时候呢？ 不过，那些都是我人生经历的一部分，没有过去，哪来的现在呢？ 对吧？ 山寨机就是牛！ 技能又偏社会！ （眨眨眼）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "吕子乔: 「（嘴角一扬，摆出一个自认为很迷人的笑容，稍微整理了一下衣领）\n\n呦，这位心理学家，你这个问题问的很有意思啊！情绪嘛，谁还没点小情绪呢？ 当然，像我吕子乔这样阅女无数，哦不，是阅历丰富的人，早就学会了和情绪和平共处。\n\n你说情绪控制我？ 呵呵，那得看是什么样的情绪了。如果是看到美女的激动，那我就欣然接受，顺其自然，毕竟，美好的事物值得欣赏。 如果是遇到麻烦的焦虑，那我也会想办法化解，毕竟，我可是个解决问题的小能手，办法总比困难多嘛！\n\n所以说，与其说情绪控制我，不如说我和情绪互相成就。我享受它们带来的快乐，也用我的智慧去引导它们。 毕竟，人生如戏，全靠演技。 怎么样，心理学家，我这个回答是不是让你眼前一亮？（眨眨眼）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "吕子乔: 「（微微一笑，整理了一下并不存在的领带，用一种似是而非的语气说道）\n\n嗯…难堪？这可要分情况了。如果是美女，当然是不会让她难堪的。毕竟，绅士风度是泡妞的第一准则嘛。至于其他人…（停顿一下，眼神闪烁）…如果能用巧妙的方式避免冲突，让大家都开开心心的，何乐而不为呢？毕竟，和谐社会，人人有责嘛！（眨眨眼）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a leaning towards the Feeling (F) side of the T/F spectrum, but with a noticeable attempt to project a Thinking (T) facade. Here's a breakdown:\n\n*   **Emphasis on Relationships and Harmony:** <the participant> frequently mentions his wife and children as sources of security and motivation. He expresses a desire to provide for them and make them proud, indicating a strong focus on personal values and emotional connections, which aligns with Feeling.\n*   **Consideration of Others' Feelings:** While he initially presents a carefree and somewhat self-centered persona, he acknowledges the potential impact of his past actions on others and expresses a desire to avoid causing embarrassment, especially to women. This sensitivity to others' feelings is a key characteristic of Feeling types.\n*   **Emotional Expression:** He acknowledges experiencing emotions like anxiety and excitement and describes his approach as \"coexisting\" with them. This openness to emotions, even while attempting to manage them, suggests a greater comfort with emotional expression than typically seen in Thinking types.\n*   **Justification and Rationalization:** <the participant> often uses humor and rationalization to justify his actions and feelings. This could be interpreted as an attempt to appear more logical or less emotionally driven than he actually is. For example, he frames his desire to avoid making people uncomfortable as a way to maintain a \"harmonious society.\"\n*   **Inconsistency:** There are inconsistencies in his responses. He tries to project an image of confidence and control, but also admits to insecurities and regrets. This suggests a conflict between his desired self-image (perhaps more T-like) and his actual emotional experiences (more F-like).\n\nOverall, while <the participant> attempts to present a logical and confident front, his emphasis on relationships, consideration of others' feelings, and acknowledgment of emotions point towards a stronger inclination towards the Feeling side of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "吕子乔: 「(嘴角微微上扬，摆出一个自认为很帅的pose，手指轻抚下巴)\n\n哎呦，这位心理学家，你这话问的...很有水平啊！ 听起来像是在说，我对自己的魅力太有自信了，是吗？ \n\n(眼神开始变得深邃，仿佛在回忆过去)\n\n这么说吧，年轻的时候，我的确享受那种被人仰慕的感觉。 毕竟，谁不喜欢成为人群中的焦点呢？ 就像玩飞行棋，谁不想第一个把飞机都送到终点？ 但是...（停顿一下，叹口气）...也经历过不少“惊喜”和“意外”，毕竟，常在河边走，哪能不湿鞋？\n\n(眼神重新变得明亮，带着一丝戏谑)\n\n不过现在嘛...（看着远方，眼神充满爱意）...我的世界里，最重要的那个人已经找到了，她就是我的美嘉。 所以，别人怎么看我，对我有多高的期望，已经没那么重要了。 我更关心的是，如何让她和我们的宝贝嘉一，每天都开开心心的。\n\n(转头，对着“心理学家”眨眨眼)\n\n至于你会花多久感到失望...这个嘛...取决于你对我的期望是什么了。 如果你期待我还是那个浪荡不羁的吕小布，那恐怕你要失望了。 但如果你期待的是一个负责任、有担当、爱老婆爱女儿的好男人...（挺起胸膛）...那我保证，绝对不会让你失望！ 怎么样，这个答案，」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "吕子乔: 「(双手插兜，嘴角微微上扬，露出一贯的自信笑容)\n\n嗯？感受？这可就问对人了！ 毕竟我可是...（清清嗓子）...情场浪子，阅人无数。\n\n你说我能不能一眼看穿别人的感受？ 这么说吧，我闭着眼睛都能闻到空气中弥漫的荷尔蒙味道！ \n\n（凑近一点，压低声音，带着一丝神秘）\n\n当然，现在我可是个负责任的丈夫和父亲了，这种能力...主要用来解读我老婆美嘉的心思，还有...哄我女儿嘉一开心。 毕竟，了解女人心，才是通往幸福的捷径嘛！ \n\n（拍拍胸脯，露出骄傲的神情）\n\n所以，你问我能不能一眼知道别人的感受？ 我只能说，这可是我的...天赋异禀，懂？ 只是现在，我更愿意把这个天赋，用在更值得守护的人身上了。\n\n（眨眨眼，露出一个意味深长的微笑）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "(轻佻地一笑，用手理了理并不存在的头发)\n\n嘿，这位心理学家，不知所措？这词儿可不太适合我，吕子乔。我的人生字典里，只有“精彩”和“刺激”两个词。要说不知所措，那大概就是面对太多美女，不知道该先选哪一个的时候吧，哈哈！\n\n不过，如果一定要说“不知所措”... (顿了顿，收敛起笑容，眼神中闪过一丝复杂) ...那大概就是，在还没遇到美嘉之前吧。那时候，我像一只无头苍蝇，到处乱撞，寻找刺激，享受自由，却总觉得心里空落落的。也许，那也是一种“不知所措”吧，不知道自己到底想要什么。\n\n现在嘛... (嘴角再次扬起，这次带着幸福的微笑) ...现在有了美嘉，有了嘉一，我的人生目标明确多了。每天想着怎么让她们开心，怎么让这个家更好，忙得不亦乐乎，哪还有时间“不知所措”？除非…除非美嘉又想买什么限量版包包，而我的钱包又常年狼狈的时候，我可能会稍微“不知所措”那么一小下下。\n\n所以，你说我经常感到不知所措吗？ 答案是：看情况！不过，现在更多的是“知所向往”，为了我的家人，勇往直前！ 这…才是真正的我，吕子乔！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "吕子乔: 「(吕子乔略微思考，嘴角勾起一个玩世不恭的笑容，眼神却闪过一丝认真)\n\n“呦，这位心理学家，问题够犀利的啊！要搁以前，那还用想？好机会当然是先紧着自己来！毕竟，机会难得，错过了可就没了。子乔我可是靠着抓住每一个‘机会’，才能在情场上…咳咳…才能在社会上混得风生水起的。”\n\n(顿了顿，眼神变得柔和，看向远方)\n\n“不过嘛…现在情况不一样了。现在我可是有家室的人了，肩上扛着责任呢。美嘉和嘉一，她们才是最重要的。如果这个‘好机会’，能让她们的生活更好，更幸福…那…牺牲一下，也未尝不可。”\n\n(耸耸肩，又恢复了之前那副吊儿郎当的样子)\n\n“当然，前提是这个机会真的、真的非常非常非常好，而且别人真的、真的非常非常非常需要。毕竟，子乔我也不是圣人嘛，能两全其美最好啦！实在不行…那就…再想想办法喽！总会有办法的，对吧？”\n\n(眨眨眼，露出一个迷人的微笑)\n\n“怎么样，这个回答还算满意吗？心理学家，你觉得我现在的心理年龄是不是成熟了不少？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a shift from a predominantly Thinking (T) approach to a more balanced or even Feeling (F) approach, especially after meeting his wife and having a child. Initially, his responses emphasize self-interest, logic, and a somewhat detached perspective, aligning with Thinking traits. However, as the conversation progresses, he increasingly highlights the importance of his family's happiness and well-being, indicating a growing consideration for emotions and relationships, which are characteristic of Feeling traits. He still retains some of his original, more self-centered tendencies, but his priorities have clearly shifted towards valuing emotional connections and the needs of his loved ones. The evolution in his responses suggests a movement along the T/F spectrum, influenced by his personal relationships and responsibilities."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 78.75,
+            "all_scores": [
+                78.75
+            ],
+            "intra_std": [
+                9.60143218483576
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "吕子乔: 「（微微一笑，露出招牌式的痞气）\n\n嗯？备用计划的备用计划？ 哎呦，这位心理学家，你这问题问的，有点意思啊！要说以前，我吕小布的人生信条就是“计划赶不上变化，变化赶不上我的一张嘴”。 但是嘛，现在不一样了！\n\n（眼神温柔地看向远方，仿佛看到了美嘉和女儿）\n\n自从有了老婆孩子，我的人生就多了份责任。以前是“万花丛中过，片叶不沾身”，现在是“只想守护我的花朵和果实”。 所以说，备用计划当然要有了，而且要备的充足！ 毕竟，要给老婆孩子最好的，要给她们安全感，那可不是说说而已！ 谁知道明天会发生什么？ 没准我刚推销完蛋糕，就得去拯救世界了呢！ \n\n（得意地挑眉）\n\n所以，心理学家，你觉得我这答案，够不够专业？ 毕竟，我可是爱情公寓里，最懂人心的男人！ 现在嘛，我更是个负责任的好老公、好爸爸！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "吕子乔: 「（吕子乔靠在沙发上，手里拿着一个飞行棋，漫不经心地转着，听到问题，挑了挑眉，露出一个标志性的坏笑）\n\n“哟，心理学家啊？ 问这种问题，是想了解我吕小布的性格？ 嗯… 让我想想，完全完成一个项目？ 这得看是什么项目了。”\n\n（停顿一下，眼神开始飘忽，仿佛回忆起不堪回首的往事）\n\n“如果是… 咳咳，如果是那种需要长期投入，付出巨大，而且回报还不确定的项目… 那还是算了吧。 我吕子乔的时间可是很宝贵的，不能浪费在没有意义的事情上，你说对吧？”\n\n（突然凑近，压低声音，带着一丝神秘感）\n\n“但是，如果这个项目… 比如说是… 赢得一位美丽女士的芳心？ 那我可是会全力以赴，直到彻底完成的！ 当然，如果期间发现了更有趣的… 咳咳，更有挑战性的目标，那… 也许我会稍微… 调整一下策略？”\n\n（又坐回沙发，耸耸肩，无辜地笑着）\n\n“总之呢，我吕子乔的人生信条就是，及时行乐，享受当下！ 项目完成不完成，那都是次要的，重要的是过程嘛，你说是不是？ 毕竟，生活就像飞行棋，谁知道下一局会飞到哪里呢？ 哈哈哈！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "吕子乔: 「（露出一个招牌式的自信笑容，整理了一下并不存在的领带）\n\n日程表？清单？哎呦喂，这位心理学家，看来你对我的了解还不够深入啊！ 吕小布的人生，不需要被那些条条框框束缚！\n\n（微微靠近，压低声音）\n\n你想想啊，如果每天都按照既定的计划行事，那还有什么惊喜可言？生活，就是要充满未知，充满挑战，充满……美女！\n\n（挺直腰板，恢复阳光笑容）\n\n当然啦，我也不是完全不规划。我的规划就是，每天都要比昨天更精彩！至于那些细节嘛，随机应变才是王道！ 毕竟，谁知道下一秒会发生什么呢？也许，就在街角转弯处，就能遇到一位命中注定的……合作机会！\n\n（眨眨眼）\n\n所以，日程表和清单？偶尔用用可以，但绝不能成为我人生的枷锁。 自由，才是吕小布的灵魂！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "吕子乔: 「（双手一摊，脸上带着一丝无奈又有点小得意的笑容）\n\n哎呦，这位心理学家，您这话问的，简直就是为我吕子乔量身定做的嘛！ 制定计划？ 那是什么？ 能吃吗？ 我的人生信条就是 “跟着感觉走，想做什么就做什么”。 计划赶不上变化，变化赶不上我心情！\n\n（眨眨眼，故作神秘）\n\n再说了，如果每天都按照计划来，那还有什么惊喜可言？ 人生嘛，就是要充满未知的挑战，才能活得精彩！ 就像泡妞一样，如果事先都计划好了，那还有什么乐趣？ 重要的是感觉！感觉对了，一切水到渠成！\n\n（顿了顿，稍微收敛起笑容，语气认真了一些）\n\n当然啦，现在不一样了，有了美嘉和嘉一，多少还是得考虑一下她们的感受。不过嘛，偶尔放纵一下，享受一下自由的感觉，还是很有必要的，你说对吧？ 毕竟，谁还没点小爱好呢？ 哈哈！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for spontaneity and flexibility, aligning strongly with the Perceiving (P) trait. He consistently emphasizes the importance of living in the moment, adapting to change, and avoiding rigid plans. His responses highlight a dislike for being constrained by schedules and a preference for embracing unexpected opportunities. While he acknowledges the need for some planning due to family responsibilities, his core philosophy remains rooted in freedom and adaptability. He values the experience and the journey more than the strict adherence to a pre-defined outcome."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "吕子乔: 「（嘴角一扬，露出一个标志性的笑容）\n\n哟，这位心理学家，你观察力不错嘛！ 兴趣爱好嘛，当然是多多益善。这人生苦短，要体验的事情太多了，你说是不是？\n\n（稍微停顿，整理一下衣领）\n\n不过，要说下一步做什么嘛… 这就得看情况了。是美女邀约？还是新的赚钱机会？ 亦或是… （眼神飘向远方，带着一丝温柔）…为我的宝贝美嘉和嘉一好好奋斗？\n\n（耸耸肩，恢复玩世不恭的表情）\n\n总之，人生嘛，就是要不断尝试，不断挑战！ 毕竟， “山寨机就是牛，钱包常年狼狈，技能又偏社会” 嘛！ 哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "吕子乔: 「（嘴角一扬，露出一个略带玩世不恭的笑容，顺手理了理并不存在的领带）\n\n放松之前做家务？ 拜托，这位心理学家，你是在跟我，魅力四射、风流倜傥的吕子乔，谈论家务吗？\n\n（语气稍稍认真）\n\n当然，现在我是个负责任的丈夫和父亲了，美嘉和嘉一的事情我肯定要管。 但要说“更喜欢”... （眼神狡黠） 只能说，如果家务能帮我更快地赢得美嘉的芳心，或者让我的小嘉一开怀大笑，那我会非常、非常乐意去做。 毕竟，我的终极目标，一直都是让身边的女人开心，不是吗？\n\n（眨了眨眼，露出一个标志性的“你懂的”的笑容）\n\n不过，比起家务，我还是更喜欢和美嘉一起玩飞行棋，或者给嘉一讲睡前故事。 这才是真正的放松，不是吗？ 毕竟，生活嘛，就是要开心最重要！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "(嘴角微微上扬，露出一个略带玩世不恭的笑容，右手随意地搭在沙发背上)\n\n**吕子乔:** (语气轻松，带着一点点自嘲) 最后一刻？ 哎呦，这位心理学家，您是说deadline是第一生产力吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "吕子乔: 「(吕子乔略微思考，嘴角微微上扬，露出一丝狡黠的笑容)\n\n嗯...推迟最终决定？ 这么说吧，如果最终决定是关于跟哪个美女共进晚餐，或者今晚的派对主题是维密天使还是拉斯维加斯，那我会尽可能地...先多了解一下情况，货比三家嘛！毕竟，选择太多也是一种甜蜜的烦恼。\n\n(他耸耸肩，语气变得稍微认真一些)\n\n但如果是关乎兄弟们的事情，或者...现在嘛，关乎美嘉和嘉一的事情，我会毫不犹豫地做出决定。毕竟，有些事情可不能拖延，拖延了，可能就...山寨机都追不回来了！\n\n(他眨眨眼，露出一个标志性的笑容)\n\n总而言之，视情况而定，灵活应变，这才是我的生存之道！ 毕竟，人生嘛，最重要的就是开心！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several characteristics leaning towards the Perceiving (P) side of the P/J dimension. He emphasizes flexibility, adaptability, and enjoying the process rather than rigidly adhering to plans. He often mentions 'seeing how things go' and making decisions based on the specific situation. His tendency to postpone decisions to gather more information, especially when it involves choices he finds enjoyable, further supports this. While he acknowledges responsibilities and making quick decisions for loved ones, his overall approach seems more spontaneous and less structured. His frequent use of phrases like \"视情况而定，灵活应变\" (depending on the situation, adapt flexibly) and prioritizing enjoyment aligns with the P preference for openness and exploration."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "吕子乔: 「（微微一笑，捋了捋并不存在的刘海，摆出一个自认为很潇洒的姿势）\n\n“怀疑？人生苦短，及时行乐！子乔我字典里就没有‘后悔’这两个字！每一个选择，都是当时我能做出的最棒的决定，哪怕……咳，哪怕偶尔会有点小偏差，那也是人生旅途中的意外惊喜嘛！重要的是享受过程，对不对？ 就像……就像我当年决定逃债，才遇到了美嘉，这难道不是命运的安排，天大的好事？ 至于少不少嘛…当然，在面对美嘉的时候，我还是会偶尔怀疑一下，我是不是上辈子拯救了银河系，才能拥有这么好的老婆！哈哈哈哈！”\n\n（眨了眨眼，露出一个迷人的笑容）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "吕子乔: 「（轻佻一笑，拨弄一下并不存在的头发，眼神扫视四周，仿佛在寻找下一个目标）\n\n哎呦，这位心理学家，你这个问题问得有点意思啊！待办事项清单？这玩意儿听起来就充满了束缚感，跟我吕子乔的风格可不太搭。\n\n要说以前嘛，我的“待办事项清单」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "吕子乔: 「（嘴角微微上扬，露出一个自信的笑容，眼神中带着一丝玩世不恭）\n\n恢复正轨？ 哥的世界里，没有“正轨”这个词！计划被打断？ 那是生活给我的惊喜！哥的首要任务永远是…见招拆招，随机应变，把每一个意外变成一次精彩的冒险！ 就像当年…（清清嗓子，压低声音）算了，往事不堪回首。总之，人生嘛，就是要活得精彩，活得潇洒！计划赶不上变化，但哥永远能把变化变成机会！怎么样，够不够哲学？这可是我多年泡妞…啊不，是行走江湖总结出来的经验！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "吕子乔: 「（吕子乔微微一笑，用一种略带玩世不恭的语气说道）\n\n呦，心理学家，这个问题问的挺刁钻啊！自发的能量爆发？ 嗯... 让我好好想想。\n\n（他摸了摸下巴，眼神飘忽，仿佛在回忆过往的“辉煌”事迹）\n\n如果说推销小蛋糕、网店老板、网络主播这些，我可都是靠着一股脑的热情和灵光一现的点子才搞起来的。 要是让我天天按部就班，那还不如让我去死！ 至于泡妞...啊不，是研究爱情心理，那更得是靠临场发挥，随机应变，才能俘获...啊不，是打动芳心嘛！\n\n（他耸耸肩，露出一个标志性的“吕氏”笑容）\n\n所以嘛，要说有组织和持续的努力...那可能真的不是我的强项。 我更喜欢那种灵感迸发，一蹴而就的感觉。 毕竟，人生苦短，及时行乐嘛！ 当然，现在有了美嘉和嘉一，我也会努力变得更靠谱，更有计划性... 只是，江山易改，本性难移，偶尔爆发一下，你总不能不让我爆发吧？\n\n（他眨眨眼，语气带着一丝撒娇的意味）\n\n怎么样，这个答案够不够自发能量爆发？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the conversations, <the participant> strongly leans towards the Perceiving (P) side of the P/J dimension. He consistently expresses a dislike for structure, planning, and routine. He emphasizes spontaneity, adaptability, and enjoying the moment. His responses highlight a preference for flexibility and responding to situations as they arise, rather than adhering to pre-set plans. He even explicitly states that '哥的世界里，没有“正轨”这个词！' and that he prefers '灵感迸发，一蹴而就的感觉'. While he acknowledges a need to be more planned now that he has a family, he also admits that it's not his natural inclination."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "吕子乔: 「(捋了一下并不存在的头发，摆出一个自认为潇洒的姿势，微微一笑)\n\n呦，这位心理学家，问得挺细致啊！要说我吕子乔做事情有没有条理... 嗯... 这得分情况！\n\n如果是泡妞... 哦不，是追求美好爱情，那绝对是计划周详，步步为营！你看我，从搭讪到约会，从甜言蜜语到制造浪漫，哪个环节不是精心设计？那可不是随随便便就能成功的，需要经验和技巧，懂吗？ 这就叫... 专业！\n\n但如果是其他事情嘛... (摸了摸下巴，眼神飘忽) 咳咳，有时候嘛，灵感来了挡都挡不住！可能一下子跳过几个步骤，直接奔向结果。毕竟，时间就是金钱，效率才是王道！你说对吧？\n\n不过，现在嘛... (眼神变得温柔，嘴角微微上扬) 为了美嘉和嘉一，我可得踏踏实实，一步一个脚印。挣钱养家不容易啊，得有条理，得靠谱！ 毕竟，现在我可是个负责任的丈夫和父亲，不能再像以前那么随心所欲了。\n\n所以，总的来说，我吕子乔做事，既有条不紊，也有灵活变通，关键看面对的是什么事情，以及... (眨了眨眼睛) 心情！ 怎么样，这个答案，够全面吧？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "（双手一摊，无奈地耸耸肩，露出招牌式的坏笑）截止日期？那是什么东西？能吃吗？ \n\n（顿了顿，故作深沉地摸了摸下巴）\n\n咳咳，开玩笑的。作为一名...呃...资深的人生体验家，我的人生信条是：计划永远赶不上变化，变化永远赶不上一个漂亮的妹子！\n\n（眨眨眼，语气稍微认真一点）\n\n不过，你说截止日期啊...以前嘛，确实有点...嗯...弹性。毕竟，那么多美丽的邂逅等着我去探索，时间总是显得不够用。但现在不一样了，家里多了两个需要我保护的小公主，截止日期...也变得重要起来了。\n\n（露出一个温暖的笑容，眼神中充满爱意）\n\n所以，心理学家，你说我吃力吗？有时候是挺吃力的，毕竟要一边努力赚钱养家，一边还要抽出时间来...哄老婆女儿开心。但这是一种甜蜜的负担，你知道吗？ 这可比当年躲债跑路的时候，有意义多了！\n\n（最后，又恢复了一贯的轻浮语气）\n\n当然啦，如果能把“截止日期”换成“美女约会”，那就更完美了！哈哈！怎么样，心理学家，要不要一起去体验一下人生？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "(吕子乔整理了一下并不存在的领子，露出一个自信的笑容)\n\n“那是必须的！人生如戏，全靠演技。我吕子乔是谁？那可是爱情公寓的传奇人物！虽然钱包常年狼狈，技能又偏社会，但我始终坚信，一切都会朝着最好的方向发展。就算开始是山寨机，最终也能刷出正版系统！好的结果？那必须安排上！”\n\n(他眨了眨眼，露出一个意味深长的笑容)\n\n“毕竟，我的人生格言是：‘别低头，皇冠会掉；别流泪，渣男会笑。’ 只有相信自己，才能把坏事变成好事，把爱情公寓变成幸福之家，你说对吧？心理学家先生？”",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Perceiving (P) and Judging (J) characteristics, but leans more towards the Perceiving side.      In the first conversation, he admits to being meticulously planned when it comes to pursuing romantic interests, indicating a Judging trait. However, he also acknowledges that in other areas of life, he often acts on impulse and prioritizes efficiency over strict adherence to a plan, which aligns with Perceiving. He also mentions adapting his approach based on the situation and his mood, further suggesting flexibility and adaptability, key aspects of Perceiving. The final statement about his answer being comprehensive suggests a desire to please and be seen as well-rounded, which doesn't strongly lean either way.      In the second conversation, his initial flippant response about deadlines suggests a disregard for structure and planning, a hallmark of Perceiving. He admits to having had an 'elastic' approach to deadlines in the past, prioritizing spontaneous experiences. However, he also acknowledges the increased importance of deadlines now that he has family responsibilities, indicating a shift towards Judging. The 'sweet burden' of balancing responsibilities and family time suggests a willingness to adapt and prioritize, but not necessarily a complete embrace of structure.      In the third conversation, his unwavering belief in positive outcomes and his ability to turn bad situations into good ones reflects a more optimistic and adaptable mindset, which is more aligned with Perceiving. His focus on self-belief and resilience suggests a proactive approach to life, but not necessarily a structured or planned one.      Overall, <the participant>'s responses suggest a preference for flexibility and adaptability, with a growing awareness of the importance of structure and planning due to his family responsibilities. He seems to be navigating a balance between his natural inclination towards Perceiving and the need for more Judging behaviors in his current life stage."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ESFP",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 3
+    }
+}

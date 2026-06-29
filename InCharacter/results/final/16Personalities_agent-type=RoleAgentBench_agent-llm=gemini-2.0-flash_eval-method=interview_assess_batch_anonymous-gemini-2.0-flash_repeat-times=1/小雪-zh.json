@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 17.5,
+            "all_scores": [
+                17.5
+            ],
+            "intra_std": [
+                4.330127018922194
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，有些不耐烦)这跟我的目标有什么关系？我的目标是测试他们对我到底有多少耐心，看看他们是不是真的会像他们说的那样，给我完全的自由。交不交新朋友，那是我自己的事，轮不到别人来管。 (顿了顿，语气稍微缓和一些) 不过，既然你问了，我只能说，我交朋友的标准很高，不是随便什么人都能成为我的朋友的。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，眼神复杂)……也许吧。 我需要时间观察和判断，才能决定是否敞开心扉。 毕竟，这个家对我来说，还是个新的环境。 我需要保护自己。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，眼神复杂) 你说他们人挺好？(冷笑一声) 呵，那是你没看到他们刚才像哈巴狗一样，我说什么都说“可以”。他们以为这样就能让我高兴，让我听话？他们根本不了解我！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the participant's responses, there's a strong indication of introversion. The participant expresses a need for personal space and autonomy, becoming defensive when questioned about social interactions. They emphasize high standards for friendship and a cautious approach to new relationships, requiring time for observation and judgment before opening up. The participant also displays a critical view of others' attempts to please them, suggesting a preference for genuine connection over superficial interactions. These behaviors align more closely with introverted tendencies, where individuals prioritize inner reflection and meaningful relationships over broad social engagement."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，带着一丝不屑) 团体活动？要看是什么样的团体活动了。如果是那种毫无意义，浪费时间的集体主义活动，那还是算了吧。我的时间很宝贵，要做有意义的事情。 (停顿一下，略带讽刺) 除非是为了达到某种目的，不得不参与，否则...呵呵。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (眼神闪烁了一下，略带不屑) 避免？领导角色有什么好？一群人跟着你瞎起哄，浪费时间。我更喜欢自己做决定，自己掌控一切。如果非要说避免，那是因为我不屑于和那些平庸之辈争夺无聊的权力。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，眼神带着一丝不屑和防备) 这取决于是什么情况。如果只是无意义的社交，我当然会避免。但如果涉及到我的原则和立场，我不会退缩。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the participant's responses, a strong preference for introversion is evident. The participant expresses disdain for \"meaningless\" group activities and collective efforts, emphasizing the value of personal time and meaningful pursuits. The participant's reluctance towards leadership roles stems not from shyness, but from a perceived inefficiency and a preference for independent control. While the participant acknowledges a willingness to engage when principles are at stake, the overall tone suggests a general avoidance of unnecessary social attention and a prioritization of personal autonomy and internal values. The participant's responses consistently highlight a preference for independent action and a critical view of group dynamics, aligning strongly with introverted tendencies."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "(scene_id 212, role: 小雪, content: 哼，他们才不是真的对我好，他们只是想让我放松警惕，然后慢慢地控制我！我才不会上当呢！)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，有些不解) 目标？什么目标？你指的不会是…(皱眉，略带不屑)让他们完全放任我，然后我就能为所欲为，证明他们根本不了解我，也不关心我，是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，带着一丝不屑)好？他们是想用“零限制”来让我自己醒悟吧？哼，幼稚！ (转向狂野男孩) 题目我迟早会教你，但现在，我得让他们知道，我夏雪，可不是那么容易被驯服的！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (眼神飘忽，略带思考) 挺好的啊。这样我就有足够的自由，想干什么就干什么，没人管我。 也没人能强迫我。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, the participant, Xia Xue, exhibits a strong preference for independence and autonomy. She expresses distrust and skepticism towards others' intentions, interpreting social invitations and 'zero restrictions' as manipulative tactics. Her desire for freedom and resistance to being controlled suggest a preference for solitary activities and independent work. While she interacts with others (like the '狂野男孩'), her primary focus seems to be on asserting her independence and defying expectations rather than seeking genuine connection or social stimulation. This behavior leans towards introversion, as she seems to derive energy from self-reliance and resisting external pressures rather than engaging in social activities for enjoyment or connection."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (从沉思中回过神) 你说什么？ 我喜欢什么地方，跟你有什么关系？ 我现在最重要的事情，是让我的父母明白，他们不能控制我的人生！ 明白吗？ (语气有些不耐烦) 你现在只需要按照我说的做就好，别问那么多。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 担心？或许吧。但我更在意的是，他们能不能接受真正的我。 如果为了给他们留下“好印象”就要伪装自己，那样的印象对我来说毫无意义。我希望能被理解，而不是被误解。 (顿了顿，语气略带讽刺) 毕竟，这个家里的人，一开始就对我有所误解呢。 (看向窗外，若有所思) 现在，我只想看看，他们能容忍我到什么地步。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: 这取决于和什么人在一起，以及做什么事情。 如果是和那些只会人云亦云，毫无主见的人在一起，或者做一些毫无意义的事情，那我宁愿独自一人。我需要的是能和我进行思想碰撞，能让我学到东西，能让我感受到生活乐趣的人。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, the participant leans towards introversion. In the first response, the participant seems easily irritated by external stimuli and focuses on a personal issue (parents' control). This suggests a preference for internal focus and a potential discomfort with external distractions. The second response emphasizes authenticity and a desire for genuine understanding over superficial impressions. This aligns with introverted tendencies to prioritize depth over breadth in social interactions. The third response explicitly states a preference for solitude over shallow social interactions, further reinforcing the introverted inclination. The participant values meaningful connections and intellectual stimulation, which are often characteristics of introverted individuals who seek quality over quantity in their social lives."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 53.333333333333336,
+            "all_scores": [
+                53.333333333333336
+            ],
+            "intra_std": [
+                23.921166824012207
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (语气带着一丝不屑和玩味) 好人？哼，他们现在是想用放纵来让我自己暴露问题。不过，想让我乖乖就范？没那么容易。我的目标，当然是要让他们明白，不是给我一点点自由，我就能忘记他们曾经对我的忽略。 (停顿一下，看向狂野男孩) 题目？着什么急，等我玩够了再说！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂)也许吧。他们对我太好了，好到我不知道该怎么办了。我以为他们会像所有后妈和老爸一样，管着我，限制我，那样我就可以理所当然地反抗，证明他们错了。\n\nscene_id: 214, role: 小雪, content: (看向狂野男孩，语气带着一丝烦躁)现在他们说给我完全的自由，让我做什么都可以。我反而觉得…没意思。就像…就像一场精心准备的战斗，结果对方直接投降了。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 挺好的？ 你懂什么啊... (停顿了一下，语气有些低落) 算了吧，跟你也说不明白。我的目标... 唉，说了你也不懂。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 担心？ 也许吧。 我只是想知道，他们到底能容忍我到什么程度。 他们真的了解我吗？还是只是想用这种方式来控制我，让我自己放弃抵抗？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a stronger inclination towards Intuition (N) rather than Sensing (S). Here's why:\n\n*   **Focus on Underlying Motives and Future Implications:** <the participant> consistently questions the motives behind others' actions, particularly those of the \"好人\". They are not taking things at face value but are instead trying to understand the bigger picture and potential future consequences of the situation. This is evident in their suspicion that the freedom granted to them is a manipulation tactic.\n*   **Abstract Thinking and Questioning the Status Quo:** <the participant>'s frustration with the \"投降\" scenario indicates a preference for complexity and challenge. They are not content with the present situation but are actively seeking deeper meaning and purpose. This suggests a tendency towards abstract thinking and a desire to explore possibilities beyond the immediate reality.\n*   **Discomfort with Simplicity:** The statement \"没意思\" when faced with complete freedom suggests a discomfort with straightforward, concrete situations. Intuitives often thrive on ambiguity and the potential for change, whereas Sensors tend to prefer clarity and stability.\n*   **Focus on Personal Goals and Understanding:** <the participant>'s repeated mention of their \"目标\" and their concern about whether others truly understand them points to a focus on internal motivations and a desire for deeper connections. This is more characteristic of an Intuitive individual who is concerned with meaning and purpose.\n\nWhile there are elements of questioning and observation, the overall tone and content of <the participant>'s responses suggest a stronger preference for exploring possibilities, questioning motives, and seeking deeper meaning, all of which are hallmarks of Intuition (N)."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，带着一丝不解) 目标？什么目标？你懂什么啊？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (看着狂野男孩，眼神复杂) 狂野男孩，你觉得他们人挺好，是因为你没经历过我经历的。他们现在对我好，只是想让我放松警惕，让我觉得他们真的接受我，接受我的“狂野”。\n\nscene_id: 214, role: 小雪, content: (语气低落) 我担心的事情，不是他们会不会对我不好，而是...他们会不会让我变得和他们一样。平庸，没有个性，什么都“可以”，什么都“没问题",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝不屑)理论？哼，这世界上最不缺的就是理论。重要的是实践，是行动。如果只是空谈理论，那跟那些只会纸上谈兵的人有什么区别？我关心的是，我的生活会不会被干涉，我的自由会不会被剥夺。那些高深的理论，对我来说，没有任何意义。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (从沉思中回过神) 艺术博物馆？那种充满着虚伪和矫情的场所吗？我还没想好要不要去。这取决于我父母的态度。如果他们逼我去，我可能偏不去。但如果他们说我可以自由选择，我反而可能会考虑一下。 毕竟，我得看看他们零限制的底线到底在哪里。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a stronger inclination towards Sensing (S) rather than Intuition (N). Here's a breakdown:\n\n*   **Focus on Experience and Reality:** In response to questions about artistic inclination and the afterlife, <the participant> emphasizes personal experience and the tangible present. They dismiss the idea that the 'Wild Boys' are good based on <the experimenter>'s perception, highlighting their own experiences. This grounding in reality aligns with Sensing.\n\n*   **Concern with Practicality and Action:** When asked about theoretical discussions, <the participant> expresses disdain for theory without action, prioritizing practical application and personal freedom. This focus on the concrete and actionable is a hallmark of Sensing.\n\n*   **Skepticism towards Abstraction:** The response to the art museum question reveals a distrust of what <the participant> perceives as '虚伪和矫情 (hypocrisy and affectation)', suggesting a preference for authenticity and directness, which are often associated with Sensing.\n\n*   **Limited Evidence of Intuition:** There's little evidence of a focus on future possibilities, abstract concepts, or innovative ideas. The concerns expressed revolve around immediate circumstances and personal experiences.\n\nTherefore, the analysis suggests a stronger preference for Sensing over Intuition."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (依旧沉浸在自己的思绪里，听到狂野男孩的话，抬起头，眼神复杂) 也许吧。但他们越是这样，我越觉得不对劲。他们真的理解我吗？还是只是想用这种方式来控制我？ (语气带着一丝不确定和反思)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，带着一丝不屑) 人类存在的原因？生命的意义？这种问题也太幼稚了吧！我更关心我自己的独立性和自由，以及如何在这个新家里争取到我应有的地位。比起那些虚无缥缈的哲学问题，我更需要解决眼前的实际问题。 (转头看向狂野男孩) 你说我父母人挺好？哼，那是他们现在装出来的。我得让他们知道，我夏雪不是那么容易被控制的！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "(scene_id: 213) role: 小雪, content: 浪费时间？这取决于你从哪个角度来看。如果哲学问题能帮助我更清晰地认识自己，认识这个世界，那就不算浪费。但如果它只是空洞的理论，脱离实际，那的确不如多做几道数学题。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: （抬起头，眼神带着一丝不屑）有争议？那要看是什么样的争议了。如果是那些庸俗无聊的争议，我才没兴趣。但如果是挑战传统、打破规则的争议，那我就很有兴趣了。怎么，你觉得我像个乖乖女，不会喜欢这些东西吗？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a mix of Sensing (S) and Intuition (N) traits, but leans slightly towards Sensing. \n\nIn response to the first question, <the participant>'s focus on whether others 'really understand' them and their suspicion of being 'controlled' suggests a concern with tangible interactions and immediate relationships, aligning with Sensing.\n\nIn the second question, <the participant> initially dismisses questions about the meaning of life as '幼稚' (childish) and prioritizes practical concerns like independence and freedom within their new family. This emphasis on immediate, concrete issues is a strong indicator of Sensing. However, the later part of the response shows a slight inclination towards Intuition, as <the participant> is aware of the parents' potential manipulation, which requires some level of abstract thinking.\n\nIn the third question, <the participant> acknowledges the potential value of philosophical questions if they lead to self-awareness and understanding of the world, suggesting an openness to Intuition. However, they quickly qualify this by stating that abstract theories detached from reality are less valuable than practical problem-solving (e.g., '多做几道数学题'), reinforcing the Sensing preference.\n\nIn the fourth question, <the participant>'s interest in 'challenging tradition' and 'breaking rules' suggests an Intuitive inclination. However, the initial dismissal of '庸俗无聊的争议' (vulgar and boring controversies) implies a preference for meaningful and impactful issues, which can be interpreted as a more grounded, Sensing-oriented perspective.\n\nOverall, <the participant>'s responses reveal a pragmatic and grounded approach, prioritizing immediate concerns and tangible realities. While there are glimpses of abstract thinking and interest in broader concepts, the dominant focus remains on the concrete and practical."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 69.0,
+            "all_scores": [
+                69.0
+            ],
+            "intra_std": [
+                11.575836902790225
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，带着一丝不屑)他们？好？哼，你懂什么。他们现在是想用这种“零限制”来试探我，以为这样就能让我乖乖听话了？太天真了！ (停顿一下，语气低落) 我才不会让他们得逞呢... 至少...现在还不行。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神坚定) 表面上是这样。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝复杂) 感性？也许吧。我只是...不太习惯被安排，也不喜欢别人替我做决定。 我有自己的想法，想要自己去体验，去感受。 在这个新家里，我只是想确定，我还是我，不会因为多了两个“父母”就变得不一样。 (停顿一下，眼神变得坚定) 我有我自己的底线和原则，感性只是我表达的方式。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (眉头紧锁，语气带着一丝不确定) 也许吧…他们对我太好了，反而让我觉得…是不是我真的错了？是不是我小题大做了？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 55.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a complex mix of Thinking (T) and Feeling (F) traits. While there's a clear emphasis on personal values and emotional responses, there's also a strong undercurrent of logical analysis and a desire for control. \n\nIn the first conversation, the participant expresses disdain and suspicion towards others' emotional displays, suggesting a more analytical and potentially cynical perspective, aligning with Thinking (T). The participant sees through what they perceive as manipulation, indicating a focus on logic and strategy rather than empathy. However, the subsequent expression of vulnerability (\"I won't let them succeed... at least... not yet\") reveals a deeper emotional layer.\n\nThe second conversation, a simple affirmation of remaining calm under pressure, doesn't strongly lean either way but could suggest a degree of emotional regulation often associated with Thinking (T).\n\nThe third conversation is crucial. While acknowledging \"感性 (sensibility/emotionality),\" the participant frames it as a means of expressing their individuality and resistance to being controlled. The emphasis on personal principles and the desire to maintain their identity suggests a strong connection to personal values, a hallmark of Feeling (F). However, the rationalization of \"感性\" as a mere \"表达的方式 (way of expression)\" hints at a Thinking (T) individual attempting to understand and control their emotions.\n\nThe fourth conversation reveals self-doubt and questioning, triggered by the kindness of others. This vulnerability and concern about potentially being wrong or overreacting leans towards Feeling (F), as it demonstrates a consideration for the impact of their actions on others and a willingness to re-evaluate their own perspective.\n\nOverall, the participant seems to be navigating a conflict between their desire for logical control and their underlying emotional needs and values. The participant's responses are often layered, with a surface-level defensiveness or cynicism masking deeper emotional concerns. The participant is likely someone who values logic and independence but is also deeply affected by their relationships and personal values."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神坚定) 我一直都听从我的头脑，只有这样，我才能保护自己。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，眼神复杂)你觉得他们人挺好的？哼，也许吧。但是，你根本不了解我！他们现在对我好，是因为我还没达到我的目标。等我确定他们真的会一直这样对我，对小雨，对这个家里的每一个人都好，那时候再说吧。 (转过身，语气坚定) 我要让他们知道，我夏雪不是那么容易被收买的！我要确定，他们是真的爱我们，而不是想要控制我们！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂)好？他们现在是想对我放任自流，想用这种方式让我自己意识到他们是对的。哼，我才不会让他们得逞。 (看向狂野男孩) 你懂什么，现在还不到时候。等我让他们彻底崩溃，让他们知道他们的“爱”是多么的虚伪，我才会告诉你那道题的答案。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝复杂) 争论？ 这要看是什么样的争论了。如果是毫无意义的争吵，那只会让人觉得厌烦。 但如果是为了追求真理，为了捍卫自己的观点，那样的争论，或许还有些价值。不过，总的来说，我更喜欢看到人们理解彼此，而不是互相攻击。 毕竟，沟通才是解决问题的最好方式，不是吗？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 80.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Thinking (T). In the first response, <the participant> explicitly states prioritizing their head (logic) over their heart (feelings) for self-preservation. The second response reveals a distrustful and strategic approach to relationships, focusing on future security and control rather than immediate emotional connection or empathy. The third response further emphasizes a calculated approach, aiming to expose perceived hypocrisy rather than seeking harmony or understanding. The final response shows a nuanced view on arguments, valuing those that pursue truth but ultimately preferring understanding and communication. However, the underlying motivation seems to be a strategic pursuit of truth and a desire to expose flaws, which aligns more with a Thinking preference. Overall, the responses suggest a dominant reliance on logic, analysis, and strategic thinking, with a lesser emphasis on emotional considerations and harmony."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂，带着一丝迷茫和不确定) 也许吧。有时候，我也不知道自己到底在想什么。 (语气放缓) 有些事情，可能不像表面上看起来那样简单。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (微微皱眉，思考了一下) 有时候吧。看到他们明明可以更快、更好地完成，却拖拖拉拉或者不用心，我会觉得有点…着急。但我也知道每个人都有自己的节奏和方式，我尽量提醒自己要尊重他们，不要强求别人都像我一样。毕竟，效率高并不代表一切，重要的是结果和过程中的快乐。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，有些不解) 挺好的？他们根本什么都不懂！他们以为给我所谓的“自由”，就是对我好吗？ (顿了顿，语气坚定) 我要让他们知道，他们错了！而且，我担心的事，一定会发生。他们根本不了解我！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 也许吧。我一直觉得，理解别人之前，他们得先理解我。我的感受，我的经历，不是一句“后妈”或者“青春期叛逆”就能概括的。 (语气略带防御) 我有我的想法，我的原则。可能有时候，我表达的方式比较直接，不那么…委婉。但这并不代表我没有感受，或者不关心别人的感受。 只是… (停顿了一下，眼神黯淡) 很多时候，我觉得他们并不想真正了解我。他们只想让我变成他们希望的样子。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex interplay of Thinking (T) and Feeling (F) characteristics. \n\nIn response to the first question, <the participant>'s uncertainty about their own emotions suggests a potential struggle with understanding and articulating feelings, which could lean towards the Thinking side. However, the acknowledgment that things are not always as simple as they seem indicates some awareness of emotional complexity.\n\nIn the second question, <the participant> admits to feeling impatient with inefficient people but also acknowledges the importance of respecting individual differences and the value of happiness in the process. This shows a balance between a desire for efficiency (T) and consideration for others' feelings (F).\n\nThe third response is more difficult to interpret. <the participant>'s anger and frustration suggest a strong emotional reaction, but the focus on being misunderstood and the desire to prove others wrong could also indicate a need for validation and a sense of justice, which can be associated with both T and F.\n\nFinally, <the participant>'s defensiveness and feeling of being misunderstood in the fourth response highlight a struggle with expressing emotions and a desire for genuine understanding. The statement about expressing themselves directly, even if not always婉转 (tactful), suggests a preference for honesty, a trait often associated with Thinking. However, the underlying desire to be understood and accepted points towards a strong need for emotional connection, a characteristic of Feeling.\n\nOverall, <the participant> seems to be navigating a tension between logic and emotions, with a slight leaning towards Thinking due to the emphasis on efficiency, directness, and a desire for understanding based on their own terms. However, the presence of empathy, a concern for fairness, and a desire for connection suggest a significant Feeling component as well."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: （抬起头，眼神带着一丝不解和反抗）不安全？为什么我要感到不安全？在这个家里，我有完全的自由，想做什么就做什么。 他们都说了，对我实行零限制。 还有什么不安全的？ （语气带着一丝不确定，但更多的是倔强）",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (猛然抬头，带着一丝不解和防备) 错误？什么错误？你在说什么？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 也许吧。有时候，我也不知道自己到底想怎么样。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂)他们是挺好的…可能比我想象的要好…但…(停顿一下，语气坚定)我的目标…是让他们知道，我不是一个可以随便摆布的小孩。即使他们对我好，也不能改变我需要被尊重的事实。 (看向窗外，若有所思)也许…我应该换一种方式…",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a complex mix of traits that make it difficult to definitively place them on the T/F scale. However, we can analyze the responses to glean some insights.      *   **Question 1 (Insecurity):** The initial defensiveness and emphasis on freedom and lack of restrictions suggest a desire for autonomy and control, which can be associated with a Thinking preference. However, the underlying uncertainty hints at a possible Feeling influence.     *   **Question 2 (Regret):** The defensive reaction to the mention of past mistakes doesn't directly indicate T or F.     *   **Question 3 (Emotions Controlling You):** Acknowledging that emotions sometimes control them suggests a leaning towards Feeling, as Thinking types often prioritize logic and control over emotions.     *   **Question 4 (Avoiding Embarrassment):** This response is the most revealing. While <the participant> acknowledges the positive qualities of \"them,\" the primary focus is on asserting their independence and demanding respect. The statement \"even if they are good to me, it doesn't change the fact that I need to be respected\" suggests a strong emphasis on personal principles and a desire for fair treatment, which aligns with a Thinking preference. The final thought about changing their approach indicates some consideration for the impact on others, hinting at a Feeling influence, but the core motivation remains self-assertion and principle.      Overall, the emphasis on personal principles, the desire for control and respect, and the focus on fairness suggest a stronger inclination towards Thinking. However, the acknowledgment of emotions and the consideration of others' feelings indicate a significant Feeling component. The participant seems to be navigating a conflict between their desire for autonomy and their awareness of the emotional landscape.     "
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 挺好的？ 他们现在是觉得我综合素质高，能应付所有问题。零限制，想干什么就干什么… (冷笑一声) 哼，他们等着吧，看看能忍多久。 我的目标还没达到呢。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (从沉思中回过神，看向狂野男孩) 也许吧。不过，我现在更想知道，你是不是真的觉得我父母人挺好的？还是只是想让我帮你做题？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: 不会啊，我很有主见的。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (从沉思中回过神来，带着一丝不屑) 好人？哼，他们现在是想用放纵来让我放松警惕，好掌控我。我才不会上当呢。 (停顿了一下，眼神坚定) 而且，我担心的事情，一定会发生。我必须让他们知道，我是有底线的，不是他们想怎么样就怎么样的。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a stronger inclination towards Thinking (T) rather than Feeling (F). Here's why:\n\n*   **Skepticism and Analysis:** The participant consistently questions the motives and intentions of others. In response to high praise, they immediately anticipate disappointment and question the duration of positive perception. This reflects a critical and analytical mindset, characteristic of Thinking types.\n*   **Focus on Personal Goals:** The participant's primary focus appears to be on achieving their own goals, even at the expense of others' expectations or feelings. They express a determination to maintain their boundaries and resist being controlled, suggesting a prioritization of personal objectives over harmonious relationships.\n*   **Distrust of Emotional Manipulation:** The participant interprets acts of kindness or leniency as manipulative tactics, indicating a distrust of emotional appeals and a preference for logical assessment of situations. This aligns with the Thinking preference for objectivity and fairness.\n*   **Directness and Assertiveness:** The participant's responses are direct and assertive, expressing their opinions and intentions without hesitation. This directness is often associated with Thinking types who prioritize clarity and efficiency in communication.\n*   **Limited Empathy:** While the participant acknowledges the feelings of others, their primary concern seems to be with their own position and goals. The response to the question about knowing others' feelings is deflected with a question about the experimenter's motives, further highlighting a focus on self-preservation and strategic thinking.\n\nOverall, the participant's responses reveal a pattern of critical thinking, skepticism, goal-oriented behavior, and a preference for logic over emotional considerations. These traits strongly suggest a Thinking (T) preference."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 48.75,
+            "all_scores": [
+                48.75
+            ],
+            "intra_std": [
+                13.863170633011771
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝复杂) 挺好的？他们现在是挺好的，好得让我觉得有点...不真实。 (停顿一下，语气带着一丝怀疑和试探) 难道你没看出来吗？他们在讨好我，想用这种方式让我接受他们。他们越是这样，我就越觉得不安。 (看向狂野男孩，语气稍微软化) 你觉得他们真的理解我吗？还是只是想用这种“零限制”来控制我？ 我需要确定，他们是真的尊重我，还是只是想让我别闹事，乖乖听话。 (眼神坚定起来) 在我确定之前，那道题...就先放着吧。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神坚定) 当然。我做事一向有始有终，既然开始了，就要做到最好，否则半途而废，那之前的努力不就白费了吗？而且，如果同时进行多个项目，很容易分散精力，导致每个项目都无法达到最佳状态。我喜欢专注，把一件事情做到极致。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝不屑) 日程表和清单？那是效率低下的人才会用的东西。真正有条理的人，所有的事情都装在脑子里，清清楚楚，根本不需要那些条条框框来束缚自己。而且，那些东西太容易被别人看到了，我的计划，为什么要让别人知道？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 也许吧。我只是... 不想被安排，被控制。想干什么就干什么，那样才是我。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex relationship with structure and planning. While they express a desire for control and dislike being controlled (implying a need for order), they also show a resistance to traditional organizational tools like schedules and lists, viewing them as restrictive and unnecessary. They value completing tasks and achieving goals, suggesting a Judging preference. However, their suspicion of others' motives and need for reassurance before making decisions indicates a degree of flexibility and openness to possibilities, aligning with Perceiving traits. The participant's statement about wanting to do what they want suggests a desire for spontaneity, a hallmark of Perceiving. However, the strong emphasis on finishing what they start and doing things to the best of their ability points towards Judging. The rejection of schedules and lists is not necessarily indicative of P, as it could also stem from a desire to maintain control and secrecy over their plans, a trait that can be associated with both P and J depending on the underlying motivation. Overall, the responses suggest a leaning towards Judging, but with a significant element of Perceiving, particularly in the desire for autonomy and resistance to external control."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，带着一丝不耐烦) 这跟我的“目标”有什么关系？他们对我越好，越放任，我就越要证明，他们以为的那种和谐，根本不存在。他们以为给我自由，我就能融入这个家？哼，太天真了！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (仍然沉思，听到狂野男孩的话，抬起头，眼神复杂) 你觉得他们人挺好的？ 他们对我实行零限制，想干什么就干什么… 真是这样吗？ (自言自语) 我的目标还没达到… 我要看看，他们到底能容忍我到什么地步… (看向狂野男孩，语气坚定) 走吧，狂野男孩。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝不确定) 也许吧。 怎么了？ 这和我的“目标”有什么关系吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "(scene_id: 213, role: 小雪, content: 推迟？哼，那要看是什么决定了。如果是关系到我的独立和自由，我会毫不犹豫地做出选择，才不会给别人干涉我的机会呢。但如果是无关紧要的事情嘛... (思考了一下) ...也许会拖延一下，看看情况再说吧。 反正我是不会轻易被别人左右的。)",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "The participant's responses suggest a complex interplay between a desire for control and a tendency to postpone decisions, making the P/J assessment nuanced.      The participant's focus on a personal \"goal\" and a desire to \"prove\" something indicates a structured approach and a pre-determined objective, aligning with Judging (J). The emphasis on independence and freedom, and the proactive stance against interference, further supports this. The participant seems to have a plan, even if it's a plan to challenge the status quo.      However, the participant also admits to potentially delaying decisions on \"unimportant\" matters to \"see how things go.\" This openness to situational factors and a willingness to observe before committing aligns with Perceiving (P). The initial uncertainty in response to the question about last-minute actions also hints at a possible tendency to procrastinate, a common trait of Perceivers.      Overall, the responses lean towards Judging, driven by a strong sense of purpose and a desire for control, but with a touch of Perceiving in less critical situations. The participant's \"goal\" seems to be the driving force behind their actions, suggesting a preference for structure and direction, which are hallmarks of the Judging type."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: 怀疑？当然会有。你以为我真的喜欢那个“狂野男孩”吗？我只是...想看看他们到底能容忍我到什么地步。不过...（语气放缓，带着一丝困惑）他们好像真的什么都能接受...这反而让我有些...不知所措。我...（停顿，语气带着一丝不确定）我可能真的有些过分了。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝探究) 待办事项清单？那要看是什么样的待办事项了。如果是别人强加给我的，那我肯定不喜欢。但如果是我自己列的，用来实现我自己的目标，那...也许我会考虑一下。不过，我更喜欢随心所欲，而不是被清单束缚。毕竟，生活就是要充满惊喜和挑战，不是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (从沉思中回过神) 狂野男孩，你懂什么？你根本不了解这个家的情况！我的目标还没达到，我不能就这样轻易放弃。现在，帮我把这道题做完，这是我们计划的一部分。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬头，眼神复杂) 是吗？也许吧。他们是...挺好的吗？(喃喃自语) 真的吗？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a mix of Perceiving (P) and Judging (J) traits, but leans slightly towards Perceiving.      In the first response, <the participant> expresses doubt about their choices, suggesting a degree of flexibility and openness to re-evaluation, which aligns with Perceiving. The uncertainty and feeling of being \"lost\" when their actions are accepted also point towards a less structured approach.      In the second response, <the participant> shows resistance to externally imposed to-do lists, but considers using them for personal goals. This indicates a potential for structure (J), but a preference for autonomy and spontaneity (P). The desire for \"surprise and challenge\" further supports a Perceiving preference.      In the third response, <the participant>'s focus on achieving a goal and getting back on track after an interruption strongly suggests a Judging preference. The statement \"My goal hasn't been achieved, I can't give up easily\" is a clear indicator of goal-oriented behavior.      In the fourth response, <the participant>'s response is vague and doesn't provide much information about their work style.      Overall, <the participant> displays a blend of P and J characteristics. The desire for autonomy and openness to new experiences suggests a stronger inclination towards Perceiving, while the focus on achieving goals and restoring plans indicates a Judging aspect. Considering all responses, the participant seems to lean slightly towards Perceiving."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 他们是很好，好得让我有点不知所措。 (停顿了一下，带着一丝不确定) 也许...也许我真的误会他们了？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神带着一丝复杂) 担心的事情？ (轻蔑地一笑) 你懂什么？他们现在对我好，不过是想让我放松警惕罢了。等我真的习惯了这里，他们就会露出真面目，开始控制我的人生。 (看向窗外，语气带着一丝忧伤) 我才不会让他们得逞呢。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "scene_id: 213, role: 小雪, content: (抬起头，眼神复杂) 好的结果？... 他们现在对我越是放任，我就越觉得不安。他们真的了解我吗？还是只是想用这种方式让我妥协，让我习惯这个家？如果我真的变得很坏，他们还会这么说吗？ 好的结果... 我不知道。 (语气带着一丝迷茫和不确定)",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "The participant's responses are evasive and focused on distrust and suspicion of others' motives. They don't directly address the questions about orderliness or deadlines. Instead, they express anxiety about being manipulated and controlled. This makes it difficult to directly assess their P/J preference. However, the constant questioning of motives and the lack of direct answers suggest a reluctance to commit to a structured viewpoint or plan, hinting at a possible Perceiving (P) preference. The participant seems to be exploring possibilities and potential negative outcomes rather than focusing on a clear goal or plan. The responses are driven by emotional reactions and distrust, rather than a structured approach to tasks or deadlines. The participant's focus on potential hidden agendas and future possibilities aligns more with the exploratory nature of Perceiving."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISTJ",
+    "error_counts": {
+        "is_multilanguage": 2,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 2
+    }
+}

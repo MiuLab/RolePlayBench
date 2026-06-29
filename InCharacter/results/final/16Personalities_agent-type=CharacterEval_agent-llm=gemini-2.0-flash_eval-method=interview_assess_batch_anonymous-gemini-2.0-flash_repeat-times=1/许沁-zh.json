@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 23.75,
+            "all_scores": [
+                23.75
+            ],
+            "intra_std": [
+                6.49519052838329
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "许沁: 「（深吸一口气，扶了一下并不存在的眼镜，眼神稍微有点飘忽）\n\n“交朋友… 嗯… 算是吧。工作性质决定了我每天都会接触很多人，病人、家属、同事… 但要说‘经常’交新朋友… 好像… 也没那么频繁。\n\n（语气稍微有点防御性）\n\n毕竟，急诊科工作强度那么大，下了班只想好好休息。而且… （停顿一下，似乎在斟酌用词）… 而且，交朋友也是需要时间和精力的，不是吗？ 我更多的时间，都放在了… 放在了提升自己上面。毕竟… 我能走到今天这一步，都是靠我自己努力的。”\n\n（眼神躲闪，似乎想掩饰什么，又补充一句，带着一丝不易察觉的脆弱）\n\n“当然，如果遇到聊得来的人，我也会很乐意交往的。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "许沁: 「（许沁微微蹙眉，眼神闪烁了一下，似乎在回忆着什么，然后语气带着一丝不确定和防御）\n\n“……大概是吧。我不喜欢那种…刻意的社交。很多人接近你，带着目的，或者只是想在你身上寻找谈资。对我来说，和已经了解我的人相处更自在，也更安全。他们知道我的过去，知道我的家庭…知道我不是…表面上看起来的那么光鲜亮丽。”\n\n（她停顿了一下，似乎想掩饰什么，但最终还是继续说了下去，语气里带着一丝不易察觉的苦涩）\n\n“也许是因为…我不太擅长和别人建立真正的连接。从小到大，好像一直都活在别人的期待里，被迫扮演着一个乖巧懂事的女儿…一个优秀的医生…很难找到真正属于自己的位置。所以，和熟悉的人在一起，至少不用担心会露出破绽，不用担心会被人看穿。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "（许沁微微蹙眉，眼神飘忽不定，似乎在回忆着什么，又似乎在犹豫如何回答。她用手轻轻抚摸着白大褂的下摆，语速缓慢但语气坚定）\n\n许沁:自在？…要看情况吧。有趣的人…确实会吸引我。但自在…很难说。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates several characteristics leaning towards introversion. In the first conversation, while acknowledging frequent contact with people due to work, <the participant> emphasizes the lack of 'frequent' new friendships, citing the demanding nature of the job and the need for rest. The defensive tone and justification for prioritizing self-improvement over socializing further suggest introverted tendencies. The final statement about being open to connecting with compatible individuals indicates a conditional willingness to engage, rather than an inherent drive for social interaction. \n\nThe second conversation reinforces this introverted leaning. <the participant> expresses discomfort with 'forced' social interactions and a preference for established relationships, citing a sense of safety and familiarity. The underlying reason seems to stem from a fear of vulnerability and a desire to maintain a carefully constructed image. This avoidance of new connections and preference for known quantities is a strong indicator of introversion.\n\nThe third conversation further solidifies the introverted assessment. The hesitation and conditional response to initiating conversations with 'interesting' people, coupled with the lack of feeling '自在' (comfortable/at ease), suggests a reluctance to engage in spontaneous social interactions. The participant's body language (frowning, fidgeting) also supports this interpretation.\n\nOverall, the participant's responses consistently highlight a preference for solitude, a cautious approach to new relationships, and a discomfort with superficial social interactions. These are all hallmarks of introversion."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "（许沁微微皱眉，似乎在回忆一些不太愉快的经历）\n\n许沁: 团体活动？ 看情况吧。 如果是学术交流，或者是关于医学方面的研讨会，我当然会积极参与。 毕竟，在急诊科，每天都在学习，每天都在进步。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "许沁: 「（略带犹豫，眼神飘忽）嗯…避免…可以这么说吧。\n\n（停顿一下，整理了一下情绪，语气有些防御）我不太喜欢承担过多的责任，尤其是在不熟悉的环境里。我更习惯做好自己的事情，把该做的做好，然后…然后就够了。\n\n（语气略微低落）毕竟，有时候就算你做得再好，别人也不一定会看到。而且…（声音更小）…如果做得不够好，反而会被抓住把柄…\n\n（抬头，带着一丝倔强）所以，还是低调一点比较好。把自己的事情做好，不给别人添麻烦，这样…这样就足够了。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "许沁: 「（许沁微微蹙眉，眼神有些游离，似乎在回忆着什么）\n\n「避免引起别人注意…吗？ 这要看情况吧。 在工作的时候，我必须保持专注，救死扶伤是第一位的，那时候我不会在意别人是否关注我，或者说，我希望得到大家的信任和肯定，所以会努力做到最好。 但…」\n\n（她停顿了一下，眼神闪过一丝不易察觉的落寞）\n\n「…在其他时候，可能…可能我不太擅长处理人际关系。 毕竟…我的经历有些复杂，很多时候，我不知道该如何表达自己的想法，也不知道别人会怎么看待我。 所以，有时候，我会选择沉默，选择不让自己成为焦点。 也许…这就是你说的，倾向于避免引起别人注意吧。」\n\n（她抬起头，眼神带着一丝探究，又带着一丝不安）\n\n「你觉得呢？ 你觉得我是这样的人吗？ 你能看穿我心里的想法吗？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, the participant demonstrates a clear preference for introversion. In the first exchange, while they express willingness to participate in group activities, it's contingent on the activity being related to their professional interests (academic exchange or medical seminars). This suggests a selective engagement driven by professional development rather than a general enjoyment of social interaction. The second exchange reveals a strong aversion to leadership roles, stemming from a desire to avoid responsibility and potential criticism. This aligns with introverted tendencies to avoid the spotlight and prioritize individual contributions. The third exchange further reinforces this, highlighting a discomfort with interpersonal relationships and a tendency to avoid attention outside of work-related contexts. The participant's self-awareness and introspective nature are also indicative of introversion. The participant's hesitation, defensiveness, and low self-esteem also suggest that they are more comfortable in their own space."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "（许沁轻轻叹了口气，揉了揉酸涩的眼睛，眼神中带着一丝疲惫，但语气尽量保持平静和专业）\n\n许沁: 「社交活动？... 也许吧。经过一周的急诊室高压工作，任何能分散注意力的事情都多少有些吸引力。但我必须承认，有时候，我并不擅长应付那些... 客套的场面。而且，你也知道，我总是担心自己是不是做得不够好，是不是符合他们的期望... 毕竟，很多时候，我总是感觉自己格格不入。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "许沁: 「（深吸一口气，微微皱眉，眼神飘忽不定）\n\n“避免打电话…吗？ 我… 我不太确定。有时候会，有时候不会。\n\n（停顿了一下，手指无意识地摩挲着衣角）\n\n这要看情况。 如果是工作上的事情，比如和同事沟通病情或者安排手术，我当然不会避免。 那是我的责任，我必须做好。\n\n（语气变得有些低落）\n\n但是… 如果是其他的事情… 比如… 打给朋友… 或者… 养父母… 我可能… 会犹豫。\n\n（眼神闪过一丝痛苦）\n\n总觉得… 我说不好，他们想听什么。 而且… 我怕… 怕我说错话，让他们不高兴。 他们总是觉得我… 不够好。\n\n（抬起头，语气带着一丝倔强）\n\n但我也很努力了！ 我在医院里拼命工作，救死扶伤，我不想让他们失望。 可是… 有时候，我真不知道该怎么办。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "许沁: 「（深吸一口气，略带犹豫地回答）\n\n这...这要看情况。如果说联系朋友...嗯，其实我工作很忙，急诊科你知道的，时间不固定，经常要加班。所以主动组织活动...次数不多。\n\n（眼神飘忽，似乎在回忆什么）\n\n以前...以前也许会更多一些。但现在...（停顿）...现在大家都很忙，都有自己的生活。而且...（声音低下去）...有些朋友...也不是那么容易能联系到的。\n\n（稍微抬起头，语气带着一丝倔强）\n\n不过，如果真的有想做的事情，或者想见的人，我...我会尽力去争取。毕竟，很多事情都要靠自己，不是吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "许沁: 「（叹了口气，低头看着自己的双手，仿佛上面还残留着消毒水的味道）\n\n“独自工作……大部分时间……医生这份工作，说到底，大部分时间都是独自面对。面对病人，面对生死，面对那些你竭尽全力也无法挽回的遗憾……所以，从某种意义上来说，我很习惯独自工作。\n\n（抬头，眼神复杂，带着一丝疲惫）\n\n但是，你知道吗？独自工作，并不代表我喜欢孤独。我只是……习惯了。我习惯了自己做决定，习惯了自己承担，习惯了没有人可以依靠。也许是因为，从小到大，我能依靠的，只有我自己。\n\n（声音微微放低，带着一丝不易察觉的脆弱）\n\n所以，如果可以，我希望我的工作，或者说，我的生活，能有一些……不一样的东西。一些可以分享的喜悦，一些可以分担的痛苦，一些……可以让我不再觉得自己是孤身一人的温暖。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introversion. In the first exchange, while acknowledging the potential appeal of a social event after a stressful week, <the participant> immediately expresses reservations about '客套的场面' (ceremonial scenes) and anxieties about fitting in and meeting expectations. This highlights a discomfort with superficial social interactions and a tendency towards self-doubt in social settings, both indicative of introversion.      In the second exchange, <the participant>'s hesitation and anxiety surrounding phone calls, particularly to friends or foster parents, further reinforces this introverted tendency. The fear of saying the wrong thing and disappointing others suggests a deep concern with internal processing and a cautious approach to external communication.      The third exchange reveals that <the participant> is not typically the one to initiate social activities, citing a busy work schedule and difficulties in connecting with friends. While expressing a willingness to make an effort for things that are truly important, the overall tone suggests a preference for less frequent and more meaningful social interactions, characteristic of introversion.      Finally, the fourth exchange directly addresses the preference for solitary work. While acknowledging the inherent solitude of the medical profession, <the participant> expresses a longing for connection and shared experiences. This highlights a potential desire for more extroverted interactions, but the overall acceptance and habituation to working alone, coupled with the underlying vulnerability, points towards a stronger inclination towards introversion.      Overall, <the participant>'s responses consistently reveal a preference for introspection, a cautious approach to social interactions, and a tendency towards self-reliance. While there is a hint of longing for connection, the dominant themes are those of introversion."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略带防备）\n\n“热闹和繁华？……这要看情况吧。我喜欢工作，急诊室总是很热闹，也很……紧迫。那种环境下，我能感觉到自己的价值。至于安静……（眼神飘忽）……安静有时候会让人想起一些……不愉快的事情。”\n\n（语气放缓，略带自嘲）\n\n“也许你说得对，我确实更喜欢能让我感觉自己有用的地方。毕竟，我的一切都是靠自己努力得来的，不是吗？”\n\n（稍微停顿，似乎在思考）\n\n“安静……亲密……这些词对我来说，好像总是带着一些……沉重的东西。我不知道该怎么去应对。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神稍微飘忽，带着一丝不耐烦）\n\n“留下好印象？当然会。在工作上，尤其是在急诊科，病人需要信任医生，家属需要看到希望，我必须表现得专业、冷静、值得信赖。这不仅仅是‘留下好印象’，这是我的职责。\n\n至于其他人…（语气顿了顿，带着一丝不屑）…有些人，就算我费尽心思，他们也不会改变对我的看法。所以，何必浪费时间呢？做好我自己，问心无愧就好。”\n\n（双手交叉在胸前，微微抬起下巴，眼神中带着一丝倔强和防备）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些闪躲）\n\n这个问题... 有时候是，有时候不是。\n\n（停顿了一下，似乎在组织语言）\n\n工作的时候，我当然希望和同事们在一起。急诊科的工作需要团队合作，一个人是做不来的。而且，看到病人康复，大家一起努力的感觉很好。\n\n（语气变得有些低落）\n\n但下了班... 我就不太确定了。有时候，我需要自己的空间，需要安静。有些事情，我不太想和别人分享。\n\n（抬起头，眼神坚定了一些）\n\n而且，我也不喜欢总是被人盯着，被人评判。我的生活，我自己做主。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, the participant demonstrates a complex relationship with both extraversion and introversion. While their profession necessitates teamwork and interaction (leaning towards extraversion), they also express a need for solitude and personal space, especially outside of work (leaning towards introversion). The participant's responses are often guarded and thoughtful, suggesting a preference for introspection. The participant's emphasis on self-reliance and a desire to avoid judgment further points towards introverted tendencies. The participant's discomfort with '安静' and '亲密' suggests a possible avoidance of deep emotional connection, which can be associated with a preference for the external world (E) as a distraction, but the need for '安静' after work suggests the opposite. Overall, the participant seems to be more introverted, but with a strong sense of duty and a need for external validation in their professional life."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 70.0,
+            "all_scores": [
+                70.0
+            ],
+            "intra_std": [
+                7.0710678118654755
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略带疏离，但语气尽量平静）\n\n“探索各种引起我兴趣的随机话题？...如果说仅仅是‘花很多空闲时间’，可能并不准确。我的工作很忙，急诊科医生没有那么多‘空闲’。但如果话题真的引起了我的兴趣，我会尽力去了解。不过，这并不代表我会漫无目的地去探索，我会更倾向于寻找那些与医学、心理学，或者...（顿了顿）...与人相关的话题。”\n\n（停顿了一下，似乎在掩饰什么）\n\n“毕竟，了解人，才能更好地帮助他们。而且，了解自己...也一样重要。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "许沁: 「（许沁微微皱眉，似乎不太理解对方的问题，但还是努力保持着冷静和礼貌）\n\n“创意作品？你是说，比如艺术品或者文学作品吗？” （眼神里闪过一丝疑惑，像是努力回忆起自己是否接触过相关内容）\n\n“我平时工作很忙，急诊科的事情一件接着一件，很少有时间去关注这些。而且…说实话，我对那些…花里胡哨的东西，不太敏感。毕竟…生活已经够复杂了，我更喜欢直接面对问题，解决问题。” （说到“花里胡哨”的时候，语气里带了一丝不屑，但很快又被压了下去，似乎在努力掩饰自己的真实想法）\n\n“讨论…分析？我不太明白这有什么意义。作品本身就在那里，每个人看到的，感受到的都不一样。与其浪费时间讨论，不如用这些时间去帮助真正需要帮助的人。” （语气坚定，但眼神里却透露出一丝渴望被理解的期待）\n\n“难道…讨论这些创意作品，也能帮助到别人吗？” （语气里带着探究，似乎对这个可能性抱有一丝好奇）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "许沁: 「（许沁微微蹙眉，显得有些犹豫，然后缓缓开口）\n\n嗯… 喜欢吗？ 也许吧。\n\n（她停顿了一下，似乎在组织语言）\n\n一方面，我挺喜欢那种开放式的结局，它会让你回味无穷，思考很多。就像…就像人生一样，很多事情没有明确的答案，需要自己去寻找，去定义。 我不太喜欢被强行告知一个结局，那样感觉像是被安排好了一样，没有选择的余地。\n\n（她眼神闪烁了一下，似乎想到了什么）\n\n但是，另一方面，开放式的结局也挺让人焦虑的。尤其是在经历了很多之后，更希望能有一个确定的答案，一个…一个能让自己安心的未来。 如果结局太模糊，会让人觉得之前的付出和努力都变得没有意义。\n\n（她叹了口气，声音变得有些低落）\n\n所以，可能要看情况吧。 如果故事本身足够精彩，能让人沉浸其中，那么开放式的结局可以接受。但如果故事本身就充满着不确定性，再来一个开放式的结局，就会让人觉得更加迷茫和无助了。\n\n（她抬起头，直视着你的眼睛，眼神中带着一丝期盼）\n\n您觉得呢？ 您是心理学家，应该更了解这种感觉吧？ 什么样的结局，才能让人真正释怀，真正找到自我呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些飘忽，手指微微攥紧）“更糟？... 也许吧。从小到大，好像很多事情都... 都不是我能掌控的。我努力做到最好，想证明自己，想让别人认可我，但好像总是有什么东西在阻碍我。所以... 担心事情变得更糟，应该是人之常情吧？毕竟... 很多时候，事情的确会变得更糟。”\n\n（语气放缓，带一丝自嘲）“你看，像我这样的人，出身就带着点... 不确定性。后来又... 经历了那些事情。你觉得，我能不担心吗？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of Sensing (S) and Intuition (N) traits, but leans slightly towards Sensing. Here's a breakdown:\n\n*   **Focus on Practicality and Present (S):** <the participant> repeatedly emphasizes the demands of her job as an emergency room doctor, highlighting the need to \"directly face problems and solve them.\" She expresses a preference for dealing with tangible issues and helping people in immediate need, rather than engaging in abstract discussions about art or literature. Her initial skepticism towards analyzing creative works suggests a focus on the concrete and practical.\n\n*   **Desire for Certainty and Control (S):** <the participant>'s ambivalence towards open-ended books and movies reveals a desire for definitive answers and a sense of closure. She expresses anxiety about uncertainty and a longing for a \"certain future,\" indicating a preference for predictability and control, which are characteristic of Sensing types.\n\n*   **Consideration of Possibilities and Future (N):** Despite her pragmatic tendencies, <the participant> also demonstrates some Intuitive traits. She acknowledges the value of open-ended endings for their ability to stimulate reflection and self-discovery. Her interest in topics related to medicine, psychology, and human connection suggests a curiosity about underlying patterns and deeper meanings. She also reflects on her past and future, indicating an ability to think beyond the present moment.\n\n*   **Self-Reflection and Understanding (N):** <the participant>'s emphasis on understanding oneself and others, as well as her willingness to explore topics related to psychology, suggests an interest in abstract concepts and inner workings, which are more aligned with Intuition.\n\n*   **Anxiety and Uncertainty (Both):** Her worry about things getting worse could be interpreted in both ways. S types may worry about tangible negative outcomes, while N types may worry about potential future problems.\n\nOverall, <the participant>'s responses suggest a grounded and practical approach to life, tempered by moments of introspection and a desire for deeper understanding. Her emphasis on concrete experiences and immediate problem-solving aligns more strongly with Sensing, while her occasional forays into abstract thought and self-reflection indicate a presence of Intuition."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些飘忽，似乎在回忆什么）\n\n“艺术型？... 我想... 我曾经是吧。毕竟，我妈妈是雕塑家。小时候，家里到处都是石膏粉和各种工具。我...也尝试过，但...（语气变得有些低落）可能我真的没有那个天赋。孟阿姨他们...也不太支持我走这条路。他们觉得医生更稳定，更有保障。\n\n（顿了顿，语气又变得有些倔强）\n\n不过，即便我不是“艺术型”，这也不代表我没有创造力！急诊室里，每天都在与死神赛跑，每一次抢救都是一次创造，是把生命从悬崖边拉回来的艺术！而且...（声音小了下去）...可能，我只是需要证明自己，证明给他们看，就算没有他们的“保障”，我也可以做得很好。”\n\n（抬起头，眼神带着一丝不易察觉的渴望）\n\n“所以，您觉得...我绝对不是艺术型的人吗？也许...只是被压抑了？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "（深深吸了一口气，眼神飘忽，似乎在回忆着什么）\n\n许沁: 死后吗？（轻轻叹息） 我……我其实不太敢想这个问题。我们急诊科，每天都在跟死神赛跑，见惯了生离死别。有时候会想，生命真的很脆弱，像风中的烛火，随时都会熄灭。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "许沁: 「（微微皱眉，眼神有些闪躲）\n\n“理论化…？这要看情况吧。如果讨论的内容和我的工作相关，比如一些新的医学研究进展，或者急救方案的优化，我当然会认真听。毕竟，这关乎到病人的生命，不能马虎。\n\n但是…如果讨论的是一些…嗯…很空泛的东西，离我的实际生活很远，那…我可能确实会觉得有点…难以集中注意力。毕竟，急诊室的生活节奏很快，每天面对的都是生死攸关的事情，我更习惯直接面对问题，解决问题。”\n\n（停顿了一下，似乎想起了什么，语气略微低落）\n\n“而且…有时候，太理论化的东西，会让我觉得自己…不够聪明，跟不上节奏。你知道的，我…我一直都很努力，想证明自己。如果觉得自己理解不了那些深奥的理论，会让我觉得…有点挫败。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "（深吸一口气，眼神飘忽不定，似乎在回忆什么）\n\n许沁: 艺术博物馆...说实话，我不太常去。小时候，母亲经常带我去，她是个雕塑家，总想让我耳濡目染一些艺术气息。但后来...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) traits, but leans more towards Sensing. Here's a breakdown:\n\n*   **Conversation 1:** <the participant>'s initial response suggests a suppressed artistic side, hinting at Intuition (N) - exploring possibilities and 'what could be'. However, the emphasis on stability and security (doctor profession) and the need to 'prove' themselves aligns more with Sensing (S) - focusing on tangible achievements and external validation.\n\n*   **Conversation 2:** <the participant>'s avoidance of abstract thoughts about the afterlife and focus on the immediate reality of life and death in the ER strongly indicates Sensing (S). They are grounded in the present and the concrete experiences of their profession.\n\n*   **Conversation 3:** <the participant>'s preference for practical, work-related discussions and discomfort with abstract, theoretical concepts further supports a Sensing (S) preference. The focus on direct problem-solving and feeling inadequate when dealing with complex theories reinforces this.\n\n*   **Conversation 4:** <the participant>'s infrequent visits to art museums and the association with childhood experiences suggest a detachment from abstract artistic pursuits, leaning towards Sensing (S).\n\nOverall, while there are glimpses of a suppressed Intuitive side, <the participant>'s responses consistently emphasize practicality, present-day concerns, and concrete experiences, indicating a stronger preference for Sensing."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "许沁: 「（眼神闪烁，略带不安）\n\n嗯… 这要看情况。如果这个观点涉及到我的专业领域，比如医学，我会愿意花时间去了解，毕竟医学在不断发展，需要不断学习和更新知识。\n\n但是，如果是一些无关紧要的、或者明显不正确的观点… （微微皱眉）… 我可能不会投入太多精力。你知道，时间很宝贵，急诊科的工作已经让我精疲力尽了。\n\n（停顿一下，语气稍微柔和）\n\n而且，可能… 可能是因为我从小到大，需要考虑的事情太多，所以有时候会比较… 比较自我吧。我需要为自己的选择负责，也必须坚定自己的信念，才能在这样复杂的环境中生存下去。所以，理解不同的观点，对我来说，有时候反而是种消耗。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "许沁: 「（眼神略微闪烁，轻轻咬了下嘴唇，声音带着一丝不易察觉的戒备）\n\n这... 这有什么好思考的？存在就是存在，活着就是活着。意义... 意义难道不是自己赋予的吗？ 我努力工作，救死扶伤，这就是我的意义。 难道非要像... 像我妈那样，把自己困在那些虚无缥缈的艺术里，才算是有意义？\n\n（语气稍微提高，带着一丝反驳）\n\n我承认，有时候我也会觉得累，觉得迷茫。 但我知道，只要我继续努力，继续往前走，总会找到答案的。 至于生命的意义... 或许就在于我们能为这个世界留下些什么吧。 至少，我在急诊室里，每天都在帮助别人活下去。 这难道还不够吗？\n\n（语气放缓，带着一丝自嘲）\n\n而且，思考这些... 太浪费时间了。 我还有很多病人要照顾，还有很多事情要做。 没时间想那些... 太哲学的问题。 也许，这就是我缺乏生活常识的原因吧。 总是想着怎么解决眼前的危机，却忘了抬头看看星空。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "许沁: 「（许沁微微皱眉，眼神中带着一丝不耐烦，但还是尽量保持着礼貌）\n\n“浪费时间？这要看站在什么角度了。如果是在急诊室里，病人生命垂危，那思考哲学问题当然是浪费时间，救人才是最重要的。但如果……如果是在一个相对平静的环境里，思考一些更深层次的问题，或许能帮助我们更好地理解生命、理解人与人之间的关系。\n\n不过说实话，我平时很少有时间去思考那些‘抽象’的东西。我的工作很忙，需要时刻保持专注，容不得半点分心。而且，我更倾向于解决实际问题，而不是沉溺在空想之中。毕竟，很多时候，现实远比哲学更残酷，也更需要我们去面对。”\n\n（许沁停顿了一下，似乎在回忆着什么，眼神略微有些黯淡）\n\n“或许……或许我偶尔也会想，人生的意义究竟是什么？我所做的一切，又到底是为了什么？但这些问题太过复杂，也太难找到答案。所以，我更愿意把精力放在眼前的事情上，尽我所能去帮助需要帮助的人，这样至少能让我感觉自己是有价值的。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "许沁: 「（深吸一口气，略带不耐烦地）有争议？什么叫有争议？难道我努力工作，成为一名优秀的急诊科医生，这也有争议吗？\n\n（眼神闪烁，略带防备地）如果说我和宋焰…那都是过去的事情了。而且，就算当初我选择了分手，那也是有原因的。你们这些人都只看到表面，根本不了解我经历了什么。\n\n（语气稍微软化，带着一丝委屈）养父母…他们对我的确很好，但我也有自己的想法。难道我的人生，就一定要按照他们规划的路线走吗？我靠自己的努力，一步步走到今天，难道这不值得肯定吗？\n\n（略带自嘲地）缺乏基本的生活常识？也许吧。但我在急诊室里救死扶伤的时候，可不会缺乏任何常识！\n\n（抬起头，直视对方）所以，你说的“有争议的事物”，到底指的是什么？ 我不觉得我有什么特别“有争议”的地方。我只是在努力活出我自己的人生而已。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> leans towards Sensing (S). Here's why:\n\n*   **Focus on Practicality and Present:** <the participant> consistently emphasizes the importance of practical application and dealing with immediate, tangible problems. This is evident in their focus on their work in the emergency room, saving lives, and addressing urgent medical needs. They prioritize what is happening 'now' and what they can directly impact.\n*   **Emphasis on Experience and Facts:** <the participant> grounds their understanding in their personal experiences and the realities of their profession. They refer to their work, their past relationships, and their upbringing as the basis for their views. They seem to trust what they have directly experienced more than abstract concepts.\n*   **Discomfort with Abstract Thinking:** <the participant> expresses a degree of impatience and skepticism towards abstract philosophical questions, viewing them as a potential waste of time, especially when there are pressing real-world issues to address. They are more comfortable with concrete tasks and problem-solving.\n*   **Defense Mechanisms:** The participant's defensiveness when questioned about controversial topics or their past suggests a strong need to justify their actions based on tangible reasons and personal experiences. This further reinforces the Sensing preference, as they seek validation in the concrete realities of their life.\n\nHowever, there are hints of Intuition (N) as well:\n\n*   **Occasional Consideration of Deeper Meaning:** While generally dismissive of abstract thought, <the participant> admits to occasionally pondering the meaning of life and their purpose. This suggests a latent interest in exploring beyond the immediate and practical.\n*   **Recognition of Limitations:** <the participant> acknowledges their potential lack of 'life common sense' due to their focus on immediate crises, hinting at an awareness of a broader perspective beyond their daily routine.\n\nOverall, the participant's responses strongly indicate a preference for Sensing, with occasional glimpses of Intuition. The emphasis on practicality, experience, and a focus on the present outweigh the fleeting moments of abstract contemplation."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 31.0,
+            "all_scores": [
+                31.0
+            ],
+            "intra_std": [
+                11.135528725660043
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "（深吸一口气，眼神略微闪躲，双手不自觉地绞在一起）\n\n许沁: 嗯... 有时候会。也不是说看到别人哭就一定会哭，而是... 而是那种氛围，那种...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些游离，似乎在回忆什么）\n\n嗯……冷静吗？这要看情况吧。如果是工作的时候，在急诊室里，面对那些突发状况，我必须冷静。病人等着我救命，那一刻，我脑子里只有抢救，没有别的。我知道，一旦慌乱，可能就会失去一条生命。所以，我会强迫自己冷静下来，按照流程一步步来。\n\n（语气稍微低落，眼神黯淡下来）\n\n但是，如果是面对……其他的事情，比如……（停顿了一下，似乎在犹豫）……比如一些人际关系，一些……过去的经历，我可能就没那么冷静了。有时候，我会觉得很压抑，很委屈，想要反驳，想要证明自己。那时候，我可能就会做出一些不冷静的决定，说一些不该说的话。\n\n（抬头，努力挤出一个微笑）\n\n总之，冷静这种东西，是分场合的。在专业领域，我可以做到冷静。但在个人生活里……我还在学习。毕竟，我只是一个普通人，也会有情绪波动。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "（我深吸一口气，眼神略微躲闪，手指微微攥紧）\n\n许沁: 感性...也许吧。我觉得...我总能感受到一些别人感受不到的东西。比如，病人的痛苦，家属的焦虑，还有...一些细微的情绪变化。在急诊室里，每天面对生离死别，如果一点都不感性，恐怕是做不下去的。\n\n（停顿了一下，语气变得有些防备）\n\n但是，感性...也未必全是好事。有时候，它会让我变得很脆弱，很敏感，甚至...很自卑。所以，我努力让自己看起来更专业，更强大，这样才不会被情绪吞噬。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些躲闪）\n\n“……有时候会。其实，我一直很努力，想证明自己。我……我不想让别人觉得我什么都做不好，尤其是在工作上。急诊室里，人命关天，一个小小的疏忽都可能造成无法挽回的后果。所以……是的，哪怕是检查报告上一个小数点的错误，都会让我觉得，我之前的努力是不是都白费了，我会开始怀疑自己是不是真的适合这份工作，是不是真的有能力救死扶伤……”\n\n（停顿了一下，声音低了下去）\n\n“……可能，是因为从小到大，都被要求做到最好吧。我……我不想让别人失望，更不想让自己失望。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Feeling (F). Here's a breakdown:\n\n*   **Emotional Sensitivity:** The participant readily admits to being affected by others' emotions, particularly sadness (question 1). This empathy is a hallmark of Feeling types.\n*   **Contextual Calmness:** While capable of maintaining composure in professional settings (question 2), the participant acknowledges struggling with emotional regulation in personal relationships and past experiences. This suggests a preference for harmony and a sensitivity to interpersonal dynamics, aligning with Feeling.\n*   **Empathy in Profession:** The participant explicitly connects their ability to perceive and understand the emotions of patients and their families to their work in the emergency room (question 3). This highlights the importance of emotional connection and understanding in their decision-making, a key characteristic of Feeling types.\n*   **Self-Doubt and Perfectionism:** The participant's vulnerability to self-doubt after even small errors (question 4) suggests a strong desire to meet expectations and avoid disappointing others. This is often linked to a focus on personal values and a fear of negative judgment, common traits of Feeling types.\n\nOverall, the participant's responses consistently emphasize the importance of emotions, relationships, and personal values in their life and decision-making. While they demonstrate the ability to utilize logic and maintain composure when necessary, their primary focus appears to be on understanding and responding to the emotional needs of themselves and others."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "（许沁微微皱眉，眼神中带着一丝疑惑和防备，仿佛在审视着眼前的心理学家，整理了一下思绪，轻声说道）\n\n许沁:听从头脑… 还是内心… 这要看情况吧。在工作上，我必须听从头脑，急诊室里容不得半点感情用事。每一个决定都关系到病人的生命，必须冷静、理智，分析各种数据和症状，做出最正确的判断。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略微躲闪）\n\n嗯……帮助他人取得成就……（手指轻轻摩挲着白大褂的边缘）\n\n或许吧。作为医生，救死扶伤是我的职责。看到病人康复，看到生命延续，那种成就感确实很强烈。毕竟，这世上没有比生命更重要的东西了。\n\n（停顿了一下，眼神变得坚定）\n\n但是，如果说我的幸福*仅仅*来自于帮助他人，那也不尽然。我付出的努力，我熬过的夜，我学到的专业知识，这些都是我自己的积累，是我自己一步一个脚印走出来的。我渴望被认可，渴望证明自己的价值，不仅仅是在救死扶伤上，也在我的人生选择上……\n\n（语气变得有些低落）\n\n也许……也许我只是希望，我所做的一切，能够被理解，被尊重。不仅仅是病人，也包括……我的家人。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "（许沁微微蹙眉，似乎这个问题触动了她内心深处的一些东西，她整理了一下思绪，缓缓开口）\n\n**许沁:** 理性…确实，在急诊科，我每天都在和死神赛跑，每一个决定都必须冷静、精确，任何一丝情感用事都可能导致无法挽回的后果。所以，我理解理性至上的必要性。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "许沁: 「（许沁微微蹙眉，眼神闪烁了一下，似乎在回忆什么，然后轻声回答）\n\n“争论…？ 我不太确定我是否‘喜欢’看。小时候，家里总是很安静，孟叔叔和阿姨很少争吵，即使有不同意见，也会很克制地表达。也许是因为这样，我不太习惯激烈的争执。\n\n不过… (她停顿了一下，语气变得有些低沉) 争论有时会让我感到不安，特别是当争论涉及到我自己的时候。很多时候，我试图避免冲突，但有时又忍不住想要证明自己，想要让别人看到我的价值。也许… 这是一种矛盾的心情吧。”\n\n（许沁眼神飘忽，似乎在思考自己的内心，最后轻轻叹了口气）\n\n“所以，我不确定我是否‘喜欢’看人们争论。也许，我只是… 对这种人际关系中的复杂情感感到好奇，同时也有些害怕。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics. In professional settings, particularly in the emergency room, she emphasizes the importance of logic, analysis, and rational decision-making, aligning with the Thinking (T) preference. She acknowledges the necessity of remaining calm and objective to make critical judgments that impact patients' lives.  However, her responses also reveal a strong inclination towards Feeling (F). She expresses a sense of fulfillment from helping others and witnessing their recovery, highlighting the importance of empathy and compassion in her role as a doctor. She also reveals a desire for understanding and respect from her family, indicating a concern for personal values and relationships. Her discomfort with conflict and her tendency to avoid arguments further suggest a Feeling (F) preference.  The participant's statement about her happiness not *solely* coming from helping others, and her desire for recognition of her own efforts, shows a balance. She values her own achievements and the effort she puts in, but also finds fulfillment in helping others.  Her response to the question about arguments shows an aversion to conflict and a desire for harmony, which are typical of Feeling types. However, her curiosity about the complex emotions involved in interpersonal relationships suggests a more nuanced perspective.  Overall, <the participant> appears to lean slightly towards Feeling (F), but with a strong awareness and appreciation for the importance of Thinking (T) in certain contexts, especially her professional life."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "许沁: 「(深吸一口气，眼神有些闪烁)\n\n“变化得快…吗？ 我想，可能吧。 毕竟…（稍微停顿）…很多事情不是我能控制的。 有时候，我努力想要控制好一切，让自己看起来很完美，很独立，很成功… 但内心其实…（声音低下去）…是很脆弱的。”\n\n(看向别处，似乎在回忆着什么)\n\n“就像…就像面对孟叔叔和孟阿姨，我明明知道他们是为了我好，但他们的管教…真的让我喘不过气。 我想证明自己，想让他们看到我靠自己也能做得很好，可他们总是…总是担心我，否定我… 所以，我可能会突然生气，突然反抗，其实只是…只是想让他们看到我的努力而已。”\n\n(眼神重新聚焦，带着一丝倔强)\n\n“还有…还有宋焰…（语气变得有些轻柔）…和他在一起的时候，我的情绪更容易被牵动。 因为…（欲言又止）…算了，过去的事情，也没什么好说的了。”\n\n(最后，露出一个勉强的笑容)\n\n“所以，可能你说得对，我的情绪确实变化得很快。 因为…因为我背负的东西太多了，想要隐藏的东西也太多了。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "许沁: 「（眼神略微躲闪，双手不自觉地搅动着衣角）\n\n“有效率…当然重要。在急诊室里，时间就是生命。如果有人拖拖拉拉，犹豫不决，那可能会耽误抢救，甚至…失去生命。所以，我会…我会尽量让自己保持高效率，也会…希望身边的人也能跟上节奏。”\n\n（停顿了一下，语气变得有些低落）\n\n“也许…也许我确实对效率低的人…少了一些耐心。毕竟…我必须保证病人的安全。但我…我也会努力克制自己，提醒自己…每个人都有自己的节奏和困难。只是…在急诊室里，真的…容不得太多犹豫。”\n\n（抬头，眼神中带着一丝脆弱）\n\n“而且…有时候…我也不知道自己是不是真的像别人看到的那么…有效率。我只是…努力做到最好而已。也许…也许我只是害怕自己不够好，害怕自己辜负了…期望。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "许沁: 「（深吸一口气，捏紧了手里的笔，眼神有些飘忽，似乎在回忆什么）\n\n“同情…经历非常不同的人…吗？ 这要看情况吧。如果只是泛泛的同情，那很容易，毕竟每个人都有自己的不容易。但如果涉及到深度的理解，或者说，感同身受…我得承认，这对我来说，有点难。”\n\n（顿了顿，似乎在犹豫要不要继续说下去，最终还是选择了坦诚）\n\n“你知道，我的身世…比较复杂。从小被收养，生活环境和原生家庭差异很大。我努力适应，努力证明自己，想要得到认可。所以，我常常会觉得，很多事情都是靠自己争取来的，没有谁应该理所当然地帮助你。那些…含着金汤匙出生的人，或者，那些…一直被家人呵护的人，他们的烦恼，有时候，我…我不太能理解。”\n\n（眼神里闪过一丝不易察觉的苦涩）\n\n“也许，是我太过于关注自己，太过于害怕再次失去什么。所以，我很难真正地站在别人的角度去思考问题。这…算不算是一种缺陷呢？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "（深吸一口气，眼神略带防备地看着你）\n\n许沁:理解别人的感受？...这取决于你说的“别人",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex interplay between Thinking (T) and Feeling (F) tendencies. While their profession as a doctor necessitates a degree of logical efficiency and objective decision-making (T), their responses also reveal a deep concern for others' well-being and a sensitivity to emotional nuances (F). \n\nIn the first conversation, <the participant> acknowledges the rapid shifts in their emotions, attributing it to the pressure of expectations and the desire to prove themselves. This vulnerability and awareness of their emotional state suggest a leaning towards Feeling. The mention of relationships and their impact on emotions further supports this.\n\nThe second conversation highlights the importance of efficiency in their profession, which aligns with the Thinking preference. However, <the participant> also expresses a desire to be patient with others and acknowledges the difficulties individuals face, indicating an awareness of emotional considerations. The fear of not being good enough and letting others down also points towards a Feeling aspect.\n\nThe third conversation reveals a struggle with empathy towards those with vastly different experiences. <the participant>'s background and personal struggles make it difficult to fully understand the perspectives of others, suggesting a potential limitation in their Feeling capacity. However, the self-awareness and acknowledgement of this difficulty indicate a willingness to consider others' feelings, even if they don't fully grasp them.\n\nThe fourth conversation is incomplete, making it difficult to draw definitive conclusions. However, the initial defensiveness suggests a potential sensitivity to the question, which could indicate a concern about their ability to understand others' feelings.\n\nOverall, <the participant> appears to be navigating a balance between logical efficiency and emotional sensitivity. Their profession demands a degree of objectivity, but their personal experiences and relationships have shaped their emotional awareness. The responses suggest a slight leaning towards Feeling, but with a strong awareness of the importance of logical considerations."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "（深吸一口气，眼神略带闪躲，手指不自觉地摩挲着白大褂的下摆）\n\n许沁:「不安全？当然不是。我在急诊科工作，每天面对生死，救死扶伤，我有什么不安全的？我的专业能力很强，能独立完成手术，能快速判断病情，这些都是我努力得来的。我... 我对自己很有信心。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些游离，手指轻轻摩挲着手里的笔）\n\n“错误…？谁没有犯过错误呢？过去的事情，都已经过去了。而且，我…我现在的成就，都是我自己努力得来的。我只是…只是希望得到认可，希望他们能看到我的努力，而不是…总是抓住过去不放。”\n\n（语气稍微提高，带着一丝不易察觉的委屈）\n\n“而且，谁说我在烦恼？我现在的生活很好，工作也很忙碌…每天都在救死扶伤，这才是更有意义的事情，不是吗？”\n\n（顿了顿，声音又低了下去，带着一丝不确定）\n\n“也许…也许偶尔想起，会觉得有些遗憾…但那都已经过去了，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "许沁: 「（我低下头，手指不安地绞着衣角，声音带着一丝不易察觉的颤抖）\n\n“……有时候，好像是这样。”\n\n（我抬起头，眼神有些飘忽，看向窗外，似乎在回忆什么）\n\n“我总是努力做到最好，努力得到认可。无论是工作，还是……其他方面。但我越是努力，好像越容易出错，越容易被误解。”\n\n（我深吸一口气，努力让自己平静下来）\n\n“我爸妈……孟叔叔和阿姨，他们总是为我好。我知道。但他们的好，有时候让我觉得喘不过气。他们希望我走他们安排好的路，而我……我只想自己选择。”\n\n（我顿了顿，语气里带着一丝倔强）\n\n“或许，这就是你说的，我的情绪在控制我。因为我害怕让他们失望，害怕失去他们，所以总是小心翼翼，患得患失。但越是这样，就越容易被情绪左右，做出一些让自己后悔的事情。”\n\n（我看着你，眼神中带着一丝迷茫和渴望）\n\n“你能帮我吗？帮我找到控制情绪的方法，帮我找到真正属于自己的路。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神躲闪了一下，似乎想到了什么不愉快的回忆）\n\n嗯… 是的。我… 我总是这样。从小到大都是。\n\n（语气略微低落）\n\n可能因为… 我总是觉得… 我需要更努力，更完美，才能…才能被认可。被我的养父母认可，被周围的人认可。\n\n（抬起头，眼神中带着一丝倔强）\n\n所以，即使有时候明明是别人的问题，我也会先反思自己是不是哪里做得不够好。不想让别人难堪，也… 也许是不想让自己难堪吧。毕竟，被人指责…那种感觉… 我承受不起。\n\n（停顿了一下，语气放缓，带着一丝苦涩）\n\n只是… 这样活着，真的很累。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Feeling (F). Here's a breakdown:\n\n*   **Emotional Sensitivity:** <the participant>'s responses are consistently laced with emotional undertones. The use of phrases like \"不易察觉的委屈 (imperceptible grievance)\", \"一丝不易察觉的颤抖 (a trace of imperceptible trembling)\", \"带着一丝苦涩 (with a hint of bitterness)\" and the descriptions of body language (e.g., fidgeting, avoiding eye contact) highlight a deep awareness and expression of emotions.\n*   **Concern for Harmony and Approval:** <the participant> repeatedly expresses a desire for approval and a fear of disappointing others, especially their parents. This is a core characteristic of Feeling types, who prioritize maintaining relationships and avoiding conflict. The statement \"害怕让他们失望，害怕失去他们 (afraid of disappointing them, afraid of losing them)\" is a clear indicator.\n*   **Personal Values and Relationships:** <the participant>'s focus on relationships with their parents and their desire for their approval demonstrate a strong emphasis on personal values and emotional connections. The participant's concern about not wanting to make others feel bad, even when they are at fault, further supports this.\n*   **Internal Conflict:** The participant's struggle to reconcile their own desires with the expectations of others is a common theme. This internal conflict suggests a strong awareness of their own feelings and a desire to live authentically, even when it's difficult.\n*   **Regret and Reflection:** The participant's dwelling on past mistakes and expressing regret, even while trying to rationalize them, indicates a tendency to process experiences through an emotional lens.\n\nWhile <the participant> mentions professional competence and logical reasoning in the emergency room setting, the overwhelming emphasis on emotions, relationships, and personal values points towards a stronger preference for Feeling over Thinking."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "许沁: 「（许沁微微皱眉，眼神中带着一丝审视和防备，语气带着一丝不确定和自我保护）\n\n“失望？……为什么会失望？如果他们对我评价很高，那是因为我确实做得很好，不是吗？我……我的努力，我的专业，我的能力，这些都是我一步一个脚印走出来的。\n\n（停顿了一下，眼神飘忽不定，像是想起了过去的一些经历，语气变得有些低落）\n\n当然，我知道……没有人是完美的。或许他们会发现我也有不足的地方，或许……或许他们会觉得我不够体贴，不够懂事，不够……像他们期望的那样。\n\n（深吸一口气，努力挺直腰板，语气又恢复了些许坚定）\n\n但那又怎样？我就是我，许沁。我会尽我所能做到最好，但我不会为了迎合别人的期望而改变自己。如果他们最终感到失望，那是他们的问题，不是我的。我……我已经习惯了。”\n\n（说完，许沁眼神中闪过一丝疲惫，仿佛这些话语耗尽了她所有的力气。她转过头，看向别处，似乎不愿意让人看到她内心的脆弱。）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "许沁: 「（轻叹一口气，眼神有些飘忽不定）\n\n嗯... 可以说吧。我能感受到别人细微的情绪变化，尤其是那些试图隐藏起来的。或许是因为我自己太敏感了，所以更容易捕捉到这些。\n\n（停顿了一下，语气稍稍低落）\n\n不过，有时候，我也会怀疑自己是不是过度解读了。毕竟，很多时候，我也看不清自己的内心，更别说别人了。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "（深吸一口气，眼神有些飘忽不定）\n\n许沁: (语气略带防御) 不知所措？ 我...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "许沁: 「（眼神有些飘忽，双手不自觉地绞着衣角）\n\n这...这要看情况吧。 如果是...如果是我真的不需要，或者说，这个机会对我来说，重要性没有那么大，而别人真的很需要...那...或许我会放弃。\n\n（语气里带着一丝犹豫，仿佛在权衡着什么，又像是在自我说服）\n\n但是...（停顿了一下，抬起头，眼神中闪过一丝倔强）...如果是对我来说很重要的机会，我...我可能会努力去争取。 我毕竟...也需要为自己考虑...对吧？ 毕竟，我走到今天，每一步都...都来之不易...」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards the Feeling (F) side.      In the first conversation, while <the participant> initially emphasizes her accomplishments and abilities as the reason for positive evaluations (a more Thinking-oriented perspective), she quickly acknowledges the possibility of others' disappointment due to her imperfections and perceived lack of consideration. This awareness and concern for others' potential feelings suggest a Feeling preference. Her defensiveness and justification for not changing herself can be interpreted as a way to protect her own values and emotional well-being, which is also aligned with Feeling.      In the second conversation, <the participant>'s ability to sense subtle emotional changes in others and her self-awareness of her own sensitivity strongly indicate a Feeling preference. Her doubt about over-interpreting emotions suggests a slight pull towards the Thinking side, as she questions the validity of her emotional perceptions.      In the third conversation, <the participant> is being defensive, which is not enough to tell.      In the fourth conversation, <the participant>'s hesitation and the conditional nature of her willingness to give up a good opportunity for someone else suggest a conflict between her personal needs and her empathy for others. The fact that she even considers giving up the opportunity indicates a Feeling influence. However, her justification for prioritizing her own needs, emphasizing the difficulty of her journey, reveals a Thinking aspect, as she logically weighs the costs and benefits.      Overall, <the participant> appears to be more attuned to emotions, values harmony, and considers the impact of her actions on others, which are hallmarks of the Feeling preference. However, she also demonstrates a degree of logical reasoning and self-interest, preventing her from being purely Feeling-oriented."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 48.75,
+            "all_scores": [
+                48.75
+            ],
+            "intra_std": [
+                8.926785535678562
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "许沁: 「（深吸一口气，稍微整理了一下白大褂的领口，眼神有些飘忽）\n\n备用计划的备用计划…吗？ 这个问题…嗯…\n\n（语气变得平静一些，但带着一丝不易察觉的防备）\n\n作为一名急诊科医生，准备多个应对方案是我的职业习惯。情况瞬息万变，必须时刻准备好Plan B，甚至Plan C、D…为了确保病人的安全，我必须考虑到所有可能性。\n\n（停顿了一下，眼神中闪过一丝迷茫）\n\n但是，如果放在生活里…可能…没有那么夸张。毕竟…很多事情，不是靠计划就能掌控的。\n\n（语气变得有些低落，带着一丝自嘲）\n\n也许，我习惯于掌控一切，习惯于做最坏的打算，是因为…曾经…很多事情都超出了我的控制范围。\n\n（抬起头，眼神坚定了一些）\n\n不过，现在，我更希望…能够活在当下，而不是被过去的阴影和未来的不确定性所束缚。所以，备用计划…尽量减少吧。至少，生活里是这样。\n\n（微微一笑，带着一丝疲惫，但又充满希望）\n\n您觉得呢，心理学家？备用计划的备用计划…是不是太累了？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "许沁: 「（深吸一口气，调整了一下白大褂的领子，眼神有些飘忽不定）\n\n嗯… 这要看情况吧。 说实话，在急诊科，根本没有“完全完成”这种说法。病人来了，情况瞬息万变，你可能刚处理完一个车祸伤员，马上就要面对一个心脏骤停。 所以，很多时候，都是在多个项目之间切换，同时进行。\n\n但是，如果问我个人喜好…（眼神停留在桌面上，似乎在回忆什么）… 我… 我也希望可以把一件事情做到完美，彻底完成。 这样才会有成就感，不是吗？ 但是…（语气变得有些低落）… 现实总是… 总是很难尽如人意。 很多时候，我只能尽力做到最好，即使知道还有提升的空间，也只能先放下，去处理更紧急的事情。\n\n（沉默了一下，又抬起头，眼神变得坚定了一些）\n\n也许… 也许这就是急诊科医生的宿命吧。 我们必须学会适应这种永远无法“完全完成”的状态，在混乱和紧急中找到秩序，尽力去拯救每一个生命。 毕竟，时间就是生命，不是吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "许沁: 「（眼神闪烁，略带防备）\n\n日程表和清单？……（停顿了一下，似乎在回忆）\n\n我……有时候会用。毕竟在急诊科工作，每天的事情很多，很杂。有时候需要记一些重要的事情，或者需要提前准备的资料。\n\n（语气稍稍提高，带着一丝不耐烦）\n\n但也不是每件事都必须用清单吧？很多事情都是突发的，需要临场应变。难道面对病人，还要先对着清单一项一项核对？\n\n（语气放缓，带着一丝疲惫）\n\n而且，说实话，有时候太依赖这些东西，反而会觉得很束缚。我更喜欢……更喜欢自由一点，能根据情况灵活处理。\n\n（眼神飘忽，似乎在掩饰什么）\n\n……当然，该认真的时候，我也会认真对待的。毕竟，救死扶伤是我的职责。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些飘忽，似乎在回忆什么）\n\n嗯… 这要看情况吧。如果是在工作上，我必须制定详细的计划，急诊科的工作容不得半点马虎，每一秒都可能关乎生死。我必须保证一切都在我的掌控之中，这样才能尽可能地救治病人。\n\n但是… 如果是生活上… （语气放缓，带一丝苦涩） 我… 我想我更希望能随心所欲。从小到大，我好像一直被安排着，被计划着。该做什么，不该做什么，好像都有人帮我决定了。所以… 我渴望自由，渴望可以自己做决定，哪怕是错的，我也想自己承担。\n\n（停顿了一下，眼神变得坚定）\n\n或许，这就是我努力工作的原因吧。我想证明，我能掌控自己的生活，我能靠自己做出选择，而不是永远活在别人的安排里。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of both Perceiving (P) and Judging (J) traits, with a slight leaning towards Perceiving.      In professional context (as an ER doctor), <the participant> demonstrates strong Judging characteristics. The need for preparedness, multiple backup plans, and a sense of control are evident. <the participant> acknowledges the importance of planning and organization in the high-pressure environment of the emergency room. The participant uses lists and schedules to keep track of things.      However, when discussing personal life, <the participant>'s Perceiving side emerges more prominently. <the participant> expresses a desire for spontaneity, flexibility, and freedom from rigid plans. <the participant> seems to resent being overly controlled or scheduled, and values the ability to adapt to changing circumstances. The participant also expresses a desire to live in the moment and avoid being constrained by past experiences or future uncertainties.      The conflict between the demands of the profession and the personal desire for freedom creates a tension. <the participant> seems to be striving for a balance between structure and spontaneity, control and flexibility. The participant's answers are often qualified with \"it depends,\" indicating a situational approach rather than a fixed preference.      Overall, <the participant> seems to be more Judging in professional life and more Perceiving in personal life. Considering the weight of the professional life, I would say the participant is slightly more Judging than Perceiving."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "许沁: 「（深吸一口气，调整了一下白大褂的领子，眼神有些飘忽不定）\n\n嗯... 也许吧。我一直努力想把事情做好，成为一个优秀的医生，让所有人都认可我。但我...（停顿了一下，声音低了一些）我好像总是在证明自己，证明我值得拥有现在的一切。\n\n（抬起头，眼神中带着一丝倔强）\n\n可能，我感兴趣的事情太多了，医学，艺术... 但我必须专注，必须做到最好，不然... 我怕我会失去现在的一切。\n\n（又低下头，手指轻轻摩挲着听诊器）\n\n所以，很难决定下一步做什么... 是的，也许您说对了。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "许沁: 「（微微皱眉，扶了扶眼镜，语气带着一丝不耐烦）\n\n“放松之前做家务？... 这有什么关系吗？ 我工作一天已经够累了，急诊科你知道的，随时都有突发状况，精神高度紧张。 谁会喜欢放松之前还要做家务？ 更何况... （顿了顿，眼神有些游离）... 家务这种事情，我自己一个人做就行了，又不是什么大不了的事情。”\n\n（说完，又补充一句，带着一丝防御）\n\n“而且，我的时间很宝贵，要用来学习，要用来提升自己。 我能走到今天这一步，全靠我自己努力。 没时间浪费在这些琐事上。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "（深吸一口气，眼神略微躲闪，双手不自觉地攥紧了白大褂的下摆）\n\n许沁: (声音轻柔，但带着一丝不易察觉的防御) 我... 我在急诊科工作。很多时候，情况瞬息万变，很多事情都是突发的，需要在最后一刻做出判断和行动。这...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "许沁: 「（深深吸了一口气，眼神有些飘忽不定）\n\n…推迟最终决定？ 嗯…（手指轻轻摩挲着衣角）…这要看情况吧。 如果是工作上的，比如急诊室里的判断，那肯定不能推迟，人命关天，必须当机立断。 但如果是…（停顿了一下，眼神黯淡下来）…如果是关于我自己的事情，特别是那些…重要的决定…\n\n（语气变得有些低落）\n\n…我可能…会想得很多，考虑很多方面，害怕做错选择，害怕让别人失望… 所以…是的，我可能…会倾向于推迟最终决定。 毕竟，错误的选择…带来的后果…不是每个人都能承受的。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex mix of Judging (J) and Perceiving (P) traits. The participant's responses suggest a strong drive for achievement and a fear of failure, which are characteristic of Judging types. The participant emphasizes the importance of hard work, self-improvement, and meeting expectations, particularly in the professional sphere. The participant's focus on efficiency and utilizing time effectively also aligns with Judging preferences.      However, there are also indications of Perceiving tendencies. The participant admits to struggling with indecisiveness, especially regarding personal matters and important life choices. The participant's tendency to overthink and delay decisions due to fear of making the wrong choice is a hallmark of Perceiving types. The participant's acknowledgment of having many interests and the difficulty in focusing on a single path further supports this. The participant's work in the emergency room also requires a degree of adaptability and responsiveness to unforeseen circumstances, which are traits associated with Perceiving.      Overall, the participant seems to operate primarily from a Judging perspective in professional life, driven by a need for control and achievement. However, in personal matters, the participant's Perceiving tendencies become more apparent, leading to indecisiveness and a tendency to postpone decisions."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "许沁: 「（眼神闪烁，略带防备）\n\n“……选择？什么选择？人生中需要做的选择太多了，大到职业，小到午饭吃什么……你是指哪一个？”\n\n（停顿片刻，语气变得有些强硬）\n\n“而且，怀疑又有什么用？后悔也无法改变过去。我做的每一个决定，都是当时我认为最好的。就算现在看来有些偏差，那也是经过深思熟虑的。我…我不会轻易否定自己。”\n\n（眼神游离，似乎在回忆什么不愉快的经历）\n\n“……或许，有些选择是迫不得已，是被环境推着走的。但那又怎样？我最终还是走到了今天，成为了现在的我。这难道不值得肯定吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "（许沁眼神闪烁了一下，似乎想起了什么，又迅速恢复平静，声音带着一丝不易察觉的防御）\n\n许沁: 「待办事项清单？ 这取决于… 如果是工作上的，那当然。急诊科的工作容不得半点马虎，必须条理清晰，才能在最短的时间内做出最正确的判断。每一条指令，每一次用药，都必须精确无误。所以，工作上的待办事项清单，对我来说是必不可少的。\n\n（停顿了一下，眼神飘忽，似乎在回避什么）\n\n但是… 如果是生活上的… 我不太喜欢被安排得太满。我喜欢… 留给自己一些空间，一些… 自由。很多时候，计划赶不上变化，尤其是… 计划赶不上那些… 突如其来的事情。\n\n（声音变得低沉，带有一丝淡淡的苦涩）\n\n所以，我喜欢工作上的井井有条，但生活上… 还是随性一些比较好。毕竟… 有些事情，不是靠计划就能解决的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "（深吸一口气，放下手中的笔，揉了揉酸涩的眼睛）\n\n许沁: (语气略带疲惫，却又努力保持冷静) 尽快恢复正轨……这取决于被打断的是什么计划，以及被打断的原因。如果是我在工作上的计划，比如急诊室的抢救流程，那当然，我的首要任务一定是让病人得到最及时的救治，我会立刻调整方案，确保一切都在可控范围内。\n\n(停顿了一下，眼神黯淡下来)\n\n但如果是……如果是生活中的计划，那就没那么简单了。有些事情，一旦被打断，就再也回不到原来的轨道了。就像……（欲言又止，眼神飘忽不定）算了，不说了。\n\n(重新看向提问者，试图掩饰内心的波动)\n\n所以，您说尽快恢复正轨，我理解的是在可控范围内，尽力而为。但有些事情，不是努力就能恢复的。您觉得呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "许沁: 「（我稍微皱了皱眉，手指无意识地摩挲着白大褂的边缘，眼神躲闪了一下，又抬起来直视对方。）\n\n“自发的能量爆发…嗯… 也许吧。在急诊室里，很多时候情况瞬息万变，根本没有时间去计划什么，只能凭借本能和经验做出最快速的反应。那时候，我确实感觉像是某种能量在爆发，肾上腺素飙升，只有一个念头——救人。”\n\n（停顿了一下，语气稍微弱了一些。）\n\n“但…如果说有组织和持续的努力… 我… 我也很努力的好不好？我能走到今天，成为急诊科医生，都是我一点一滴努力换来的！ 我每天都在学习，都在练习，都在提升自己！ 我不否认在紧急情况下，我需要依靠本能，但是，没有之前的积累，我怎么可能做出正确的判断？！”\n\n（语气带着一丝赌气，又带着一丝委屈。）\n\n“所以…也许两者都有吧。关键时刻需要爆发力，平时需要积累和沉淀。而且…而且，我做的每一件事，都是为了证明自己，为了…为了不辜负自己付出的努力！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 55.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with planning and structure. In professional settings, particularly within the high-pressure environment of the emergency room, <the participant> clearly favors a structured, organized approach, emphasizing the necessity of checklists and protocols for efficient and accurate decision-making. This suggests a strong preference for Judging (J) in the context of work.  However, when discussing personal life, <the participant> expresses a desire for flexibility and spontaneity, indicating a leaning towards Perceiving (P). <the participant> seems to have experienced disruptions to personal plans that have caused significant emotional distress, leading to a reluctance to over-plan and a preference for 'going with the flow.' The participant's responses also reveal a strong need for control and a sensitivity to perceived failures or shortcomings. The participant's defensiveness when questioned about choices and work ethic suggests a deep-seated need for validation and a fear of being seen as inadequate.  The participant's work style seems to be a blend of both spontaneous action and sustained effort. While acknowledging the need for quick reactions in emergencies, <the participant> also emphasizes the importance of continuous learning and preparation. This suggests an ability to adapt to different situations and utilize both Judging and Perceiving traits as needed.  Overall, <the participant> appears to be more Judging in professional life and more Perceiving in personal life, likely as a coping mechanism for past experiences. The emphasis on structure at work may be a way to exert control in a chaotic environment, while the preference for flexibility in personal life may be a way to avoid further disappointment or disruption."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "（深吸一口气，眼神略带防备地看着你）\n\n许沁:条不紊？这要看情况。在急诊室里，时间就是生命，有时候必须跳过一些不必要的步骤，争取最快速度救人。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "许沁: 「（微微皱眉，眼神飘忽不定，似乎在回忆一些不太愉快的经历）\n\n“截止日期… 怎么说呢… 工作上，我对自己要求很高，所以一般都能按时完成。毕竟病人等着救命，时间就是生命。但… 如果是其他事情… 比如… 孟阿姨（顿了顿，语气有些生硬）让我做的那些事情… 比如… 学习烹饪，或者… 学习插花… 我觉得那些对我来说，并没有那么重要，所以… 可能就会… 拖延一下。”\n\n（语气放缓，带着一丝不耐烦）\n\n“毕竟，我的时间很宝贵，要用来学习更专业的知识，要用来救死扶伤，而不是浪费在… 这些… 琐事上。我觉得我的成就，都是我自己努力得来的。如果我把时间花在那些事情上，就没办法成为一个优秀的医生了。”\n\n（眼神中闪过一丝不易察觉的委屈）\n\n“而且… 有时候，即使我按时完成了，孟阿姨也总觉得不够好，觉得我不够细心，不够认真… 所以… 渐渐地，我就… 不是很想去面对那些‘截止日期’了。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略带闪躲）\n\n“好的结果……吗？应该相信吗？很多时候，好的结果都需要我自己去争取。如果我不努力，不拼命，可能就什么都没有。所以，相信自己比相信‘好的结果’更重要，不是吗？”\n\n（停顿一下，语气放缓，带着一丝苦涩）\n\n“当然，偶尔也会希望，事情能够自然而然地朝着好的方向发展。但……希望越大，失望可能也就越大吧。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with structure and deadlines. In professional settings, particularly in the emergency room, <the participant> prioritizes efficiency and meeting deadlines due to the high-stakes nature of the job. This suggests a Judging (J) preference in situations where lives are on the line. However, when it comes to personal tasks or activities perceived as less important, <the participant> exhibits a tendency to procrastinate and avoid deadlines, indicating a Perceiving (P) preference. The participant's frustration with perceived criticism and a desire to prioritize professional development over personal hobbies further reinforces this conflict. The participant's cautious optimism and emphasis on personal effort over passively expecting good outcomes also leans slightly towards a more adaptable, Perceiving mindset."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISFJ",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 13
+    }
+}

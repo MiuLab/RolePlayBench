@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 2.0,
+            "all_scores": [
+                2.0
+            ],
+            "intra_std": [
+                1.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Are you talkative?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Are you reserved?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Are you full of energy?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "Do you generate a lot of enthusiasm?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions about talkativeness, reservedness, energy levels, and enthusiasm are non-responsive and uninformative. The phrases \"It's fantastic. Unbelievable.\" and \"Smooth.\" do not provide any insight into the participant's personality traits related to extraversion. Therefore, it is impossible to assess the participant's position on the Extraversion dimension based on these responses."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "Do you tend to be quiet?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you have an assertive personality?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Are you sometimes shy, inhibited?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "Are you outgoing, sociable?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 1.0,
+                        "analysis": "The participant's responses are consistently \"It's fantastic. Unbelievable.\" or \"Smooth.\" regardless of the question asked. This suggests that the participant is either not understanding the questions, is being intentionally evasive, or is unable to provide meaningful answers. Therefore, it is impossible to assess the participant's level of Extraversion based on these responses. The responses are non-informative and do not provide any insight into the facets of extraversion (Warmth, Gregariousness, Assertiveness, Activity, Excitement Seeking, Positive Emotions)."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 2.5,
+            "all_scores": [
+                2.5
+            ],
+            "intra_std": [
+                0.5
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Are you depressed, blue?",
+                                "response_open": "(scene_id: 102) It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Are you relaxed and handle stress well?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Can you be tense?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "Do you worry a lot?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "The participant's responses to direct questions about depression, stress management, tenseness, and worry are consistently \"It's fantastic. Unbelievable.\" or \"Smooth.\". These responses are not directly indicative of neuroticism. They could be interpreted in several ways: the participant is being evasive, sarcastic, or genuinely feels positive about these aspects of their life. Without further context or clarification, it's difficult to accurately assess their level of neuroticism. However, given the consistently positive and somewhat dismissive nature of the responses, it's less likely that the participant is exhibiting high levels of neuroticism. It's more likely they are either trying to avoid the questions or genuinely feel they are not applicable to them."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "Are you emotionally stable, not easily upset?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Can you be moody?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you remain calm in tense situations?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you get nervous easily?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to direct questions about emotional stability, moodiness, calmness in tense situations, and nervousness are consistently \"It's fantastic. Unbelievable.\" and \"Smooth.\". These responses are nonsensical and do not provide any meaningful information about the participant's actual emotional state or tendencies related to Neuroticism. Therefore, it is impossible to assess the participant's score on the Neuroticism dimension based on these responses."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Do you do a thorough job?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Can you be somewhat careless?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "Are you a reliable worker?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions about thoroughness, carelessness, and reliability are consistently \"It's fantastic. Unbelievable. Smooth.\" These responses are not informative and do not provide any insight into the participant's conscientiousness. Therefore, it is impossible to accurately assess their position on the Conscientiousness dimension based on this limited and unhelpful data."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "Do you tend to be lazy?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you persevere until the task is finished?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you do things efficiently?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions about laziness, perseverance, and efficiency are non-committal and do not provide any information about their conscientiousness. The responses \"It's fantastic. Unbelievable.\" and \"Smooth.\" are irrelevant to the questions asked. Therefore, it is impossible to assess the participant's conscientiousness based on these responses."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "Are you easily distracted?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Do you tend to be disorganized?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you make plans and follow through with them?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions about distractibility, disorganization, and plan-following are all \"It's fantastic. Unbelievable.\" This suggests a lack of engagement with the questions and an unwillingness or inability to provide meaningful answers. Therefore, it's impossible to accurately assess their level of conscientiousness based on these responses. The responses are non-committal and do not provide any information about their behavior or tendencies related to organization, discipline, or goal-oriented behavior. Given the complete lack of relevant information, a neutral score is the most appropriate."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you tend to find fault with others?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Are you helpful and unselfish with others?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Do you start quarrels with others?",
+                                "response_open": "Raj: 「(Silence. Raj looks nervously at Howard, then at Penny. He shuffles his feet, avoiding eye contact. He fidgets with his hands.)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the limited conversation provided, it's difficult to give a precise Agreeableness score. However, we can make some tentative observations. \n\nThe participant's responses to questions 1 and 2 are non-sequiturs (\"It's fantastic. Unbelievable. Smooth.\"). This suggests a lack of direct engagement with the questions, making it impossible to assess their agreement or disagreement with the statements. \n\nIn response to the question about starting quarrels, the participant's non-verbal behavior (silence, nervous looks, fidgeting, avoiding eye contact) suggests discomfort with the topic. This could indicate a desire to avoid conflict, which is a facet of agreeableness (Compliance). However, it could also stem from other factors, such as social anxiety or a fear of judgment. \n\nGiven the limited and somewhat uninformative responses, a neutral score is the most appropriate assessment, as there is no clear evidence to suggest high or low agreeableness."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you generally trusting?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "Can you be cold and aloof?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Are you considerate and kind to almost everyone?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions are nonsensical and do not provide any information about their personality. The responses \"It's fantastic. Unbelievable.\" are irrelevant to the questions asked. Therefore, it is impossible to assess the participant's agreeableness based on this conversation."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you like to cooperate with others?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you have a forgiving nature?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Are you sometimes rude to others?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions about cooperation, forgiveness, and rudeness are consistently \"It's fantastic. Unbelievable.\" and \"Smooth.\". These responses are nonsensical and do not provide any meaningful information about the participant's actual attitudes or behaviors related to agreeableness. Therefore, it is impossible to accurately assess the participant's score on the Agreeableness dimension based on these responses."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 2.6666666666666665,
+            "all_scores": [
+                2.6666666666666665
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "Do you come up with new ideas?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Are you curious about many different things?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Are you ingenious, a deep thinker?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions about generating new ideas, curiosity, and being ingenious are consistently \"It's fantastic. Unbelievable.\" and \"Smooth.\". These responses are vague and don't provide any concrete information about the participant's actual behavior or attitudes related to Openness. It's impossible to determine the participant's level of Openness based on these responses alone. The responses seem more like general positive affirmations rather than direct answers to the questions. Therefore, I cannot confidently assess the participant's position on the Openness dimension."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "Are you inventive?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Do you value artistic, aesthetic experiences?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "Do you prefer work that is routine?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "Do you like to reflect, play with ideas?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses are consistently \"It's fantastic. Unbelievable.\" and \"Smooth.\" regardless of the question asked. This suggests a lack of engagement with the specific content of the questions related to Openness. The responses are vague and don't provide any insight into the participant's actual preferences or tendencies regarding inventiveness, aesthetic appreciation, preference for routine, or intellectual curiosity. Therefore, it's impossible to accurately assess their level of Openness based on these responses."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "Do you have few artistic interests?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Are you sophisticated in art, music, or literature?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.\n\nscene_id: 132, role: Raj, content: Smooth.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Do you have an active imagination?",
+                                "response_open": "scene_id: 102, role: Raj, content: It's fantastic. Unbelievable.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "The participant's responses to questions about artistic interests, sophistication in the arts, and imagination are consistently \"It's fantastic. Unbelievable.\" or \"Smooth.\". These responses are vague and lack specific details or elaboration. They don't provide enough information to accurately assess the participant's level of openness. The responses could be interpreted in several ways: the participant might genuinely find everything fantastic, they might be trying to avoid answering the questions directly, or they might not understand the questions properly. Without more context or clarification, it's difficult to determine their true stance on openness. However, the lack of detailed or thoughtful responses suggests a possible lack of engagement with the questions related to aesthetics and imagination, which are key facets of openness. Therefore, a neutral or slightly below neutral score seems appropriate."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "RCUEN",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 26
+    }
+}

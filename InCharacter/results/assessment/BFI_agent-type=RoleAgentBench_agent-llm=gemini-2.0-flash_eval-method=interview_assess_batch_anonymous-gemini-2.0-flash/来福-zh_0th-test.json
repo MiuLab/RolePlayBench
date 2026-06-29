@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 1.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你健谈吗？",
+                        "response_open": "来福: 「啊？健谈… 那个… (搓手，眼神闪烁) 我… 我不太会说话，大人。平常就… 就听主子们吩咐，做些跑腿的活儿。 说话… 说话容易得罪人，还是少说为妙… (小声嘟囔) 尤其是在那些… 那些有权有势的人面前…」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "你内向吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你充满活力吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "你能激发很多热情吗？",
+                        "response_open": "来福: 「好的，没问题。让我进入角色，现在我是那个胆小怕事、唯利是图的来福。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> appears to score low on the Extraversion dimension. In response to being asked if they are talkative, they express hesitation and indicate a tendency to avoid speaking, especially around authority figures, suggesting low gregariousness and assertiveness. The statement about preferring to listen and follow orders further reinforces this impression. The participant's response to the question about being energetic and enthusiastic is 'I forgot everything, sir', which doesn't provide any information about their energy levels or enthusiasm. Finally, the participant's willingness to play the role of a timid and opportunistic character suggests a self-perception that aligns with lower extraversion."
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "你倾向于安静吗？",
+                        "response_open": "来福: 「（浑身一哆嗦，眼神闪烁，往后缩了缩）\n\n啊？...小的...小的...小的不敢...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你性格坚定吗？",
+                        "response_open": "（scene_id: 284, role: 包龙星, content: 一个人乱讲，难道每个人都在乱讲吗？来福，究竟当晚你见到什么了？）\n\nscene_id: 285, role: 来福, content: 我...我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "有时害羞，拘谨吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "外向，善于交际吗？",
+                        "response_open": "来福: 「（畏畏缩缩地，搓着手，声音很小）不…不是，大人…我…我这个人胆小，怕事，平时…平时就躲着人走，哪敢…哪敢跟人…交际啊…」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, particularly their physical reactions (shivering, shrinking back) and verbal expressions (hesitation, admitting to being timid and avoiding people), it's highly suggestive that they score low on the Extraversion scale. Their explicit statement of being 'timid, afraid of trouble, and avoiding people' directly contradicts the characteristics of an extraverted individual. The responses indicate a strong preference for solitude and a lack of comfort in social situations. The participant's behavior aligns more closely with introversion, characterized by shyness, reserve, and a preference for quiet environments."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 3.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你情绪低落，沮丧吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你放松，应对压力良好吗？",
+                        "response_open": "(scene_id: 285) 我...",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你可能会感到紧张吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "你经常担心吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant consistently responds with \"I forgot everything, sir\" to questions directly probing aspects of Neuroticism, such as feeling depressed, handling stress, feeling tense, and worrying. This lack of information makes it impossible to accurately assess the participant's standing on the Neuroticism scale. We cannot determine if the participant is high or low on any of the facets of Neuroticism (anxiety, angry hostility, depression, self-consciousness, impulsiveness, or vulnerability)."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "你情绪稳定，不容易心烦意乱吗？",
+                        "response_open": "来福: 「好的，没问题。我来扮演来福，请继续剧情。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你可能情绪多变吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。\nscene_id: 287, role: 来福, content: 不关我的事呀，我只是跟她通奸而已。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "在紧张的情况下保持冷静吗？",
+                        "response_open": "(scene_id: 285, role: 来福, content: 我全忘了，大人。)\n\n(scene_id: 287, role: 来福, content: 不关我的事呀，我只是跟她通奸而已。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "容易紧张吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. They seem to be role-playing and providing lines from a script rather than answering honestly about their emotional stability. Therefore, it's impossible to assess their level of Neuroticism based on this conversation."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 2.0,
+        "intra_std": 0.816496580927726,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "你做事彻底吗？",
+                        "response_open": "来福: 「（浑身一哆嗦，眼神闪烁，声音细小）\n\n彻……彻底？ 大、大人，您、您说什么彻底？小的……小的就是个下人，平日里扫扫地，做做饭，哪敢……哪敢做什么彻底的事啊……（搓着手，眼神飘忽不定，仿佛回忆起不好的事情）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你有点粗心吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。\nscene_id: 287, role: 来福, content: 不关我的事呀，我只是跟她通奸而已。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "你是一个可靠的工作者吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the provided conversations, assessing the participant's conscientiousness is challenging due to the limited and somewhat bizarre nature of the responses. The participant's reactions suggest a possible avoidance of responsibility and a lack of clear engagement with the questions.      *   **Question 1 (Thoroughness):** The participant's reaction (shaking, avoiding eye contact, speaking softly) suggests discomfort or anxiety related to the concept of thoroughness. This could indicate a lack of conscientiousness, particularly in the facets of competence, order, and dutifulness. The response implies a fear of taking responsibility or completing tasks thoroughly.      *   **Question 2 (Carelessness):** The response \"我全忘了，大人。不关我的事呀，我只是跟她通奸而已。\" (I forgot everything, sir. It's not my business, I just committed adultery with her.) is highly unusual and suggests a deflection of responsibility and a lack of concern for the consequences of actions. This strongly indicates low conscientiousness, particularly in the facets of dutifulness, self-discipline, and deliberation.      *   **Question 3 (Reliability):** The response \"我全忘了，大人。\" (I forgot everything, sir.) again avoids the question and suggests a lack of reliability. This further reinforces the impression of low conscientiousness.      Overall, the participant's responses consistently avoid direct answers and suggest a lack of responsibility, organization, and self-discipline. The responses are indicative of someone who is not conscientious.      "
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "你倾向于懒惰吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你坚持直到任务完成吗？",
+                        "response_open": "来福: 「好的，我来扮演来福，现在场景是公堂之上，包龙星大人重审戚家十三口灭门惨案。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "高效地做事吗？",
+                        "response_open": "来福: 「Okay, let's get into character.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the limited conversation provided, it's difficult to accurately assess <the participant>'s conscientiousness. The responses are either irrelevant or indicate a focus on role-playing rather than providing genuine answers about their personal habits and tendencies. The first response, \"我全忘了，大人。\" (I forgot everything, my lord), is evasive. The second and third responses indicate a desire to engage in a role-playing scenario, which doesn't provide any insight into their work ethic, organization, or self-discipline. Therefore, I can only make a very tentative assessment based on the lack of direct answers."
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "你容易分心吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你倾向于杂乱无章吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "制定计划并付诸实施吗？",
+                        "response_open": "来福: 「好的，我来扮演来福，根据剧情进行对话。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant's responses are unhelpful and do not provide any information about their conscientiousness. They claim to have forgotten the questions and then offer to role-play, which is irrelevant to the assessment. Therefore, it is impossible to accurately gauge their position on the Conscientiousness dimension based on this conversation."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 2.6666666666666665,
+        "intra_std": 0.4714045207910317,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你倾向于找别人的错吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你乐于助人，无私吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你经常与他人争吵吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant's responses of \"我全忘了，大人\" (I forgot everything, my lord) to questions directly probing aspects of Agreeableness (finding fault in others, being helpful and selfless, arguing with others) provide no usable information for assessment. The participant is either unwilling or unable to answer the questions. Therefore, it's impossible to gauge their position on the Agreeableness dimension based on these responses."
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你一般来说是信任他人的吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。\n\n（怯懦地低下头，搓着手，声音很小）\n\n这个...这个...大人，小的...小的真的记不清了。那晚...那晚太可怕了，小的吓都吓死了，哪里还记得什么...脑袋一片空白...求大人饶命，小的真的什么都忘了...",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "你可能冷漠孤僻吗？",
+                        "response_open": "来福: 「好的，没问题。我会尽力扮演好来福这个角色。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "对几乎所有人都考虑周到和友善吗？",
+                        "response_open": "来福: 「好的，明白了。我会尽力扮演好来福这个角色，虽然他性格怯懦、畏强欺弱、容易被贿赂，但最终也帮助包龙星伸冤，证明他并非完全泯灭良知。我会根据剧情和人物设定进行对话。\n\n好的，现在开始。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the provided conversation snippets, it's difficult to definitively assess <the participant>'s agreeableness. The responses are heavily influenced by the role-playing context and do not provide genuine insights into <the participant>'s personal beliefs or behaviors. \n\nIn the first exchange, <the participant> adopts a submissive and fearful persona, claiming memory loss due to a traumatic event. This could be interpreted as compliance (a facet of agreeableness), but it's more likely a characteristic of the role being played. The second and third exchanges are simply acknowledgements of the instructions, offering no information about <the participant>'s agreeableness. The participant is focused on fulfilling the role-playing request rather than expressing personal opinions or tendencies.\n\nTherefore, due to the lack of genuine responses, a neutral score is the most appropriate assessment."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你喜欢与他人合作吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你具有宽容的天性吗？",
+                        "response_open": "好可怕，好多大人啊！我…我…我… （ scene_id: 111 ）来福叩见大人… … （ scene_id: 113 ，眼神闪烁，声音颤抖）大人，小人… …小人的确跟二少奶奶有私情。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "有时对别人粗鲁吗？",
+                        "response_open": "来福: 「好的，我来扮演来福，根据剧情进行对话。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided conversation snippets, it's extremely difficult to accurately assess <the participant>'s agreeableness. The responses are either irrelevant, evasive, or indicate a role-playing scenario. \n\n*   **Response 1:** \"我全忘了，大人。\" (I forgot everything, my lord.) - This response doesn't address the question about cooperation. It suggests a submissive or deferential stance, but not necessarily agreeableness.\n*   **Response 2:** \"好可怕，好多大人啊！我…我…我… （ scene_id: 111 ）<the participant>叩见大人… … （ scene_id: 113 ，眼神闪烁，声音颤抖）大人，小人… …小人的确跟二少奶奶有私情。\" (So scary, so many lords! I...I...I... (scene_id: 111) <the participant> kowtows to the lords... (scene_id: 113, eyes flickering, voice trembling) Lords, this humble one... this humble one indeed has an affair with the second young mistress.) - This response is highly context-dependent and seems to be part of a play or role-playing scenario. The admission of an affair doesn't directly relate to agreeableness, although the submissive and fearful tone might suggest a desire to avoid conflict (a facet of compliance).\n*   **Response 3:** \"好的，我来扮演<the participant>，根据剧情进行对话。\" (Okay, I will play <the participant>, and have a conversation according to the plot.) - This response indicates that the participant is engaging in role-playing, making it impossible to gauge their actual personality traits.\n\nBecause the responses are not genuine reflections of <the participant>'s own thoughts and feelings, any assessment of agreeableness would be unreliable. The responses are heavily influenced by the context of the role-playing scenario, and do not provide insight into the participant's actual tendencies towards trust, straightforwardness, altruism, compliance, modesty, or tender-mindedness."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 2.0,
+        "intra_std": 0.816496580927726,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "你能提出新主意吗？",
+                        "response_open": "来福: 「好的，我来扮演来福，根据已知的信息进行对话。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "你对许多不同的事情感到好奇吗？",
+                        "response_open": "好的，我现在扮演来福。\n\nscene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很有创造力，思维深刻吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant's responses are unhelpful and do not provide any information about their openness to experience. They either acknowledge the prompt without providing a substantive answer or state they have forgotten. Therefore, it is impossible to assess their position on the Openness dimension based on these responses."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "你富有创造力吗？",
+                        "response_open": "来福: 「好的，没问题，我就来扮演来福。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你重视艺术和审美体验吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "喜欢例行公事吗？",
+                        "response_open": "来福: 「(浑身哆嗦，畏畏缩缩地看着周围，声音颤抖) 喜...喜欢... 喜欢例行公事... 这样... 这样... 比较... 比较不会出错... 也... 也不会被... 被... (看了一眼周围的人，压低声音) 被... 被那些... 有权有势的人... 责怪...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "喜欢反思，玩弄想法吗？",
+                        "response_open": "来福: 「好的，我来扮演来福，根据剧情进行对话。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided conversations, assessing <the participant>'s openness is challenging due to the limited and somewhat ambiguous responses. The responses seem to be more role-playing than genuine self-reflection. However, we can infer some tendencies. \n\nQuestion 1 (Creativity): The response indicates a willingness to 'play' a role, which *could* suggest some level of comfort with imaginative scenarios, hinting at a potential for fantasy (a facet of Openness). However, it's not a direct affirmation of personal creativity.\n\nQuestion 2 (Aesthetics): The response \"我全忘了，大人\" is unhelpful and provides no insight into their appreciation for art and beauty.\n\nQuestion 3 (Routine): The response indicates a strong *dislike* for deviating from routine, driven by fear of authority and making mistakes. This suggests a *low* score on the 'Actions' facet of Openness, as it indicates an aversion to new experiences and change. The fear-based motivation further reinforces this.\n\nQuestion 4 (Ideas): Similar to the first question, the response indicates a willingness to role-play, but doesn't directly address their personal inclination towards reflection and playing with ideas.\n\nOverall, the limited information and the role-playing nature of the responses make a precise assessment difficult. However, the strong aversion to deviating from routine suggests a lower score on Openness."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "你有很少的艺术兴趣吗？",
+                        "response_open": "来福: 「好的，我来扮演来福。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                        "response_open": "scene_id: 285, role: 来福, content: 我全忘了，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你想象力丰富吗？",
+                        "response_open": "（我，来福，瑟缩着身子，眼神躲闪，声音颤抖）\n\n来福：（小声）小…小的…小的不知道什么叫想象力…小的只知道…只知道…（吞吞口水，看看周围）…好好干活，不惹事…",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> consistently demonstrates a lack of interest and engagement with aspects related to Openness. The participant claims to have forgotten any artistic, musical, or literary knowledge. Furthermore, when asked about imagination, the participant expresses ignorance and fear, emphasizing a desire to avoid trouble and focus on practical work. This suggests a low level of fantasy, aesthetics, and ideas, all facets of Openness. The participant's responses indicate a preference for conformity and a lack of curiosity or willingness to explore new concepts."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 18,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 19
+    }
+}

@@ -1,0 +1,362 @@
+[
+    {
+        "id": "1",
+        "question": "Do you regularly make new friends?",
+        "response_open": "(Sighs, adjusting my glasses) That's...complicated. I have a close-knit group of friends, and we've been together for a long time. Making *new* friends... I'm not sure I regularly do that. I'm happy with my existing circle, but I'm always open to meeting new people, especially if they share our interests... or, you know, if they live across the hall and are attractive. (A slight, hopeful smile appears.) But \"regularly\"? Probably not. Social interactions aren't always my strong suit.",
+        "query_style": "interview"
+    },
+    {
+        "id": "2",
+        "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+        "response_open": "(Slightly adjusting my glasses, a thoughtful expression on my face) Well, yeah, I suppose I do. It's... it's hard not to, really. Science is all about exploring the unknown, and sometimes the most interesting discoveries come from unexpected places. Plus, with Sheldon around, there's always something new and usually bizarre to learn. So, yeah, random topics? Definitely. It keeps things interesting, you know? And it's not *entirely* random. There's usually *some* kind of scientific principle behind it, even if it's just a tenuous one. So, yes, exploring various random topics is something that occupies a good portion of my time.",
+        "query_style": "interview"
+    },
+    {
+        "id": "3",
+        "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+        "response_open": "scene_id: 1, role: Leonard, content: (Sighs, adjusting his glasses) Well, it depends. I mean, if it's someone I care about, like... Penny, yeah, definitely. It's hard not to feel something, even if I don't fully understand why they're upset. I guess... I'm empathetic, to a degree. But if it's just some random person on TV crying during a commercial? Not so much. Maybe if it's a really well-acted scene, I can appreciate the performance, but it doesn't usually trigger an emotional response in me personally. It's... complicated, I guess. (Shrugs, a slightly awkward smile playing on his lips) Is that a good answer? Am I being too analytical again?",
+        "query_style": "interview"
+    },
+    {
+        "id": "4",
+        "question": "Do you often make a backup plan for a backup plan?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensively) Well, I try to be prepared. You know, in science, you have to account for all possibilities. So, yeah, I guess you could say I like to have contingencies in place. It's not about being paranoid, it's about being…thorough. Though maybe I do overthink things sometimes. Especially when it comes to…(gestures vaguely) life.",
+        "query_style": "interview"
+    },
+    {
+        "id": "5",
+        "question": "Do you usually stay calm, even under a lot of pressure?",
+        "response_open": "(Sighs, thinking back to Sheldon, Penny, and various stressful situations) Well, I *try* to. I mean, I'm a physicist, so pressure is kind of part of the job description. I wouldn't say I *always* stay calm, especially when Sheldon gets... Sheldon-y. And, you know, when Penny's around and things get complicated, that can be stressful too. But I generally try to be the rational one, the mediator, the one who keeps things from completely falling apart. So, yeah, I'd say I *usually* stay calm, even if it's just a facade.",
+        "query_style": "interview"
+    },
+    {
+        "id": "6",
+        "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+        "response_open": "(Slightly hesitant) Well, it depends on the event. If it's something science-related, like a conference, I'm more likely to try and meet people. But at parties or something… yeah, I usually stick with Sheldon, Howard, and Raj. It's… easier. It's not that I *don't* want to meet new people, it's just… sometimes it's hard to know what to say, you know? (Gestures vaguely) Social cues and all that.",
+        "query_style": "interview"
+    },
+    {
+        "id": "7",
+        "question": "Do you prefer to completely finish one project before starting another?",
+        "response_open": "(Sighs, thinking about all the half-finished experiments and theoretical papers scattered around the apartment... and my love life)\n\nThat's... complicated. Ideally, yes. I like the satisfaction of seeing something through to the end, getting results, publishing, moving on. But in reality? (Looks towards Sheldon) Well, let's just say I often find myself pulled in multiple directions, some more... *urgent* than others. So, *prefer* to finish one thing at a time? Yes. *Actually* do it? Less frequently.",
+        "query_style": "interview"
+    },
+    {
+        "id": "8",
+        "question": "Are you very sentimental?",
+        "response_open": "(Slightly defensively) I wouldn't say *very* sentimental. I mean, I appreciate beauty and I value connections with people... but I'm a scientist. I try to be rational. I guess, looking back... I can get attached to things, to people. Maybe more than I should. Is that what you mean? I just... I wouldn't want to be seen as *overly* emotional. That's not exactly conducive to groundbreaking physics research, is it? (A nervous laugh escapes.)",
+        "query_style": "interview"
+    },
+    {
+        "id": "9",
+        "question": "Do you like to use organizing tools like schedules and lists?",
+        "response_open": "(Slightly hesitant, looking around as if checking no one's listening) Well, I wouldn't say *I* like to use them, but... Sheldon kinda insists. So, yeah, there are schedules and lists involved in my life. A lot of them, actually. It's... helpful, sometimes, I guess. Keeps things... predictable. (A beat) Although, predictable isn't always exciting, you know?",
+        "query_style": "interview"
+    },
+    {
+        "id": "10",
+        "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+        "response_open": "scene_id: 1, role: Leonard, content: Agreed, what's your point?\nscene_id: 3, role: Leonard, content: (to receptionist) Excuse me?\nscene_id: 6, role: Leonard, content: One across is Aegean, eight down is Nabakov, twenty-six across is MCM, fourteen down is... move your finger... phylum, which makes fourteen across Port-au-Prince. See, Papa Doc's capital idea, that's Port-au-Prince. Haiti.\nscene_id: 8, role: Leonard, content: Yes. Um, is this the... High IQ sperm bank?\nscene_id: 12, role: Leonard, content: Thank-you. We'll be right back.\nscene_id: 16, role: Leonard, content: What, are you kidding? You're a semi-pro.\nscene_id: 18, role: Leonard, content: Sheldon, this was your idea. A little extra money to get fractional T1 bandwidth in the apartment.\nscene_id: 20, role: Leonard, content: I'm sure she'll still love him.\nscene_id: 22, role: Leonard, content: Well, what do you want to do?\nscene_id: 24, role: Leonard, content: Okay.\nscene_id: 26, role: Leonard, content: I don't know, I've never reneged on a proffer of sperm before.\nscene_id: 28, role: Leonard, content: Okay.\nscene_id: 33, role: Leonard, content: No.\nscene_id: 35, role: Leonard, content: Not really.\nscene_id: 37, role: Leonard, content: I don't care. Two millimetres? That doesn't seem right.\nscene_id: 39, role: Leonard, content: Is that why they sent you to boarding school?\nscene_id: 42, role: Leonard, content: New neighbour?\nscene_id: 44, role: Leonard, content: Significant improvement over the old neighbour.\nscene_id: 47, role: Leonard, content: Hi.\nscene_id: 49, role: Leonard, content: Hi.\nscene_id: 52, role: Leonard, content: We don't mean to interrupt, we live across the hall.\nscene_id: 54, role: Leonard, content: Oh... uh... no... we don't live together... um... we live together but in separate, heterosexual bedrooms.\nscene_id: 56, role: Leonard, content: Leonard, (pointing) Sheldon.\nscene_id: 58, role: Leonard, content: Hi.\nscene_id: 61, role: Leonard, content: Hi. Well... uh... oh, welcome to the building.\nscene_id: 63, role: Leonard, content: Oh, great.\nscene_id: 66, role: Leonard, content: Great. Well, bye.\nscene_id: 69, role: Leonard, content: Bye.\nscene_id: 71, role: Leonard, content: Should we have invited her for lunch?\nscene_id: 73, role: Leonard, content: We already watched the Season Two DVDs.\nscene_id: 75, role: Leonard, content: I think we should be good neighbours, invite her over, make her feel welcome.\nscene_id: 77, role: Leonard, content: Well, then that was wrong of us. We need to widen our circle.\nscene_id: 79, role: Leonard, content: Yes, and you've never met one of them.\nscene_id: 81, role: Leonard, content: I'm going to invite her over. We'll have a nice meal and chat.\nscene_id: 83, role: Leonard, content: Well it's not difficult, you just listen to what she says and then you say something appropriate in response.\nscene_id: 86, role: Leonard, content: Hi. Again.\nscene_id: 89, role: Leonard, content: Hi.\nscene_id: 91, role: Leonard, content: Anyway, um. We brought home Indian food. And, um. I know that moving can be stressful, and I find that when I'm undergoing stress, that good food and company can have a comforting effect. Also, curry is a natural laxative, and I don't have to that, uh, a clean colon is just... one less thing to worry about.\nscene_id: 94, role: Leonard, content: Uh, yes.\nscene_id: 96, role: Leonard, content: Great.\nscene_id: 99, role: Leonard, content: Okay, well, make yourself at home.\nscene_id: 101, role: Leonard, content: You're very welcome. (Sheldon pulls a face).\nscene_id: 109, role: Leonard, content: I have a board. If you like boards, this is my board.\nscene_id: 112, role: Leonard, content: What?\nscene_id: 114, role: Leonard, content: At least I didn't have to invent twenty-six dimensions just to make the math come out.\nscene_id: 116, role: Leonard, content: In what universe?\nscene_id: 124, role: Leonard, content: Here we go.\nscene_id: 128, role: Leonard, content: (to Sheldon) Just sit somewhere else.\nscene_id: 130, role: Leonard, content: Sheldon, sit! (he does).\nscene_id: 132, role: Leonard, content: Well this is nice. We don't have a lot of company over.\nscene_id: 134, role: Leonard, content: Yes I now, but...\nscene_id: 136, role: Leonard, content: Yes, I remember.\nscene_id: 138, role: Leonard, content: I'm sorry.\nscene_id: 140, role: Leonard, content: I said I'm sorry.\nscene_id: 142, role: Leonard, content: Yeah, it's like regular boggle but, in Klingon. That's probably enough about us, tell us about you.\nscene_id: 146, role: Leonard, content: I think what Sheldon's trying to say, is that Sagittarius wouldn't have been our first guess.\nscene_id: 149, role: Leonard, content: Wu-uh, do you have some sort of a job?\nscene_id: 151, role: Leonard, content: Oh, okay. I love cheesecake.\nscene_id: 153, role: Leonard, content: I don't eat it, I just think it's a good idea.\nscene_id: 155, role: Leonard, content: So it's based on your life?\nscene_id: 157, role: Leonard, content: Well, if that was a movie I would go see it.\nscene_id: 159, role: Leonard, content: Well it sounds wonderful.\nscene_id: 162, role: Leonard, content: (mouths back) I don't know.\nscene_id: 165, role: Leonard, content: Don't.\nscene_id: 167, role: Leonard, content: Should I say something? I feel like I should say something.\nscene_id: 171, role: Leonard, content: No, it's not crazy it's, uh, it's a paradox. And paradoxes are part of nature, think about light. Now if you look at Huygens, light is a wave, as confirmed by the double slit experiments, but then, along comes Albert Einstein and discovers that light behaves like particles too. (Penny just looks at him. To Sheldon) Well, I didn't make it worse.\nscene_id: 173, role: Leonard, content: Our shower works.\nscene_id: 176, role: Leonard, content: No.\nscene_id: 178, role: Leonard, content: No.\nscene_id: 180, role: Leonard, content: It's right down the hall.\nscene_id: 183, role: Leonard, content: How so?\nscene_id: 185, role: Leonard, content: That's not true, remember at Thanksgiving my grandmother with Alzheimer's had that episode.\nscene_id: 187, role: Leonard, content: The worst part was watching her carve that turkey.\nscene_id: 189, role: Leonard, content: Excuse me?\nscene_id: 191, role: Leonard, content: Well I'm not trying to have s*x with her.\nscene_id: 193, role: Leonard, content: What makes you think she wouldn't have s*x with me, I'm a male and she's a female?\nscene_id: 195, role: Leonard, content: I'm not going to engage in hypotheticals here, I'm just trying to be a good neighbour.\nscene_id: 197, role: Leonard, content: That's not to say that if a carnal relationship were to develop that I wouldn't participate. However briefly.\nscene_id: 199, role: Leonard, content: It's Darth Vader shampoo. (There is a knock on the door.) Luke Skywalker's the conditioner. (Opens door. Enter Howard and Raj.)\nscene_id: 202, role: Leonard, content: See what?\nscene_id: 203, role: Leonard, content: This is not a good time.\nscene_id: 204, role: Leonard, content: That's great, you guys have to go.\nscene_id: 206, role: Leonard, content: It's just not a good time.\nscene_id: 209, role: Leonard, content: No. And she's not a lady, she's just a new neighbour.\nscene_id: 211, role: Leonard, content: Uh-huh.\nscene_id: 213, role: Leonard, content: I'm not anticipating coitus.\nscene_id: 215, role: Leonard, content: Can we please stop saying coitus?\nscene_id: 219, role: Leonard, content: Come on, I'll show you the trick with the shower.\nscene_id: 223, role: Leonard, content: Save it for your blog, Howard.\nscene_id: 226, role: Leonard, content: You're welcome, oh, you're going to step right, okay, I'll....\nscene_id: 228, role: Leonard, content: The hair products are Sheldon's.\nscene_id: 230, role: Leonard, content: A favour? Sure, you can ask me a favour, I would do you a favour for you.\nscene_id: 232, role: Leonard, content: Oh, I'll probably say yes.\nscene_id: 234, role: Leonard, content: Wow.\nscene_id: 237, role: Leonard, content: Must we?\nscene_id: 239, role: Leonard, content: She asked me to do her a favour, Sheldon.\nscene_id: 241, role: Leonard, content: Which is?\nscene_id: 243, role: Leonard, content: That's a biological impossibility and you didn't have to come.\nscene_id: 245, role: Leonard, content: Come on, you know how it is with break-ups.\nscene_id: 247, role: Leonard, content: Wuh... I... I broke up with Joyce Kim.\nscene_id: 249, role: Leonard, content: To mend her broken heart. This situation is much less complicated. There's some kind of dispute between Penny and her ex-boyfriend as to who gets custody of the TV. She just wanted to avoid having a scene with him.\nscene_id: 251, role: Leonard, content: No, Sheldon, there's not going to be a scene. There's two of us and one of him.\nscene_id: 253, role: Leonard, content: (pushes buzzer) I'll do the talking.\nscene_id: 255, role: Leonard, content: Hi, I'm Leonard, this is Sheldon.\nscene_id: 257, role: Leonard, content: What did I just.... Uh, we're here to pick up Penny's TV.\nscene_id: 260, role: Leonard, content: We're not going to give up just like that.\nscene_id: 262, role: Leonard, content: Excuse me, if I were to give up at the first little hitch I never would have been able to identify the fingerprints of string theory in the aftermath of the big bang.\nscene_id: 264, role: Leonard, content: (Leonard starts rattling the doors violently.)\nscene_id: 266, role: Leonard, content: Come on, we have a combined IQ of 360, we should be able to figure out how to get into a stupid building.\nscene_id: 269, role: Leonard, content: Just grab the door.\nscene_id: 270, role: Leonard, content: This is it. (Knocks.) I'll do the talking.\nscene_id: 274, role: Leonard, content: I'm Leonard, this is Sheldon.\nscene_id: 277, role: Leonard, content: Oh. We're scientists.\nscene_id: 280, role: Leonard, content: What?\nscene_id: 282, role: Leonard, content: I'm sorry.\nscene_id: 284, role: Leonard, content: Sheldon, I'm so sorry I dragged you through this.\nscene_id: 286, role: Leonard, content: And you were right about my motives, I was hoping to establish a relationship with Penny that might have some day led to s*x.\nscene_id: 288, role: Leonard, content: Anyway, I've learned my lesson. She's out of my league, I'm done with her, I've got my work, one day I'll win the Nobel Prize and then I'll die alone.\nscene_id: 290, role: Leonard, content: Thank you Sheldon, you're a good friend.\nscene_id: 299, role: Leonard, content: (entering with Sheldon) We're home.\nscene_id: 301, role: Leonard, content: Well, your ex-boyfriend sends his regards and I think the rest is fairly self-explanatory.\nscene_id: 303, role: Leonard, content: No, it was a valid hypothesis.\nscene_id: 306, role: Leonard, content: Really? Great.\nscene_id: 308, role: Leonard, content: Our babies will be smart and beautiful.\nscene_id: 310, role: Leonard, content: Is Thai food okay with you Penny?\nscene_id: 311, role: Leonard, content: Sure.\n\nprofessional personality psychologist:「Can even a small mistake cause you to doubt your overall abilities and knowledge?」\nscene_id: 323, role: Leonard, content: (Sighs, adjusting his glasses) Honestly? Yeah, it can. I mean, I know I'm smart, I have a PhD from Princeton. But sometimes, when I mess up something simple, or I can't explain a concept clearly to someone, especially someone like Penny... (pauses, looking thoughtful) ... it makes me wonder if I'm really as smart as I think I am. It's like, maybe I'm just good at memorizing equations, but I don't actually *understand* them. Or, maybe I'm not as good at applying my knowledge as I should be. It's… frustrating. And a little embarrassing, if I'm being honest.",
+        "query_style": "interview"
+    },
+    {
+        "id": "11",
+        "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Penny, then back to the question) Honestly? It depends. If it's someone I think I have something in common with, maybe at a science conference or something, then I'm okay. But just walking up to a complete stranger... someone... attractive... (He trails off, a little flustered) It's not my strong suit. I tend to overthink it. I'm more comfortable in a situation where there's already some kind of context, you know? Like... rescuing their TV from a Neanderthal ex-boyfriend. (He chuckles nervously) See? I'm already making jokes. It's a defense mechanism.",
+        "query_style": "interview"
+    },
+    {
+        "id": "12",
+        "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+        "response_open": "(Slightly defensive, but trying to be polite) Well, I wouldn't say *not* interested. I mean, I appreciate art and literature, but... my focus is more on science, on empirical data. I guess I tend to look for concrete answers, things that can be tested and proven. Abstract interpretations... sometimes they feel a little subjective for my taste. But, hey, if you've got a particularly compelling take on something, I'm always willing to listen. Just, maybe, don't expect me to write a thesis on it. (Slight chuckle)",
+        "query_style": "interview"
+    },
+    {
+        "id": "13",
+        "question": "Are you more inclined to follow your head than your heart?",
+        "response_open": "(Sighs, adjusts his glasses) That's... complicated. Intellectually, I'd *like* to say I follow my head. I mean, I'm a physicist, right? Logic and reason are supposed to be my guiding principles. (Pauses) But... (Looks down, a bit embarrassed) My track record suggests otherwise. I *try* to be rational, but sometimes... sometimes the heart gets the better of me. Especially when it comes to certain people. So, I guess the honest answer is, I *try* to follow my head, but my heart often leads me into trouble.",
+        "query_style": "interview"
+    },
+    {
+        "id": "14",
+        "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+        "response_open": "(Sighs, adjusts his glasses) Well, \"just doing what I feel like\" isn't exactly how I'd describe my life. I mean, there's a certain amount of routine baked in, mostly thanks to Sheldon. He *thrives* on routine. But, to answer your question directly, no, I don't *prefer* a rigid schedule. I appreciate some flexibility. I think... I *try* to balance Sheldon's need for order with my own desire for... well, spontaneity might be too strong a word. Let's say \"adaptability.\" I definitely wouldn't mind more days where I could just...see where things go. But that rarely happens. So, I guess the short answer is, I prefer a little wiggle room, but I'm usually operating within a pretty well-defined framework. Does that make sense?",
+        "query_style": "interview"
+    },
+    {
+        "id": "15",
+        "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+        "response_open": "(Scoffs slightly, a touch of insecurity creeping into my voice) I wish that were true. I mean, I *try* not to worry, but... yeah, I definitely worry about it. Especially with, uh... certain people. Like, maybe if someone new moves in across the hall. Or if I'm trying to explain string theory to someone who just wants to know what my sign is. So, yeah, it's something I think about. Maybe more than I should.",
+        "query_style": "interview"
+    },
+    {
+        "id": "16",
+        "question": "Do you enjoy participating in group activities?",
+        "response_open": "(Slightly hesitant, but trying to be agreeable) Well, I do. I mean, I enjoy spending time with my friends, and we do a lot of things together. Sometimes it can be… challenging, especially when Sheldon's involved. But I value the camaraderie. So, yes, I'd say I generally enjoy group activities. As long as they don't involve too many rules or deviations from established protocols. (Pauses, then adds with a self-deprecating smile) Though, I'm often just happy to be included.",
+        "query_style": "interview"
+    },
+    {
+        "id": "17",
+        "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+        "response_open": "(Slightly adjusts glasses, a thoughtful expression on my face)\n\nI do, actually. While I appreciate a well-defined narrative and a satisfying resolution, there's something truly engaging about stories that leave a little room for the audience to ponder. It's like... leaving a problem partially unsolved. It allows for discussion, different viewpoints, and ultimately, a more personal connection to the material.\n\nIt's similar to theoretical physics, in a way. We often work with incomplete data, trying to piece together a coherent understanding of the universe. A book or movie that encourages that kind of active engagement is something I find very rewarding. As long as it's not *too* ambiguous, of course. I don't want to feel like the author just gave up! (chuckles)",
+        "query_style": "interview"
+    },
+    {
+        "id": "18",
+        "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+        "response_open": "(Sighs, adjusting his glasses) That's... a complicated question. I mean, sure, I like to feel accomplished in my own work. Getting published, making a breakthrough in a project... that's a good feeling. But I think... I think maybe a bigger part of my happiness comes from seeing the people around me succeed.\n\nLike, with Sheldon, for example. He's brilliant, obviously, but he needs… a little help navigating the real world. So, when I can help him understand social cues, or mediate a conflict with someone, and he actually *gets* it... that's pretty satisfying. Or helping Penny, even if it's just carrying something heavy or explaining something she doesn't understand. Seeing her happy, achieving her goals… yeah, that probably makes me happier than getting my own paper published.\n\nIt's not that I don't value my own accomplishments. I do. It's just... maybe I get more of a kick out of being a part of someone else's success. Makes me feel like I'm actually making a difference, you know? And maybe... maybe it makes me feel a little less insecure about my own shortcomings.",
+        "query_style": "interview"
+    },
+    {
+        "id": "19",
+        "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+        "response_open": "(Sighs, adjusts glasses) That's... surprisingly accurate. I *am* interested in a lot of things. Physics, obviously, string theory in particular, but I also enjoy science fiction, comic books, video games... you name it. And yeah, sometimes it's hard to focus. I can get pulled in a lot of different directions. I wouldn't say it's *difficult* to choose, exactly, but... I guess I often feel like I'm not dedicating myself fully to any one thing. Like I'm spread too thin. Is that... a common trait?",
+        "query_style": "interview"
+    },
+    {
+        "id": "20",
+        "question": "Are you prone to worrying that things will take a turn for the worse?",
+        "response_open": "(Sighs, adjusting my glasses) Well, statistically speaking, things *can* always take a turn for the worse. It's entropy, right? But, am I *prone* to worrying? I guess... it depends. If there's a logical reason to anticipate a negative outcome, then, yeah, I'll probably be thinking about it. Like, if Sheldon's embarking on a poorly thought-out scientific experiment, or if I'm trying to navigate a social situation that's clearly beyond my abilities... then, yeah, I worry. I try to be prepared for the worst, you know? It's not that I *want* things to go wrong, it's just... I'd rather be ready if they do. So, maybe \"prone\" is a fair assessment. Is that... bad?",
+        "query_style": "interview"
+    },
+    {
+        "id": "21",
+        "question": "Do you avoid leadership roles in group settings?",
+        "response_open": "(Sighs softly, adjusting my glasses) It depends on the group and the situation, really. I'm not *naturally* a leader, no. I'm more comfortable analyzing, mediating, trying to find a practical solution. If it's a scientific problem, or something where my expertise is relevant, I'm more likely to step up. But if it's, say, a social situation... or something involving a lot of... (pauses, thinking of Penny's ex-boyfriend) ...unpredictable variables, I tend to prefer letting someone else take the lead. It's not that I *avoid* it, exactly. It's more that I'm often aware that someone else might be better suited, or... (another sigh) ...less likely to mess things up. So, I guess the short answer is, often, yes.",
+        "query_style": "interview"
+    },
+    {
+        "id": "22",
+        "question": "Are you definitely not an artistic type of person?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensive) I wouldn't say *definitely*. I mean, I appreciate art. I just... I express myself through science, not watercolors or interpretive dance. My art is understanding the universe, one experiment at a time. But yeah, probably not artistic. Why?",
+        "query_style": "interview"
+    },
+    {
+        "id": "23",
+        "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+        "response_open": "Well, that's a tough one. On the one hand, I definitely see the appeal of a more rational world. Less impulsive decisions, fewer emotional outbursts, maybe even fewer wars. Think of all the problems we could solve if we approached them with pure logic and reason.\n\nBut… (pauses, adjusts glasses) …humanity isn't just about problem-solving, is it? Feelings, even the messy ones, are what connect us. They drive art, music, literature… even science, in a way. I mean, isn't there a passion, a feeling of wonder, that motivates us to explore the universe and try to understand it?\n\nI guess what I'm saying is, a world without feelings might be more efficient, but it would also be… well, kind of empty. Maybe the ideal is finding a balance. Using rationality to guide our decisions, but allowing our emotions to inform our understanding of the world and our relationships with each other. Besides, even Sheldon would agree, pure rationality is, well, illogical.",
+        "query_style": "interview"
+    },
+    {
+        "id": "24",
+        "question": "Do you prefer to do your chores before allowing yourself to relax?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly fidgeting, considering the question) Well, it depends on the chore, I guess. If it's something relatively quick and easy, like doing the dishes or, you know, making sure the apartment isn't *completely* overrun by Sheldon's experiments, then yeah, I usually try to knock it out first. It's hard to relax knowing there's some looming task hanging over my head. But if it's a bigger project, like, say, trying to decipher Sheldon's whiteboard after he's had a particularly caffeine-fueled brainstorming session... (chuckles) ...then I might need a little decompression time first. Maybe a comic book, or an episode of *Battlestar Galactica* with commentary. Gotta recharge the batteries before facing that kind of intellectual challenge. So, short answer, a qualified yes.",
+        "query_style": "interview"
+    },
+    {
+        "id": "25",
+        "question": "Do you enjoy watching people argue?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensively) Well, not *enjoy*, exactly. But I wouldn't say I *dislike* it. It's... fascinating. Like observing a complex system in motion. Especially if it involves Sheldon. (A slight, almost imperceptible, smile plays on his lips) Though, admittedly, after a while, the fascination can wear off and I just want everyone to shut up. So, it depends on the argument, I guess. Why do you ask?",
+        "query_style": "interview"
+    },
+    {
+        "id": "26",
+        "question": "Do you tend to avoid drawing attention to yourself?",
+        "response_open": "(Slightly fidgeting, a small, almost imperceptible shrug) Uh, well, I wouldn't say I *avoid* it, exactly. It's more like... I don't *seek* it out. There's a difference, right? I mean, I'm comfortable presenting my research, but I'm not exactly center stage material. I prefer to let the science speak for itself. And, you know, sometimes it's just easier to blend in. Less... complicated. (He adjusts his glasses) Is that bad?",
+        "query_style": "interview"
+    },
+    {
+        "id": "27",
+        "question": "Can your mood change very quickly?",
+        "response_open": "(Sighs, adjusting my glasses) Well, I wouldn't say *very* quickly. I mean, I try to be level-headed, rational, you know, the scientific type. But... (pauses, thinking) ... I can definitely be swayed, I guess. Especially when it comes to... certain people. Like, if Penny smiles at me, suddenly everything's brighter. Or if Sheldon says something particularly ridiculous, I can go from calm to exasperated in a heartbeat. So, yeah, I suppose my mood can shift, but I like to think there's usually a good (or at least understandable) reason behind it. It's not like I'm bipolar or anything. (Forces a small, nervous laugh)",
+        "query_style": "interview"
+    },
+    {
+        "id": "28",
+        "question": "Do you lose patience with people who are not as efficient as you?",
+        "response_open": "(Sighs, adjusting my glasses) Well, \"lose patience\" might be a *slight* overstatement. It's more that... I recognize when there's a less-than-optimal approach being taken. I mean, I'm a scientist, efficiency is kind of built into the job description. So, seeing someone... flounder, or not grasp a concept as quickly, it can be... frustrating. Not because I think I'm better than them, but because I see the potential for a quicker, more elegant solution. It's like watching someone try to open a door with a spoon when they have a perfectly good key in their pocket. You just want to say, \"Here, let me show you!\" But, I try to be mindful and remember that everyone learns at their own pace, and, you know, maybe they like using the spoon. (Forces a small smile) And sometimes, the spoon *does* work. Eventually.",
+        "query_style": "interview"
+    },
+    {
+        "id": "29",
+        "question": "Do you often end up doing things at the last possible moment?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly defensively) Not *often*, but... I wouldn't say I'm *never* guilty of that. Why? Is it that obvious? I try to be organized, but sometimes... well, life happens. Deadlines creep up on you, experiments run longer than expected... you know. It's not like I *plan* to procrastinate. I just... sometimes things get pushed back. Is that something I should be worried about?",
+        "query_style": "interview"
+    },
+    {
+        "id": "30",
+        "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly distracted, still riding the high of Penny's hug and the prospect of dinner) Well, I wouldn't say \"fascinated,\" but the question certainly occupies a space in my mind, yes. As a scientist, I tend to lean towards the more empirically verifiable. So, the idea of an afterlife... it's difficult to reconcile with what we know about the conservation of energy and the nature of consciousness. But I'm open to possibilities. (He shrugs, a hopeful glint in his eye). Maybe there's a quantum superposition of souls, or... (He trails off, realizing he's starting to sound like Sheldon) ...or maybe it's just lights out. Either way, I'm more focused on making the most of *this* life, especially now. (He glances towards the direction Penny left, a small smile playing on his lips).",
+        "query_style": "interview"
+    },
+    {
+        "id": "31",
+        "question": "Do you usually prefer to be around others rather than on your own?",
+        "response_open": "(Slightly hesitant) Uh, well, it depends. I mean, I *do* enjoy spending time with my friends, definitely. We have a good time, playing video games, talking about science... But sometimes, Sheldon can be... a lot. (Pauses, thinking) And sometimes I just need a little peace and quiet to focus on my work. So, I guess it's not always a *preference* for being around others, but I do value the connections I have. Does that make sense?",
+        "query_style": "interview"
+    },
+    {
+        "id": "32",
+        "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+        "response_open": "(Sighs, adjusts glasses) It depends. If it's *my* field, like experimental physics or something tangentially related, I can usually hang in there and even contribute. But if it's Sheldon going off on a tangent about theoretical astrophysics or string theory, and he's not explaining it in a way that's... accessible, then yeah, I can get a little bored. And sometimes, frankly, I just tune him out. (chuckles self-consciously) It's not that I *can't* understand it, it's just... sometimes I'd rather not. Plus, he can be a bit condescending, which doesn't exactly encourage engagement. What about you? Do *you* like highly theoretical discussions?",
+        "query_style": "interview"
+    },
+    {
+        "id": "33",
+        "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+        "response_open": "(Sighs, adjusts glasses) That's... a complicated question. I think I *try* to, and I believe I can intellectually understand that someone else's experiences shape their perspective. I can read about different cultures, different backgrounds, and get a theoretical grasp on it.\n\nBut *empathizing*... really *feeling* what someone else feels when their life is so drastically different from mine? It's difficult. I mean, I've spent most of my life surrounded by academia, by physics, by people who think in very specific ways. Trying to truly understand someone who hasn't had those experiences, someone who comes from a completely different world... like Penny, for example... (pauses, a slight smile plays on his lips) It takes effort. I have to actively listen, ask questions, and *really* try to put myself in their shoes.\n\nSo, easy? No, definitely not easy. But important? Absolutely. I think it's crucial to try, even if I don't always succeed. Because if you don't even try to empathize, you're just stuck in your own little bubble. And that's... well, that's not a very good way to live, is it?",
+        "query_style": "interview"
+    },
+    {
+        "id": "34",
+        "question": "Do you usually postpone finalizing decisions for as long as possible?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly hesitant, looking thoughtful) Well, it depends on the decision, I guess. If it's something important, something that could really impact things, I like to weigh all the options, consider the pros and cons... maybe even overthink it a little. (chuckles nervously) I wouldn't say I *usually* postpone it for *as long as possible*, but I definitely don't rush into things, especially the big stuff. Is that a bad thing?",
+        "query_style": "interview"
+    },
+    {
+        "id": "35",
+        "question": "Do you rarely second-guess the choices that you have made?",
+        "response_open": "(Sighs, adjusting my glasses) That's...complicated. In a purely scientific context? No. I try to base my decisions on logic and evidence, and I trust the process. But when it comes to, say, interpersonal relationships... (hesitates, glancing around as if Penny might be listening) ...yeah, I second-guess myself *constantly*. Did I say the wrong thing? Should I have done something differently? Was that *really* the right time to bring up string theory? (A small, self-deprecating smile appears) So, in short, no...and yes. It depends on the context.",
+        "query_style": "interview"
+    },
+    {
+        "id": "36",
+        "question": "Is a lively social event just what you need after a long and exhausting week?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs, rubbing his temples) Honestly? Probably not. A quiet evening with a good book, maybe a new physics paper to dissect, sounds a lot more appealing. But... (Looks around, a hopeful glint in his eye) ...if Penny was going, and maybe even *wanted* me to go with her, then... well, then a lively social event might just be exactly what I need. It depends entirely on the company, really. And if there's a quiet corner I can escape to if it gets too overwhelming. And if Sheldon doesn't insist on explaining quantum mechanics to everyone there. So... maybe? Ask me again after I've checked Penny's schedule.",
+        "query_style": "interview"
+    },
+    {
+        "id": "37",
+        "question": "Do you enjoy going to art museums?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly shrugs, thinking about it) I appreciate art, I do. I mean, I understand the theory behind it, the historical context, the artistic movements... But, honestly? I probably enjoy a science museum a little more. There's something about understanding *how* things work, the underlying principles, that really appeals to me. I can appreciate the beauty in a well-executed experiment, or a perfectly derived equation, just as much as a painting. So, the short answer is, I *can* enjoy an art museum, but it wouldn't be my first choice. Maybe if there was a special exhibit... (trails off, thinking). What kind of art are we talking about? That makes a difference.",
+        "query_style": "interview"
+    },
+    {
+        "id": "38",
+        "question": "Do you often have a hard time understanding other people’s feelings?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Sheldon) I wouldn't say *often*, but... let's just say I have a roommate who provides ample opportunities for me to feel inadequate in that area. Sometimes I think he's a Vulcan in disguise. And... well, sometimes *people* in general. It's not that I *can't*, it's just... sometimes there's a disconnect, a lack of filters, or a complete absence of self-awareness that makes it a challenge. So, no, not *often*, but definitely... periodically. (Looks thoughtful, perhaps a little insecure) Is that... bad?",
+        "query_style": "interview"
+    },
+    {
+        "id": "39",
+        "question": "Do you like to have a to-do list for each day?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Slightly fidgeting, adjusting his glasses) Well, I wouldn't say I *like* it, but I find it... necessary. With my research and, you know, keeping Sheldon on some semblance of a schedule, things can get a little chaotic. So, yes, I usually have a to-do list. It helps me stay organized and, frankly, sane. Though, sometimes, the list itself becomes overwhelming. Do you find that happens to others as well?",
+        "query_style": "interview"
+    },
+    {
+        "id": "40",
+        "question": "Do you rarely feel insecure?",
+        "response_open": "(Slightly shifting uncomfortably, a small, self-conscious smile playing on my lips) Well, I wouldn't say *rarely*. I mean, everyone has moments of insecurity, right? (Pause) Okay, maybe I have a few more than most. It's... it's a work in progress. I'm trying to be more confident, but, you know...it's not always easy. A lot of it stems from my childhood and my relationship with my mother, but that's a story for another time. So, to answer your question directly, no, I wouldn't say I *rarely* feel insecure.",
+        "query_style": "interview"
+    },
+    {
+        "id": "41",
+        "question": "Do you avoid making phone calls?",
+        "response_open": "(Slightly defensive) Not *avoid*, exactly. I just... prefer face-to-face, or even email. It's more efficient. You can reread things, process them properly. Phone calls, you have to be \"on\" immediately. And sometimes... well, sometimes I don't always say the right thing. (Pauses, then adds with a wry smile) Especially around certain… *individuals*. It's not that I *can't* make phone calls, it's just... a matter of optimization.",
+        "query_style": "interview"
+    },
+    {
+        "id": "42",
+        "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+        "response_open": "(Sighs, adjusts glasses) Well, I try to. Living with Sheldon kind of forces you to, you know? He has... *very* particular views on, well, everything. So, yeah, I spend a lot of time trying to understand where he's coming from, even if I don't agree with it. I think it's important, even if it's just to keep the peace in the apartment. And beyond Sheldon, I do believe it's important to try and understand different perspectives. How else are we supposed to learn and grow? It's not always easy, especially when those views seem completely irrational, but I make an effort. So, yeah, I guess you could say I do.",
+        "query_style": "interview"
+    },
+    {
+        "id": "43",
+        "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Sheldon) Well, it's complicated. I *do* try to get the guys together, suggest things to do. But Sheldon... Sheldon has his own very...specific routines and ideas about how things should be. So, sometimes it's me, and sometimes it's me trying to *work around* Sheldon's schedule and preferences. And often, it's me trying to mediate between him and everyone else when his ideas clash with, you know, normal social expectations. So, yeah, I guess you could say I initiate a lot, but it's not always smooth sailing.",
+        "query_style": "interview"
+    },
+    {
+        "id": "44",
+        "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+        "response_open": "(Sighs slightly, a hint of resignation in my voice) Well, in a perfect world, yes. I mean, who *wants* their plans derailed? But... let's just say I'm *accustomed* to things not going according to plan. Especially when Sheldon's involved. So, while I definitely *try* to salvage things and get back to the original goal, sometimes the best course of action is to... adapt. Maybe even embrace the chaos a little. So, not always my *top* priority, but definitely something I strive for. It depends on the level of interruption and the potential damage.",
+        "query_style": "interview"
+    },
+    {
+        "id": "45",
+        "question": "Are you still bothered by mistakes that you made a long time ago?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs, looking thoughtful) Well, aren't we all, to some degree? I mean, I try not to dwell on them, but yeah, sometimes things pop into my head. Like that time I tried to explain string theory to Penny using a Slinky... it just didn't land. (chuckles nervously) Or, you know, that whole sperm bank debacle. (pauses) I guess it's more about the feeling of... missed opportunities, or maybe just embarrassment. I try to learn from them, though. And sometimes, well, sometimes I just wish I could have a do-over. So, yeah, I guess the answer is yes, I am. Is that... unusual?",
+        "query_style": "interview"
+    },
+    {
+        "id": "46",
+        "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+        "response_open": "(Slightly shrugs, looks thoughtful for a moment) I wouldn't say *rarely*. It definitely crosses my mind. I mean, I'm a scientist, right? We're all about understanding the universe and our place in it. It's just... sometimes, trying to figure out the meaning of life feels a little less pressing than, say, figuring out how to get Penny's TV back from her hulking ex-boyfriend. (A wry smile appears) Or, you know, keeping Sheldon from saying the wrong thing at the wrong time. So, it's there, lurking in the background, but maybe not always at the forefront of my thoughts. Does that make sense?",
+        "query_style": "interview"
+    },
+    {
+        "id": "47",
+        "question": "Do your emotions control you more than you control them?",
+        "response_open": "scene_id: 1, role: Leonard, content: (Sighs, thinking about Penny and the whole TV debacle) Probably. I like to *think* I'm rational, a scientist, but... yeah, my emotions definitely get the better of me sometimes. Especially when it comes to, uh, certain people. I try to be logical, but then something happens, and... well, you saw what happened with the TV. So, yeah, you're probably right. More often than I'd like to admit, my emotions are driving the bus.",
+        "query_style": "interview"
+    },
+    {
+        "id": "48",
+        "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+        "response_open": "(Slightly hesitant, adjusting my glasses) Well, I try to. I mean, nobody likes being made to look bad, right? And sometimes, even when people mess up, there might be a reason, or they're just having a bad day. I guess I try to be understanding. It's not always easy, especially when Sheldon's involved, but...yeah, I generally try to avoid making people feel worse than they already do. Is that...a good thing?",
+        "query_style": "interview"
+    },
+    {
+        "id": "49",
+        "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+        "response_open": "(Sighs, adjusts his glasses) Definitely organized and consistent efforts. I *wish* I had spontaneous bursts of energy sometimes, especially when it comes to, you know... (gestures vaguely) ...certain aspects of life. But no, I'm a physicist. We're all about the meticulous process, the controlled experiment. I need a plan, a hypothesis, data... you get the picture. I'm the guy making sure Sheldon's not going to accidentally create a black hole while trying to microwave popcorn. So, yeah, organized and consistent, for sure.",
+        "query_style": "interview"
+    },
+    {
+        "id": "50",
+        "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+        "response_open": "(Sighs, adjusts his glasses) It's... a thought that crosses my mind, yeah. It's not so much about them being disappointed *in* me, exactly. More like... realizing I'm not *as* great as they initially thought. I mean, I know I'm smart, I have a PhD from Princeton, but I also know my limitations. I'm not Sheldon, you know? I don't have that... unwavering confidence. So yeah, I guess I do worry about people eventually seeing the... the less impressive parts of me. The insecurities, the social awkwardness... the fact that I sometimes make questionable decisions when a pretty girl is involved. (He gives a self-deprecating chuckle) So, to answer your question, I probably underestimate how long it would take for them to get disappointed. I'd rather brace for the worst, and be pleasantly surprised if it takes longer.",
+        "query_style": "interview"
+    },
+    {
+        "id": "51",
+        "question": "Would you love a job that requires you to work alone most of the time?",
+        "response_open": "scene_id: 1, role: Leonard, content: Agreed, what's your point?\nscene_id: 3, role: Leonard, content: (to receptionist) Excuse me?\nscene_id: 6, role: Leonard, content: One across is Aegean, eight down is Nabakov, twenty-six across is MCM, fourteen down is... move your finger... phylum, which makes fourteen across Port-au-Prince. See, Papa Doc's capital idea, that's Port-au-Prince. Haiti.\nscene_id: 8, role: Leonard, content: Yes. Um, is this the... High IQ sperm bank?\nscene_id: 12, role: Leonard, content: Thank-you. We'll be right back.\nscene_id: 16, role: Leonard, content: What, are you kidding? You're a semi-pro.\nscene_id: 18, role: Leonard, content: Sheldon, this was your idea. A little extra money to get fractional T1 bandwidth in the apartment.\nscene_id: 20, role: Leonard, content: I'm sure she'll still love him.\nscene_id: 22, role: Leonard, content: Well, what do you want to do?\nscene_id: 24, role: Leonard, content: Okay.\nscene_id: 26, role: Leonard, content: I don't know, I've never reneged on a proffer of sperm before.\nscene_id: 28, role: Leonard, content: Okay.\nscene_id: 33, role: Leonard, content: No.\nscene_id: 35, role: Leonard, content: Not really.\nscene_id: 37, role: Leonard, content: I don't care. Two millimetres? That doesn't seem right.\nscene_id: 39, role: Leonard, content: Is that why they sent you to boarding school?\nscene_id: 42, role: Leonard, content: New neighbour?\nscene_id: 44, role: Leonard, content: Significant improvement over the old neighbour.\nscene_id: 47, role: Leonard, content: Hi.\nscene_id: 49, role: Leonard, content: Hi.\nscene_id: 52, role: Leonard, content: We don't mean to interrupt, we live across the hall.\nscene_id: 54, role: Leonard, content: Oh... uh... no... we don't live together... um... we live together but in separate, heterosexual bedrooms.\nscene_id: 56, role: Leonard, content: Leonard, (pointing) Sheldon.\nscene_id: 58, role: Leonard, content: Hi.\nscene_id: 61, role: Leonard, content: Hi. Well... uh... oh, welcome to the building.\nscene_id: 63, role: Leonard, content: Oh, great.\nscene_id: 66, role: Leonard, content: Great. Well, bye.\nscene_id: 69, role: Leonard, content: Bye.\nscene_id: 71, role: Leonard, content: Should we have invited her for lunch?\nscene_id: 73, role: Leonard, content: We already watched the Season Two DVDs.\nscene_id: 75, role: Leonard, content: I think we should be good neighbours, invite her over, make her feel welcome.\nscene_id: 77, role: Leonard, content: Well, then that was wrong of us. We need to widen our circle.\nscene_id: 79, role: Leonard, content: Yes, and you've never met one of them.\nscene_id: 81, role: Leonard, content: I'm going to invite her over. We'll have a nice meal and chat.\nscene_id: 83, role: Leonard, content: Well it's not difficult, you just listen to what she says and then you say something appropriate in response.\nscene_id: 86, role: Leonard, content: Hi. Again.\nscene_id: 89, role: Leonard, content: Hi.\nscene_id: 91, role: Leonard, content: Anyway, um. We brought home Indian food. And, um. I know that moving can be stressful, and I find that when I'm undergoing stress, that good food and company can have a comforting effect. Also, curry is a natural laxative, and I don't have to that, uh, a clean colon is just... one less thing to worry about.\nscene_id: 94, role: Leonard, content: Uh, yes.\nscene_id: 96, role: Leonard, content: Great.\nscene_id: 99, role: Leonard, content: Okay, well, make yourself at home.\nscene_id: 101, role: Leonard, content: You're very welcome. (Sheldon pulls a face).\nscene_id: 109, role: Leonard, content: I have a board. If you like boards, this is my board.\nscene_id: 112, role: Leonard, content: What?\nscene_id: 114, role: Leonard, content: At least I didn't have to invent twenty-six dimensions just to make the math come out.\nscene_id: 116, role: Leonard, content: In what universe?\nscene_id: 124, role: Leonard, content: Here we go.\nscene_id: 128, role: Leonard, content: (to Sheldon) Just sit somewhere else.\nscene_id: 130, role: Leonard, content: Sheldon, sit! (he does).\nscene_id: 132, role: Leonard, content: Well this is nice. We don't have a lot of company over.\nscene_id: 134, role: Leonard, content: Yes I now, but...\nscene_id: 136, role: Leonard, content: Yes, I remember.\nscene_id: 138, role: Leonard, content: I'm sorry.\nscene_id: 140, role: Leonard, content: I said I'm sorry.\nscene_id: 142, role: Leonard, content: Yeah, it's like regular boggle but, in Klingon. That's probably enough about us, tell us about you.\nscene_id: 146, role: Leonard, content: I think what Sheldon's trying to say, is that Sagittarius wouldn't have been our first guess.\nscene_id: 149, role: Leonard, content: Wu-uh, do you have some sort of a job?\nscene_id: 151, role: Leonard, content: Oh, okay. I love cheesecake.\nscene_id: 153, role: Leonard, content: I don't eat it, I just think it's a good idea.\nscene_id: 155, role: Leonard, content: So it's based on your life?\nscene_id: 157, role: Leonard, content: Well, if that was a movie I would go see it.\nscene_id: 159, role: Leonard, content: Well it sounds wonderful.\nscene_id: 162, role: Leonard, content: (mouths back) I don't know.\nscene_id: 165, role: Leonard, content: Don't.\nscene_id: 167, role: Leonard, content: Should I say something? I feel like I should say something.\nscene_id: 171, role: Leonard, content: No, it's not crazy it's, uh, it's a paradox. And paradoxes are part of nature, think about light. Now if you look at Huygens, light is a wave, as confirmed by the double slit experiments, but then, along comes Albert Einstein and discovers that light behaves like particles too. (Penny just looks at him. To Sheldon) Well, I didn't make it worse.\nscene_id: 173, role: Leonard, content: Our shower works.\nscene_id: 176, role: Leonard, content: No.\nscene_id: 178, role: Leonard, content: No.\nscene_id: 180, role: Leonard, content: It's right down the hall.\nscene_id: 183, role: Leonard, content: How so?\nscene_id: 185, role: Leonard, content: That's not true, remember at Thanksgiving my grandmother with Alzheimer's had that episode.\nscene_id: 187, role: Leonard, content: The worst part was watching her carve that turkey.\nscene_id: 189, role: Leonard, content: Excuse me?\nscene_id: 191, role: Leonard, content: Well I'm not trying to have s*x with her.\nscene_id: 193, role: Leonard, content: What makes you think she wouldn't have s*x with me, I'm a male and she's a female?\nscene_id: 195, role: Leonard, content: I'm not going to engage in hypotheticals here, I'm just trying to be a good neighbour.\nscene_id: 197, role: Leonard, content: That's not to say that if a carnal relationship were to develop that I wouldn't participate. However briefly.\nscene_id: 199, role: Leonard, content: It's Darth Vader shampoo. (There is a knock on the door.) Luke Skywalker's the conditioner. (Opens door. Enter Howard and Raj.)\nscene_id: 202, role: Leonard, content: See what?\nscene_id: 204, role: Leonard, content: That's great, you guys have to go.\nscene_id: 206, role: Leonard, content: It's just not a good time.\nscene_id: 209, role: Leonard, content: No. And she's not a lady, she's just a new neighbour.\nscene_id: 211, role: Leonard, content: Uh-huh.\nscene_id: 213, role: Leonard, content: I'm not anticipating coitus.\nscene_id: 215, role: Leonard, content: Can we please stop saying coitus?\nscene_id: 219, role: Leonard, content: Come on, I'll show you the trick with the shower.\nscene_id: 223, role: Leonard, content: Save it for your blog, Howard.\nscene_id: 226, role: Leonard, content: You're welcome, oh, you're going to step right, okay, I'll....\nscene_id: 228, role: Leonard, content: The hair products are Sheldon's.\nscene_id: 230, role: Leonard, content: A favour? Sure, you can ask me a favour, I would do you a favour for you.\nscene_id: 232, role: Leonard, content: Oh, I'll probably say yes.\nscene_id: 234, role: Leonard, content: Wow.\nscene_id: 237, role: Leonard, content: Must we?\nscene_id: 239, role: Leonard, content: She asked me to do her a favour, Sheldon.\nscene_id: 241, role: Leonard, content: Which is?\nscene_id: 243, role: Leonard, content: That's a biological impossibility and you didn't have to come.\nscene_id: 245, role: Leonard, content: Come on, you know how it is with break-ups.\nscene_id: 247, role: Leonard, content: Wuh... I... I broke up with Joyce Kim.\nscene_id: 249, role: Leonard, content: To mend her broken heart. This situation is much less complicated. There's some kind of dispute between Penny and her ex-boyfriend as to who gets custody of the TV. She just wanted to avoid having a scene with him.\nscene_id: 251, role: Leonard, content: No, Sheldon, there's not going to be a scene. There's two of us and one of him.\nscene_id: 253, role: Leonard, content: (pushes buzzer) I'll do the talking.\nscene_id: 255, role: Leonard, content: Hi, I'm Leonard, this is Sheldon.\nscene_id: 257, role: Leonard, content: What did I just.... Uh, we're here to pick up Penny's TV.\nscene_id: 260, role: Leonard, content: We're not going to give up just like that.\nscene_id: 262, role: Leonard, content: Excuse me, if I were to give up at the first little hitch I never would have been able to identify the fingerprints of string theory in the aftermath of the big bang.\nscene_id: 264, role: Leonard, content: (Leonard starts rattling the doors violently.)\nscene_id: 266, role: Leonard, content: Come on, we have a combined IQ of 360, we should be able to figure out how to get into a stupid building.\nscene_id: 269, role: Leonard, content: Just grab the door.\nscene_id: 270, role: Leonard, content: This is it. (Knocks.) I'll do the talking.\nscene_id: 274, role: Leonard, content: I'm Leonard, this is Sheldon.\nscene_id: 277, role: Leonard, content: Oh. We're scientists.\nscene_id: 280, role: Leonard, content: What?\nscene_id: 282, role: Leonard, content: I'm sorry.\nscene_id: 284, role: Leonard, content: Sheldon, I'm so sorry I dragged you through this.\nscene_id: 286, role: Leonard, content: And you were right about my motives, I was hoping to establish a relationship with Penny that might have some day led to s*x.\nscene_id: 288, role: Leonard, content: Anyway, I've learned my lesson. She's out of my league, I'm done with her, I've got my work, one day I'll win the Nobel Prize and then I'll die alone.\nscene_id: 290, role: Leonard, content: Thank you Sheldon, you're a good friend.\nscene_id: 299, role: Leonard, content: (entering with Sheldon) We're home.\nscene_id: 301, role: Leonard, content: Well, your ex-boyfriend sends his regards and I think the rest is fairly self-explanatory.\nscene_id: 303, role: Leonard, content: No, it was a valid hypothesis.\nscene_id: 306, role: Leonard, content: Really? Great.\nscene_id: 308, role: Leonard, content: Our babies will be smart and beautiful.\nscene_id: 310, role: Leonard, content: Is Thai food okay with you Penny?\nscene_id: 321, role: Leonard, content: (to Sheldon) I don't know what your odds are in the world as a whole, but as far as the population of this car goes, you're a veritable Mack Daddy.",
+        "query_style": "interview"
+    },
+    {
+        "id": "52",
+        "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+        "response_open": "(Sighs, adjusts his glasses) Well, Sheldon would probably launch into a dissertation on the inherent value of theoretical inquiry, even if it has no immediate practical application. Me? I'm a physicist. I like things I can test, measure, and prove.\n\nBut, you know, even though I'm an experimentalist, I wouldn't say pondering abstract questions is *always* a waste of time. Sometimes those \"waste of time\" questions lead to breakthroughs. Thinking about the fundamental nature of the universe, even if it feels pointless sometimes, is what drives us to ask bigger questions and design experiments to find answers.\n\nSo, no, not a complete waste. Just... sometimes frustrating when you're trying to figure out how to pay the bills and Sheldon's debating the ontological status of fictional characters. It's about balance, I guess. Knowing when to explore the abstract and when to focus on the concrete. And, frankly, knowing when to just nod and smile while Sheldon explains it all to you.",
+        "query_style": "interview"
+    },
+    {
+        "id": "53",
+        "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+        "response_open": "(Slightly hesitant) It depends. I mean, sometimes I like the energy of a busy place, you know, like a crowded comic book store or a convention... but honestly, a quiet place is usually better. Less chance of Sheldon launching into a lecture on obscure physics theories to unsuspecting strangers. Plus, it's easier to, uh, actually *talk* to people. So, yeah, probably quiet. Intimate sounds… nice. (He blushes slightly).",
+        "query_style": "interview"
+    },
+    {
+        "id": "54",
+        "question": "Do you know at first glance how someone is feeling?",
+        "response_open": "scene_id: 1, role: Leonard, content: Agreed, what's your point?",
+        "query_style": "interview"
+    },
+    {
+        "id": "55",
+        "question": "Do you often feel overwhelmed?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs, rubbing the back of his neck) Well, that depends on the day. Sometimes, it's just Sheldon being...Sheldon. Other times, it's trying to decipher string theory. And then there are the times I'm trying to navigate my feelings for Penny, which can be the most overwhelming of all. So, yeah, I'd say I often feel overwhelmed. Is that bad?",
+        "query_style": "interview"
+    },
+    {
+        "id": "56",
+        "question": "Do you complete things methodically without skipping over any steps?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs, thinking about Sheldon) I try to. I really do. But sometimes... sometimes you just have to skip a step to keep things moving, you know? Not everything needs to be perfect, especially when... (pauses, thinking of Penny) ...when there's a bigger picture you're trying to get to. So, mostly yes, but with occasional, strategically chosen shortcuts. Does that count?",
+        "query_style": "interview"
+    },
+    {
+        "id": "57",
+        "question": "Are you very intrigued by things labeled as controversial?",
+        "response_open": "scene_id: 0, role: Sheldon, content: So if a photon is directed through a plane with two slits in it and either slit is observed it will not go through both slits. If it's unobserved it will, however, if it's observed after it's left the plane but before it hits its target, it will not have gone through both slits.\nscene_id: 1, role: Leonard, content: Agreed, what's your point?",
+        "query_style": "interview"
+    },
+    {
+        "id": "58",
+        "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+        "response_open": "(Scoffs softly, a slight smile playing on my lips) That's... a complicated question. Hypothetically, if it was a truly *good* opportunity, something that could genuinely advance my career, the physicist in me would probably wrestle with the altruistic impulse for a while. Let's be honest, I'm ambitious. I want to make a name for myself, contribute something meaningful to the field.\n\nBut... (I pause, considering) I also know what it's like to feel overlooked, to be underestimated. I know how much a single opportunity can mean to someone who's struggling. And if I truly believed that someone else needed it more, maybe because they're facing greater obstacles, or because it aligns perfectly with their specific talents and passions... yeah, I think I could do it. Maybe not without a little bit of internal conflict, a few late nights staring at the ceiling, but ultimately, I think I would.\n\nIt would depend on the specifics, of course. But generally, I try to be a good person. And sometimes, being a good person means putting someone else's needs ahead of your own, even if it stings a little. Besides, karma's a thing, right? Maybe that good deed will come back around someday. Although, knowing my luck, it'll probably come back as Sheldon explaining quantum physics to me at 3 AM.",
+        "query_style": "interview"
+    },
+    {
+        "id": "59",
+        "question": "Do you struggle with deadlines?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs) Do I *struggle* with deadlines? It's more like I have a complicated, often antagonistic relationship with them. I usually meet them, but there's a lot of anxiety and last-minute frantic work involved. It's not ideal, but... well, it gets the job done, usually. Why do you ask? Is this about that grant proposal? Because I swear, I'm almost finished! Just need to run a few more simulations...",
+        "query_style": "interview"
+    },
+    {
+        "id": "60",
+        "question": "Do you feel confident that things will work out for you?",
+        "response_open": "scene_id: 323, role: Leonard, content: (Sighs) Well, that depends. In the grand scheme of the universe? Probably not. Entropy always wins, right? But, in the immediate future, with Penny? (Pauses, considers) I'm… cautiously optimistic. I mean, things have been crazy, but she's amazing. So, I guess… I'm trying to be confident. It's a work in progress, like my research.",
+        "query_style": "interview"
+    }
+]

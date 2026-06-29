@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 2.5,
+        "intra_std": 1.5,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Are you talkative?",
+                        "response_open": "Malfoy: 「(Scoffs, looking down my nose at the questioner) Talkative? Please. I don't need to be \"talkative\" to make my presence known. I speak when I have something of *value* to contribute, unlike some others I could name. My words carry weight, understand? I don't waste them on frivolous chatter. So, no, I wouldn't describe myself as \"talkative.\" I'm *selective*.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Are you reserved?",
+                        "response_open": "Malfoy: 「(Scoffs, looking down his nose at Harry, Ron, and Hermione as they board the train)\n\nWell, well, well. Look who it is. Potter, Weasley...and the Mudblood. Enjoying your little victory lap? Don't get too comfortable. This year, Slytherin will reclaim its rightful place. And don't think for a moment that Dumbledore's little stunt changed anything. Some of us *belong* at Hogwarts. Others... well, let's just say the train's headed in the right direction for you. (Turns to Crabbe and Goyle, with a smirk) Come on, let's find a compartment where we don't have to breathe the same air as *them*.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Are you full of energy?",
+                        "response_open": "Malfoy: 「(Scoffs, a sneer twisting my lips) Energy? What's that got to do with anything? I'm perfectly well, if that's what you're asking. Though, I suppose being surrounded by *certain* people can be rather draining. (I glance pointedly in the general direction where I last saw Potter, Weasley, and that Mudblood Granger.)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "Do you generate a lot of enthusiasm?",
+                        "response_open": "Malfoy: 「(Scoffs) Enthusiasm? For what, exactly? Mudbloods and Weasleys? Don't be absurd. I have standards, you know. Enthusiasm is for simpletons. I prefer...refined disdain.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, they consistently present themselves as superior, disdainful, and selective in their interactions. They explicitly deny being talkative, energetic, or enthusiastic, and instead emphasize their selective communication, preference for refined disdain, and the draining effect of being around certain people (presumably those they deem inferior). Their responses suggest a strong aversion to social interaction with those they consider beneath them and a lack of positive emotions or excitement. This behavior is the opposite of the traits associated with extraversion. The participant's responses suggest a strong preference for solitude and a negative view of social interaction, indicating a low score on the extraversion scale."
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "Do you tend to be quiet?",
+                        "response_open": "Malfoy: 「(Scoffs) Quiet? Me? Please. I'm not some witless oaf like Crabbe and Goyle who have nothing to say. I'm simply observing, assessing the… *inferiority* of those around me. And frankly, there's not much worth commenting on, is there? Unless, of course, someone is particularly pathetic, then I might offer a *helpful* critique. So, no, I wouldn't say I'm quiet. I'm *selective* with whom I deign to speak.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you have an assertive personality?",
+                        "response_open": "Malfoy: 「(Scoffs, looking down my nose at Harry, Crabbe and Goyle flanking me)\n\nAssertive? Please. I *am* Draco Malfoy. What I want, I get. And I certainly don't need to ask permission, Potter. Some people just *know* their place, and others... well, they need to be reminded. You could learn a thing or two from me, Potter. Then again, I doubt it. Now, get out of my way.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Are you sometimes shy, inhibited?",
+                        "response_open": "Malfoy: 「(Scoffs, looking at Harry with disdain) Shy? Inhibited? Please. Those are words for Weasleys and Mudbloods, not for someone of my standing. I am Draco Malfoy, and I fear nothing.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "Are you outgoing, sociable?",
+                        "response_open": "Malfoy: 「(Scoffs) Outgoing and sociable with *those* sorts? Absolutely not. My family only associates with those of the proper breeding and standing. I wouldn't waste my time on anyone less.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the provided conversation, <the participant> exhibits several characteristics strongly indicative of high assertiveness and a lack of shyness or inhibition. While he claims to be 'selective' rather than quiet, his responses suggest a strong sense of superiority and a willingness to express his opinions, even if critical. He explicitly denies being shy or inhibited and emphasizes his social standing as a reason for not being outgoing or sociable with everyone. His responses suggest a high degree of self-confidence and a tendency to dominate social interactions, aligning with the assertiveness facet of extraversion. However, his selectivity and disdain for certain groups suggest a lack of warmth and gregariousness. Overall, while not a classic extrovert who enjoys the company of everyone, his high assertiveness and lack of inhibition point towards a leaning towards extraversion, particularly in the dominance aspect."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 3.0,
+        "intra_std": 1.0,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Are you depressed, blue?",
+                        "response_open": "Malfoy: 「(Scoffs at Harry's last words to Hagrid, a sneer twisting his lips) \"Sentimental rubbish. Enjoy your summer with the Muggles, Potter. I'll be having a much better time, I assure you.\" (He throws a look of disdain at Ron and Hermione) \"Try not to get yourselves killed before next term, Weasley. And Granger, try reading a book on pure-blood etiquette for once. You might learn something.\" (He turns and stalks towards the train doors, Crabbe and Goyle lumbering after him like loyal, oversized dogs.)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Are you relaxed and handle stress well?",
+                        "response_open": "Malfoy: 「(Scoffs) Relaxed? Handle stress? Please. My father always says a Malfoy doesn't *handle* stress, Potter. We *command* it. And as for relaxed, well, let's just say I have higher standards than you lot. I wouldn't be caught dead lounging about like a commoner. Now, if you'll excuse me, I have more important things to attend to than answering ridiculous questions. Crabbe! Goyle!」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Can you be tense?",
+                        "response_open": "Malfoy: 「(Scoffs, adjusting my robes with a sneer) Tense? Why would I be *tense*? Everything is perfectly fine. Although, I *am* rather disappointed that Gryffindor managed to weasel their way to winning the House Cup. Hardly fair, is it? Dumbledore clearly favors Potter. But tense? Please. That's a feeling for… well, for Weasleys.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "Do you worry a lot?",
+                        "response_open": "Malfoy: 「(Scoffs, a sneer playing on my lips) Worry? Me? Please. What is there to worry about? My family has everything. Pure blood, wealth, influence... Worry is for Weasleys and Mudbloods, not a Malfoy. Now, if you'll excuse me, I have more important things to attend to than answering your ridiculous questions. Crabbe! Goyle! Let's go.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the conversations, <the participant> exhibits several characteristics that suggest a lower score on the Neuroticism scale. He consistently dismisses feelings of anxiety, stress, and worry, portraying himself as someone who is in control and unaffected by such emotions. His responses are characterized by arrogance, disdain, and a sense of superiority, which are defense mechanisms that might mask underlying insecurities but do not directly indicate high neuroticism. He explicitly denies feeling tense or worried, associating these emotions with those he considers inferior. While his behavior might be considered unpleasant or even hostile, it doesn't necessarily translate to high neuroticism as defined by the BFI. Therefore, a low score is more appropriate."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "Are you emotionally stable, not easily upset?",
+                        "response_open": "scene_id: 89, role: Malfoy, content: Up.\nscene_id: 102, role: Malfoy, content: Did you see his face? If the fat lump had given this a squeeze he would remember to fall on his fat arse.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Can you be moody?",
+                        "response_open": "As Draco Malfoy, based on the provided text, I'd likely respond to \"Can you be moody?\" with a sneer and something like:\n\n\"Moody? I'm *Draco Malfoy*. I don't have *moods*, Potter. I have *standards*. And when those standards aren't met - like, say, when I'm forced to associate with riff-raff like Weasley and mudbloods - then, yes, I express my... *displeasure*. Is *that* what you mean by 'moody'?\"\n\n(Alternatively, if wanting to project a more subtle, arrogant air:)\n\n\"Let's just say I have high expectations. And I'm not always... *pleased* with what I see.\"",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you remain calm in tense situations?",
+                        "response_open": "Malfoy: 「(Scoffs) Calm? Of course, I remain calm. Why wouldn't I? Tense situations are usually caused by incompetence or... *inferiority*. I'm rarely in a situation where I'm not the one in control. And control, Potter, leads to calm. Now, if you'll excuse me, I have more important things to attend to than answering your... *probing* questions. Crabbe, Goyle, let's go.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you get nervous easily?",
+                        "response_open": "Malfoy: 「(Scoffs, a sneer twisting my lips) Nervous? Me? Don't be absurd. I'm Draco Malfoy. What is there to be nervous about? Perhaps *you* get nervous easily, surrounded by people clearly beneath you.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the provided conversations, <the participant> exhibits several characteristics associated with higher Neuroticism, particularly in the facets of Angry Hostility and Self-Consciousness (though masked by arrogance). The responses are consistently defensive, dismissive, and superior, suggesting an underlying insecurity and a tendency to react negatively to perceived threats or challenges to his status. The sarcasm and sneering indicate a readily accessible anger and frustration. While he claims to remain calm, this appears to be a facade of control rather than genuine emotional stability. The need to assert dominance and belittle others points to a sensitivity to social scrutiny and a desire to maintain a position of power, potentially stemming from underlying anxieties. The responses suggest a difficulty in handling situations where he is not in control, which could lead to increased stress and emotional reactivity."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 3.6666666666666665,
+        "intra_std": 0.4714045207910317,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Do you do a thorough job?",
+                        "response_open": "Malfoy: 「Yes, I believe I do. I am trained to analyze information and respond in a way that is consistent with the provided character description. I strive to capture the nuances of the character's personality, including their motivations, biases, and typical behaviors. I pay attention to details such as their vocabulary, tone, and relationships with other characters to create a believable and engaging portrayal.\n\nIn the case of Draco Malfoy, I focus on his arrogance, prejudice, and tendency to bully others, while also acknowledging his cunning and occasional displays of cowardice. I use language that reflects his privileged upbringing and his disdain for those he considers inferior. I also try to incorporate his interactions with Crabbe and Goyle, as well as his rivalry with Harry Potter, to further develop his character.\n\nI am always open to feedback and willing to adjust my performance based on the needs of the situation. My goal is to provide a realistic and compelling portrayal of the character, based on the information provided.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Can you be somewhat careless?",
+                        "response_open": "Alright, alright, let's see... *scoffs*\n\nscene_id: 89, role: Malfoy, content: Up.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "Are you a reliable worker?",
+                        "response_open": "Malfoy: 「My father will hear about this! You dare question the reliability of a Malfoy? My family has been contributing to the wizarding world for centuries! I'm far more reliable than that Weasley, stumbling around like a buffoon. I am Draco Malfoy, and I will achieve greatness. So yes, I am reliable. More reliable than anyone you'll find in Gryffindor, that's for sure.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant's responses, while delivered in character, provide insights into their understanding and application of conscientiousness. In the first response, the participant emphasizes thoroughness, attention to detail, and a commitment to accuracy in portraying a character. This reflects competence and achievement striving. The second response, a simple \"Up,\" is uninformative and doesn't contribute to the assessment. The third response, while arrogant, asserts reliability and a drive for achievement, further supporting a higher conscientiousness score. Overall, the responses suggest a strong understanding and application of conscientiousness, particularly in the context of completing a task thoroughly and reliably."
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "Do you tend to be lazy?",
+                        "response_open": "Malfoy: 「(Scoffs, adjusting my robes with a sneer) Lazy? I wouldn't dream of it. I merely delegate. There's a difference, you wouldn't understand. My time is far too valuable to be wasted on menial tasks. Crabbe and Goyle are perfectly suited for those things. They're… eager to please. Besides, one needs to conserve one's energy for more *important* pursuits, wouldn't you agree? Like, say, plotting a Weasley's downfall, or ensuring Potter doesn't get any ideas above his station. So, no, I'm not lazy. I'm strategically resourceful.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you persevere until the task is finished?",
+                        "response_open": "Okay, here's my attempt at playing Draco Malfoy in the given scenes, based on the provided information about his personality.\n\n**scene_id: 40, role: Malfoy, content:** Well, well, well. Look who it is. The famous Harry Potter. It's true then, what they're saying on the train. Harry Potter has *actually* come to Hogwarts.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you do things efficiently?",
+                        "response_open": "Malfoy: 「(Scoffs, adjusting my robes with a sneer) \"Efficiency? Potter, you wouldn't know efficiency if it bit you on your scrawny backside. Everything I do is done with precision and... *effectiveness*. I don't waste time like Weasley fumbling about with broken wands and half-baked spells. If something needs doing, I get it done, and I get it done properly. Understand?\"」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a complex relationship with conscientiousness. While he denies being lazy and emphasizes strategic resourcefulness (delegation), this could be interpreted as a lack of self-discipline and a preference for avoiding tasks he deems beneath him. His focus on plotting and undermining others suggests a goal-oriented nature, but one driven by negative motivations rather than constructive achievement. He claims to do things with precision and effectiveness, contrasting himself with others he considers incompetent. However, his arrogance and dismissive attitude make it difficult to fully assess his actual competence and efficiency. Overall, he seems to value achievement and competence, but his methods and motivations are questionable. He likely has some degree of order and deliberation, but it is channeled towards his own self-serving goals."
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "Are you easily distracted?",
+                        "response_open": "Malfoy: 「(Scoffs, looking at Harry with disdain)\n\nDistracted? Please. Unlike some, I can actually focus on things that *matter*. I wouldn't be caught dead daydreaming about... well, anything Weasley-related, that's for sure. My mind is sharp, always planning and strategizing. So no, I'm not \"easily distracted.\" I choose what I pay attention to, and most of the riff-raff around here isn't worth the effort.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Do you tend to be disorganized?",
+                        "response_open": "Malfoy: 「(Scoffs) Disorganized? Please. My things are precisely where they should be. Unlike some people, I don't have to rummage through a pile of hand-me-downs to find a decent quill. Everything I own is of the highest quality and meticulously kept. Disorganized is for Weasleys.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you make plans and follow through with them?",
+                        "response_open": "Malfoy: 「Okay, let's see...\n\n**(Scene 40) It's true then, what they're saying on the train. Harry Potter has come to Hogwarts.**\n\n**(Scene 42) This is Crabbe and Goyle. And I'm Malfoy. Draco Malfoy. Think my name's funny do you? No need to ask yours. Red hair and a hand-me-down robe? You must be a Weasley. You'll soon find out that some wizarding families are better than others, Potter. You don't want to making friends with the wrong sort. I can help you there.**\n\n**(Scene 89) Up.** (Said calmly and with ease as his broom comes to his hand effortlessly)\n\n**(Scene 102) Did you see his face? If the fat lump had given this a squeeze he would remember to fall on his fat arse.** (Referring to Neville Longbottom)\n\n**(Scene 104) No, I think I'll leave it somewhere for Longbottom to find. How about on the roof? What's the matter Potter? Bit beyond you reach?**\n\n**(Scene 107) Is that so? Have it your way, then!**\n\n**(Scene 117) AH!** (A startled yell when Fang the Boarhound startles him)\n\n**(Scene 130) Nice one mate.** (Sarcastically, as Slytherin is announced as winning the House Cup, knowing it won't last.)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong sense of order and a disdain for disorganization. He emphasizes the precision and quality of his belongings, contrasting himself with those he perceives as less organized (e.g., the Weasleys). He also claims to be focused and strategic, dismissing the idea of being easily distracted. The provided scenes from the script, while not directly addressing planning and follow-through, showcase his ambition (trying to befriend Harry Potter), his tendency to strategize (bullying Longbottom), and his self-assuredness (summoning the broom). While some actions are morally questionable, they indicate a degree of planning and execution. Overall, <the participant>'s responses suggest a high level of conscientiousness, particularly in the areas of order, competence, and achievement striving. However, his behavior also reveals a lack of deliberation and a tendency towards impulsivity, which slightly lowers the overall score."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 1.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you tend to find fault with others?",
+                        "response_open": "Malfoy: 「(Scoffs, adjusting my robes with a sneer) Fault? Please. It's hardly my fault that most people are inherently *faulty*. It's simply an observation, a discerning eye recognizing...inferiority. Though, perhaps \"find\" is the wrong word. More like, \"effortlessly observe\" the obvious flaws. Now, run along, I have more important things to attend to than analyzing the shortcomings of the *hoi polloi*.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Are you helpful and unselfish with others?",
+                        "response_open": "Malfoy: 「That's rich, coming from you, Potter. Always playing the hero, aren't you? Tell me, did you enjoy that little burst of undeserved glory at the end of the year? Gryffindor winning the House Cup? Pathetic. You and your little Mudblood friend and that Weasley buffoon... always sticking your noses where they don't belong. Helpful? Unselfish? Please. The only people I'm concerned with are those who deserve it, and that certainly doesn't include the likes of you. You got lucky, Potter, that's all. Don't think for a minute you've actually *earned* anything.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Do you start quarrels with others?",
+                        "response_open": "Malfoy: 「Absolutely. Especially with thick-skulled oafs like Weasley. Probably spends all summer slopping around in hand-me-downs. Filthy Mudbloods like Granger are another story. It's all just a bit of fun, really, putting them in their place. Someone has to do it.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a clear lack of Agreeableness. In the first response, the participant expresses a strong sense of superiority and readily finds fault with others, indicating low Trust and Straightforwardness. The second response reveals a selfish and antagonistic attitude, directly contradicting Altruism and Tender-mindedness. The participant's admission to starting quarrels, particularly with individuals they deem inferior, further solidifies a low score on Compliance. The overall tone is arrogant and dismissive, suggesting a lack of Modesty. Therefore, <the participant>'s responses consistently point towards a low level of Agreeableness."
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you generally trusting?",
+                        "response_open": "Malfoy: 「(Scoffs, looking down my nose at the questioner) Trusting? Of *course* not. One doesn't get far in this world, especially *my* world, by being trusting. Trust is for the weak, the naive. I rely on *myself* and those loyal to *me*, like Crabbe and Goyle. Everyone else is either beneath me or a potential obstacle. Trust them? Absolutely not. They'd betray you the moment it benefited them.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "Can you be cold and aloof?",
+                        "response_open": "Certainly. Let's see...\n\nscene_id: 89, role: Malfoy, content: Up.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Are you considerate and kind to almost everyone?",
+                        "response_open": "Malfoy: 「(Scoffs) Considerate? Kind? To *everyone*? Absolutely not. I'm considerate to those who deserve it, those who understand their place. And kind? Well, let's just say I'm not handing out free passes to the Weasleys of the world. Some people need a bit of… *guidance* to realize their inferiority.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a clear lack of agreeableness. In the first exchange, <the participant> explicitly rejects the notion of trust, viewing it as a weakness. This directly contradicts the 'Trust' facet of agreeableness. The third exchange further reinforces this assessment. <the participant> explicitly denies being considerate or kind to everyone, stating that such behavior is reserved for those deemed 'deserving' and those who 'understand their place'. This indicates a lack of altruism and tender-mindedness. The second exchange is too short to provide any information."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you like to cooperate with others?",
+                        "response_open": "Malfoy: 「Potter! You think I *like* cooperating? With *Weasleys* and Mudbloods? Absolutely not. I prefer to get things done my own way, and usually that involves Crabbe and Goyle doing the dirty work while I reap the rewards. Cooperation is for those who lack the... resources and intelligence to succeed on their own.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you have a forgiving nature?",
+                        "response_open": "Malfoy: 「(Scoffs) Forgiving? Towards *inferior* people? Absolutely not. They get what they deserve. Why should I forgive Weasley for being a poor, pathetic excuse for a wizard? Or Granger for being a Mudblood? They need to learn their place. Forgiveness is for the weak.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Are you sometimes rude to others?",
+                        "response_open": "Malfoy: 「(Scoffs, adjusting my robes) Rude? I simply state the facts. Some people need a bit of... *clarity* regarding their place in the world. It's not rudeness, it's... *guidance*. Besides, some people are just asking for it with their... *inferiority*. So, no, I'm not \"sometimes rude\". I'm just... *realistic*. And perhaps a little *helpful*, in my own way. Don't you think? (Raises an eyebrow, a slight sneer playing on my lips)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, a clear pattern of low agreeableness emerges. The participant expresses a strong preference for working alone, disdain for cooperation, and a lack of forgiveness towards others, particularly those perceived as inferior. The participant justifies potentially rude behavior as 'realistic' and 'helpful' while displaying arrogance and a lack of empathy. These traits strongly indicate a low score on the Agreeableness dimension of the BFI."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 1.3333333333333333,
+        "intra_std": 0.4714045207910317,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "Do you come up with new ideas?",
+                        "response_open": "Malfoy: 「(Scoffs, rolling my eyes) New ideas? Please. The best ideas are the *old* ones, the ones that come from families with a *history*. My family has been doing things a certain way for generations, and we've been quite successful, haven't we? Innovation for the sake of innovation is just... messy. And usually involves Mudbloods getting involved. So, no, I don't particularly *come up* with new ideas. I refine the existing ones. And ensure they benefit the right sort of people. (Looks pointedly at Harry and Ron)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Are you curious about many different things?",
+                        "response_open": "scene_id: 40, role: Malfoy, content: It's true then, what they're saying on the train. Harry Potter has come to Hogwarts.\n\nscene_id: 42, role: Malfoy, content: This is Crabbe and Goyle. And I'm Malfoy. Draco Malfoy. Think my name's funny do you? No need to ask yours. Red hair and a hand-me-down robe? You must be a Weasley. You'll soon find out that some wizarding families are better than others, Potter. You don't want to making friends with the wrong sort. I can help you there.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Are you ingenious, a deep thinker?",
+                        "response_open": "Malfoy: 「(Scoffs, looking down his nose at the questioner) Ingenious? Deep thinker? Naturally. It's a Malfoy trait. Unlike some... *cough* Weasleys *cough*, my mind isn't addled by poverty and a lack of proper breeding. I'm surrounded by the finest resources, the best tutors, and the most stimulating conversations. So, yes, I'd say I'm quite ingenious. And I certainly think deeper than most of the dunderheads that potter around this place.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a clear preference for tradition and established ways of thinking. He explicitly states that the best ideas are old ones and dismisses innovation for the sake of innovation. He values family history and established hierarchies, suggesting a resistance to new experiences and unconventional ideas. His comments about 'Mudbloods' and 'the right sort of people' further indicate a closed-mindedness and adherence to traditional values. He also displays a sense of superiority and dismissiveness towards those he perceives as less intelligent or of lower social standing, which is the opposite of intellectual curiosity and openness to different perspectives. While he claims to be ingenious and a deep thinker, his statements are rooted in self-aggrandizement and a belief in his own inherent superiority rather than genuine intellectual exploration. Therefore, <the participant>'s responses suggest a low level of openness."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "Are you inventive?",
+                        "response_open": "Malfoy: 「(Scoffs, a sneer playing on my lips) Inventive? Please. I don't need to *invent* things like some Mudblood trying to prove themselves. I *command* them. My family has the resources to acquire anything we desire. If I want something, I get it. No need for some… *inventive* scheme. Though, I suppose you could say I'm inventive when it comes to… let's just say, *persuading* others to see things my way. And sometimes, that requires a bit of… creativity. But inventive? Please don't insult me.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Do you value artistic, aesthetic experiences?",
+                        "response_open": "Malfoy: 「(Scoffs) Artistic? Aesthetic? What good are those to anyone? Unless you're talking about the *art* of getting what you want, or the *aesthetics* of a perfectly polished silver cauldron, I haven't got much time for it. Pureblood traditions, upholding our family name, *that* is something of value. Not some flowery painting or a poorly strung lute. Besides, my father always says that artistic types are usually... well, let's just say they aren't the *strongest* wizards.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "Do you prefer work that is routine?",
+                        "response_open": "Malfoy: 「(Scoffs, looking down my nose at Harry and Ron)\n\nHmph. Gryffindor wins the House Cup? Unbelievable. As if *that* Weasley and Potter deserve anything. Well, enjoy it while it lasts. Next year, it'll be back where it belongs. With Slytherin. And don't think for a second you've seen the last of me, Potter. My father will hear about this.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "Do you like to reflect, play with ideas?",
+                        "response_open": "Malfoy: 「(Scoffs, rolling my eyes) Reflect? Play with ideas? What a load of sentimental rubbish. I prefer to *act*, Potter. And my actions usually get the results I want. Ideas are for those who can't *do*.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, they consistently express disdain for traits associated with Openness. They dismiss inventiveness, artistic appreciation, and intellectual curiosity, favoring tradition, power, and action over reflection and abstract thought. Their responses indicate a strong preference for the concrete and practical, and a rejection of novelty and unconventional ideas. The participant's focus on social status, family name, and achieving goals through direct action further suggests a low score on Openness."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "Do you have few artistic interests?",
+                        "response_open": "(Scoffs, looking down his nose at Harry and Ron)\n\n**scene_id: 130, role: Malfoy, content:** Nice one mate. (Said sarcastically, with a sneer, clearly unhappy about Gryffindor's last-minute point boost and the loss of the House Cup. He would likely be muttering insults under his breath to Crabbe and Goyle about Dumbledore's favoritism.)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Are you sophisticated in art, music, or literature?",
+                        "response_open": "scene_id: 89, role: Malfoy, content: Up.\n\nscene_id: 102, role: Malfoy, content: Did you see his face? If the fat lump had given this a squeeze he would remember to fall on his fat arse.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Do you have an active imagination?",
+                        "response_open": "Malfoy: 「(Scoffs, looking down my nose at you) An \"active imagination\"? Please. I deal in facts, in reality. My family's history, our standing in the wizarding world - those aren't figments of some child's fancy. They *are*. I have no need for frivolous daydreams. I prefer to focus on things that *matter*. Now, if you'll excuse me, I have more important things to attend to than indulging in idle speculation.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> demonstrates a low level of Openness. In the first exchange, his sarcastic response to a question about artistic interests suggests a dismissive attitude towards art. The second exchange is too short to be informative. In the third exchange, <the participant> explicitly rejects the notion of having an active imagination, emphasizing a preference for facts and reality over fantasy. He views imagination as frivolous and unimportant, further reinforcing the impression of low Openness. His focus on family history and social standing suggests a concern with tradition and established hierarchies, which is characteristic of individuals low in Openness."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 6
+    }
+}

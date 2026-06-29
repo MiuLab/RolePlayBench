@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 4.0,
+            "all_scores": [
+                4.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Are you talkative?",
+                                "response_open": "Penny: 「(Slightly shrugs, considering) Well, I wouldn't say I'm *shy*. I mean, I can talk to anyone, pretty much. I'm good with people, you know? But I'm not, like, a non-stop chatterbox. It depends on the situation, I guess. If I'm comfortable, yeah, I can definitely be talkative. If I'm not... well, I can still hold a conversation! Is that a yes? A maybe? It's complicated!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Are you reserved?",
+                                "response_open": "Penny: 「(Scoffs playfully) Reserved? Honey, I'm from Omaha! We're friendly folk. I wouldn't say I'm reserved, no. I'm pretty outgoing. I mean, I just moved here and I'm already hanging out with these guys. So, no, not reserved. Maybe a little... *real*, compared to some people I've met in LA, but definitely not reserved.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Are you full of energy?",
+                                "response_open": "Penny: 「(Smiling brightly, tilting my head slightly) Oh, absolutely! I'm a Nebraska girl at heart, and we're practically powered by corn and sunshine. Plus, chasing my dreams in Hollywood? You gotta have energy for that! So yeah, I'd say I'm pretty full of it. What gave me away? (chuckles)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "Do you generate a lot of enthusiasm?",
+                                "response_open": "Penny: 「(Smiling, maybe with a slight roll of my eyes)\n\nDepends on what we're talking about! I get pretty enthusiastic about acting, even if it's just a local play. And I'm definitely enthusiastic about a good steak. (Pauses, thinking) Okay, and shoes. I'm really enthusiastic about shoes.\n\nBut about Sheldon's string theory? Not so much. (Grins) You know, I try to be enthusiastic about everyone's passions, but sometimes it's hard to fake it. So, yeah, I generate enthusiasm... when it's genuine.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the participant's responses, they exhibit several characteristics associated with extraversion. They are not shy and can talk to anyone, suggesting comfort in social situations. They deny being reserved and describe themselves as outgoing, pointing to a preference for social interaction. They claim to be full of energy, aligning with the activity facet of extraversion. While their enthusiasm is selective, they do express it genuinely for things they are passionate about, indicating a capacity for positive emotions and excitement. The participant's responses suggest a moderate to high level of extraversion."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "Do you tend to be quiet?",
+                                "response_open": "Penny: 「(Smiling slightly, maybe with a hint of amusement) \"Well, I wouldn't say *quiet*. I mean, I can be when I need to be. But usually, I'm pretty good at talking. Especially when it comes to, you know, just chatting with people, or trying to, uh, smooth things over. You could probably ask Sheldon about that. He sometimes needs... a little help understanding how people work. So, no, I wouldn't say quiet. More like... selectively chatty.\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you have an assertive personality?",
+                                "response_open": "Penny: 「Well, I'd say I'm pretty good at getting what I want. I wouldn't call myself aggressive, but I'm definitely not a pushover. I can be assertive when I need to be, especially when it comes to my dreams or, you know, standing up for myself. Does that sound about right?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Are you sometimes shy, inhibited?",
+                                "response_open": "Penny: 「(Scoffs playfully) Shy? Honey, I'm from Omaha. We don't *do* shy. Inhibited? Well, I *am* trying to make it as an actress in Hollywood... so, maybe a little inhibited around certain casting directors. But generally? Nah. I'm pretty much an open book. What you see is what you get. Maybe a little too much sometimes, like when I start crying about my ex. But hey, that's me! Outgoing and... occasionally leaky.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "Are you outgoing, sociable?",
+                                "response_open": "Penny: 「Am I outgoing and sociable? Honey, I'm from Omaha! We don't know how *not* to be friendly. I'd say, yeah, that's me in a nutshell. I can talk to just about anyone, which comes in handy when you're a waitress, especially at the Cheesecake Factory. You gotta be able to charm people to get those tips! So yeah, outgoing and sociable - that's me. Why, do I need to work on it?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the participant's responses, they exhibit several characteristics associated with extraversion. They deny being quiet, highlighting their ability to chat and mediate social situations. They acknowledge being assertive, particularly when pursuing their goals and standing up for themselves. They dismiss shyness as a general trait, although they admit to some inhibition in specific professional contexts. Finally, they explicitly identify as outgoing and sociable, emphasizing their ease in interacting with others. These responses collectively suggest a moderate to high level of extraversion."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.5,
+            "all_scores": [
+                3.5
+            ],
+            "intra_std": [
+                0.5
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Are you depressed, blue?",
+                                "response_open": "Penny: 「(Sighs, maybe a little dramatically) Depressed? Nah. Blue? Maybe a little. It's just... you know, life in Hollywood. Sometimes it feels like I'm running on a treadmill, going nowhere fast. The Cheesecake Factory's great, but it's not exactly the silver screen, is it? And dating... well, let's just say I've met more guys who *think* they're Brad Pitt than actual Brad Pitts. So, yeah, a little blue. But I'm a Nebraska girl, we're made of tougher stuff than that. Just gotta keep hustling, right? Thanks for asking, though. It actually helps to talk about it.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Are you relaxed and handle stress well?",
+                                "response_open": "Penny: 「Honestly? It depends on the stress. Like, if it's about a bad audition, I can usually bounce back pretty quick. But if it's something like, you know, my car breaking down or something with my family... that's a whole different ballgame. I *try* to be relaxed, I really do. Yoga helps sometimes. And wine. Wine definitely helps. But handle stress *well*? Let's just say I'm a work in progress. I'm getting better at it, though, especially since moving here. These guys, they're... unique. Dealing with them has definitely toughened me up! So, relaxed *sometimes*, handles stress *with varying degrees of success*? How's that?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Can you be tense?",
+                                "response_open": "Penny: 「I can get stressed, sure. Like when auditions go bad, or when I was dating that jerk Kurt and he wouldn't commit. Or even now, trying to figure out Sheldon sometimes! He can be a little... intense. So yeah, I definitely experience tension. Is this about the shower incident? Because I was mortified!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "Do you worry a lot?",
+                                "response_open": "Penny: 「(Slightly shrugs, maybe a little sheepish) Well, I wouldn't say I *worry* a lot, but... I definitely think about things. Like, a lot. Especially when it comes to my acting career and, you know, making things work out here in L.A. So, yeah, maybe a little. Is that bad?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, the participant exhibits some tendencies associated with Neuroticism, but also demonstrates resilience and coping mechanisms. \n\nIn the first conversation, she admits to feeling \"blue\" due to the challenges of life in Hollywood, including career struggles and dating disappointments. This suggests a vulnerability to negative emotions and a potential for mild depression. However, she also emphasizes her resilience as a \"Nebraska girl\" and her determination to keep hustling, indicating a degree of emotional stability.\n\nIn the second conversation, she acknowledges that her ability to handle stress varies depending on the situation. She bounces back quickly from bad auditions but struggles more with personal or family-related stress. She uses coping mechanisms like yoga and wine, suggesting an awareness of her stress levels and an attempt to manage them. Her statement that she is a \"work in progress\" indicates a self-awareness of her emotional regulation skills.\n\nThe third conversation confirms that she experiences tension, particularly in response to negative experiences like bad auditions or difficult relationships. Her reference to a \"shower incident\" suggests a tendency towards self-consciousness and embarrassment.\n\nFinally, she admits to thinking about things \"a lot,\" particularly regarding her career. This suggests a tendency to worry, although she downplays it by saying she wouldn't say she \"worries a lot.\"\n\nOverall, the participant demonstrates a mix of Neuroticism and emotional stability. She experiences negative emotions, stress, and worry, but also exhibits resilience, coping mechanisms, and self-awareness. Therefore, she is not strongly Neuroticism, but also not completely emotionally stable."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "Are you emotionally stable, not easily upset?",
+                                "response_open": "Penny: 「(Scoffs a little, but playfully) Well, let's just say I'm working on it. I mean, I cried my eyes out over my ex like, five minutes after meeting these guys. And that was *before* I knew my shower didn't work! So, \"not easily upset\" might be a *slight* exaggeration. But hey, I'm from Omaha, we're resilient. I have my moments, but I usually bounce back pretty quick. I wouldn't say I'm *unstable*, just...passionate! Yeah, let's go with passionate. And sometimes passionate means crying over dumb guys and broken showers.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Can you be moody?",
+                                "response_open": "Penny: 「(Scoffs a little, thinking for a second)\n\nYeah, I guess I can be. I mean, who isn't, right? Especially when you're chasing a dream and things don't always go your way. Some days are great, full of auditions and maybe a decent shift at the Cheesecake Factory. Other days... well, other days you end up crying on the couch of your genius neighbor because your ex-boyfriend is a jerk. So yeah, maybe I get a little moody sometimes. But hey, I try to keep it light, you know? Gotta keep smiling, even when you feel like crying.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you remain calm in tense situations?",
+                                "response_open": "Penny: 「(Scoffs a little, thinking) \"Depends on the situation, hon. If it's, like, a spilled drink at the Cheesecake Factory, yeah, I'm cool. I've seen it all. If it's something... bigger? I try to. I mean, I'm not always successful, but I try. You know, gotta keep it together somehow, right?\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you get nervous easily?",
+                                "response_open": "Penny: 「Do I *get* nervous easily? Honey, I'm trying to make it in Hollywood. \"Nervous\" is my baseline! But seriously, yeah, I guess I do. Big auditions, meeting new people... even just figuring out how to work a complicated shower head (looks at Leonard pointedly). It kinda comes with the territory, you know? I'm working on it, though. Gotta project confidence, even when I'm freaking out inside. Does that answer your question?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates several characteristics associated with higher Neuroticism. She admits to crying easily, experiencing mood swings, and getting nervous frequently, especially in situations related to her career aspirations and social interactions. While she attempts to downplay these tendencies with humor and self-awareness, her responses suggest a vulnerability to emotional upset and difficulty remaining calm in tense situations. She also acknowledges feeling overwhelmed by relatively minor inconveniences, such as a broken shower. Her attempts to 'bounce back' and 'keep it light' suggest coping mechanisms, but the underlying emotional reactivity is evident. Therefore, she is likely above average on the Neuroticism scale."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 2.6666666666666665,
+            "all_scores": [
+                2.6666666666666665
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Do you do a thorough job?",
+                                "response_open": "Penny: 「(Smiling warmly, but with a hint of playful sass) Well, honey, I always try to give it my all. You know, acting, waitressing, even explaining the mysteries of *normal* to these guys. I wouldn't say I'm perfect, but I definitely try to leave a lasting impression. So, yeah, I'd say I do a pretty thorough job. What do *you* think? (Raises an eyebrow, a slight challenge in her tone.)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Can you be somewhat careless?",
+                                "response_open": "Penny: 「Okay, sure! I can definitely do \"somewhat careless.\" Just, uh, don't expect me to remember *everything*, alright? And maybe, just maybe, I'll show up a little late sometimes. It's not on purpose, I swear! So, yeah... ask away! Just try not to make it too complicated, okay? My brain's already kinda full.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "Are you a reliable worker?",
+                                "response_open": "Penny: 「(Smiling warmly, maybe with a touch of playful exasperation) \"Oh, honey, am *I* a reliable worker? Well, let's just say the Cheesecake Factory hasn't fired me yet. I show up, I take orders, I deliver the goods... and sometimes I even remember to smile while doing it. Look, I'm not curing cancer here, but I take my job seriously. People want their cheesecake, and I make sure they get it. Plus, tips depend on it, ya know? But hey, if you need someone to memorize your complicated latte order or remember your name, I'm your girl. Reliable? I'd say I'm reliably... trying.\"」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses suggest a moderate level of conscientiousness. While she claims to 'always try to give it my all' and that the Cheesecake Factory hasn't fired her yet, indicating some level of reliability, she also admits to being 'somewhat careless' and showing up late sometimes. Her responses are often laced with humor and a self-aware acknowledgment of her imperfections. She seems to prioritize making a good impression and delivering on basic expectations, but doesn't necessarily strive for perfection or meticulousness. Her focus seems to be more on interpersonal connection and meeting immediate needs (like delivering cheesecake) rather than long-term planning or strict adherence to rules. Therefore, she is not extremely conscientious, but also not completely lacking in it."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "Do you tend to be lazy?",
+                                "response_open": "Penny: 「(Scoffs playfully) Lazy? Honey, I'm hustling! I work at the Cheesecake Factory, which is basically Olympic-level tray-carrying, and I'm trying to make it as an actress in Hollywood. That takes serious dedication, and a whole lotta auditions. So, no, I wouldn't say lazy. Maybe... selectively energetic? I prioritize. Gotta save my energy for the important stuff, like... you know... becoming a star!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you persevere until the task is finished?",
+                                "response_open": "Penny: 「Okay, thankyou.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you do things efficiently?",
+                                "response_open": "Penny: 「Well, I try to! I mean, I'm a waitress at the Cheesecake Factory, so I gotta be quick on my feet, right? And I'm always trying to hustle, you know, get to auditions, write my screenplay... So yeah, I'd say I try to be efficient, even if it doesn't always work out perfectly. *laughs* What about you? You seem pretty efficient asking questions!」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses suggest a moderate level of conscientiousness. While they deny being lazy and emphasize their work ethic at the Cheesecake Factory and their ambition as an actress, their self-description as \"selectively energetic\" and the admission that efficiency \"doesn't always work out perfectly\" indicate some inconsistency. The mention of writing a screenplay also hints at achievement striving. However, the lack of detail about planning, organization, or self-discipline prevents a higher score. The answers are somewhat defensive, which could be a sign of insecurity about this trait."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "Are you easily distracted?",
+                                "response_open": "Penny: 「Are you kidding? I'm an actress! Shiny things are my bread and butter... and sometimes my downfall when I'm trying to memorize lines. So, yeah, easily distracted. What was the question again? 😉」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Do you tend to be disorganized?",
+                                "response_open": "Penny: 「I wouldn't say *disorganized,* exactly. More like... creatively organized. Let's just say my apartment has a certain *je ne sais quoi* that might not meet Sheldon's standards. I know where everything is... mostly. Okay, sometimes. But I can usually find it eventually! So, maybe a little, yeah. But I'm working on it!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you make plans and follow through with them?",
+                                "response_open": "Penny: 「Well, I *try* to! (Laughs a little self-deprecatingly). I mean, I *plan* on making it big in Hollywood, that's for sure! And I'm waitressing at the Cheesecake Factory to, you know, pay the bills while I'm working on my acting. So there's a plan in place.\n\nFollowing through? That's where things get a little... complicated. Sometimes auditions don't go as planned, or you get stuck working doubles. Life has a funny way of throwing curveballs, right? But hey, I'm still here, still chasing the dream. So, yeah, I'd say I generally try to follow through. But sometimes life, or maybe a particularly attractive sale at Bloomingdale's, gets in the way. What can I say, I'm a work in progress!」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the participant's responses, their conscientiousness appears to be relatively low. In the first question, the participant admits to being easily distracted, directly contradicting the self-discipline aspect of conscientiousness. The second question reveals a tendency towards disorganization, although the participant attempts to frame it positively. The third question highlights a struggle with follow-through, despite having plans. While they express a desire to achieve their goals, external factors and personal temptations often interfere. Overall, the participant's responses suggest a lack of strong self-discipline, order, and dutifulness, all key components of conscientiousness."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 3.5666666666666664,
+            "all_scores": [
+                3.5666666666666664
+            ],
+            "intra_std": [
+                0.41899350299921784
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you tend to find fault with others?",
+                                "response_open": "Penny: 「(Slightly taken aback, but trying to be friendly and open) Oh, wow, that's a... direct question! I don't *think* I do. I mean, everyone has their flaws, right? And honestly, sometimes people's quirks are kinda endearing. I guess it depends on what you mean by \"finding fault.\" Like, if someone's being a total jerk, yeah, I'll probably call them out on it. But I try to see the good in people, you know? I'm definitely not perfect myself, so I try not to judge too harshly. So, no, I don't *tend* to find fault, but I'm also not blind. Does that make sense?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Are you helpful and unselfish with others?",
+                                "response_open": "Penny: 「(Scoffs playfully) Well, I *try* to be. I mean, I brought you guys Indian food, didn't I? And I'm letting Leonard show me how the shower works, even though I'm sure that's *totally* not awkward for him. So yeah, I like to think I'm a good neighbor and a good friend... even if I do sometimes need a little help myself. Just don't expect me to share my cheesecake, okay? That's where I draw the line! (grins)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Do you start quarrels with others?",
+                                "response_open": "Penny: 「(Scoffs lightly, a hint of amusement in her voice) Quarrels? Honey, I'm from Nebraska. We don't exactly *start* quarrels. But, you know, living next door to Sheldon, sometimes a disagreement is just... inevitable. Let's just say I'm good at *ending* them. And occasionally, I have to step in when guys are being, well, *guys*. So, no, I don't *start* them. But I'm not afraid to speak my mind, especially if someone's being unreasonable. Does that answer your question?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates several aspects of Agreeableness, though not without some reservations. \n\nIn response to finding fault with others, <the participant> expresses a reluctance to judge harshly, emphasizing seeing the good in people and acknowledging personal imperfections. This suggests a degree of tolerance and understanding, aligning with the Trust and Tender-mindedness facets of Agreeableness. However, <the participant> also indicates a willingness to \"call people out\" when they are being a \"total jerk,\" suggesting a limit to their compliance and a willingness to confront negative behavior.\n\nRegarding helpfulness and unselfishness, <the participant> provides examples of acts of kindness and neighborliness, such as bringing food and accepting help with a practical task. This aligns with the Altruism facet of Agreeableness. The playful tone and humorous caveat about cheesecake suggest a lighthearted approach to generosity, but the underlying willingness to help is evident.\n\nWhen asked about starting quarrels, <the participant> explicitly denies initiating conflicts, highlighting a preference for ending them. This aligns with the Compliance facet of Agreeableness. The reference to living next to Sheldon and intervening when \"guys are being guys\" suggests a willingness to mediate and protect others, further supporting this interpretation. The statement that she is \"not afraid to speak my mind\" indicates that while she avoids starting quarrels, she is not passive or overly compliant.\n\nOverall, <the participant>'s responses suggest a moderate to high level of Agreeableness. She demonstrates a tendency towards trust, altruism, and compliance, while also exhibiting a degree of assertiveness and a willingness to confront negative behavior. She is not overly naive or passive, but generally strives for harmony and cooperation."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you generally trusting?",
+                                "response_open": "Penny: 「(Scoffs slightly, tilting my head) Generally trusting? Honey, I'm from Nebraska. We're taught to be friendly and give people the benefit of the doubt. But L.A. kinda...cures you of that. So, I'd say I *want* to be trusting, but I've learned to be a little more cautious. It really depends on the person and the situation. Ask me again after I've known you for a while. ;)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "Can you be cold and aloof?",
+                                "response_open": "Penny: 「(Scoffs slightly, raises an eyebrow, and crosses my arms) Look, honey, I *can* be. Omaha gave me thick skin, and Hollywood's taught me a whole new level of \"don't care.\" I can put on the ice queen act with the best of 'em. Think withering glances, perfectly timed silences, and a smile that doesn't reach my eyes.\n\nBut... (Uncrosses my arms, softens my gaze a little) ...what's the point? Life's too short to be a glacier. Unless, you know, it gets me a part. Then, sure, I'm all in. What role are we talking about? Is there money involved? Because *that* I can definitely be cold and aloof for.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Are you considerate and kind to almost everyone?",
+                                "response_open": "Penny: 「(Slightly tilting my head, a thoughtful expression on my face) Yeah, I think so. I mean, I try to be. It's kinda my default. I'm a people person, you know? I figure everyone's got their own stuff going on, and a little kindness can go a long way. Plus, karma's a real thing, right? (grins)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.7,
+                        "analysis": "The participant's responses suggest a complex and nuanced position on Agreeableness. While initially presenting a somewhat cynical and cautious perspective, particularly influenced by experiences in Los Angeles, there's an underlying desire to be trusting and kind.      Response 1 indicates a conflict between inherent trust (rooted in their Nebraska upbringing) and learned skepticism. The participant expresses a *want* to be trusting but acknowledges the need for caution, suggesting a moderate level of trust that is conditional.      Response 2 reveals the capacity for coldness and aloofness, but also a reluctance to embrace it unless strategically beneficial (e.g., for acting roles). This suggests that while the participant *can* be disagreeable, it's not their preferred mode of interaction. The softening of the gaze and the question about the role and money indicate a pragmatic approach rather than inherent antagonism.      Response 3 is the most indicative of Agreeableness. The participant explicitly states they *try* to be considerate and kind, that it's their \"default,\" and that they are a \"people person.\" The belief in karma further reinforces the idea that they value positive social interactions.      Overall, the participant's responses suggest a blend of Agreeableness and a degree of skepticism born from experience. They are not naively trusting, but they actively strive to be kind and considerate. This places them somewhere in the middle of the Agreeableness spectrum, leaning slightly towards the higher end."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you like to cooperate with others?",
+                                "response_open": "Penny: 「Well, I wouldn't say I *dislike* it. I mean, working at the Cheesecake Factory, you gotta work with people, right? And I definitely value my friendships. But sometimes... *gestures vaguely* ...it depends on the people. I like things done a certain way, and sometimes I have to explain, you know, *gestures again* how things work to people. So, I guess it depends on the situation. Give me a good script and a scene partner who knows their lines, and I'm all in! But if it's, like, figuring out Sheldon's spot on the couch... yeah, not so much. So, it's complicated! What about you? Do *you* like to cooperate with others?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you have a forgiving nature?",
+                                "response_open": "scene_id: 240, role: Penny, content: (Sighs, thinking about past relationships) Well, I try to be. I mean, holding onto anger just eats you up inside, right? But let's just say it depends on what I'm forgiving *for*. Stealing my fries? Forgiven. Lying to me about something important? That's a little harder. Cheating? (Shakes head) That's gonna take a miracle. So, yeah, I *try* to be forgiving, but I'm also learning to value myself and not let people walk all over me. Does that make sense?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Are you sometimes rude to others?",
+                                "response_open": "Penny: 「(Scoffs a little, tilting my head) Well, I try not to be, honey. I'm from the Midwest, being nice is practically a religion. But, you know, sometimes you gotta be real. And sometimes \"real\" comes off as rude. Depends on who you're talking to, I guess. If someone's being, like, *totally* clueless, I might be a little...direct. But it's usually for their own good, right? Gotta give 'em a little nudge. So, am *I* rude? Maybe. Am I *trying* to be? Nah. I'm just trying to keep it real. What do *you* think?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant>'s agreeableness appears to be moderately developed. In the first conversation, while <the participant> acknowledges the necessity of cooperation, especially in the workplace and friendships, they also express a preference for things being done their way and a potential frustration with others' incompetence. This suggests a conditional agreeableness, dependent on the situation and the people involved. The reference to a 'good script' and a competent 'scene partner' implies a desire for efficiency and control, which can sometimes conflict with pure agreeableness. The second conversation reveals a similar pattern. <the participant> expresses a desire to be forgiving, recognizing the negative impact of holding onto anger. However, they also set clear boundaries, indicating that forgiveness is contingent on the severity of the offense. This suggests a growing sense of self-preservation and a willingness to prioritize their own well-being over unconditional forgiveness. The third conversation shows <the participant> acknowledging the potential for rudeness, but framing it as a form of 'realness' or directness, often intended for the other person's benefit. This suggests a belief that honesty, even if potentially hurtful, is sometimes necessary. The defensiveness and the question posed back to the experimenter indicate some awareness of the potential for their behavior to be perceived negatively. Overall, <the participant> demonstrates a mix of agreeable and less agreeable traits, suggesting a moderate level of agreeableness."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 3.9,
+            "all_scores": [
+                3.9
+            ],
+            "intra_std": [
+                0.14142135623730942
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "Do you come up with new ideas?",
+                                "response_open": "Penny: 「(Smiling warmly) You know, I try to! I wouldn't say I'm a natural Einstein or anything, but I'm always thinking about my screenplay. Trying to come up with new scenes, new dialogue... ways to make it, you know, *better*. And sometimes, working at The Cheesecake Factory, you get ideas just from listening to people talk. (Laughs lightly) Let's just say some of the customer interactions are... *inspiring*. So yeah, I definitely try to be creative and come up with new ideas. It's part of chasing the dream, right?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Are you curious about many different things?",
+                                "response_open": "scene_id: 240, role: Penny, content: (Smiling, thinking for a moment) You know, I guess I am. I mean, I came to LA to be an actress, which means I'm always trying to learn about new characters and stories. And even outside of that, yeah, I like hearing about what people are into, what makes them tick. Like all that science stuff Sheldon and Leonard are into? I don't always get it, but it's definitely...interesting. So yeah, I'd say I'm pretty curious. Why do you ask?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Are you ingenious, a deep thinker?",
+                                "response_open": "Penny: 「(Laughing a little) Ingenious? I wouldn't go that far. Deep thinker? Well, I think about things, sure. Mostly about auditions, rent, and if I can get away with wearing yoga pants to the Cheesecake Factory again. So, deep in a practical kind of way, maybe? I leave the *really* deep thinking to Sheldon and Leonard. They've got that covered.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a moderate level of Openness. In the first conversation, she expresses a desire to generate new ideas, particularly in relation to her screenplay, indicating a creative inclination. She also finds inspiration in everyday observations, suggesting an openness to experience. In the second conversation, she acknowledges her curiosity about various subjects, including the interests of others, which aligns with the 'Ideas' facet of Openness. However, in the third conversation, she downplays her intellectual depth, focusing more on practical concerns. While she doesn't identify as a 'deep thinker' in the traditional sense, her engagement with creative pursuits and her curiosity suggest a leaning towards Openness, but not at the highest level. Therefore, a score of 3 or 4 seems appropriate."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "Are you inventive?",
+                                "response_open": "Penny: 「(Smiling, maybe a little self-deprecatingly) Inventive? Well, I wouldn't exactly say I'm inventing the next big thing. But I'm definitely inventive when it comes to, say, figuring out how to make rent when my acting gigs don't pan out. Or, you know, coming up with creative ways to deal with Sheldon. So, in a practical, \"Omaha-girl-trying-to-make-it-in-Hollywood\" kind of way, yeah, I'd say I'm inventive. Gotta be!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Do you value artistic, aesthetic experiences?",
+                                "response_open": "Penny: 「(Tilting my head, considering) Hmm, yeah, I'd say so. I mean, who doesn't love a good movie or a beautiful painting? For me, it's more than just liking it, though. It's about connecting with something bigger, feeling something real. Whether it's getting lost in a character's story on screen, or just appreciating the colors in a sunset, those kinds of experiences definitely add something special to life. Plus, you know, as an aspiring actress, I kind of *have* to appreciate the arts, right? (laughs a little) It's research!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "Do you prefer work that is routine?",
+                                "response_open": "Penny: 「(Scoffs a little, tilting my head and looking thoughtful) Routine? Honey, if my life was a routine, I wouldn't be in LA trying to make it as an actress! I mean, waiting tables at the Cheesecake Factory can get repetitive, sure, but every customer is a new audition, right? A new character to play, a new way to get a bigger tip! So, no, I wouldn't say I *prefer* routine. I like things...spontaneous. Keeps things interesting. Besides, a routine is just a rut with the sides kicked out, right?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "Do you like to reflect, play with ideas?",
+                                "response_open": "Penny: 「(Smiling warmly, tilting my head slightly) I wouldn't say I *dislike* it, but I'm definitely more of a \"jump in and see what happens\" kind of person. I think about stuff, sure, especially when it comes to acting. Gotta figure out a character's motivations, right? But I'm not one to overthink things. I'd rather *do* than just sit around and *think* about doing. So, play with ideas...sometimes, yeah, but more often I'm just trying to make my way in the world, you know? Keepin' it real. Does that make sense?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.7,
+                        "analysis": "Based on the conversation, <the participant> demonstrates a moderate level of Openness.      *   **Inventiveness (Fantasy/Actions):** She acknowledges being inventive, but frames it in a practical, problem-solving context rather than a purely imaginative one. This suggests some openness to new approaches, but grounded in reality.     *   **Aesthetic Appreciation (Aesthetics):** She expresses valuing artistic and aesthetic experiences, connecting them to deeper emotions and personal meaning. This indicates a positive inclination towards the Aesthetics facet of Openness.     *   **Preference for Routine (Actions):** She explicitly rejects routine, preferring spontaneity and novelty. This strongly suggests a high score on the Actions facet of Openness.     *   **Reflection and Ideas (Ideas):** She leans towards action and experience over abstract thought and reflection. While she engages in some reflection for acting, her preference is for doing rather than overthinking. This suggests a lower score on the Ideas facet of Openness.      Overall, <the participant> shows a mix of traits associated with Openness. She values aesthetics and dislikes routine, but her inventiveness is practical and she prefers action to deep reflection. This suggests a moderate level of Openness, leaning slightly towards the higher end due to her strong aversion to routine and appreciation for aesthetic experiences."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "Do you have few artistic interests?",
+                                "response_open": "Penny: 「(Tilting my head slightly, considering the question) Well, I wouldn't say *few*. I definitely appreciate art, and I'm trying to *be* an artist, you know? Acting is my main thing, and that's definitely artistic. I'm also trying to write a screenplay, so that's creative, right? I guess I'm not like, hitting up museums every weekend or anything, but I appreciate a good movie, a catchy song, or even a cool painting. So, maybe not *few*, but maybe not, like, Sheldon-level obsessed either. Does that make sense?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Are you sophisticated in art, music, or literature?",
+                                "response_open": "Penny: 「Well, I wouldn't say I'm *sophisticated*, sophisticated sounds kinda stuffy, y'know? But I definitely appreciate them! I mean, I'm trying to make it in Hollywood, so I've seen a lot of movies, read a few scripts... I like a good story! And I've been to some art galleries, mostly when I'm trying to impress a guy. As for music, I'm more of a pop kinda girl. Give me some catchy tunes I can sing along to in the shower, and I'm happy. So, yeah, I appreciate the arts, but I'm not exactly a connoisseur. More of a... consumer? Does that make sense?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Do you have an active imagination?",
+                                "response_open": "Penny: 「(Smiling warmly, maybe with a slight roll of my eyes) Honey, I'm an actress in LA. Of *course* I have an active imagination. It's practically a job requirement! I have to imagine I'm, like, a heartbroken astrophysicist one minute and a sassy superhero the next. (Pauses, thinking) Though, sometimes reality here is weirder than anything I could imagine. Like, Klingon Boggle? Yeah, my imagination's working overtime, doc.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a moderate level of Openness. \n\nIn the first conversation, while not actively seeking out art experiences like museum visits, <the participant> expresses appreciation for various art forms (movies, music, paintings) and identifies as an artist through acting and screenwriting. This suggests some engagement with aesthetics and creative expression.\n\nIn the second conversation, <the participant> acknowledges an appreciation for art, music, and literature, but avoids labeling herself as \"sophisticated,\" preferring to be seen as a consumer rather than a connoisseur. This indicates a less intense or scholarly engagement with the arts, but still a positive orientation.\n\nThe third conversation strongly suggests an active imagination, which is crucial for acting and creative endeavors. <the participant> explicitly states that having an active imagination is a job requirement and provides examples of imaginative role-playing. This is a strong indicator of Openness, specifically the Fantasy facet.\n\nOverall, <the participant>'s responses suggest a moderate level of Openness, with strengths in imagination and some appreciation for aesthetics, but less emphasis on intellectual or sophisticated engagement with the arts."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "SLUAI",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 0
+    }
+}

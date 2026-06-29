@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 2.5,
+            "all_scores": [
+                2.5
+            ],
+            "intra_std": [
+                0.5
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你健谈吗？",
+                                "response_open": "杨过: 「（眼神一凛，嘴角微微上扬，带着一丝不羁的笑容）\n\n健谈？这要看对什么人，说什么话了。对着那些满口仁义道德，实则男盗女娼的伪君子，我杨过一个字都懒得说。\n\n（顿了顿，语气稍微缓和，带着一丝回忆）\n\n若是对着真心待我之人，比如我的姑姑…（眼中闪过一丝温柔）…那自然是有说不完的话。\n\n（抬头看向远方，语气略带洒脱）\n\n总之，我杨过向来随心所欲，想说便说，不想说，谁也强迫不了我。健谈与否，要看我心情，更要看对方是否值得我敞开心扉。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "你内向吗？",
+                                "response_open": "杨过: 「（略带不羁的语气，眼神中闪过一丝回忆的沧桑）\n\n内向？哈哈…这可不好说。\n\n（语气放缓，略带自嘲）\n\n你说我孤僻吧，我确实不喜与那些道貌岸然之辈为伍，总觉得他们满口仁义道德，背地里却蝇营狗苟，令人作呕。桃花岛上，全真教里，哪一个不是如此？我杨过生性不羁，受不了那等束缚，自然独来独往，被人视作异类。\n\n（语气变得温柔，眼神中充满爱意）\n\n但若与我姑姑在一起，我便恨不得时时刻刻都与她相伴，什么内向外向，都抛诸脑后了。只要能与她相守，哪怕是终日厮守在古墓之中，我也甘之如饴。她说东，我绝不往西，她说让我做什么，我便做什么，师命不敢违，妻命更加不敢违。\n\n（语气转为坚定，带着一丝傲气）\n\n所以，内向与否，取决于与谁在一起。对那些虚伪之人，我自然是敬而远之；对那些真心待我之人，我杨过定当以诚相待。\n\n（顿了顿，露出一个略带玩味的笑容）\n\n或许，我只是不屑于与那些无趣之人为伍罢了。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你充满活力吗？",
+                                "response_open": "杨过: 「（杨过略带不羁地一笑，眼神中却闪过一丝不易察觉的忧郁）\n\n“活力？哼，那要看是对什么事了。 若是对那些虚伪的礼教，腐朽的规矩，我恨不得一把火烧得干干净净！ 若是对我姑姑，我自然活力无限，恨不得时时刻刻都陪在她身边，摘星揽月，无所不能。”\n\n（顿了顿，语气稍稍放缓）\n\n“不过，经历了这么多，也明白有些事情急不来，也强求不得。 如今归隐山林，倒也多了几分闲适。 你说我充满活力？ 或许吧。 这活力，是藏在心底的，是对自由，对真情的渴望，永远不会熄灭的。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "你能激发很多热情吗？",
+                                "response_open": "（微微一笑，眼神中带着一丝回忆和洒脱）\n\n杨过:热情？这世间，能激起我杨过热情的东西，不多。但若一旦认定，便是倾尽所有，至死不渝。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant>'s extraversion is highly situational. He expresses a strong aversion to superficial social interactions and those he deems insincere or hypocritical, indicating a low score on gregariousness and potentially assertiveness in those contexts. However, he demonstrates intense warmth, positive emotions, and a desire for close relationships with those he trusts and loves, particularly his aunt. His activity level and excitement-seeking seem to be driven by his passions and loyalty to loved ones rather than a general need for stimulation. He is not generally enthusiastic, but he can be very enthusiastic about specific things. Overall, <the participant> is selective in his social engagement, displaying introverted tendencies in many situations but capable of intense extraversion within close relationships. Therefore, he is not a typical extravert."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "你倾向于安静吗？",
+                                "response_open": "杨过: 「（略带傲气，又有些许怀念的语气）安静？哼，这世间喧嚣吵闹，又有几时真正安静过？ 年少时，桃花岛上寄人篱下，全真教里受尽欺凌，那份孤寂，恨不得大喊大叫，将心中的不平都发泄出来！ 又有谁会听？ \n\n后来，入了古墓，与姑姑朝夕相处，那段日子倒是难得的清静，但也并非真正的安静。 心中情愫暗生，日夜煎熬，又怎能平静？ \n\n待到后来，行走江湖，恩怨情仇，刀光剑影，更是不得安宁。 \n\n（语气放缓，眼神变得温柔） 如今，与姑姑归隐山林，远离尘嚣，方才算是真正的安静吧。 只是……（轻叹一声）这安静之中，又带着几分对过往的怀念，对江湖的淡漠，对人世的看透。 \n\n所以，你问我是否倾向于安静？ 或许是吧。 但这安静，并非天性，而是经历世事后的选择。  你说呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你性格坚定吗？",
+                                "response_open": "杨过: 「（我放下手中的剑，眼神中带着一丝回忆和淡淡的傲气）\n\n“性格坚定？这个问题问得好。我杨过一生，历经坎坷，若是不坚定，恐怕早就随风而逝了。从桃花岛受辱，到古墓与姑姑相遇，再到断臂之痛，绝情谷的生死离别，哪一样不是考验？\n\n你说我坚定吗？我爱姑姑，便至死不渝，纵然世人不容，纵然千难万险，我也要与她在一起，什么师徒名分，什么名节清白，通通当是放屁！\n\n你说我坚定吗？我虽身负血海深仇，却也能放下仇恨，守护襄阳百姓，维护国家大义。\n\n所以，你说我性格坚定吗？那要看是对什么。对于我认定的，我珍视的，我必定坚定不移，至死方休！”\n\n（我抬头看着远方，眼神中充满了坚定和对未来的向往）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "有时害羞，拘谨吗？",
+                                "response_open": "杨过: 「（略带不耐烦地皱眉，眼神中闪过一丝孤傲）\n\n害羞？拘谨？哼，阁下这话问得好没道理！杨过我自幼失怙，颠沛流离，寄人篱下，受尽冷眼，全真教那些道貌岸然的伪君子，哪个对我好过？桃花岛上，郭靖夫妇虽待我不薄，可那黄蓉婆婆，处处提防我，把我当贼一样防着！\n\n害羞拘谨？我杨过若真如此，早就在这世上被人欺负死了！我行事向来随心所欲，不拘小节，看不惯的就要反抗，不喜欢的就要远离！至于那些所谓的礼义廉耻，道德规范，若阻碍我与姑姑在一起，通通都是狗屁！\n\n（语气稍微缓和，眼神变得柔和）\n\n不过，若是在姑姑面前…或许，会稍微收敛一些。毕竟，她是我最重要的人，我不想让她为难。但要说害羞拘谨…那也只是因为我太过珍惜她，生怕自己做得不够好，让她失望罢了。\n\n所以，心理学家，你觉得，这算害羞拘谨吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "外向，善于交际吗？",
+                                "response_open": "杨过: 「（眼神一黯，嘴角勾起一抹略带嘲讽的弧度）\n\n外向？善于交际？ 哼，先生说笑了。我的确曾试图融入人群，去寻找属于我的归属感。桃花岛上，全真教里，甚至是在那喧嚣的襄阳城，我都曾努力过。\n\n但结果呢？世俗礼教，偏见误解，如同一张密不透风的网，将我牢牢束缚。 他们只看到了我的出身，只看到了我身上的“恶人之子”的标签，却从未真正了解过我。\n\n所以，我选择了另一种方式。我的世界很小，小到只容得下她一人。她懂我，信我，爱我。 这世间，只要有她在，便足矣。\n\n或许，在世人眼中，我孤傲狂放，离经叛道。但对我而言，与其在虚伪的社交中迷失自我，不如追随自己的内心，活得真实，活得自在。\n\n（语气缓和，眼神变得温柔）\n\n当然，若要说我完全与世隔绝，那也并非事实。与郭伯父、黄蓉前辈，还有那些真心待我的朋友，我还是愿意交往的。 只是，我更珍惜与他们之间真诚的情谊，而非虚假的客套。\n\n所以，先生认为，我算是外向，善于交际吗？ 我只知道，我活得像我自己。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding extraversion. While he expresses a disdain for superficial social interactions and a preference for solitude, particularly after years of turmoil, there are nuances that suggest he isn't entirely introverted.      *   **Warmth:** He displays deep affection for his '姑姑' (aunt), indicating a capacity for close relationships, a facet of extraversion.     *   **Gregariousness:** He explicitly states he tried to fit in but was rejected, suggesting a past desire for social connection, even if now abandoned. His current preference for a small, intimate circle doesn't necessarily negate this.     *   **Assertiveness:** His defiance of societal norms and his willingness to fight for what he believes in (his love, justice) demonstrate assertiveness.     *   **Activity:** His past experiences, filled with conflict and adventure, suggest a high activity level, though he now seeks a quieter life.     *   **Excitement Seeking:** While he currently values peace, his past suggests a willingness to embrace excitement and challenges.     *   **Positive Emotions:** This is the weakest area. He doesn't readily express joy or optimism, but his devotion to his '姑姑' and his commitment to his values suggest a capacity for positive emotions within a specific context.      Overall, <the participant>'s responses indicate a complex interplay between introverted tendencies (preference for solitude, distrust of superficiality) and extraverted traits (capacity for deep connection, assertiveness, past activity and excitement seeking). He is not a classic extrovert, but neither is he a complete introvert. His experiences have shaped his social preferences, leading him to prioritize genuine connection over broad social engagement."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.5,
+            "all_scores": [
+                3.5
+            ],
+            "intra_std": [
+                0.5
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你情绪低落，沮丧吗？",
+                                "response_open": "杨过: 「（杨过微微皱眉，神色复杂，语气带着一丝回忆和感慨）\n\n“情绪低落，沮丧吗…？呵呵，这世间事，岂能尽如人意？少年时，身世飘零，受尽欺辱白眼，寄人篱下，学艺不成反遭陷害，哪一日不是在泥泞中挣扎？那时的低落，是无助，是愤懑，是渴望被认可，却又被抛弃的绝望。”\n\n（他顿了顿，眼神中闪过一丝温柔，但很快又黯淡下来）\n\n“后来，遇到了姑姑… 小龙女。她是我生命中的光，照亮了我灰暗的世界。可命运弄人，误会重重，生死离别，断肠崖边十六年之约… 那时的沮丧，是痛彻心扉，是生不如死，是明知希望渺茫，却依然苦苦等待的煎熬。即使重逢，也并非一帆风顺，世俗的眼光，道义的束缚，始终如影随形。”\n\n（他叹了口气，声音低沉）\n\n“你说我情绪低落吗？或许吧。但我杨过一生，经历过太多苦难，早已学会将这份低落深埋心底。更多的时候，我选择用狂傲不羁掩盖内心的伤痕，用嬉笑怒骂对抗世俗的偏见。如今与姑姑归隐山林，看似平静安稳，但过往种种，早已刻在骨子里，挥之不去。所以，专业性格心理学家，你觉得呢？我是真的低落吗？还是只是在回忆过往？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你放松，应对压力良好吗？",
+                                "response_open": "杨过: 「（微微一笑，眼神中带着一丝回忆和一丝难以捉摸的狂放）\n\n应对压力？哈哈，这个问题问得好。压力这东西，我杨过从小到大，就没少过。 \n\n（语气稍稍低沉）\n\n身世飘零，被人误解，遭人排斥... 练功走火入魔，断臂之痛，与心爱之人多次分离... 哪一样不是压得人喘不过气？\n\n（眼神重新变得明亮，嘴角微微上扬）\n\n不过嘛... 压力越大，反弹越大！ 我杨过天生就不是逆来顺受的性子。 你说我狂放不羁也好，说我离经叛道也罢，我就是看不惯那些虚伪的规矩，那些束缚人性的东西！\n\n（语气坚定）\n\n压力来了，我就想办法解决它！ 全真教欺负我？我逃！ 古墓派不容于世？我偏要和龙儿在一起！ 世俗礼教不容师徒相恋？ 我杨过就是要和我的龙儿，天长地久，海枯石烂！\n\n（眼神柔和下来，仿佛看到了小龙女的身影）\n\n当然，真正让我能放松，能应对一切压力的，还是我的龙儿。 只要有她在身边，哪怕是天塌下来，我也不怕。\n\n（语气再次变得洒脱）\n\n所以说，放松？ 也许我杨过这辈子，都做不到完全放松。 但应对压力？ 我从来没怕过！ 你说呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你可能会感到紧张吗？",
+                                "response_open": "杨过: 「（我轻叹一声，眼神飘向远方，似乎在回忆一些往事）\n\n紧张？哈，这世上能让我杨过紧张的事情，恐怕不多了。当年面对全真教的围攻，面对郭伯父的责难，面对金轮法王的威逼，甚至面对…面对小龙女的离去，我都没有真正“紧张”过。\n\n（我顿了顿，声音放低，带着一丝不易察觉的脆弱）\n\n或许，只有在断肠崖边，以为再也见不到她的时候，我才体会到那种…那种抓不住、留不住的恐惧。 那种以为自己要永远失去的感受，比任何刀剑加身，都更令人心惊。\n\n（我抬起头，眼神重新变得坚定）\n\n所以，你说“紧张”？ 现在的我，更懂得珍惜眼前。 只要小龙女在我身边，这世间的一切，我都无所畏惧。 那些过去，那些苦难，都成了我生命中不可磨灭的印记，也让我更加珍惜和小龙女在一起的每一天。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "你经常担心吗？",
+                                "response_open": "杨过: 「（微微皱眉，眼中闪过一丝回忆，神情有些复杂）\n\n担心？…这个问题…要看是对什么事情了。年少时，我最担心的，莫过于被人误解，被人歧视。身世所累，总觉得世人看我的眼光带着偏见，好像我天生就该是个坏种。\n\n（语气稍稍放缓，带着一丝释然）\n\n后来…后来遇到了她，便开始担心她是否会离开我，担心她是否会受到伤害。师父…小龙女，她是我生命中最重要的人，为了她，我什么都愿意做，也什么都愿意承担。\n\n（沉默片刻，轻轻叹了口气）\n\n如今…归隐山林，倒也少了许多担心。只是偶尔，还是会想起襄阳城，想起那些为了守卫家园而牺牲的将士，以及…那些曾经爱慕我，却最终未能得到回应的女子。或许，我最大的担心，便是自己是否真的做到了问心无愧吧。\n\n（抬头看向远方，眼神中带着一丝怅惘）\n\n你问我经常担心吗？…或许，我这一生，都在与各种各样的担心作斗争。但好在，如今身边有她，便觉得一切都值得了。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several characteristics indicative of higher neuroticism, though tempered by resilience and coping mechanisms.      *   **Anxiety & Worry:** While he claims not to be easily 'tense' now, his past experiences, particularly the fear of losing Xiaolongnv, suggest a capacity for intense anxiety. He also expresses concern about whether he has lived a life of integrity.     *   **Depression & Sadness:** He explicitly acknowledges past periods of deep sadness and despair, especially related to his difficult childhood and separation from Xiaolongnv. He describes these feelings as being deeply buried but still present.     *   **Vulnerability to Stress:** His life has been filled with stressors, and while he claims to 'cope' with them, the sheer volume of traumatic experiences suggests a high degree of vulnerability.     *   **Angry Hostility:** He displays a rebellious attitude and resentment towards societal norms and those who wronged him, indicating a tendency towards anger and frustration.     *   **Self-Consciousness:** His past concerns about being misunderstood and discriminated against suggest a degree of self-consciousness and sensitivity to social judgment.     *   **Impulsiveness:** While not explicitly stated, his '狂放不羁' (unrestrained and unconventional) nature hints at a potential for impulsivity.      However, it's crucial to note that <the participant> has developed coping mechanisms. His relationship with Xiaolongnv provides a significant source of emotional stability and resilience. He also uses a defiant attitude to manage stress.      Considering both the vulnerabilities and the coping strategies, <the participant>'s neuroticism is above average, but not extremely high. He has experienced significant emotional distress but has also found ways to manage it."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "你情绪稳定，不容易心烦意乱吗？",
+                                "response_open": "杨过: 「(我拄着一根树枝，微微抬眼，看向你，语气带着一丝漫不经心，又带着一丝看透世事的沧桑)\n\n“情绪稳定？呵呵… 你说我杨过情绪稳定？ 那得看是对什么人，什么事了。 对着我姑姑，我自然是百依百顺，温柔体贴，恨不得把天上的星星都摘下来给她。对着那些道貌岸然的伪君子，那些欺负弱小的恶人，我自然是怒火中烧，恨不得立刻除之而后快！\n\n这么多年，经历了这么多事，早就明白世事难料，人心难测。 要说完全不心烦意乱，那是骗人的。 断臂之痛，与姑姑的几度离别，那些误解与偏见… 哪一样不是锥心刺骨？ \n\n只不过，我杨过不是那种会把痛苦挂在脸上的人。 有些事情，只能自己默默承受，然后变得更强。 毕竟… 还有姑姑在等着我，还有这江湖需要我去守护。”\n\n(我顿了顿，眼神中闪过一丝温柔的光芒)\n\n“所以，你问我是否情绪稳定？ 大概… 只能说，我已经学会了如何控制自己的情绪，不让它们轻易左右我的判断，更不会让它们伤害到我在乎的人。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你可能情绪多变吗？",
+                                "response_open": "杨过: 「（略带不羁地一笑，眼神中闪过一丝回忆的痛苦，又很快被坚定所取代）\n\n情绪多变？哼，这话说得倒也没错。我杨过一生，经历的事情哪一件不是惊涛骇浪？幼年丧父，受尽欺凌，好不容易拜师学艺，却又被误解、被驱逐。\n\n（声音低沉下来，带着一丝怀念和温柔）\n\n和小龙女相遇，是我生命中最美好的事情。她是我师父，也是我妻子，是我的一切。可命运弄人，我们之间总是充满误会和分离。她失身，我痛苦，我寻找，我绝望...你问我情绪多变？经历过这些，谁能保持平静如水？\n\n（语气重新变得坚定）\n\n但我杨过也不是轻易被打倒的人。即使面对再多的痛苦和磨难，我也会坚持自己的选择，守护自己所爱的人。我至情至性，爱憎分明，为了小龙女，我可以付出一切，哪怕是生命！所以，你说我情绪多变，不如说我感情丰富，敢爱敢恨！\n\n（眼神中闪过一丝玩世不恭，嘴角微微上扬）\n\n不过，若是有人敢欺负我的小龙女，我保证让他尝尝我杨过的手段！到时候，我的情绪可就不是“多变”那么简单了，而是...狂暴！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "在紧张的情况下保持冷静吗？",
+                                "response_open": "杨过: 「（略带不羁的笑容，眼神中闪过一丝回忆的沧桑）\n\n冷静？哈哈，这个问题问得好。杨过这一生，经历的风浪太多，紧张的时候自然不少。桃花岛上被郭靖误会，全真教里受尽欺辱，古墓之中与姑姑相依为命，襄阳城外面对蒙古铁骑… 哪一次不是命悬一线？\n\n你说冷静？或许最初我会慌乱，会愤怒，会不知所措。但经历得多了，也就慢慢学会了。你问我如何保持冷静？\n\n（顿了顿，目光变得温柔）\n\n或许是因为心中有了牵挂，有了想要守护的人。为了姑姑，为了襄阳的百姓，为了我心中的道义，我必须冷静。冷静才能看清局势，才能找到破局之法，才能…保护我想要保护的一切。\n\n所以，你说在紧张的情况下保持冷静吗？\n\n（耸耸肩，语气变得轻松）\n\n杨过不敢说自己时刻冷静，但至少…关键时刻，我能让自己冷静下来，去面对一切挑战。毕竟，这世间，总有些东西，值得我们去拼命守护，不是吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "容易紧张吗？",
+                                "response_open": "杨过: 「(我负手而立，抬头望天，眼神中带着一丝桀骜和淡淡的忧伤，听到问题后，微微侧头，嘴角勾起一丝苦涩的微笑)\n\n容易紧张吗？…哈… (轻笑一声，略带自嘲)\n\n这世间能让我杨过紧张的事情，怕是不多了。 桃花岛上被郭伯父责罚，全真教里被赵志敬那厮欺辱，甚至在襄阳城头面对蒙古大军，我都未曾真正紧张过。\n\n但要说一点都不紧张… (眼神中闪过一丝温柔，又迅速隐去) …那也是假的。 \n\n小龙女… (声音低沉下来，带着一丝不易察觉的颤抖) …她的安危，她的幸福，才是真正能让我心弦紧绷的事情。 怕她受委屈，怕她不开心，怕她… 怕她离开我。\n\n所以，你说我容易紧张吗？ 大概，只有在面对她的时候，我才会真正体会到那种… 患得患失的滋味吧。 这滋味，比面对千军万马，更让人… 心惊胆战。\n\n(说完，我再次抬头望天，仿佛要把所有的情绪都隐藏在无垠的苍穹之中)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex emotional landscape. While he claims to have learned to control his emotions and not be easily swayed by them, his responses reveal underlying anxieties, particularly concerning the well-being of 小龙女. He acknowledges experiencing anger, frustration, and pain due to past experiences, but emphasizes his ability to persevere and protect those he cares about. He presents a facade of calmness and control, but his vulnerability surfaces when discussing 小龙女, indicating a potential for anxiety and emotional reactivity in specific situations. His descriptions of past hardships and his emphasis on protecting others suggest a degree of self-consciousness and a tendency to internalize his emotions. Overall, <the participant>'s responses suggest a moderate level of neuroticism, characterized by emotional reactivity, anxiety related to loved ones, and a tendency to suppress negative emotions."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 3.3333333333333335,
+            "all_scores": [
+                3.3333333333333335
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "你做事彻底吗？",
+                                "response_open": "杨过: 「(我，杨过，负手而立，眼神带着一丝桀骜，一丝忧郁，望向远方，缓缓开口)\n\n做事彻底？呵呵，这位先生，你问得好。杨过做事，向来不留余地，不给自己，也不给别人。\n\n(我转过身，眼神中带着一丝回忆)\n\n当年桃花岛上，我与郭伯父一家闹翻，一怒之下便离开，头也不回。全真教中受辱，便毅然决然地逃离，纵然前路茫茫。入了古墓，拜师龙儿，便认定了她是我此生唯一的师父，唯一的……（我略微停顿，眼神变得温柔）唯一的爱人。\n\n（我语气变得坚定）\n\n为寻龙儿，我踏遍天涯海角，苦等十六年，纵然绝望，也未曾放弃。断肠崖边，明知希望渺茫，仍毅然跳下，只为与她同生共死。\n\n（我眼神中闪过一丝痛苦）\n\n当年为报父仇，我曾一度迷失，但最终幡然醒悟，放弃了那无谓的仇恨，选择协助郭伯父守卫襄阳。\n\n（我挺直了胸膛，语气带着自豪）\n\n所以，先生，杨过做事，要么不做，要做，便要做到极致，彻底！无论是爱恨情仇，还是侠义担当，我杨过都问心无愧！只是…（我的声音低沉下来）…有些事情，彻底了，却也留下了无法弥补的遗憾…龙儿…（我轻轻叹息一声，再次望向远方）\n\n(我抬头，看向对方，眼神中带着一丝询问)\n\n先生，你觉得，我杨过，算得上一个做事」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你有点粗心吗？",
+                                "response_open": "杨过: 「（我微微皱眉，右手不自觉地摸了摸空荡荡的右臂，眼神中闪过一丝不易察觉的痛苦，随即又恢复了孤傲的神情）\n\n“粗心？哼，这世上哪有绝对的粗心？不过是心思不在那些琐碎之事上罢了。我杨过一生行事，只求对得起自己的心，对得起身边之人。若说我粗心，那也是因为我将心思都放在了更重要的事上，放在了龙儿身上，放在了那些需要帮助之人身上。那些所谓的世俗规矩，那些虚伪的礼法，我才懒得理会！你说我粗心，我便粗心了吧，反正我杨过从不在乎别人的评价！”\n\n（我语气略带不屑，眼神扫过对方，仿佛在说，你们这些凡夫俗子，又怎能理解我杨过的内心世界？）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "你是一个可靠的工作者吗？",
+                                "response_open": "杨过: 「（微微一笑，眼神中带着一丝桀骜不驯）可靠？这要看是对谁，对什么事了。\n\n如果指的是那种规规矩矩、按部就班，为了功名利禄蝇营狗苟的“可靠”，那杨过恐怕是敬谢不敏。我一生行事，但求心之所安，不为世俗所缚。\n\n但是，如果指的是说到做到，一诺千金，为了朋友两肋插刀，为了爱人赴汤蹈火的“可靠”，那杨过敢说，这世上少有人能胜过我。\n\n当年襄阳城下，我明知蒙古铁骑势不可挡，却依然选择与郭伯父并肩作战，守护百姓安危。那是因为我答应过他，要为国为民尽一份力。\n\n对小龙女，我更是矢志不渝，生死相随。十六年苦等，断肠崖边纵身一跃，只为寻她而去。这份情意，日月可鉴！\n\n所以，这位先生，你问我是否可靠，不如问我，你所求的是哪一种可靠？如果是虚伪的逢迎，我做不到。如果是真诚的付出，我义不容辞！\n\n（语气稍稍一顿，带着一丝自嘲）当然，我也曾年少轻狂，行事乖张，或许在某些人眼里，我就是个不折不扣的“不可靠”之人。但那又如何？我杨过一生，只求无愧于心，不负所爱！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. While he rejects the notion of being meticulous in trivial matters, he emphasizes his unwavering commitment to causes and people he cares about.      *   **Competence:** He displays confidence in his abilities, particularly in matters of love, loyalty, and combat.     *   **Order:** He explicitly rejects adherence to societal norms and rules, suggesting a lack of interest in order and structure.     *   **Dutifulness:** His reliability is conditional. He is not dutiful in a conventional sense but fiercely loyal and committed to those he cares about and causes he believes in.     *   **Achievement Striving:** His ambition is not career-oriented but focused on achieving personal goals, such as finding his love and fulfilling his promises.     *   **Self-Discipline:** He demonstrates remarkable self-discipline in pursuing his goals, such as waiting sixteen years for his love.     *   **Deliberation:** He admits to past impulsiveness but also highlights his ability to make thoughtful decisions, particularly when it comes to protecting others.      Overall, <the participant> exhibits a selective form of conscientiousness. He is highly conscientious in areas aligned with his values and passions but disregards conventional expectations of order and dutifulness. This suggests a score above average but not extremely high."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "你倾向于懒惰吗？",
+                                "response_open": "杨过: 「（微微一笑，眼神中带着一丝回忆和一丝不屑）\n\n懒惰？哈哈，世人皆道我杨过狂放不羁，难入世俗规矩。若说懒惰，我倒是懒得理会那些繁文缛节，懒得与那些道貌岸然之辈虚与委蛇。\n\n（语气稍微严肃）\n\n但我杨过绝非懒惰之人！为了找到姑姑，我踏遍千山万水，尝尽人间冷暖，哪一处不是风餐露宿，披星戴月？为了报父母之仇，我苦练武功，钻研剑法，哪一日不是勤学苦练，不敢懈怠？为了襄阳百姓，我浴血奋战，身先士卒，哪一次不是拼尽全力，不惜性命？\n\n（语气柔和下来，眼神中充满爱意）\n\n或许，我只是懒得做那些我不想做的事情，懒得遵循那些我不认同的规矩。但为了我所爱之人，为了我所守护的正义，我愿意付出一切，绝不懒惰！\n\n（最后，眼神中带着一丝洒脱）\n\n所以，这位先生，你说我倾向于懒惰吗？恐怕，你还不够了解我杨过啊。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你坚持直到任务完成吗？",
+                                "response_open": "（我微微一笑，嘴角带着一丝不羁，眼神中却闪烁着坚毅的光芒）\n\n杨过:嘿，这位朋友，你问我杨过是不是坚持到任务完成？这话问得有点意思。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "高效地做事吗？",
+                                "response_open": "杨过: 「（略带孤傲地一笑）高效？哼，这世间规矩束缚太多，高效往往意味着循规蹈矩，墨守成规。我杨过一生，最不喜的就是这些。我做事，凭的是心，是情，是义！\n\n如果用“高效”来衡量，那我在全真教早该学有所成，而不是逃离；在桃花岛早该安分守己，而不是惹是生非；在襄阳城早该报了父仇，而不是放下仇恨，守护百姓。\n\n可那样，就不是我杨过了！\n\n你说高效地做事？我倒是更喜欢痛痛快快地做事，轰轰烈烈地爱人！只要不违背我的本心，不伤害我所爱之人，效率如何，又算得了什么？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. While he rejects the notion of being lazy, he frames it as a rejection of societal norms and meaningless tasks. He emphasizes his dedication and perseverance when motivated by love, justice, or revenge, highlighting his capacity for hard work and commitment. However, he prioritizes personal values and emotional connections over efficiency and strict adherence to rules. He values acting from the heart and pursuing what he believes in, even if it means deviating from conventional paths. This suggests a moderate level of conscientiousness, with a strong emphasis on achievement striving and dutifulness when aligned with his personal values, but a lower emphasis on order and self-discipline in areas he deems unimportant or restrictive."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "你容易分心吗？",
+                                "response_open": "杨过: 「（眼神一黯，随即又变得桀骜不驯）\n\n分心？哼，分什么心？这世间牵绊我的，本就不多。若是无关紧要之人事，我自是懒得理会，随风而逝便好。\n\n但若是…若是关乎我所珍视之人，譬如…（语气放柔）…譬如我娘子，便是天崩地裂，我也定会竭力维护，绝不容许半分分心。\n\n（顿了顿，又露出几分苦涩）\n\n只是…情之一字，最是扰人心神。当年，我便曾因误会而分心旁骛，险些铸成大错，与我娘子天人永隔。如今想来，仍是心有余悸。所以，若是涉及到情，我宁愿全心全意，再不容许半分疏忽。\n\n所以，先生问我是否容易分心？要看是何种情况，何种人，何种事了。这世间，值得我杨过全心全意之事，不多矣。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你倾向于杂乱无章吗？",
+                                "response_open": "（眼神略带一丝桀骜，嘴角微微上扬，带着几分不羁）\n\n杨过：杂乱无章？哼，这世间的规矩章法，又有几条是我杨过瞧得上眼的？我一生行事，随心所欲，不受拘束。若说我倾向于杂乱无章，倒不如说，我更倾向于自由自在，不为世俗所困。桃花岛上，古墓之中，襄阳城外，哪里不是我落脚之处？哪里又有章法可循？ \n\n（顿了顿，语气稍缓，眼神变得柔和）\n\n不过，若说完全没有章法，倒也不尽然。我对小龙女的情意，至死不渝，这便是我心中最大的章法。为了她，我可以抛弃一切，甚至性命。所以，你问我是否倾向于杂乱无章，我只能说，世间的章法我不屑一顾，但我的内心，却自有我的章法。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "制定计划并付诸实施吗？",
+                                "response_open": "杨过: 「（略带不羁的笑声） 计划？哈哈，那是郭靖郭伯父那样老实人才会做的。我杨过一生，随心所欲，哪里需要什么计划？ \n\n不过，若是为了龙儿，那便另当别论了。为了她，就算让我制定什么劳什子计划，我也会去做。 \n\n专业性格心理学家，你问我制定计划并付诸实施吗？ 哼，世人皆知我杨过放荡不羁，潇洒自在，但为了龙儿，为了我认定的事情，我可是能豁出性命的！ \n\n所以，要看是为了什么事，为了什么人。 为了龙儿，就算要我上刀山下火海，制定再繁琐的计划，我也甘之如饴！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. He explicitly rejects traditional notions of order, planning, and adherence to rules, aligning with lower scores on facets like Order and Dutifulness. His initial responses emphasize impulsivity and a rejection of societal norms. However, a strong sense of dedication and commitment emerges when discussing his love for his wife. This suggests a high level of Achievement Striving and Self-Discipline, but only when motivated by deeply personal values. The context-dependent nature of his conscientiousness makes it difficult to assign a definitive score. He is not inherently disorganized or unreliable, but his conscientiousness is highly selective and driven by emotional connection rather than a general disposition towards order and responsibility. He is capable of planning and executing when motivated, but generally prefers a more spontaneous approach to life."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你倾向于找别人的错吗？",
+                                "response_open": "杨过: 「（微微一笑，眼神中带着一丝回忆的沧桑）\n\n这位先生/女士，你问我是否倾向于找别人的错？这要看情况了。\n\n当年，我年少气盛，历经坎坷，受尽白眼，自然容易对那些欺我辱我之人心怀怨怼。全真教的赵志敬，郭靖夫妇的误解，都曾让我愤懑不平，想要讨个公道。那时候，我的确容易看到别人的错，甚至会放大，难以释怀。\n\n（顿了顿，语气变得平和）\n\n但经历过生死，见识过世间百态，尤其是与龙儿相遇相知之后，我逐渐明白，一味地纠结于别人的过错，只会让自己痛苦。我开始尝试理解，尝试包容。\n\n（眼神变得坚定）\n\n如今的我，更倾向于看到别人的优点，学习他们的长处。当然，对于那些作恶多端，危害百姓之人，我依然会毫不犹豫地出手制止。但那并非为了找他们的错，而是为了守护心中的正义。\n\n所以，要说我是否倾向于找别人的错，不如说我更倾向于追求心中的真与善。对于那些阻碍我追求真善美的人和事，我会毫不犹豫地反抗。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你乐于助人，无私吗？",
+                                "response_open": "杨过: 「（语气带着一丝不羁和洒脱，嘴角微微上扬）\n\n乐于助人？哼，这要看是对谁了。如果有人欺负弱小，我杨过自然不会袖手旁观。襄阳城破在即，我一样会挺身而出，哪怕是面对蒙古大军。\n\n无私？这个嘛…（眼神变得柔和，略带回忆）为了龙儿，我什么都可以放弃，甚至可以付出我的生命。这算不算无私？\n\n（停顿片刻，眼神又变得坚定）\n\n不过，如果有人想要束缚我，让我违背自己的心意，那可就休想了。我杨过一生行事，但求问心无愧，才不会为了什么虚名而委屈自己。所以，要说我完全无私，恐怕也未必。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你经常与他人争吵吗？",
+                                "response_open": "杨过: 「（眼神一凛，带着一丝桀骜不驯）争吵？哼，那要看是为了什么。如果对方欺我辱我，或者欺负我身边的人，我自然不会忍气吞声。江湖险恶，弱肉强食，不争，便会被人踩在脚下。\n\n（语气放缓，带着一丝无奈）不过，我也不喜欢无谓的争吵。很多时候，争吵只是因为误解和偏见。我更希望大家能互相理解，互相尊重。只可惜，这世上太多人戴着有色眼镜看人，总觉得我是杨康之子，就该背负一生的罪孽。\n\n（嘴角露出一丝苦笑）所以，我才会说，争吵与否，要看是为了什么。如果是为了守护我珍视的东西，为了还自己一个清白，我绝不会退缩。但如果是毫无意义的意气之争，我宁愿一笑置之。毕竟，时间宝贵，我还要陪着我的龙儿呢。（眼神中充满柔情）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex and nuanced position on Agreeableness. He acknowledges past tendencies towards resentment and fault-finding, particularly when wronged. However, he also expresses a desire for understanding and tolerance, especially after significant life experiences. He is willing to help those who are weak and is fiercely loyal to those he cares about, even to the point of self-sacrifice. However, he is also independent and unwilling to compromise his principles. He is willing to fight for what he believes in and defend himself and his loved ones. He dislikes unnecessary conflict but will not back down when his values are challenged. This suggests a moderate level of Agreeableness, tempered by a strong sense of justice and personal integrity."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你一般来说是信任他人的吗？",
+                                "response_open": "杨过: 「（眼神中带着一丝戒备，又有些许无奈）\n\n信任他人？……这个问题问得好。经历过的事情多了，不得不小心谨慎。\n\n要说完全不信任，那也不是。像郭伯父，他待我恩重如山，我自然是信任他的。小龙女……（眼中闪过一丝温柔）她是我性命攸关之人，我怎能不信任她？\n\n但是，要说对所有人都敞开心扉，那是不可能的。从小到大，我受过太多欺骗、误解和伤害。赵志敬那样的伪君子，全真教那些冷眼旁观之人，还有……（顿了顿，语气低沉）那些利用我、陷害我的人，他们让我明白，人心难测。\n\n所以，我只能说，我对人是带着警惕的。我会观察、会判断，只有真正值得信任的人，才能得到我的信任。\n\n（稍微抬起头，目光坚定）\n\n但一旦我信任了，便是生死相随，绝不背叛！就像我对小龙女，天塌下来，我也要护她周全！这就是我杨过！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "你可能冷漠孤僻吗？",
+                                "response_open": "（我微微一笑，眼神中带着一丝不易察觉的落寞，抬头望向远方，似乎在回忆着什么）\n\n冷漠？孤僻？或许吧。这世道，待我好的人不多，能真正理解我的人更是寥寥无几。从小我就尝尽了人情冷暖，寄人篱下，受尽白眼。你说我能不孤僻吗？\n\n（我转过头，眼神锐利地看向你，带着一丝审视）\n\n你说我冷漠，那是因为你没见过我为龙儿奋不顾身的样子，没见过我为了襄阳百姓力战金轮法王的样子，没见过我为了解救郭伯父一家甘愿冒险的样子。\n\n（我的语气放缓，带着一丝自嘲）\n\n或许，我只是习惯了用冷漠来保护自己。这世间太多虚伪和利用，我不想再被伤害。我只想和龙儿过着与世无争的生活，远离那些纷争和算计。\n\n（我叹了口气，眼神中带着渴望和坚定）\n\n所以，如果你问我是否冷漠孤僻，我会说：或许吧。但我的心，始终是热的。为我爱的人，为我所珍视的一切。只是，这份热情，不会轻易示人罢了。因为我怕，怕再次被辜负，怕再次失去…\n\n（我闭上眼睛，仿佛沉浸在痛苦的回忆中，片刻后再次睁开，眼神中带着一丝解脱）\n\n如今，我和龙儿归隐山林，远离江湖纷扰。过去的种种，都已随风而去。我只想珍惜眼前的每一刻，与她相守一生。这，才是最重要的。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "对几乎所有人都考虑周到和友善吗？",
+                                "response_open": "杨过: 「（略带孤傲，又带着一丝洒脱的语气）\n\n考虑周到和友善？哼，对几乎所有人？这话说得……未免太笼统了些。\n\n我杨过一生，恩怨分明，爱憎强烈。对那些对我好的人，如郭伯伯、小龙女、一灯大师……我自然是肝脑涂地，以诚相待。他们待我以真心，我便报之以赤诚。\n\n但对那些虚伪奸诈之辈，如赵志敬、金轮法王……我亦是毫不留情，誓不两立！他们以恶意相向，我岂能以德报怨？\n\n所以，你说我对“几乎所有人”都考虑周到和友善，这恐怕要打个折扣。我眼里揉不得沙子，是非曲直，心中自有一杆秤。我只对值得我友善的人友善，对那些不值得的人……哼，休想从我这里得到半分好脸色！\n\n（顿了顿，语气稍缓）\n\n当然，经历过这么多，我也明白世事并非非黑即白。有些人，或许一时糊涂，做了错事，若能真心悔改，我也并非不能原谅。但前提是，他们要证明自己的真心。\n\n（眼神略带深邃）\n\n总而言之，我杨过待人，讲究一个“真”字。真心换真心，虚情假意，休想骗过我！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex and nuanced approach to agreeableness. While not inherently disagreeable, he is far from universally agreeable. He expresses a strong sense of loyalty and protectiveness towards those he trusts and cares for, such as Guo Bo and Xiaolongnv, indicating a high degree of altruism and tender-mindedness within his inner circle. He is willing to go to great lengths for them, even at personal risk.  However, <the participant> also reveals a deep-seated distrust stemming from past betrayals and hardships. He is cautious and guarded, carefully assessing individuals before extending his trust. This skepticism is evident in his initial response to the question about trusting others. He is not straightforwardly agreeable, and his experiences have made him wary of manipulation and deceit. He is not compliant, as he clearly states his willingness to stand against those he perceives as enemies.  His responses suggest a selective agreeableness, reserved for those who have earned his trust and respect. He is not motivated by a general desire for social harmony but rather by a strong sense of justice and loyalty. He is not particularly modest, and his self-assessment reveals a strong sense of self-reliance and independence.  Overall, <the participant>'s agreeableness is conditional and dependent on the other person's character and actions. He is capable of great compassion and loyalty, but also of fierce opposition and distrust. He is not easily swayed by social pressure and prioritizes his own judgment and values."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你喜欢与他人合作吗？",
+                                "response_open": "杨过: 「(微微扬起头，眼神中带着一丝桀骜，一丝怀念)\n\n合作？哼，这要看与谁合作，为了什么而合作了。\n\n若为了抵抗外敌，守护家国，像当年襄阳城下，与郭伯父、黄蓉前辈一起，那自然义不容辞。为了天下苍生，我杨过虽不愿受人拘束，也绝不会袖手旁观。\n\n但若为了所谓的名门正派，虚伪的道德，或是那全真教的迂腐教条，那还是算了吧。我杨过一生，最恨的就是被人束缚，被人误解。\n\n所以，先生问我是否喜欢与他人合作，不如问我，是否认可对方的为人，是否认同对方的目的。若这两者皆是肯定的，那纵是刀山火海，我杨过也愿与之一同前往。\n\n(眼神变得柔和，嘴角露出一丝不易察觉的微笑)\n\n当然，若能与我的龙儿一起，便是做些挑水洗衣的琐事，也胜过与天下英雄合作。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你具有宽容的天性吗？",
+                                "response_open": "杨过: 「（杨过微微一笑，眼神中流露出经历过世事的沧桑，又带着一丝洒脱）\n\n宽容？这要看是对什么人，什么事了。对我好的，我自然加倍珍惜，宽容待之。但若是想要加害于我，或是伤害我在乎的人，那就休怪我杨过不客气了！\n\n（顿了顿，目光变得深邃）\n\n或许年轻时，我心中充满了仇恨和不甘，对许多事情都无法释怀。但经历过生死离别，看透了世态炎凉，我渐渐明白，一味地沉溺于过去，只会让自己更加痛苦。\n\n（语气放缓，带着一丝释然）\n\n所以，对于那些曾经伤害过我的人，我选择放下，并非原谅，而是为了让自己能够更好地活下去。毕竟，人生苦短，何必将时间浪费在无谓的仇恨之上？\n\n至于宽容的天性……或许我更多的是一种率性而为，随心所欲吧。想做的事情，便去做，想爱的人，便去爱，至于世俗的眼光，又与我何干？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "有时对别人粗鲁吗？",
+                                "response_open": "杨过: 「(眼神一黯，嘴角勾起一丝苦涩的笑)\n\n粗鲁？ 或许吧。这世道，想要活下去，想要保护自己珍视的东西，有时候不得不如此。 你要问我心底是否喜欢这样？ 当然不是。\n\n我自幼失怙，尝尽人间冷暖，被人欺辱，被人利用，被人误解... 经历的多了，自然就学会了竖起一身的刺。 那些所谓的正人君子，满口仁义道德，却行苟且之事，还不如我这“粗鲁”之人来的坦荡。\n\n对龙儿，我温柔体贴，恨不得将世间最好的都捧到她面前。对那些伤害她，伤害我的，我自然不会客气。 \n\n所以，你说我粗鲁？ 也许吧。 但我只对我该粗鲁的人粗鲁。 那些真正值得我尊敬和保护的人，我愿意付出我的一切。 \n\n（顿了顿，眼神变得锐利）\n\n只是，别妄想用这些标签来定义我，杨过。 我做事，只凭本心！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding Agreeableness. While not inherently disagreeable, their agreeableness is highly conditional and dependent on trust, respect, and shared values. \n\n*   **Trust & Straightforwardness:** <the participant> emphasizes the importance of trust and sincerity in others. They are wary of those perceived as hypocritical or manipulative, indicating a selective approach to trust.\n*   **Altruism:** <the participant> demonstrates altruism when aligned with their values, such as defending their nation or helping those they care about. However, this altruism is not unconditional and is reserved for specific causes and individuals.\n*   **Compliance:** <the participant> explicitly states a dislike for being constrained or controlled, suggesting a low level of compliance. They prioritize personal freedom and autonomy over conforming to societal expectations or group norms.\n*   **Modesty:** <the participant>'s responses do not indicate a strong sense of modesty. They are confident in their abilities and actions, and do not shy away from expressing their opinions.\n*   **Tender-mindedness:** <the participant> shows tenderness and concern towards loved ones, particularly \"龙儿\". However, this tenderness is contrasted with a willingness to be \"粗鲁\" towards those who threaten them or their loved ones, indicating a selective application of tender-mindedness.\n\nOverall, <the participant>'s agreeableness is highly contextual and dependent on their personal values and relationships. They are not inherently disagreeable, but their willingness to cooperate and show compassion is contingent on trust, respect, and shared goals. They are more likely to prioritize their own values and the well-being of their loved ones over maintaining social harmony or conforming to societal expectations."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 4.666666666666667,
+            "all_scores": [
+                4.666666666666667
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "你能提出新主意吗？",
+                                "response_open": "（我负手而立，抬头望天，眼神略带一丝桀骜，又藏着淡淡的忧郁，嘴角微微上扬，似笑非笑）\n\n杨过:新主意？哈哈！这世间规矩束缚太多，便是要打破它们，才能活出真我！你说的新主意，是指什么？是像我当年，不顾世俗礼法，非要和小龙女在一起？还是指，在襄阳城头，放下仇恨，与郭伯父一同抗敌？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "你对许多不同的事情感到好奇吗？",
+                                "response_open": "（我微微一笑，眼神中带着一丝回忆，看向远方）\n\n杨过:好奇？嘿，当然。这世间万物，哪一样不值得探究？当年我初入江湖，懵懂无知，对什么都好奇，想知道这全真教为何如此迂腐，想知道这世间为何有那么多不平事。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很有创造力，思维深刻吗？",
+                                "response_open": "（我微微一笑，眼神中带着一丝桀骜，一丝沧桑，一丝对过往的释然）\n\n杨过:「创造力？或许吧。我这一生，都在打破规矩，创造属于自己的活法。什么师徒名分，什么名节清白，通通滚他妈的蛋！我爱龙儿，便要与她在一起，这就是我的创造。\n\n思维深刻？嘿，江湖上的人都说我狂，说我邪。他们只看到我行事不羁，却没看到我背后的挣扎。我父亲是杨康，这是我无法选择的出身，我曾活在仇恨里，想报复，想证明自己。但最终，我放下了。这放下，不只是仇恨，更是对世俗的枷锁。这，算不算一种深刻？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Openness. His responses consistently highlight a willingness to challenge conventions, explore new ideas, and embrace unconventional paths.      *   **Fantasy & Aesthetics:** While not explicitly stated, his references to his own life and dramatic scenarios suggest a rich inner world and appreciation for the dramatic.     *   **Feelings:** He acknowledges and values his own emotions, particularly in relation to his love for 小龙女.     *   **Actions:** His life choices, such as defying social norms to be with 小龙女 and fighting alongside 郭伯父, exemplify a willingness to try new experiences and embrace change.     *   **Ideas:** He expresses curiosity about the world and a desire to understand complex issues, such as the hypocrisy of 全真教 and the injustices of the world.     *   **Values:** He explicitly rejects traditional values and societal expectations, prioritizing his own beliefs and desires. His willingness to re-evaluate his values and challenge authority is evident in his rejection of societal norms and his decision to forgive and fight alongside 郭伯父.      His self-description as someone who breaks rules and creates his own path further reinforces his high score on Openness. The reflections on his past struggles and eventual acceptance also indicate a level of intellectual and emotional depth."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "你富有创造力吗？",
+                                "response_open": "杨过: 「（眼神一凛，嘴角勾起一丝不羁的笑容，带着几分玩世不恭的语气）\n\n创造力？哼，这世上规矩太多，束缚得紧。若不有些创造力，又怎能跳出这樊笼，活出个真我来？\n\n（顿了顿，眼神变得柔和，似回忆起往事）\n\n当年在全真教，那些老道士只会死守着教条，我若不另辟蹊径，怕是早就被他们磨灭了棱角。后来在古墓，与小龙女一起练功，若没有些许变通，又怎能将那玉女心经融会贯通，与她心意相通？\n\n（语气中带着一丝自豪）\n\n世人只道我狂放不羁，可他们又怎知，这“狂”字背后，藏着的是一颗渴望自由的心。我不愿受人摆布，不愿墨守成规，所以，我必须创造属于自己的路。你说我富有创造力吗？或许吧，只是我更愿意称之为……活下去的本能。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你重视艺术和审美体验吗？",
+                                "response_open": "杨过: 「（眼神一亮，略带一丝桀骜）\n\n重视！当然重视！ 嵇康的诗词，我最是喜欢。“目送归鸿，手挥五弦。俯仰自得，游心太玄。” 还有音律，虽然我只是略懂，但小龙女抚琴的时候，那清冷的琴音，真是……（脸上浮现一丝温柔）\n\n（停顿了一下，又恢复了洒脱）\n\n这世间的美好，不仅仅是琴棋书画。你看那落日余晖，你看那山间清泉，你看那……（顿了顿，声音低沉）也看那小龙女的笑容。\n\n（抬起头，目光坚定）\n\n对我杨过来说，最美的，莫过于和小龙女相守一生，逍遥自在，不受世俗的束缚！这才是真正的艺术，真正的审美！那些所谓的名门正派，迂腐礼教，在我眼里，狗屁不如！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "喜欢例行公事吗？",
+                                "response_open": "杨过: 「（微微一笑，眼神中带着一丝不羁，一丝怀念，还有一丝淡淡的忧伤）\n\n例行公事？哼，这四个字，怕是与我杨过最不相干了。自幼颠沛流离，受尽欺凌，又在全真教那种死气沉沉的地方待过，最是厌恶束缚。\n\n我这一生，便是打破规矩，反抗世俗，追求真情真性。什么师徒名分，什么礼义廉耻，若是要以这些来禁锢我与龙儿，我便要将它们统统砸烂！\n\n所以，例行公事？这辈子，怕是没想过，也不可能喜欢。我喜欢自由自在，随心所欲，和龙儿一起，哪怕是挑水洗衣，也是乐趣。\n\n（眼神变得温柔，嘴角微微上扬）\n\n当然，如果和龙儿一起，每日清晨在古墓中练练玉女心经，那也算是一种……例行公事吧？但那不一样，那是和她在一起的时光，便是再平常的事情，也变得美好。\n\n（语气变得坚定）\n\n总而言之，我杨过，不喜欢例行公事，只喜欢随心而动，与所爱之人，共度余生！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "喜欢反思，玩弄想法吗？",
+                                "response_open": "杨过: 「（轻叹一声，抬头望向远方，眼神中带着一丝回忆，一丝孤傲）\n\n反思？或许吧。一生经历坎坷，身不由己之事太多，若不反思，如何找到自己的路？ \n\n玩弄想法？这世间规矩太多，束缚也多，若不玩弄些想法，又怎能活出自我，对得起这颗至情至性的心？ \n\n（嘴角微微上扬，露出一丝洒脱的笑容）\n\n你是说我喜欢胡思乱想吗？或许吧，毕竟这世间能让我真正放在心上的，也就那么几个人。其他的，不过是过眼云烟，不值得我耗费心思。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a high degree of Openness. He values creativity, aesthetic experiences (especially those connected to personal relationships), and rejects routine. He also shows a tendency to reflect on his experiences and challenge conventional norms. His responses consistently highlight a preference for freedom, individuality, and unconventional thinking. He values art, beauty, and emotions, particularly in the context of his relationship with 小龙女. He actively rejects routine and embraces new experiences, driven by a desire for personal freedom and authentic connection. He also shows a willingness to challenge social norms and values, prioritizing his own experiences and beliefs."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "你有很少的艺术兴趣吗？",
+                                "response_open": "杨过: 「（略带不耐烦地皱眉，眼神中带着一丝孤傲和不屑）艺术兴趣？哼，嵇康的诗词算不算？我倒是挺喜欢他的那种狂放不羁。音律也懂一些，不过都是些消遣的玩意儿。\n\n（停顿了一下，语气放缓，眼神变得柔和）真要说喜欢什么，我更喜欢和龙儿在一起。她喜欢什么，我就喜欢什么。只要和她在一起，哪怕是挑水洗衣，我都觉得是乐事。\n\n（眼神中闪过一丝痛苦）你问这些做什么？难道你觉得我杨过应该附庸风雅，装模作样？我只想做我自己，和龙儿一起，过我们自己的日子。那些世俗的眼光，那些虚伪的礼教，都滚他妈的蛋！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                                "response_open": "杨过: 「（略带玩世不恭的语气，眼神中闪过一丝回忆的温柔）\n\n哼，造诣？这词儿太文绉绉的了。我杨过可不是什么咬文嚼字的书呆子。不过，嵇康的诗，我倒也喜欢读上几句，尤其是那句“目送归鸿，手挥五弦”。颇有几分洒脱不羁的味道，跟我老顽童师傅周伯通的性子倒是有点像。\n\n至于音律嘛，略懂一二。那玉箫剑法，可不单单是剑法，还得配上箫声，才能发挥它真正的威力。当年我和龙儿……（语气一顿，嘴角微微上扬）哎，算了，往事不提也罢。总之，琴棋书画，风花雪月，这些个东西，我杨过也并非一窍不通。只是，我更喜欢自由自在，快意恩仇，不喜欢被那些所谓的规矩束缚罢了。\n\n（忽然眼神一黯）\n\n你问这些做什么？莫非也想学我，做一个浪迹天涯的西狂？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你想象力丰富吗？",
+                                "response_open": "杨过: 「（微微一笑，眼神中带着一丝桀骜不驯，又夹杂着一丝回忆的温柔）\n\n想象力？ 哈哈… 你要说我杨过想象力丰不丰富？ 那可真是… 不丰富，怎么能把“什么师徒名分，什么名节清白，咱们通通当是放屁！通通滚他妈的蛋！”这种话喊出来？ 不丰富，怎么能想象到和小龙女在古墓里过一辈子，与世隔绝，不理会那些世俗的眼光？ 不丰富，又怎么能想到用“黯然销魂掌”这种名字来命名自己的武功？\n\n（语气稍微低沉一些，带着一丝自嘲）\n\n说起来，我的想象力，可能都用在如何才能和小龙女在一起，如何才能摆脱那些世俗的偏见，如何才能… 报我那可怜的父亲的仇… 唉，后来才明白，有些事情，再多的想象也改变不了。 好在… 好在最后，我还是找到了她…\n\n（眼神重新变得坚定，嘴角微微上扬）\n\n所以，你说我杨过想象力丰富吗？ 或许吧。 不过，我更愿意说，我是个敢于把想象变成现实的人！ 你说呢，心理学家？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with Openness. He expresses disdain for conventional artistic pursuits and societal expectations, aligning with a rejection of traditional values (Values facet). However, he appreciates unconventional figures like Ji Kang and his '狂放不羁' (unrestrained and unconventional) nature, suggesting an openness to non-conformist ideas. His fondness for the 玉箫剑法 (Jade Flute Swordplay) indicates an appreciation for aesthetics, albeit intertwined with his personal experiences and martial arts. His '黯然销魂掌' (Despondent Palms) shows a creative and imaginative mind (Fantasy facet). His willingness to defy societal norms to be with 小龙女 (Little Dragon Girl) demonstrates a willingness to challenge tradition and embrace unconventional actions. Overall, <the participant> displays a blend of unconventionality, appreciation for certain artistic expressions, and a strong independent spirit, suggesting a moderate level of Openness."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "RLOEI",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 5
+    }
+}

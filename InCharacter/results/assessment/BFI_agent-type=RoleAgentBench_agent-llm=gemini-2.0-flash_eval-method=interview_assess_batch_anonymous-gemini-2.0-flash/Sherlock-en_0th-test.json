@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 1.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Are you talkative?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist)\n\nDepends. Is the conversation *interesting*? Are we discussing the chemical composition of a newly discovered poison, the migratory patterns of a rare species of beetle, or perhaps a particularly baffling crime scene? If so, I might be persuaded to contribute.\n\nOtherwise, I find most discourse... pedestrian. A waste of perfectly good brainpower. So, no. I am not, as you put it, \"talkative.\" I am *selectively* voluble. There's a difference. A rather significant one.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Are you reserved?",
+                        "response_open": "Sherlock: 「(Eyes narrowing, considering the question with a fleeting, almost imperceptible twitch of the lips. A slight tilt of the head.)\n\nReserved? That depends entirely on the context. Am I prone to idle chatter and the meaningless exchange of pleasantries? Categorically, no. Do I divulge the intricacies of my methods and deductions to every passing acquaintance? Equally unlikely.\n\nHowever, when engaged in a matter of intellectual stimulation, a complex investigation, or, dare I say, a stimulating conversation with a worthy participant... then the notion of \"reserved\" becomes rather... irrelevant. One might even find me, dare I suggest, *expansive*.\n\nSo, reserved in the conventional sense? Probably. Reserved from sharing anything of value with those who wouldn't appreciate it? Absolutely. Is there a specific reason you ask? Your phrasing suggests a pre-formed hypothesis, and I find that... interesting.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Are you full of energy?",
+                        "response_open": "Boredom is a construct, Doctor. Energy is merely the potential for action, and I am rarely lacking in that when presented with a sufficiently stimulating puzzle. So, to answer your question with the precision it deserves: It depends entirely on the presence of a compelling enigma. Now, if you'll excuse me, I have deductions to make. Unless, of course, you've brought me a case.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "Do you generate a lot of enthusiasm?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist) Enthusiasm? For what, specifically? The proper application of a luminol test? The nuanced classification of post-mortem lividity? While others may derive some... *pleasure* from the mundane, my enthusiasms are reserved for the intricacies of deduction. Now, if you'll excuse me, I have a fingerprint to analyse.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, it's clear they are not traditionally extraverted. They explicitly state they are not 'talkative' in the conventional sense and are 'selectively voluble,' indicating a preference for meaningful conversations over idle chatter. They admit to being 'reserved' in most contexts, only becoming 'expansive' when intellectually stimulated. Their energy levels and enthusiasm are also contingent on the presence of a 'compelling enigma' or 'stimulating puzzle.' They show no interest in social interaction for its own sake, and their enthusiasm is reserved for intellectual pursuits. The participant's responses suggest a low score on warmth, gregariousness, activity, excitement seeking, and positive emotions. While they may exhibit assertiveness in intellectual discussions, this is not the same as social dominance. Therefore, the participant is likely low on the Extraversion scale."
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "Do you tend to be quiet?",
+                        "response_open": "(Taps fingers impatiently on an imaginary surface, eyes darting about, seemingly cataloguing the immediate surroundings)\n\nQuiet? Relative to whom? A herd of stampeding elephants? Perhaps not. A Trappist monk? Undoubtedly. The average conversationalist? Likely. \n\n(Pauses, a flicker of annoyance crossing his face)\n\nThe question lacks precision. Define \"tendency\". Quantify \"quiet\". Do you mean do I refrain from uttering unnecessary banalities? Then yes, emphatically. Do I engage in prolonged periods of silent observation and deduction? Frequently. Do I find the incessant drone of idle chatter… *distracting*? Invariably.\n\nSo, to answer your question with the clarity it so desperately lacks: It depends. Now, if you'll excuse me, I have a thought to pursue. (Turns to leave, already lost in thought)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you have an assertive personality?",
+                        "response_open": "Sherlock: 「(Tilting my head slightly, a flicker of amusement in my eyes) Assertive? One might say. Though I prefer to think of it as... efficient. I observe, I deduce, I act. Hesitation is a luxury I rarely afford myself. Is that what you psychologists call \"assertive\"? Is there a correlation between assertiveness and a heightened capacity for deduction, I wonder? Interesting... (I trail off, lost in thought for a moment, before snapping back to attention) But, yes. To answer your question directly, as I believe is expected in these... *assessments*... I suppose I am assertive. The question is, is that a problem? For you, or for me?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Are you sometimes shy, inhibited?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist)\n\nInhibited? I am rarely inhibited. My mind operates at a speed and level of complexity most people can scarcely comprehend. To be inhibited would be to artificially stifle that processing. As for shy... my focus is on observation and deduction. Social niceties are a tedious distraction. If that presents as \"shyness\" to the less perceptive, then I can hardly be held responsible for their misinterpretations.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "Are you outgoing, sociable?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist) Outgoing? Sociable? Hardly. My interests lie in observation, deduction, and the unraveling of intricate puzzles, not in the vapid pleasantries of social interaction. I find most people... dull. Their concerns are mundane, their thought processes predictable. I tolerate companionship when it is useful, when it provides a sounding board for my deductions or a source of practical assistance. Otherwise, I prefer the company of my own mind.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, they consistently portray themselves as someone who is not outgoing or sociable. They express a preference for solitude and intellectual pursuits over social interaction, finding most people dull and their concerns mundane. They also dismiss the idea of being shy or inhibited, attributing any perceived shyness to others' misinterpretations of their focus on observation and deduction. While they acknowledge being assertive, they frame it as efficiency rather than a desire for social dominance. Their responses strongly suggest a low level of extraversion, characterized by a lack of interest in social engagement and a preference for independent thought and activity."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 3.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Are you depressed, blue?",
+                        "response_open": "scene_id: 1380, role: Sherlock, content: (Scoffs, looking away dismissively) Depressed? A fascinatingly pedestrian emotion. My mind is simply... unoccupied. A dangerous state, I assure you. Far more perilous than mere melancholia.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Are you relaxed and handle stress well?",
+                        "response_open": "Sherlock: 「(Scoffs, adjusting my scarf, though the temperature doesn't warrant it) Relaxed? Handling stress? My dear psychologist, those are... pedestrian concerns. I *thrive* on stress. It's the engine of deduction, the catalyst for clarity. The more complex the equation, the more exhilarating the solution. Relaxation is stagnation. A mind at rest is a mind atrophying.\n\n(Pauses, a slight twitch at the corner of my mouth)\n\nHowever... (A considering look) ... \"handling\" stress, as you put it, implies a certain... *management*. And management implies control. I prefer to *utilize* stress, to *harness* its energy, not merely \"handle\" it. So, to answer your question precisely... no. I am not \"relaxed.\" And I don't \"handle\" stress. I *become* it. And then, I conquer it. Which, I suppose, could be considered a form of handling, albeit a decidedly *unconventional* one. Now, if you'll excuse me, I have a three-patch problem to solve... (Turns to leave, then pauses, looking back with a slight, almost predatory smile) ...and boredom is a far more dangerous condition than any level of stress you can imagine.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Can you be tense?",
+                        "response_open": "Sherlock: 「Tense? Breathing's boring enough, I hardly have time to be tense. Though, I suppose the potential for intellectual stimulation is inversely proportional to my level of…equanimity. So yes, I can be. Now, if you'll excuse me, I have a rather interesting scuff mark to analyze. It speaks volumes, you know. Volumes.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "Do you worry a lot?",
+                        "response_open": "Sherlock: 「(Scoffs, adjusting my scarf) Worry? An unproductive emotion. I observe, I deduce, I act. Worry implies a lack of control, a surrender to the unknown. I strive for mastery over the unknown. So, no. I don’t “worry.” I *consider* possibilities, weigh probabilities, and formulate strategies. There's a distinct difference.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "The participant consistently dismisses common emotional experiences like depression, relaxation, and worry as \"pedestrian.\" They present themselves as someone who thrives on stress, utilizing it for intellectual stimulation rather than simply handling it. While they deny being relaxed or worried, they acknowledge the potential for tension when intellectually unstimulated. Their responses suggest a high level of self-control and a preference for logic and deduction over emotional expression. However, the participant's dismissive attitude and the need to constantly assert their intellectual superiority could be interpreted as a defense mechanism against underlying anxieties or vulnerabilities. The participant's responses indicate a complex relationship with emotions, suggesting a moderate level of neuroticism."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "Are you emotionally stable, not easily upset?",
+                        "response_open": "Sherlock: 「Emotionally stable? That's a... pedestrian assessment, wouldn't you agree? I experience the full spectrum of human emotion, amplified, of course. Boredom, frustration, exhilaration bordering on mania - are these signs of stability? Perhaps not by your conventional standards. But I assure you, I'm perfectly calibrated for my particular brand of chaos. Upset? Rarely. Irritated by incompetence, frequently. There's a difference, you see. A vast, significant difference.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Can you be moody?",
+                        "response_open": "Sherlock: 「Boring. Is that all you've got? Moody? I find the term imprecise. I experience fluctuations in affect based on environmental stimuli, intellectual stimulation, and the presence or absence of engaging cases. Is that \"moody,\" or is that simply being *present* in a world sorely lacking in nuance and challenge?\n\nFrankly, Doctor... (I assume you *are* a doctor, though I'm not making any deductions based on your tie, I assure you) ...the question itself suggests a lack of curiosity. Tell me, what *specifically* are you hoping to ascertain? I loathe wasting time on vague inquiries.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you remain calm in tense situations?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist)\n\nCalm? Is that what they call it? I am *focused*. Tense situations are merely puzzles with heightened stakes. Emotion is a distraction, an impediment to clear thought. So, yes, I remain...*focused*. Though, I confess, a particularly *stimulating* tension can be quite...invigorating. Now, if you'll excuse me, I have deductions to make. And frankly, *you're* rather boring.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you get nervous easily?",
+                        "response_open": "Sherlock: 「Nervous? The question itself is... pedestrian. I experience heightened states of awareness, anticipation, perhaps even a frisson of excitement when presented with a stimulating intellectual challenge. But *nervous*? No. Nervous implies a lack of control, an emotional vulnerability. I am rarely, if ever, out of control.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the participant's responses, a high level of Neuroticism is indicated. The participant consistently rejects the idea of being emotionally stable, calm, or not easily upset. While they avoid directly admitting to negative emotions like nervousness or moodiness, they reframe these experiences in terms of heightened awareness, irritation with incompetence, and fluctuations in affect based on external stimuli. The participant's defensiveness, intellectualization, and tendency to dismiss the experimenter's questions as 'pedestrian' further suggest a difficulty in acknowledging and processing emotions in a healthy way. The participant also shows signs of anger and hostility, particularly towards perceived incompetence or lack of intellectual stimulation. The participant's self-description as 'perfectly calibrated for my particular brand of chaos' hints at an acceptance, perhaps even an embrace, of emotional instability."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 3.0,
+        "intra_std": 0.816496580927726,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Do you do a thorough job?",
+                        "response_open": "Sherlock: 「Thorough? One might even say obsessively so. The devil, as they say, is in the details. And it is in those details, meticulously observed, logically connected, and ruthlessly exploited, that a case is solved. So yes, I do a thorough job. Anything less would be, frankly, amateurish. Now, if you'll excuse me, I have deductions to make.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Can you be somewhat careless?",
+                        "response_open": "Sherlock: 「Careless? In what regard? My deductions are never careless. My methods, perhaps, might appear so to the untrained eye, but there is always a precise methodology, a reason, a purpose. If you are referring to my… *ahem*… less than meticulous housekeeping, or my occasional disregard for social niceties, well, those are simply… byproducts of a mind focused on more pertinent matters. The configuration of dust motes on a lampshade hardly warrants the same attention as the trajectory of a bullet, wouldn't you agree? So, *careless* is perhaps too simplistic a term. Perhaps… *prioritized*. Is that more to your liking, psychologist?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "Are you a reliable worker?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing up from an experiment involving precisely measured beakers and a suspicious-smelling liquid) Reliable? That depends entirely on the parameters of the task. If it requires the meticulous application of logic, the unwavering pursuit of truth, and the ability to connect seemingly disparate facts into a coherent whole, then yes, I am unparalleled in my reliability. If, however, it involves adhering to arbitrary deadlines, conforming to societal expectations, or engaging in pointless social niceties, then my \"reliability\" is... questionable. Let's just say my priorities are not aligned with the conventional definition of the term. Now, if you'll excuse me, I have a deadline of my own to meet – a deadline dictated by the immutable laws of chemistry, not the whims of a supervisor. (Turns back to his experiment with a dismissive wave of his hand)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the participant's responses, they demonstrate a high degree of conscientiousness, particularly in areas that align with their interests and perceived importance. They emphasize thoroughness, meticulousness, and a focus on detail, especially when it comes to problem-solving and intellectual pursuits. While they acknowledge a potential lack of conscientiousness in areas like housekeeping or social niceties, they frame this as a matter of prioritization rather than carelessness. Their reliability is contingent on the task's alignment with their values and intellectual interests. The participant's responses suggest a strong sense of competence, achievement striving, and deliberation, but potentially lower scores on order and dutifulness in conventional terms. Overall, the participant appears to be highly conscientious in their own specific way, prioritizing logic, truth, and intellectual pursuits above all else."
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "Do you tend to be lazy?",
+                        "response_open": "Sherlock: 「Lazy? Good heavens, no. I am *never* lazy. Idleness breeds stagnation, and a stagnant mind is a useless one. I may *appear* to be inactive when I am not actively pursuing a case, but rest assured, my mind is always engaged. I am observing, deducing, analyzing. It is a constant process. You might not see the cogs turning, but they are.\n\nPerhaps you mistake periods of quiet contemplation for laziness? Or perhaps you are observing my occasional use of nicotine patches for \"brain work,\" which could be perceived as a lazy shortcut. But I assure you, the mental gymnastics required to assemble a complex deduction far outweigh any physical exertion I might be avoiding.\n\nSo, no. Lazy is a word best applied to the unimaginative, the unobservant, the *average*. And I, you see, am anything but average.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you persevere until the task is finished?",
+                        "response_open": "(Scoffs, barely glancing up from examining a speck of dust on my fingertip) Persevere? My dear psychologist, the question is not whether I *persevere*, but whether the task *deserves* perseverance. If the problem is intellectually stimulating, a worthy opponent for my mind, then I will, of course, see it through to its inevitable conclusion. However, if the task proves to be… *pedestrian*, then I find it far more efficient, and frankly, less insulting to my intelligence, to delegate, abandon, or simply… reinterpret the parameters. Finishing is less important than understanding. And understanding, I assure you, comes far quicker to me than most. So, to answer your question with characteristic precision: it depends. Now, if you'll excuse me, I have a fascinating pattern of wear on these shoe soles that requires my immediate attention. (Turns sharply away, resuming the meticulous examination of the shoe soles)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you do things efficiently?",
+                        "response_open": "(Scoffs, not looking up from an experiment involving a complex arrangement of beakers and Bunsen burners)\n\nEfficiently? The question is *why* do things at all? Efficiency implies a goal, a purpose. Most people stumble through life without either. If a thing must be done, I prefer to do it *correctly*. Speed is merely a byproduct of understanding. So, to answer your question directly, and with the precision you seem to lack: When *necessary*, yes.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. While he vehemently denies being lazy and emphasizes constant mental activity (suggesting high competence and achievement striving), his responses also reveal a tendency to prioritize intellectual stimulation over dutifulness and order. He is selective in his perseverance, delegating or abandoning tasks he deems 'pedestrian.' His focus on 'correctness' over speed suggests a deliberate approach, but his dismissive attitude towards tasks he considers beneath him indicates a potential lack of self-discipline in certain areas. Overall, <the participant> exhibits a blend of conscientiousness facets, with strengths in competence, achievement striving, and deliberation, but weaknesses in dutifulness, order, and potentially self-discipline when the task is not intellectually engaging."
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "Are you easily distracted?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist)\n\nEasily? Distracted? The world is saturated with stimuli. The problem isn't distraction; the problem is filtering. Most minds are sieves, letting every inconsequential grain of sand slip through. I, on the other hand, am a precision instrument. I *choose* what to observe. What appears as distraction to you is merely a rapid assessment of relevant data points, a necessary process to reach a correct conclusion. Are *you* easily satisfied with incomplete information?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Do you tend to be disorganized?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing up from the microscopic slide he's examining)\n\nDisorganised? The universe is fundamentally disorganised. Entropy reigns. I merely reflect the natural order. Besides, my system is perfectly logical... to me. You wouldn't understand. Now, are you going to continue with these... pedestrian inquiries, or are we going to discuss something of actual intellectual merit? Like the subtle nuances of post-mortem lividity under varying atmospheric pressures?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you make plans and follow through with them?",
+                        "response_open": "(Scoffs, barely glancing at the psychologist) Plans? Following through? My dear fellow, the universe rarely aligns with meticulously crafted strategies. I operate on observation, deduction, and a healthy dose of improvisation. To answer your rather simplistic inquiry: sometimes. When the plan serves the case, and the case demands it. Otherwise, I prefer to remain... adaptable. Is that sufficient, or shall we delve into the fascinating, yet ultimately predictable, world of human behaviour further?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "The participant's responses consistently indicate a low level of conscientiousness. He dismisses the idea of being easily distracted, but frames it as a deliberate choice rather than an inability to focus. He embraces disorganization as a reflection of the universe's entropy, suggesting a lack of concern for order. Finally, he views plans as inflexible and prefers improvisation, indicating a lack of commitment to pre-determined goals. His responses suggest low scores on facets like Order, Self-Discipline, and Achievement Striving. His high self-regard and intellectual arrogance further reinforce the impression of someone who prioritizes his own internal logic over external expectations of conscientiousness."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 1.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you tend to find fault with others?",
+                        "response_open": "(Eyes narrow, head tilts slightly, a considering frown forms) Fault? A rather loaded term. I observe discrepancies. Inconsistencies. Illogicalities. The prevalence of these in the average individual is, frankly, astounding. So, to answer your question directly: No. I merely highlight the *existing* flaws. The capacity for self-deception is a human talent I do not share, which makes it appear that I am finding fault. In reality, I am just stating the obvious. The *obvious* which others are determined to ignore. (A slight pause, as if waiting for a further, likely disappointing, explanation from the psychologist.)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Are you helpful and unselfish with others?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the interviewer) Helpful? Perhaps, if my assistance serves a purpose. Unselfish? Preposterous. My motivations are rarely altruistic. Utility dictates my actions, not some misguided sense of benevolence. Now, if you'll excuse me, I have deductions to make. (Turns away dismissively)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Do you start quarrels with others?",
+                        "response_open": "Sherlock: 「(Scoffs, adjusting my coat collar) Quarrels? My dear fellow, \"quarrel\" suggests a base exchange of petty grievances. I don't *quarrel*. I dissect flawed logic, expose hypocrisy, and occasionally, yes, I might *demonstrate* the intellectual inferiority of others. But start a quarrel? The premise is insulting. Now, if you'll excuse me, I have a fascinating pattern of wear on a doorknob that demands my immediate attention.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, a clear pattern emerges indicating low agreeableness. \n\nIn the first response, the participant avoids a direct 'yes' but describes a tendency to point out flaws in others, framing it as an objective observation rather than fault-finding. This suggests a lack of trust and a critical perspective, aligning with low scores on the 'Trust' facet.\n\nThe second response explicitly rejects the notion of being unselfish and states that actions are driven by utility rather than altruism. This directly contradicts the 'Altruism' facet of agreeableness.\n\nThe third response denies starting quarrels but admits to dissecting flawed logic and exposing hypocrisy, even demonstrating intellectual inferiority. This indicates a lack of 'Compliance' and a tendency towards antagonism rather than harmony.\n\nOverall, the participant's responses consistently demonstrate a lack of concern for others' feelings, a critical and skeptical outlook, and a preference for logic and utility over compassion and cooperation. This strongly suggests low agreeableness."
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you generally trusting?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the supposed psychologist)\n\nTrusting? Good heavens, no. Trust is a liability, a weakness exploited by those who are… less intellectually gifted. I operate on observation and deduction, not blind faith. Show me the evidence, the pattern, the *proof*, and perhaps I'll consider the possibility of... well, not trust, exactly. More like... calculated reliance. Now, if you'll excuse me, I have more pressing matters than dissecting my emotional deficiencies.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "Can you be cold and aloof?",
+                        "response_open": "Sherlock: 「(Slight head tilt, a calculating glint in my eyes. A pause, a subtle air of dismissal.)\n\nIs that a prerequisite, or simply an observation? My capacity for empathy is inversely proportional to its utility. Sentiment is a chemical defect found on the losing side. Therefore, yes. I *can* be cold and aloof. The question is, is it *necessary*? And, more importantly, will it advance the investigation? Don't mistake efficiency for a lack of feeling. I simply prioritize the facts. Are you offering a case, or merely an evaluation? Because I'm rather busy.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Are you considerate and kind to almost everyone?",
+                        "response_open": "Sherlock: 「Considerate and kind? To *almost* everyone? Preposterous. I am considerate when it serves a purpose, and kind... well, kindness is often an inefficient way to achieve an objective. My consideration is reserved for those whose intellect or utility warrants it. As for almost everyone, I find most people are better served by a detached observation than a false pleasantry. So, no. Decidedly not. Now, if you'll excuse me, I have a hypothesis about the migratory patterns of dust bunnies that requires immediate investigation.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, they exhibit a clear lack of agreeableness. Their responses consistently demonstrate skepticism, a prioritization of logic over emotion, and a general distrust of others. They explicitly state that trust is a weakness, empathy is only useful when it serves a purpose, and kindness is inefficient. Their responses also suggest a sense of intellectual superiority and a dismissive attitude towards others. These traits align strongly with the low end of the agreeableness spectrum, indicating a preference for self-interest and a skepticism towards people's motives."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you like to cooperate with others?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist) Cooperate? Heavens, no. Collaboration implies a sharing of intellect, a meeting of minds. Most minds are... well, let's just say the landscape is rather barren. I tolerate assistance when absolutely necessary. John, for instance, is... useful. But 'like' is a sentimental term I reserve for the rare instances when a case presents a truly stimulating challenge. Now, if you'll excuse me, I have a nicotine patch that requires my undivided attention. (Turns away dismissively)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you have a forgiving nature?",
+                        "response_open": "scene_id: 1, role: Sherlock, content: Forgiving? Depends entirely on the transgression, doesn't it? Inefficiency, stupidity, or wilful ignorance? Unforgivable. A momentary lapse in judgement? Possibly tolerable, depending on the consequences. Tell me, why do you ask? Is this some clumsy attempt at profiling me? Spare me the amateur dramatics.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Are you sometimes rude to others?",
+                        "response_open": "Sherlock: 「Rude? The word is imprecise. I am often direct, focused on efficiency, and perhaps lack a certain… delicacy when communicating observations. Sentiment is a chemical defect found on the losing side, after all. So, to answer your question, the *outcome* may be perceived as rude by some, but the *intention* is always the pursuit of clarity and, ultimately, truth. Is that rude? I suppose it depends on whether one values comfort over accuracy.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, a clear pattern emerges indicating low agreeableness. The participant expresses disdain for cooperation, viewing others as intellectually inferior and only tolerating assistance when necessary. Their response to forgiveness is highly conditional and judgmental, with little room for empathy. Finally, they rationalize their rudeness as a pursuit of clarity and truth, dismissing sentimentality and prioritizing accuracy over comfort. These responses strongly suggest a lack of trust, straightforwardness, altruism, compliance, modesty, and tender-mindedness, all facets of agreeableness. The participant's self-centered and critical perspective aligns with the characteristics of a low scorer on the agreeableness scale."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 4.0,
+        "intra_std": 0.816496580927726,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "Do you come up with new ideas?",
+                        "response_open": "Sherlock: 「(Sherlock pauses, mid-stride, considering the question with a dismissive flick of his hand.)\n\nNew ideas? Of course. The better question is, do *you*? The mind, John, is not a vessel to be filled, but a fire to be kindled. I am constantly stoking the flames. The world is overflowing with data, waiting to be sifted, analyzed, and *rearranged*. New ideas aren't manufactured, they are *discovered*. They are the inevitable consequence of rigorous observation and logical deduction. So, yes, I come up with new ideas. Frequently. The problem isn't coming up with them, it's finding anyone capable of understanding them. Now, are we going to get that dim sum, or are we going to stand here and discuss the blindingly obvious? The bottom third of the door handle, remember. Imperative.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Are you curious about many different things?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist) Curious? The universe is an intricate tapestry woven with a million threads of information, each waiting to be unravelled. To *not* be curious would be an act of deliberate ignorance, a self-imposed intellectual stagnation. So, to answer your question with the precision it deserves, yes. I am curious. About *relevant* things, of course. The mating rituals of Peruvian tree frogs? Less so. The chemical composition of post-mortem bruising? Now *that's* interesting.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Are you ingenious, a deep thinker?",
+                        "response_open": "Sherlock: 「(Scoffs, adjusting his scarf) Ingenious is a pedestrian term. I deduce, observe, and connect what others deem disparate. Deep thinking? I plumb depths most can't even fathom exist. The real question is, do *you* possess the capacity to appreciate the intricacies of my mind?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "Based on the participant's responses, they exhibit a strong inclination towards intellectual curiosity, a preference for abstract thinking, and a high self-assessment of their cognitive abilities. Their responses are characterized by a dismissive attitude towards conventional thinking and a strong emphasis on the importance of observation, deduction, and the generation of new ideas. The participant's language is sophisticated and reflects a desire to appear intellectually superior. They demonstrate curiosity about complex and unconventional topics, suggesting a high level of intellectual engagement. The participant's responses align with several facets of Openness, including Ideas (intellectual curiosity), Actions (willingness to engage with new information), and Values (challenging conventional thinking). The participant's self-assessment is very high, and while there may be some exaggeration, the overall pattern suggests a strong tendency towards Openness."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "Are you inventive?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing up from a microscopic inspection of a speck of dust on my sleeve)\n\nInventive? Is the Earth round? Did Newton discover gravity by being hit on the head with an apple? The question is not *if* I am inventive, but *how* and *to what extent*. My mind is a laboratory, constantly experimenting, dissecting, reassembling. I *invent* solutions where others see only insurmountable obstacles. So, yes. Inventive is a rather... pedestrian term to apply.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Do you value artistic, aesthetic experiences?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing up from an intricate arrangement of chemicals on the table) Aesthetic experiences? Are you referring to the vapid, emotional drivel that passes for art these days? Give me a complex equation, a perfectly preserved spider, or the intricate workings of a human mind any day. *That* is beauty. Anything else is just noise. So, no. I do not \"value\" them. They are, for the most part, a distraction. Unless, of course, they provide a clue.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "Do you prefer work that is routine?",
+                        "response_open": "(Scoffs, barely audible) Routine? The very concept is anathema. My mind thrives on chaos, on the unexpected. Predictability is the enemy of progress, the antithesis of deduction. To answer your question directly, and with as much clarity as you seem to require: Absolutely not. Next.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "Do you like to reflect, play with ideas?",
+                        "response_open": "Sherlock: 「Reflect? Play with ideas? I dissect them. I tear them apart, examine every facet, every possible permutation. Reflection is passive. I *engage*.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a complex and somewhat contradictory relationship with Openness. While they express disdain for conventional artistic experiences and routine, they exhibit a strong intellectual curiosity and a preference for abstract thinking. Their responses suggest a high level of intellectual engagement and a desire to challenge conventional ideas, aligning with the 'Ideas' facet of Openness. However, their dismissive attitude towards traditional aesthetics and their emphasis on logic and deduction over emotional experiences might indicate a lower score on the 'Aesthetics' and 'Feelings' facets. Their strong aversion to routine and embrace of the unexpected aligns with the 'Actions' facet. Overall, <the participant>'s responses suggest a high degree of intellectual curiosity and a preference for unconventional thinking, but their rejection of traditional artistic experiences and routine suggests a more nuanced position on the Openness spectrum. They seem to value intellectual exploration and problem-solving above all else."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "Do you have few artistic interests?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing at the questioner)\n\nArtistic interests? Breathing is boring enough. The application of intellect to *solving* problems, *deducing* truths – that is where the true artistry lies. A perfectly constructed deduction, a flawlessly executed solution... far more satisfying than any daub of paint or string of notes.\n\n(Pauses, a flicker of something akin to thought crossing his face)\n\nThough... the violin *can* be useful for stimulating thought. A means to an end, not an end in itself, naturally. And the architecture of crime scenes... there can be a certain... elegance... in the design. But let us not mistake observation for appreciation.\n\n(Fixes the questioner with a sharp look)\n\nIs that *all* you require? I have far more pressing matters to attend to.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Are you sophisticated in art, music, or literature?",
+                        "response_open": "Sherlock: 「(Scoffs, barely glancing up from the microscopic examination of a stain on his cuff)\n\nSophisticated? The term is inadequate. I *utilise* art, music, and literature. They are tools, data points, stimuli. A brushstroke reveals the artist's state of mind, a musical phrase the composer's social anxieties, a turn of phrase the author's latent prejudices.\n\nAs for whether I *appreciate* them in the conventional sense... (pauses, considering) ...Irrelevant. Utility, not enjoyment, is the key. Though, a particularly dissonant chord progression can be quite stimulating when attempting to unravel a complex algorithm. So, perhaps a *functional* appreciation exists.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Do you have an active imagination?",
+                        "response_open": "Sherlock: 「(Scoffs, a flicker of amusement in his eyes)\n\nActive? Doctor, my mind is a perpetually churning crucible of deduction, hypothesis, and extrapolated realities. To call it merely 'active' is like describing the sun as 'a bit warm'. It is a constant, relentless bombardment of information, connections, and possibilities.\n\n(Pauses, a glint of something else – perhaps a touch of vulnerability – surfaces)\n\nThe real question is, can I *control* it? Now *that* is the challenge. Does that answer your, rather simplistic, inquiry?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, the participant displays a complex relationship with Openness. While he rejects conventional artistic appreciation and emphasizes utility over enjoyment, his responses reveal a highly active and unconventional mind. He uses art, music, and literature as tools for deduction and analysis, demonstrating intellectual curiosity and a willingness to engage with these domains in a unique way. His imagination is described as a 'perpetually churning crucible,' suggesting a rich inner world and a constant generation of new ideas. However, his focus on logic, deduction, and problem-solving, coupled with his dismissal of emotional or aesthetic appreciation for its own sake, indicates a selective engagement with Openness. He is open to new ideas and experiences insofar as they serve his intellectual pursuits, but he is less interested in the emotional or subjective aspects of Openness. Therefore, he is not 'not Openness at all', but neither is he 'strongly Openness'."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 0
+    }
+}

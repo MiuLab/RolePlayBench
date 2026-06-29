@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 30.0,
+            "all_scores": [
+                30.0
+            ],
+            "intra_std": [
+                6.123724356957945
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神闪烁，带着一丝玩味的笑容) 取决于... 你觉得呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: 这张纸，立起来了吗？ 就像这世界，真的有所谓的善恶吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (看着桌上立起来的纸，眼神深邃，嘴角带着一丝难以捉摸的微笑) 这世界... 有趣吗？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "The participant's responses are highly indirect and philosophical, making a definitive assessment challenging. Instead of directly answering the questions about social interaction and comfort in meeting new people, the participant deflects with questions and philosophical musings. This avoidance of direct answers, coupled with a focus on internal reflection (as suggested by the deep gaze and philosophical questions), hints at a preference for introversion. The participant doesn't seem eager to engage in the scenarios presented, but rather uses them as prompts for internal thought. The lack of direct engagement with the social scenarios suggests a leaning towards introversion."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神闪烁，似在思考) 看情况吧。热闹的时候，偶尔也觉得挺好。但...更多时候，一个人更自在。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (眼神深邃，带着一丝不易察觉的玩味) 看情况吧。 有时候，做好自己该做的，比领导别人更有意思。 纸立起来，不一定非要靠手。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (眼神闪烁，略微低头) ...有时候吧。 为什么要这么问？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the provided conversation snippets, the participant exhibits a tendency towards introversion, but with some nuances. The participant's responses are cautious and qualified, using phrases like \"看情况吧 (it depends)\" and \"有时候吧 (sometimes)\". This suggests a reluctance to commit to either extreme of the E/I spectrum. However, the explicit statement \"更多时候，一个人更自在 (more often, I'm more comfortable alone)\" strongly indicates a preference for solitude and independent activity, a hallmark of introversion. The participant's focus on \"做好自己该做的 (doing what I should do)\" rather than leading others, and the question \"为什么要这么问？(why are you asking this?)\" when asked about avoiding attention, further support this interpretation. The participant seems to be reflective and thoughtful, considering the context before answering, which is also more characteristic of introverts."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: 谁\nscene_id: 7, role: 思诺, content: 嗯\nscene_id",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神闪烁，略带试探) 有时候吧。看情况。 ",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (看着桌上的纸，眼神闪烁，嘴角带着一丝意味不明的笑容) 有的人是善，有的人是恶。取决于你想看到什么。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "scene_id: 128, role: 思诺, content: 这是不是真的",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the limited conversational snippets provided, it's challenging to definitively assess the participant's position on the E/I dimension. However, we can make some tentative observations:\n\n*   **Scene 1:** The participant's initial response of \"谁\" (who) to the question about needing a social event after a long week is ambiguous. It could indicate a lack of immediate enthusiasm (leaning towards I), or simply a need for clarification. The subsequent \"嗯\" (um/yes) is also not very informative.\n*   **Scene 2:** The participant's hesitant \"有时候吧。看情况。\" (sometimes, it depends) regarding avoiding phone calls suggests a possible inclination towards introversion. Introverts often prefer asynchronous communication or face-to-face interactions over phone calls.\n*   **Scene 3:** The response to initiating social activities is indirect and philosophical: \"有的人是善，有的人是恶。取决于你想看到什么。\" (Some people are good, some are bad. It depends on what you want to see). This avoidance of a direct answer, coupled with the introspective tone, could suggest a reluctance to take on the role of a social initiator, potentially indicating introversion.\n*   **Scene 4:** The question \"这是不是真的\" (is this true) in response to a job requiring mostly independent work is also ambiguous. It could indicate interest (leaning towards I) or skepticism about the possibility of such a job. Without further context, it's difficult to interpret.\n\nOverall, the participant's responses are somewhat guarded and indirect, making a precise assessment difficult. There's a slight leaning towards introversion based on the hesitancy regarding phone calls and the indirect response about initiating social activities. However, more data is needed for a confident assessment."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，露出一个有些捉摸不透的笑容) 看情况吧。热闹的地方可以隐藏很多东西，安静的地方……容易让人看清自己。 你觉得呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神带着一丝探究，又带着一丝天真) 好印象？ 为什么要担心这个呢？每个人看到的世界都不一样，我就是我，他们怎么想，是他们的事情，不是吗？ （停顿一下，露出一个意味深长的笑容）除非… 我想让他们怎么想。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神闪烁，思考片刻) 看情况吧。有时候，一个人更自在。但… 有时候，也需要有人陪着，不是吗？ (语气带着一丝试探)",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "The participant's responses suggest a leaning towards introversion, but with a nuanced understanding and appreciation for extroverted situations. They don't give a straightforward 'yes' or 'no' to questions about preferring lively environments or being with others. Instead, they consistently respond with \"看情况吧 (it depends)\", indicating a situational preference rather than a fixed inclination. Their responses also reveal a strong sense of self-awareness and independence, typical of introverts. The participant seems to value introspection and personal space, as highlighted by their comment about quiet places allowing one to see themselves clearly. Their focus on individual perception and not worrying about others' impressions further supports this. However, they also acknowledge the need for companionship, suggesting they are not entirely averse to social interaction, but rather selective about it. The participant's thoughtful and somewhat enigmatic responses make a precise classification challenging, but the emphasis on introspection and situational preference points towards introversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 41.666666666666664,
+            "all_scores": [
+                41.666666666666664
+            ],
+            "intra_std": [
+                23.921166824012207
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: （歪头，眼神带着一丝玩味和深沉，嘴角微微上扬）这取决于，什么才算是“随机”，又是什么才算是“引起我兴趣”呢。世界上的每一件事，都有其内在的联系，不是吗？也许，我只是在寻找那些隐藏的关联，将看似无关的事物，编织成一幅完整的图景。就像一张对折的纸，看似简单，却能瞬间立起来，改变一切。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: 谁\nscene_id: 7, role: 思诺, content: 嗯\nscene_id",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: （歪头，眼神深邃，带着一丝不易察觉的狡黠）结局...重要吗？ 也许，过程更有意思。 就像一张纸，折叠的方式不同，立起来的意义也不同。 你说呢？ （脸上带着似笑非笑的表情，让人难以捉摸她的真实想法。）",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (眼神闪烁，露出一个意味深长的微笑) 你觉得呢？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a strong inclination towards Intuition (N). \n\nIn the first response, <the participant> questions the definition of \"random\" and \"interesting,\" suggesting a deeper exploration of underlying connections and a desire to weave seemingly unrelated things into a complete picture. This reflects the Intuitive preference for seeing the bigger picture and exploring possibilities beyond the surface level.\n\nThe second response is ambiguous and doesn't provide much information.\n\nIn the third response, <the participant> questions the importance of the ending, emphasizing the process and different interpretations. This aligns with the Intuitive focus on possibilities and abstract thinking, rather than concrete outcomes.\n\nThe fourth response is also ambiguous and doesn't provide much information.\n\nOverall, <the participant>'s responses demonstrate a preference for abstract thinking, exploring possibilities, and questioning assumptions, all of which are characteristic of the Intuitive (N) type."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: (歪头，眼神有些捉摸不透) 艺术型？ 这世界哪有什么绝对。一张纸，对折一下就能立起来，你觉得简单，可为什么之前立不起来呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神深邃) 有吗？ 你觉得，死了之后会去哪里？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神带着一丝探究，但语气平静) 有些时候会吧。太复杂的东西，反而看不清真相了。就像那张纸，对折一下，就立起来了，想太多反而做不到。 你是想说，我太复杂了吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神带着一丝探究) 艺术博物馆？ 为什么问这个？ 你觉得我应该喜欢吗？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a tendency towards Intuition (N). Here's why:\n\n*   **Abstract Thinking and Questioning Assumptions:** In response to the first question about being an \"artistic type,\" <the participant> doesn't give a direct answer but instead offers an abstract analogy about folding paper. This demonstrates a preference for conceptual thinking over concrete categorization. The phrase \"这世界哪有什么绝对\" also indicates a tendency to question established norms and assumptions, a common trait of intuitives.\n*   **Focus on Possibilities and the \"Why\":** When asked about being fascinated by what happens after death, <the participant> deflects the question and asks where *I* think people go after death. This shows an interest in exploring possibilities and engaging in abstract thought rather than focusing on concrete facts or experiences related to death.\n*   **Balancing Theory and Practicality:** In response to the question about theoretical discussions, <the participant> acknowledges that they can sometimes find them boring if they become too complex. However, the analogy of the paper again suggests a preference for simplicity and practicality, but also an understanding that sometimes a simple change in perspective (like folding the paper) can lead to a big difference. This suggests a balance, but the initial inclination is towards simplifying complex theories, which aligns more with the intuitive desire to find underlying patterns.\n*   **Questioning the Question:** When asked about art museums, <the participant> doesn't answer directly but instead asks why I'm asking and whether I think they *should* like them. This demonstrates a tendency to analyze the underlying meaning and purpose behind questions, rather than simply providing a straightforward answer. This is a characteristic of intuitives who are often interested in the \"why\" behind things.\n\nOverall, <the participant>'s responses are characterized by abstract thinking, questioning assumptions, exploring possibilities, and analyzing the underlying meaning of questions. These are all traits associated with Intuition (N). However, there's also a hint of practicality, suggesting a possible balance between S and N, but leaning more towards N."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，露出一个带着探究的眼神) 理解？ 为什么要理解？ 我只需要知道，它们对我来说，是善，还是恶。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，露出一个天真又带着一丝捉摸不透的笑容) 思考那些...有用吗？ 重要的是，现在该做什么，不是吗？ (看着秦风折叠的纸) 就像这张纸，折一下就能立起来，简单又实用。 想那么多，反而会找不到方法。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: （歪头，眼神有些捉摸不透）浪费？看怎么理解了。如果只是为了填饱肚子，那当然是浪费。但如果想知道自己为什么活着，想知道这个世界是怎么运转的…那就不算浪费吧。（停顿一下，嘴角微微上扬）毕竟，总要有人想这些无聊的问题，不是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: 谁\nscene_id: 7, role: 思诺, content: 嗯\nscene_id",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the provided conversations, <the participant> leans towards Sensing (S) rather than Intuition (N). Here's why:\n\n*   **Focus on Practicality and Usefulness:** In response to questions about understanding different viewpoints and contemplating the meaning of life, <the participant> emphasizes practicality and immediate action. The statement \"理解？ 为什么要理解？ 我只需要知道，它们对我来说，是善，还是恶。\" suggests a focus on concrete consequences rather than abstract understanding. Similarly, the response about the meaning of life (\"思考那些...有用吗？ 重要的是，现在该做什么，不是吗？\") highlights a preference for present action over philosophical contemplation. The analogy of the paper being folded to stand up is a very concrete example.\n*   **Skepticism Towards Abstract Thought:** While <the participant> acknowledges that thinking about abstract philosophical problems might have some value, the initial reaction is to question its usefulness. The phrase \"浪费？看怎么理解了。\" suggests a pragmatic approach, weighing the costs and benefits of abstract thought. The qualification that it's not a waste if it helps understand why one is alive or how the world works indicates a conditional acceptance of abstract thought, only when it has a tangible purpose.\n*   **Limited Engagement with Abstract Concepts:** The short responses to the question about controversial topics (\"谁\", \"嗯\") suggest a lack of strong interest or engagement with abstract or theoretical debates. This contrasts with the Intuitive type, who are often drawn to exploring complex and controversial ideas.\n\nOverall, <the participant>'s responses reveal a preference for practicality, concrete action, and a focus on the present. While there's a hint of openness to abstract thought under certain conditions, the dominant tendency is towards Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 48.0,
+            "all_scores": [
+                48.0
+            ],
+            "intra_std": [
+                14.352700094407323
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (眼神闪烁，带着一丝不易察觉的狡黠) 也许吧。世界上的事情，总是相互关联的，不是吗？就像一张纸，对折一下，就能立起来。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: （眼神深邃，带着一丝不易察觉的狡黠）...这取决于...压力从何而来，以及...我想要什么。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神复杂地看着秦风，嘴角带着一丝难以捉摸的微笑) 好坏...看怎么理解了。 这世界善恶总量不变，每个人从出生就注定扮演各自的角色...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: 谁\nscene_id: 7, role: 思诺, content: 嗯\nscene_id",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "The participant's responses are evasive and indirect, making a definitive assessment challenging. However, we can infer some tendencies.      *   **Response 1:** The participant acknowledges a potential emotional connection to others' sadness but frames it within a philosophical context of interconnectedness. This suggests an awareness of emotions but a preference for intellectualizing them.     *   **Response 2:** The participant's answer to the question about remaining calm under pressure is conditional and dependent on the source of the pressure and their desired outcome. This indicates a strategic approach, potentially prioritizing logic and goals over emotional reactions.     *   **Response 3:** The participant avoids a direct answer about being sensitive, instead offering a philosophical statement about the balance of good and evil. This deflection suggests a discomfort with direct emotional labeling and a preference for abstract reasoning.     *   **Response 4:** The participant's response is incomplete and unclear, providing no useful information for assessing the T/F dimension.      Overall, the participant's responses are characterized by indirectness, philosophical musings, and a reluctance to directly acknowledge or express emotions. This suggests a leaning towards the Thinking (T) side, although the evasiveness makes it difficult to be certain. The participant seems to prefer intellectualizing and rationalizing emotions rather than directly acknowledging them.      Given the limited and indirect nature of the responses, the assessment is tentative.     "
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，露出一个似是而非的笑容，让人捉摸不透) 善恶...是选择，不是注定。 你觉得呢？ 你是好人吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，露出一个天真无邪的笑容，但眼神深处却隐藏着一丝不易察觉的阴影) 幸福？ 我不太懂。 帮助别人... 有时候，看到他们达成目标，会... 感觉舒服一些吧。 就像... 完成了一道难题。 不过... (顿了顿，眼神变得有些飘忽) 自己的成就... 我好像... 很少考虑。 大概... 是因为... 没有什么值得期待的吧。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (看着那张立起来的纸，眼神晦暗不明) 好？坏？看怎么理解了。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "(我的眼神闪烁了一下，带着一丝不易察觉的微笑，但很快又恢复了平静)\n\n思诺: 争论... 就像看一张纸怎么才能立起来一样，有趣。 为什么不喜欢呢？ 世界本就如此。 善恶，都在里面。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "The participant's responses are quite evasive and philosophical, making a definitive assessment challenging. However, we can glean some insights.      *   **Response 1:** The participant deflects the question about head vs. heart with a philosophical statement about good and evil being a choice. This doesn't directly answer the question but hints at a more nuanced perspective than a simple preference for logic or emotion. The question \"你是好人吗？\" (Are you a good person?) suggests a concern with moral considerations, which aligns more with Feeling.      *   **Response 2:** The participant expresses a sense of satisfaction from helping others achieve their goals, comparing it to solving a difficult problem. This could be interpreted in two ways: the \"feeling comfortable\" aspect aligns with Feeling, while the \"solving a problem\" aspect aligns with Thinking. However, the subsequent statement about rarely considering personal achievements and lacking expectations leans towards a devaluation of personal gain, which is more characteristic of Feeling types who prioritize the well-being of others.      *   **Response 3:** The participant avoids a direct answer about whether a world based on reason would be better, responding with \"好？坏？看怎么理解了\" (Good? Bad? Depends on how you understand it). This ambiguity suggests a reluctance to commit to a purely rational or emotional viewpoint.      *   **Response 4:** The participant expresses enjoyment in observing arguments, comparing it to the challenge of making a piece of paper stand up. The statement \"世界本就如此。 善恶，都在里面\" (The world is like this. Good and evil are all inside) suggests an acceptance of conflict and a recognition of both positive and negative aspects, which doesn't strongly favor either Thinking or Feeling. The focus on the \"interesting\" aspect of the argument could be seen as a more detached, Thinking-oriented perspective.      Overall, the participant's responses are complex and don't provide a clear-cut indication of a preference for Thinking or Feeling. There's a slight lean towards Feeling due to the emphasis on helping others and the concern with moral considerations, but the evasiveness and philosophical nature of the responses make it difficult to be certain.      "
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "思诺: 「（思诺歪着头，眼神闪烁不定，带着一丝玩味的笑容）\n\n嗯…怎么说呢…就像这张纸一样，折一下，就完全变了个样子。你觉得呢？善恶…好坏…是不是也一样，只在一念之间？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: 有效率？ 善恶总量不变，每个人扮演各自的角色。我扮演什么，取决于他们。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神闪烁，带着一丝玩味) 经历不同吗？ 也许吧。 这世界善恶总量不变，每个人都有自己的角色。 （停顿，观察秦风的反应） 同情... 是一个很有趣的概念，不是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神深邃，似笑非笑) 这取决于我想不想理解。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "The participant's responses are highly philosophical and indirect, making a precise T/F assessment challenging. However, several clues point towards a stronger inclination towards Feeling (F). \n\n*   **Emotional Awareness and Flexibility (Question 1):** The participant's analogy of a paper changing with a fold suggests an understanding and acceptance of emotional fluidity. The connection to good and evil being a matter of a single thought further emphasizes the subjective and emotional nature of morality, aligning more with Feeling.\n*   **Emphasis on Roles and Interdependence (Question 2):** The response about \"善恶总量不变，每个人扮演各自的角色\" (the total amount of good and evil remains constant, everyone plays their own role) suggests a focus on the interconnectedness of people and their roles within a system. This hints at considering the impact of actions on others, a characteristic of Feeling.\n*   **Questioning the Concept of Sympathy (Question 3):** Instead of directly answering whether they easily sympathize, the participant questions the concept of sympathy itself and reiterates the idea of roles and a balance of good and evil. This indirectness and focus on the bigger picture, while potentially logical, is presented in a way that considers the emotional weight of the question.\n*   **Intentional Understanding (Question 4):** The statement \"这取决于我想不想理解\" (It depends on whether I want to understand) implies a conscious choice to engage with others' feelings. This suggests an awareness of emotions and a deliberate decision on whether to empathize, which is more characteristic of Feeling.\n\nOverall, the participant's responses are nuanced and avoid direct answers, but the recurring themes of emotional flexibility, interconnectedness, and intentional empathy suggest a stronger leaning towards the Feeling side of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神有些捉摸不透) 不安全？ 这个世界本来就充满危险，不是吗？ 感到不安全... (停顿一下，露出一个意味深长的笑容) 也许吧。 但我总能找到... 让自己生存下去的方法。 你觉得呢？ 你觉得我像会感到不安全的人吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (眼神微微闪烁，随即恢复平静，嘴角带着一丝若有若无的笑意) 错误？这世界上哪有什么绝对的对错呢。每个人都只是在扮演自己的角色罢了。重要的是，从错误中…学习，不是吗？ (语气轻柔，但带着一丝不易察觉的阴冷)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: (眼神闪烁了一下，嘴角微微上扬，但很快又恢复平静) 或许吧。这个世界，善恶总量不变，每个人都在扮演自己的角色。情绪... 也一样。它们只是角色的一部分，不是吗？ (拿起桌上的书，轻轻翻动书页，掩饰内心的波动) 重要的是... 扮演好自己的角色。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: （歪头，眼神复杂，似笑非笑）看情况吧。如果对方值得...或者说，如果让我觉得，这样做更有趣的话。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "The participant's responses are consistently evasive and indirect. They avoid direct answers and instead offer philosophical or situational perspectives. They seem to prioritize maintaining a composed and somewhat detached demeanor. The focus on 'playing a role' and the relativistic view of right and wrong suggest a leaning towards Thinking (T). However, the consideration of whether someone 'deserves' consideration and the implied manipulation for personal amusement hint at a complex interplay of logic and personal values. The participant's responses are not strongly indicative of either T or F, but the lack of explicit empathy and the emphasis on self-preservation and strategic interaction point slightly towards T."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: 谁\nscene_id: 7, role: 思诺, content: 嗯\nscene_id",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神闪烁，似天真又似深沉) 有时候吧。 就像… 你现在想知道我是好人还是坏人？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神复杂地看着秦风，似天真又似深沉) 纸立起来了，所以呢？ 你觉得我是好人，还是坏人？ 这世界，真的只有好人和坏人吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头看着秦风，眼神复杂，带着一丝不易察觉的狡黠) 机会？ 什么机会？ 善人会放弃，恶人不会。 你觉得呢？ （反问，带着试探和隐藏的锋芒）",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the provided conversations, <the participant> appears to be deliberately evasive and indirect in their responses. They frequently deflect direct questions with questions of their own, often focusing on the experimenter's perception of them as 'good' or 'bad.' This suggests a concern with how they are perceived and a tendency to avoid straightforward answers. The focus on 'good' vs. 'bad' aligns more with a Feeling (F) perspective, as it emphasizes moral judgment and interpersonal dynamics. However, the manipulative and probing nature of their responses also hints at a strategic, perhaps even cynical, approach, which could lean towards Thinking (T). The constant questioning and analysis of the situation, rather than providing a direct emotional response, suggests a degree of detachment. The participant's responses are not easily categorized, but the emphasis on moral judgment and interpersonal dynamics suggests a slight leaning towards Feeling."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 72.5,
+            "all_scores": [
+                72.5
+            ],
+            "intra_std": [
+                4.330127018922194
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: (歪头，眼神带着一丝玩味，又似乎带着一丝探究) 备用计划的…备用计划？ (停顿一下，露出一个意味深长的笑容) 这取决于…游戏好不好玩。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: (歪头，眼神闪烁，似乎在思考这个问题背后的含义) 完成... 另一个...? 这取决于... 有时候，完成一个，才能开始另一个。但有时候... 两个，甚至更多，一起进行，会更有趣... 也更...有效率。 (露出一个意味深长的微笑) 你觉得呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: 有时候。把事情写下来，就像...把它们关进笼子里一样。 这样，它们就不会在我脑子里乱跑，让我...心烦。 但有时候，我会忘记看它们。 （露出一个有些狡黠的笑容）也许，我只是喜欢写字的感觉。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，带着一丝捉摸不透的笑意) 看情况。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for flexibility and adaptability, characteristic of the Perceiving (P) type. In the first conversation, the participant's playful response to the idea of backup plans for backup plans suggests a non-rigid approach to planning. The participant's answer to the second question indicates a situational approach to project completion, favoring simultaneous projects when it suits their interest or efficiency, rather than strictly adhering to a sequential approach. The participant's response to the third question shows a mixed relationship with organizational tools. While they acknowledge the utility of writing things down, they also admit to sometimes forgetting to check them, suggesting a lack of consistent reliance on structured planning. Finally, the participant's answer to the fourth question further reinforces their situational approach, indicating that they do not always prefer spontaneity but that it depends on the situation. Overall, <the participant>'s responses suggest a preference for flexibility and adaptability, aligning more closely with the Perceiving (P) trait."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神复杂，带着一丝不易察觉的狡黠) 也许吧。这个世界有趣的事情太多了，不是吗？ 就像…把一张纸立起来，看起来简单，却有很多种方法。 善恶也是一样，不是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "思诺: 「这个问题...有点奇怪。\n\n(思索片刻，眼神闪烁)\n\n取决于什么家务吧。 如果是整理我自己的东西，让房间更舒服... 那也许我会先做。 毕竟，在一个乱糟糟的环境里，很难真正放松。\n\n(停顿，略带防备)\n\n不过，为什么问这个？ 是心理测试吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (看着秦风，眼神深邃，带着一丝捉摸不透的笑意) ...看情况吧。 有时候，简单的事情反而不需要太早做，不是吗？ 就像...把一张纸立起来一样。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: （歪头，眼神中带着一丝探究）...看情况吧。有些事情需要好好考虑，才能做出正确的选择。但如果一直犹豫不决，反而会错失机会，或者...伤害到别人。（语气中略带一丝不易察觉的苦涩）",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits characteristics leaning towards Perceiving (P). Here's a breakdown:\n\n*   **Openness to Possibilities:** In response to being asked if they find it hard to decide what to do next due to many interests, <the participant> acknowledges this possibility and emphasizes the abundance of interesting things in the world. This reflects a Perceiving trait of exploring various options.\n*   **Situational Approach:** <the participant>'s answers are often conditional and context-dependent. They use phrases like \"看情况吧 (it depends)\" frequently. This indicates a preference for flexibility and adapting to circumstances, a hallmark of Perceiving.\n*   **Delayed Decisions:** When asked about delaying final decisions, <the participant> acknowledges the need for careful consideration but also recognizes the potential downsides of prolonged indecision. This suggests a tendency to postpone decisions to gather more information, aligning with Perceiving.\n*   **Focus on the Process:** <the participant>'s analogy of \"把一张纸立起来 (standing up a piece of paper)\" suggests an interest in the process and different approaches rather than a single, predetermined outcome. This aligns with the Perceiving preference for exploration and flexibility.\n*   **Ambivalence towards Structure:** While <the participant> acknowledges the difficulty of relaxing in a messy environment (suggesting a slight inclination towards order), the overall tone and conditional response indicate a preference for adapting to the situation rather than rigidly adhering to a structured environment.\n\nOverall, <the participant>'s responses suggest a preference for flexibility, exploration, and adapting to circumstances, which are all characteristics of the Perceiving (P) dimension. However, there are hints of awareness of the benefits of structure and decision-making, preventing a complete leaning towards P."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，带着一丝天真又带着一丝深不可测的笑容) 怀疑？为什么要怀疑呢？ 善恶总量不变，我只是扮演了我的角色而已。 (停顿一下，眼神变得锐利) 你呢？扮演什么角色？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神飘忽，似乎在思考，然后露出一个意味深长的笑容) 看情况吧。 有时候，清单能让我安心，好像一切都在掌控之中。 但有时候... (停顿，眼神变得深邃) ...掌控本身，也是一种负担。 你觉得呢？ 你喜欢清单吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神复杂地看着秦风，似笑非笑) 看情况吧。重要的是...结果。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "scene_id: 1, role:思诺, content:谁？ scene_id: 7, role:思诺, content:嗯。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversations, <the participant>'s responses are consistently evasive and context-dependent. They rarely give a direct 'yes' or 'no' answer, instead preferring to deflect the question back to the experimenter or offer a conditional response like \"看情况吧 (it depends)\". This makes it difficult to definitively place them on the P/J scale. However, the consistent hedging and emphasis on the situation suggest a preference for flexibility and adaptability, which aligns more with the Perceiving (P) side. The focus on \"结果 (results)\" could lean towards Judging, but the preceding \"看情况吧\" negates a strong commitment to structured planning. The response to the 'to-do list' question is particularly telling. While acknowledging the comfort of control, they also recognize it as a burden, suggesting an ambivalence towards rigid structure. The final answer to the question about work style is too vague to be useful. Overall, the responses lean slightly towards Perceiving due to the emphasis on situational context and the avoidance of definitive commitments."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪头，眼神闪烁，带着一丝不易察觉的狡黠) 也许吧。毕竟，把一张纸立起来，对折一下就够了，不是吗？ 有时候，事情并不需要那么复杂。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "scene_id: 1, role: 思诺, content: （歪头，眼神深邃，似笑非笑）…看情况吧。 有些纸，折一下就立起来了，有些…可能需要更多折叠，或者…直接烧掉，重新开始。 你说呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "scene_id: 162, role: 思诺, content: (歪着头，眼神深邃地看着秦风，嘴角露出一丝意味深长的微笑) 好与坏，善与恶，就像这张纸，只是换了个角度而已。结果如何，取决于你相信什么，不是吗？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "The participant's responses are consistently indirect and metaphorical, making a definitive P/J assessment challenging. They avoid direct answers and instead offer analogies related to folding or manipulating paper. This suggests a preference for ambiguity and a reluctance to commit to rigid structures or deadlines. The participant's tendency to reframe questions and offer alternative perspectives (e.g., \"good and bad are just different angles\") aligns more closely with the Perceiving (P) trait. The participant's responses suggest a flexible and adaptable approach, prioritizing exploration and reinterpretation over strict adherence to plans or deadlines. The participant's responses are not indicative of a strong preference for structure or planning, which are characteristic of the Judging (J) type."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "INFP",
+    "error_counts": {
+        "is_multilanguage": 6,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 6
+    }
+}

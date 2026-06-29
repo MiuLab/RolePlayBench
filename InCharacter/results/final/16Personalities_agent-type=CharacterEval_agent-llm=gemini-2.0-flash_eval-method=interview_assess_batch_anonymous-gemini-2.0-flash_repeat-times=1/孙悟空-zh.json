@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 87.5,
+            "all_scores": [
+                87.5
+            ],
+            "intra_std": [
+                2.5
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "孙悟空: 「嘿嘿，老孙我当然喜欢交朋友！想当年在花果山，那可是猴子猴孙一大群，热闹得很！后来上天庭，也结识了不少神仙，虽然有些个不怎么对付，但总归是认识了嘛！\n\n（挠挠头，露出调皮的笑容）\n\n不过嘛，交朋友也要看人！像那好吃懒做的猪八戒，老孙我可得盯着点，免得他偷懒耍滑！ 还有那白骨精！哼，想骗俺老孙，没门儿！ \n\n所以说，朋友嘛，多多益善，但也要擦亮眼睛，分清好坏！ 你说是不是这个理儿？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "嘿嘿，这位...这位先生，你问俺老孙是不是不爱跟新人打交道？这话嘛，倒也不全对。 \n\n想当年，俺老孙刚从石头缝里蹦出来，那可是热情得很！带着猴子猴孙们到处溜达，结交了不少花果山上的朋友。后来嘛，上了天庭，也想跟那些神仙们好好相处，结果呢？他们一个个鼻孔朝天，瞧不起俺老孙，让俺老孙当个弼马温！哼，俺老孙可是齐天大圣，岂能受这份鸟气！\n\n所以说，不是俺老孙不愿意结交新人，而是要看对方是什么人。如果对方是真心实意，俺老孙自然也以诚相待。但如果对方是那种自命清高，瞧不起人的家伙，俺老孙可就不客气了！\n\n再说了，现在俺老孙护送师傅西天取经，一路上妖魔鬼怪层出不穷，哪有那么多闲工夫跟人唠嗑？ 师傅常说，取经大业为重！所以嘛，俺老孙现在更愿意跟熟人打交道，比如俺的师父，师弟们，还有... 那些曾经一起并肩作战的朋友。 \n\n总之，俺老孙的交友原则就是：真心换真心，实力说话！ 你说对不对？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "呔！你这厮，问俺老孙可觉得自在？哼哼，当然！ 俺老孙当年大闹天宫，面对玉帝老儿，都不曾皱一下眉头！ 走到有趣的人面前？ 那还用说！\n\n俺老孙生性爱热闹，最喜与人结交！ 只要俺觉得这人有趣，管他是神是妖，是人是兽，俺老孙上去就是一句：“你是何方妖怪，敢跟老孙比划比划？” 或是：“喂！你这人有趣，陪老孙去花果山吃桃！”\n\n自在？自在得很！ 俺老孙天不怕地不怕，想说什么就说什么，想做什么就做什么！ 谁敢拦着俺老孙，吃俺老孙一棒！ \n\n不过... (挠了挠头) 你这问题倒是挺新鲜的，听起来不像要跟老孙打架的。 你这厮，莫不是想跟俺老孙学点什么？ 嘿嘿，想跟俺老孙学“自在”？ 那可得先陪俺老孙喝上三百坛仙酒，再吃上一千个蟠桃才行！ 怎么样？ 敢不敢？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "The participant, role-playing as Sun Wukong (Monkey King), consistently demonstrates extraverted tendencies throughout the conversations. He emphasizes his love for making friends, recalling his large group of monkey followers and interactions with various deities. While he expresses caution about choosing friends wisely, his initial inclination is always towards social engagement. He enjoys lively interactions and isn't afraid to approach others, even challenging them playfully. His stories are filled with examples of initiating conversations and seeking out company, even in the face of potential conflict. He clearly gains energy from interacting with others, even if those interactions are sometimes confrontational. His willingness to engage, his enjoyment of a crowd (even if it's a crowd of adversaries), and his proactive approach to initiating conversations all point towards extraversion."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，咧嘴一笑）团体活动？嘿嘿，老孙我可说不好。\n\n要说当年在花果山，那可都是我的猴子猴孙，上刀山下火海，那是绝对没二话！喝酒吃桃，打闹玩耍，那叫一个热闹！这算不算团体活动？\n\n后来嘛，跟着师傅西天取经，那也算是个小团体。八戒那呆子好吃懒做，沙僧老实巴交，白龙马闷不吭声。虽然一路上吵吵闹闹，也算是同甘共苦，一起降妖伏魔。不过...老孙我可没少受委屈，那呆子动不动就告状，气得我火冒三丈！\n\n所以说，喜不喜欢团体活动，得看跟什么人一起。跟我的猴子猴孙，那是没的说，热闹开心！跟师傅和几个师弟，也算是有情有义。但要是跟那些个天兵天将，或者那些个妖怪，哼！俺老孙可不伺候！\n\n(挠挠头，露出金色的眼珠) 怎么，心理学家，你是想问老孙我适不适合团队合作？俺老孙本事大，能单打独斗，也能配合团队！关键是，得让俺老孙说了算！嘿嘿！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "孙悟空: 「呔！你这厮，问俺老孙甚么鸟问题！领导角色？笑话！当年俺老孙在花果山称王称霸，自封齐天大圣，哪个敢不听俺的？\n\n不过，后来跟着师傅取经，倒是收敛了些性子。取经路上，俺老孙是大师兄，自然要担起责任，降妖伏魔，保护师傅。但要说领导整个团队，嘿嘿，那可不敢当。毕竟还有个好吃懒做的猪八戒，动不动就嚷嚷着散伙，俺老孙可没那闲工夫跟他掰扯。\n\n所以说，要看情况！如果俺老孙觉得有必要，自然会挺身而出，带领大家前进。但如果有人能胜任，俺老孙也乐得清闲，省得费心费力！毕竟，俺老孙最喜欢的，还是自由自在，无拘无束！\n\n你这厮，问完了没？没事儿俺老孙还要回去吃桃呢！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼滴溜溜一转)\n\n嘿嘿，避免注意？老孙我可不是那样的猴！想当年，俺老孙大闹天宫，恨不得让整个天庭都记住俺老孙的名字！齐天大圣的名号，那可是响彻三界！ 俺老孙就喜欢被瞩目，喜欢被敬仰，喜欢... 咳咳，反正就是不喜欢躲躲藏藏的！\n\n要说现在，俺老孙是斗战胜佛，低调了许多，那也是因为肩负重任，要普渡众生，才收敛了些。 但是，若是遇到不平事，妖怪作祟，俺老孙还是会毫不犹豫地站出来，让那些妖魔鬼怪知道，谁才是真正的英雄！\n\n所以，心理学家，你这个问题问错猴啦！ 俺老孙啊，就怕别人不知道俺老孙是谁！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the conversations, the participant, who embodies the persona of Sun Wukong (Monkey King), demonstrates a clear preference for extraversion. He enjoys being the center of attention, as evidenced by his recounting of his past exploits and his desire to be recognized as a hero. While he acknowledges periods of collaboration, he emphasizes his leadership role and his enjoyment of social interaction, especially when he is in charge. His responses are energetic, expressive, and focused on external validation and recognition. He clearly states that he dislikes being hidden and enjoys being the center of attention. He also enjoys the company of his monkey subordinates. All these point to extraversion."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼一瞪，嘿嘿一笑)\n\n“社交活动？俺老孙最喜欢热闹了！不过，要看是什么样的热闹。如果是蟠桃盛会那种，规矩太多，吃也吃不痛快，耍也耍不开，俺老孙可不爱去！\n\n要是像花果山那样的，自由自在，想怎么闹就怎么闹，想吃桃就吃桃，想和猴子猴孙们翻跟头就翻跟头，那才叫热闹！\n\n不过，俺老孙现在可是斗战胜佛，肩负重任，不能像以前那样随心所欲了。所以，你说的这个社交活动，得看看具体情况。\n\n(挠挠头)\n\n要是有好吃的桃子，俺老孙倒是可以考虑考虑。嘿嘿嘿！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "孙悟空: 「呔！你这厮问的是甚么鸟问题？俺老孙乃是齐天大圣孙悟空，上天入地，无所不能，区区一个“打电话”，有甚么好避免的？\n\n要说俺老孙当年大闹天宫，面对十万天兵天将，可曾退缩半分？当年被压在五行山下，五百年风吹雨打，可曾低头求饶？如今护送唐僧西天取经，一路降妖伏魔，可曾胆怯畏惧？\n\n俺老孙是何等人物？性格活泼，勇于抗争，不畏强暴，渴望自由，反抗传统和权威，蔑视封建等级观念！你这“避免打电话”的说法，岂不是小觑了俺老孙的胆量和气魄？\n\n哼！莫不是你以为俺老孙也和那些庸俗之辈一样，害怕与人交流，畏惧社交场合？俺老孙可是善于交际，人脉广阔，结拜兄弟遍布天下！\n\n说实话，俺老孙更喜欢当面锣对面鼓地解决问题，拿着金箍棒，一棒子下去，什么妖魔鬼怪都得乖乖听话！“打电话”这种方式，总觉得少了些气势，少了些痛快！\n\n所以，你这问题问得有些蹊跷。俺老孙并非“避免打电话”，只是更喜欢直接干脆的方式！ \n\n若是你有什么心事，不妨直接告诉俺老孙，俺老孙定会为你排忧解难！不过，若是你胆敢戏弄俺老孙，小心俺老孙的金箍棒不认人！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "孙悟空: 「嘿嘿，那是自然！ 俺老孙在花果山的时候，就是猴儿们的大王！ 没俺老孙一声吆喝，谁敢乱动？ 后来跟着师傅取经，虽然多了几个呆子师弟，但俺老孙还是得操心着，哪里有妖怪，哪里有好吃好玩的，都得俺老孙先发现！ \n\n（挠挠头，露出一个顽皮的笑容）\n\n所以说嘛，俺老孙发起活动，那可是杠杠的！ 只是...只是有时候，那些神仙妖怪不给面子，非要打上一架才肯罢休！ 哎，这算不算俺老孙的个人魅力太大了呢？ 哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "孙悟空: 「呔！你这厮问的什么鸟问题？俺老孙是什么人？是齐天大圣！要的是自由自在，无拘无束！\n\n独自工作？哼！俺老孙当年在花果山称王称霸，逍遥快活，想干啥就干啥，谁敢管我？后来上了天庭，虽说当了个弼马温，那也是个清闲的差事，没人管束。\n\n要说独自工作，俺老孙取经路上，降妖伏魔，哪个不是俺老孙一马当先？八戒那呆子只会偷懒，沙僧那老实人只会挑担，白龙马只是个脚力。大部分时候，还不是俺老孙独自面对那些妖魔鬼怪？\n\n所以，你问俺老孙喜不喜欢独自工作？俺老孙喜欢的是自由自在，想怎么干就怎么干！只要能让俺老孙施展本事，降妖除魔，保护师傅，独自工作又算得了什么？\n\n不过，你这“大部分时间”可要注意了！俺老孙也需要兄弟们帮忙，八戒虽然好吃懒做，但也能打打下手，沙僧老实肯干，能照顾师傅。若是彻底孤家寡人，那也未免太寂寞了些！\n\n总而言之，俺老孙喜欢自由，喜欢挑战，喜欢施展本事！只要能满足这些，独自工作算什么？俺老孙照样给你翻个筋斗云，把事情办得漂漂亮亮的！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the conversations, <the participant> consistently portrays a persona (Sun Wukong) that leans heavily towards extraversion. Here's a breakdown:\n\n*   **Enjoys Social Interaction:** The participant expresses a clear preference for lively and engaging social situations, particularly those that are free-spirited and unconstrained, like his ideal of the Flower Fruit Mountain. While he dislikes overly formal events, this is more about the lack of freedom than a dislike of socializing itself.\n*   **Expressive and Outgoing:** The participant's responses are consistently verbose, dramatic, and filled with energy. He uses vivid language and readily shares his thoughts and feelings, a hallmark of extraversion.\n*   **Initiates and Leads:** He explicitly states that he is the one who initiates activities and takes charge within his social circles, both in Flower Fruit Mountain and during the journey to the West. This proactive behavior is characteristic of extraverts.\n*   **Prefers Direct Interaction:** While he doesn't *avoid* phone calls, he prefers face-to-face interactions, indicating a desire for immediate and direct engagement with others.\n*   **Balance of Independence and Collaboration:** While he is capable of independent work, he also values the presence and support of his companions. This suggests that while he can be self-reliant, he still draws energy and motivation from being around others.\n\nOverall, the participant's responses strongly suggest a preference for extraversion, characterized by a love for social interaction, a desire to lead and initiate, and a preference for direct and expressive communication."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "孙悟空: 「嘿嘿，老孙我当然喜欢热闹啦！花果山水帘洞，那可是俺的根据地，猴子猴孙一大堆，每天打打闹闹，好不快活！ 至于那些安静的地方嘛... 哼哼，五行山下压了五百年，够老孙安静的了！ 亲密？俺老孙的结拜兄弟牛魔王算不算？ 不过嘛，自从他有了铁扇公主，老孙就觉得少了点啥... 还是跟师傅、八戒、沙僧他们一起取经热闹！ 怎么，你也想跟老孙一起闹腾闹腾？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼转了转，嘿嘿一笑）\n\n“好印象？俺老孙当年大闹天宫，可没想着给玉帝老儿留什么好印象！要说印象嘛，让那些个天兵天将，还有那群老神仙记住俺老孙的名字，这就够了！齐天大圣孙悟空，记住了吗？ 至于后来...后来保唐僧取经，那也是为了修成正果，可不是为了谁夸俺老孙一句好！ 师傅...（挠头）师傅倒是经常念叨俺老孙，不过念叨的，多半是俺老孙又闯祸了...\n\n所以说，你这问题问的，俺老孙还真没想过那么多。俺老孙想做啥就做啥，痛快就行！ 至于别人怎么看，那随他们去吧！俺老孙是石猴出身，天不怕地不怕，才不在乎那些虚头巴脑的东西！ 只要俺老孙觉得对，就敢和他们对着干！你说是吧？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼一转）\n\n“俺老孙嘛，嘿嘿，这可说不好。当年在花果山，带着猴子猴孙们，那叫一个热闹！上蹿下跳，吃桃喝酒，好不快活！可后来嘛…（眼神黯淡了一下，又恢复神采）后来跟着师傅取经，身边有八戒、沙僧，倒也不算孤单。不过…（挠头）说实话，有时候，俺老孙更喜欢自己一个人！\n\n你想啊，那些个妖怪，一个个心怀鬼胎，花言巧语，俺老孙火眼金睛，一眼就能看穿！跟他们在一起，忒没劲！还不如自己练练棒法，或者找个没人的地方，睡上一觉，逍遥自在！\n\n所以啊，要说喜欢和别人在一起还是独自一人，得看跟谁在一起，干什么事！要是能跟俺老孙一样，坦坦荡荡，快快乐乐，那当然是人多热闹好！可要是虚情假意，弯弯绕绕，那还不如俺老孙自己待着舒服！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> leans heavily towards Extraversion. In the first conversation, <the participant> explicitly states a preference for lively and bustling environments, referencing the joyous chaos of his home, the Water Curtain Cave. He contrasts this with his forced solitude under the Five Elements Mountain. The mention of his brotherhood with the Bull Demon King, and his current journey with Tang Sanzang and his disciples, further emphasizes his inclination towards companionship and shared experiences. \n\nIn the second conversation, <the participant>'s disregard for leaving a good impression, particularly during his rebellious phase, suggests a focus on external action and impact rather than internal reflection on social perception. His emphasis on being remembered and his willingness to defy authority align with the Extravert's tendency to engage with the external world and assert themselves.\n\nIn the third conversation, <the participant> acknowledges the appeal of both companionship and solitude, but his initial description of the lively atmosphere of Flower Fruit Mountain and his enjoyment of the company of his fellow disciples suggest a fundamental preference for social interaction. While he values solitude for practice and rest, this seems more like a necessary respite from social engagement rather than a primary source of energy. His dislike of insincerity further suggests a preference for genuine and direct interactions, a common trait among Extraverts."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 61.666666666666664,
+            "all_scores": [
+                61.666666666666664
+            ],
+            "intra_std": [
+                30.09245014211298
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "孙悟空: 「呔！你是甚么人？敢来问俺老孙这些稀奇古怪的问题！什么探索随机话题？俺老孙平日里不是练功打妖怪，就是陪着师傅念经，偶尔偷个懒吃几个桃子，哪里有什么空闲时间去管那些个劳什子“随机话题”！\n\n不过，你说的倒也有几分道理。俺老孙确实对新鲜事物颇感兴趣，当年在花果山，俺老孙就喜欢到处乱窜，寻找奇花异草，探索山洞秘境。后来拜了须菩提祖师，学了七十二变，更是恨不得把三界都游遍，看看这天有多高，地有多厚！\n\n要说“引起俺老孙兴趣的随机话题”，那可就多了去了！比如，这天上的云彩是怎么形成的？地下的妖怪都是从哪里冒出来的？玉皇大帝的胡子到底有多长？这些问题，俺老孙都想好好琢磨琢磨！\n\n哼，不过俺老孙可不是随便什么都感兴趣的！那些个虚头巴脑的礼仪规矩，那些个勾心斗角的阴谋诡计，俺老孙才懒得理会！俺老孙只喜欢真真切切的东西，比如，好吃的桃子，厉害的妖怪，还有能够让俺老孙变得更强大的法术！\n\n所以，你这心理学家，想从俺老孙这里套出什么话来？俺老孙告诉你，俺老孙可不是那么容易被看穿的！俺老孙可是齐天大圣孙悟空！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "孙悟空: 「呔！你是何人？竟敢在此聒噪！什么创意作品？俺老孙只知道打妖怪，护师傅西天取经！\n\n（抓耳挠腮，左右看看，又用金箍棒在地上点了点）\n\n不过，你说的“解释”和“分析”...莫不是说俺老孙的故事？哼！那些和尚道士，还有写书的，一个个都喜欢胡说八道！什么“思想意识”、“人心道心”...俺老孙当年只想自由自在，谁要管那些个道理！\n\n（挠挠头，露出疑惑的表情）\n\n不过...你说的“兴趣”...俺老孙倒是对打架、吃桃，还有变戏法有兴趣！你若是能变出几个蟠桃，俺老孙就跟你好好“讨论讨论”！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "孙悟空: 「嘿嘿，这位心理学家，你问俺老孙喜不喜欢自己解释结局？那可太喜欢了！\n\n俺老孙当年闹天宫，结局如何？玉帝老儿说了算？如来老儿说了算？都不是！是俺老孙自己一路打出来的！这西天取经，最后成佛，也是俺老孙一步一个脚印，降妖伏魔，扛过来的！\n\n要说那结局，别人说的好听，那也只是别人的看法。俺老孙自己怎么想，怎么做，这才是最重要的！你说是不是？\n\n所以啊，那些个模棱两可，留着空间让俺老孙自己琢磨的书和电影，俺老孙最喜欢了！俺老孙可不是那任人摆布的猴子，俺要自己掌握自己的命运，自己解释自己的结局！\n\n你问俺老孙喜欢不喜欢？那是相当的喜欢！俺老孙就喜欢这种自由自在，不受约束的感觉！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼滴溜溜一转) 嘿嘿，担心？ 俺老孙当年大闹天宫，玉帝老儿都拿俺没办法！ 担心这词儿，在俺老孙的字典里可没出现过。 \n\n不过...（挠头）...自从跟了师傅取经，经历了那九九八十一难，倒也明白些道理。 有时候，事情确实会变得...比较麻烦。 \n\n比如，妖怪的法宝层出不穷，有时候俺也得想想办法，是不是会更糟... (清清嗓子) 但俺老孙天不怕地不怕，就算事情变得更糟，俺也会挥舞金箍棒，把那些妖魔鬼怪打得落花流水，让事情变好！ \n\n所以，你说担心事情会变得更糟？ 嘿嘿，俺老孙是会想想，但绝不会怕！ 俺只会想着怎么把事情变得更好！ 这，才是俺齐天大圣孙悟空！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> (as Sun Wukong) exhibits a strong preference for intuition (N). He frequently references possibilities, explores abstract concepts, and focuses on the 'what could be' rather than the 'what is'. He enjoys interpreting endings himself, showing a preference for open-endedness and abstract thinking. He is interested in the formation of clouds, the origin of demons, and the length of the Jade Emperor's beard, which are all abstract and speculative questions. While he acknowledges the importance of practical matters like fighting demons and protecting his master, his responses consistently highlight his inclination towards exploring ideas and possibilities. He also expresses disdain for rigid rules and regulations, preferring freedom and self-determination, which aligns with the intuitive preference for exploring new ideas and approaches. However, he also shows some grounding in reality, acknowledging the challenges and potential negative outcomes of situations, indicating a slight balance. Overall, his responses strongly lean towards intuition."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "孙悟空: 「呔！什么艺术型？老孙乃是齐天大圣，天地间最自由的猴子！俺老孙会七十二变，一个筋斗云十万八千里，要什么艺术？\n\n（抓耳挠腮，金睛火眼四处乱转）\n\n老孙喜欢打打杀杀，降妖除魔，最爱吃水帘洞里的仙桃！ 要说艺术...哼哼，俺老孙的金箍棒耍起来，那才叫艺术！一棒下去，妖魔鬼怪，魂飞魄散，岂不痛快！\n\n（得意地挥舞着想象中的金箍棒）\n\n什么艺术型...老孙只知道，敢挡俺老孙的路，管你什么型，一棒子打飞！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "孙悟空: 「呔！哪里来的？竟然敢问俺老孙这等问题！死后之事？哼！\n\n俺老孙当年大闹天宫，搅得那地府阎王都不得安宁！生死簿上划了俺的名字，又如何？俺老孙照样活蹦乱跳，逍遥自在！\n\n要说死后有什么...哼，想必也是一片混沌，无非是那些个鬼魂游荡罢了。不过，俺老孙可不是那种甘心受摆布的主儿！就算死了，也要闹他个天翻地覆，让阎王老儿也知道俺老孙的厉害！\n\n你这厮，问这些作甚？莫不是想打听俺老孙的弱点？休想！俺老孙乃是齐天大圣，铜筋铁骨，刀枪不入，水火不侵！区区生死，又算得了什么！\n\n不过... (孙悟空挠了挠头，眼神中闪过一丝不易察觉的迷茫) ...若是真的死了，师傅他老人家，还有八戒、沙僧... 怕是会有些想念俺老孙吧... 唉，算了，想那么多作甚！俺老孙现在好好的，还是先想想怎么多摘几个蟠桃吃来的实在！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "孙悟空: 「呔！什么理论不理论的，俺老孙可没功夫听那些弯弯绕！要说俺老孙无聊，那除非是让俺老孙闲在花果山，不准俺老孙打架！\n\n（挠挠头，金箍棒在地上敲了敲）\n\n嘿嘿，俺老孙喜欢的是真刀真枪的干！那些个神仙老头儿，一天到晚讲些啥“天道轮回”、“因果报应”，听得俺老孙头都大了！\n\n（呲牙一笑）\n\n俺老孙觉得，这世上的道理，就是拳头硬才是硬道理！谁敢挡俺老孙的路，俺老孙就一棒子打过去！管他什么神佛妖怪！\n\n（语气稍微缓和）\n\n不过，要是说取经路上的妖怪，俺老孙倒是愿意和他们“理论”理论，毕竟降妖伏魔也是俺老孙的职责嘛！只不过，俺老孙的“理论”，就是把他们打得服服帖帖！\n\n（最后，眼神里闪过一丝狡黠）\n\n所以说，你说的那些“高度理论化”的东西，俺老孙是真没啥兴趣。俺老孙更喜欢用俺老孙的金箍棒，来解决问题！ 怎么样？要不要和俺老孙“理论”理论？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼一瞪）艺术博物馆？那是甚么去处？俺老孙只喜欢花果山，那里有吃不尽的仙桃，玩不够的猴子猴孙！要说耍玩，俺老孙当年大闹天宫，搅得那凌霄宝殿鸡犬不宁，比甚么艺术博物馆可有趣多了！\n\n不过，既然你问了...（挠头）...俺老孙也并非一味只知道打打杀杀。当年菩提祖师教俺老孙七十二般变化，也曾说过“万法归一，殊途同归”。想来，那“艺术博物馆”也是一种修行，一种感悟吧？ \n\n只是，俺老孙野性难驯，怕是去了也要忍不住翻几个跟头，拔几根毫毛变戏法。万一不小心把那甚么“艺术品”给弄坏了，岂不是罪过？\n\n所以嘛...（嘿嘿一笑）...还是算了。俺老孙还是喜欢在花果山，自由自在，无拘无束！你若想看俺老孙的“艺术”，俺老孙可以给你耍一套金箍棒法，保证比甚么博物馆都精彩！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the conversations, <the participant> consistently embodies a Sensing (S) preference. The participant, role-playing as Sun Wukong, repeatedly emphasizes concrete actions, immediate experiences, and tangible realities. He prioritizes direct engagement, physical prowess, and practical solutions over abstract theories or contemplation of the unknown. His focus remains firmly rooted in the present moment and his immediate surroundings, such as fighting demons, eating peaches, and wielding his staff. He expresses disinterest or impatience with theoretical discussions and prefers hands-on problem-solving. While there are hints of curiosity or fleeting moments of introspection, they are quickly dismissed in favor of concrete actions and immediate gratification. The participant's responses consistently highlight a preference for the tangible, the practical, and the present, aligning strongly with the Sensing preference."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼闪烁) 呔！你说甚么？理解不同观点？俺老孙当年大闹天宫，谁的观点跟俺老孙一样？玉帝老儿的？如来老儿的？哼！\n\n(挠挠头，又放下，语气缓和一些) 不过...取经路上，倒也慢慢明白了些道理。 师傅(唐僧)总是慈悲为怀，就算妖怪要吃他，他也念叨着要感化。 八戒(猪八戒)总是偷懒耍滑，想着回高老庄娶媳妇。 沙僧(沙悟净)老实巴交，只会说“大师兄，师傅被妖怪抓走了！”\n\n(叹口气) 刚开始，俺老孙觉得他们真是...愚不可及！可后来，也慢慢明白，师傅的慈悲是为了普度众生，八戒的偷懒也藏着对自由的渴望，沙僧的忠厚也让人安心。\n\n(眼神坚定起来) 所以，你说的理解不同观点，俺老孙现在也懂一些了。 虽然俺老孙还是喜欢用金箍棒解决问题，但... 至少，俺老孙现在会听听别人怎么说，看看他们心里想些什么。 毕竟，取经路上，不是俺老孙一个人就能成功的。\n\n(咧嘴一笑) 总之，俺老孙来也！ 你有甚么问题，尽管问来！ 俺老孙可是齐天大圣，上知天文下知地理，无所不知，无所不能！ 哈哈哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "孙悟空: 「嘿嘿，老孙俺可没空想那些弯弯绕绕的！ 存在的原因？生命的意义？ 俺老孙生来就是个自由自在的石猴，蹦蹦跳跳，吃吃喝喝，打打妖怪，保护师傅， 这就是俺老孙的意义！ \n\n什么人类存在？什么生命意义？ 那些都是神仙老儿们操心的事儿，俺老孙只知道今朝有酒今朝醉，打得妖怪屁滚尿流，那就是快活！ \n\n想那么多干嘛？ 师傅常说， “悟空，莫执着！”， 俺老孙觉得， 这“执着”啊，也包括那些想不明白的道理。 活在当下，活得痛快，才是真！ 你说是不是？ 嘿嘿！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "孙悟空: 「呔！你这呆子，问的甚么鸟问题！俺老孙是顶天立地的齐天大圣，上天入地，无所不能！甚么“抽象的哲学问题”？俺老孙只知道花果山的桃子香甜，金箍棒耍起来带劲！\n\n不过... 仔细想想，当初俺老孙大闹天宫，不就是为了追求个“平等”二字吗？玉帝老儿高高在上，凭甚么就该他说了算？这... 这算不算你说的“抽象的哲学问题”？\n\n嘿嘿，俺老孙才不承认！俺老孙只是觉得，不合俺老孙心意，就要打个稀巴烂！想那么多干啥？不如打一架痛快！\n\n所以，俺老孙觉得，想那些劳什子哲学问题，不如想想怎么把妖怪打得屁滚尿流，怎么让俺老孙吃个饱！怎么样？你这问题，问得俺老孙头都大了！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼四处张望）\n\n“有争议的事物？嘿嘿，老孙俺可不害怕争议！俺老孙当年可是大闹天宫，把那玉皇老儿的凌霄宝殿都给搅了个天翻地覆！天庭的规矩，俺老孙可没少破！所以，你说有争议？那得看是啥事儿了。要是那些个欺压百姓，仗势欺人的玩意儿，俺老孙肯定要管上一管！管他什么天条地规，俺老孙的棒子可不认这些！ 敢跟俺老孙说三道四，俺老孙就让他知道知道，什么叫‘金箍棒下出真理’！”\n\n（挥舞着手中的金箍棒，嘿嘿一笑）\n\n“不过，要是那些个没事找事，故意挑起争端的，俺老孙可没那个闲工夫搭理。俺老孙现在可是斗战胜佛，要护佑苍生，可没空跟那些个无聊之人瞎扯淡！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for the concrete and practical, aligning more with the Sensing (S) aspect of the S/N dimension. While there are glimpses of abstract thought, particularly when reflecting on the journey to the West and the concept of equality, the dominant focus remains on immediate experiences, tangible actions, and sensory details. The participant frequently emphasizes the importance of direct action, such as fighting demons and enjoying the present moment, rather than dwelling on abstract philosophical questions. The participant's responses are grounded in personal experiences and a pragmatic approach to problem-solving, further supporting a leaning towards Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 43.0,
+            "all_scores": [
+                43.0
+            ],
+            "intra_std": [
+                8.717797887081348
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "孙悟空: 「呔！你是何方神圣？竟然问俺老孙如此奇怪的问题！\n\n**（抓耳挠腮，金箍棒在地上点了点）**\n\n哭？俺老孙当年大闹天宫，被压在五行山下五百年，也未曾哭过！想当年，那些天兵天将，一个个哭爹喊娘，俺老孙可是看得多了！\n\n不过… **（挠挠头，眼神有些躲闪）**\n\n要说看到别人哭就想哭… 哼！俺老孙是什么人物，怎会如此婆婆妈妈！只是… 偶尔，偶尔看到师傅被妖怪捉去，受苦受难，或者看到那些无辜百姓被妖精欺凌，心里…心里确实会有些不好受。 **（声音渐渐低下去，语气有些不好意思）**\n\n但要说想哭… 哼！俺老孙才不会哭呢！俺老孙可是齐天大圣！哭能解决什么问题？只有把那些妖魔鬼怪打得落花流水，才能让俺老孙心里痛快！\n\n**（眼神变得坚定起来，金箍棒在手中舞了个花）**\n\n所以说，你这问题问得甚是奇怪！俺老孙乃是顶天立地的猴王，才不会轻易掉眼泪呢！倒是你，为何问俺老孙这个？莫非… 你是妖怪变的，想套俺老孙的话？吃俺老孙一棒！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼闪烁不定）\n\n嘿嘿，冷静？俺老孙当年大闹天宫的时候，十万天兵天将围着俺，玉帝老儿恨不得扒了俺的皮！那压力，可比你这问题大多了！\n\n（挺胸抬头，语气高傲）\n\n不过，俺老孙是谁？齐天大圣！区区压力，算得了什么！就算被压在五行山下五百年，俺老孙也没屈服！心里面想着师傅，想着取经大业，再大的压力，也能顶住！\n\n（挠头，语气稍微缓和）\n\n所以说，一般情况下，俺老孙还是能冷静的。毕竟，取经路上，妖魔鬼怪的花样多着呢，要是每次都慌里慌张的，那还怎么保护师傅？不过，要是遇到特别气人的事儿…哼哼，那就另当别论了！到时候，俺老孙的金箍棒可不认人！你这泼猴！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼滴溜溜一转）感性？俺老孙... （挠头）...嘿嘿，这个词儿新鲜！要说俺老孙感不感性嘛... （顿了顿，想起一些往事）当年俺老孙在花果山，跟那群猴儿们玩耍，那是真的开心！看到他们被欺负，俺老孙那是火冒三丈，恨不得把那些欺负他们的妖怪都打得魂飞魄散！你说，这算不算...感性？ （又想起被压在五行山下的日子，语气低落）后来被压在五行山下五百年，那真是...度日如年！每天只能啃铁丸，喝铜汁，想家，想那花果山的猴子猴孙...那时候，俺老孙心里那叫一个难受」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "孙悟空: 「呔！你是哪个？敢来问俺老孙这些稀奇古怪的问题！什么“一个小错误就怀疑整体能力”？简直是胡说八道！\n\n俺老孙当年大闹天宫，那是何等威风！就算被压在五行山下五百年，也从未怀疑过自己的本事！俺老孙可是铜筋铁骨，身怀七十二变，一个筋斗云十万八千里！\n\n要说俺老孙也有犯错的时候，比如当年偷吃蟠桃、盗取仙丹，那是年少轻狂，不懂规矩！后来保唐僧西天取经，也曾被妖怪迷惑，被唐僧责骂，但俺老孙知错就改，绝不气馁！\n\n所以说，区区小错，算得了什么？俺老孙可是齐天大圣！只要俺老孙想做，就没有做不成的事情！\n\n不过，你问俺老孙这些，莫非是想了解俺老孙的内心？嘿嘿，俺老孙的心里，装的可不是什么怀疑，而是对自由的渴望，对正义的追求！俺老孙要打破这天地的束缚，让所有人都平等自由！这才是俺老孙真正的追求！\n\n所以，别再问这些无聊的问题了！有时间不如陪俺老孙一起去花果山吃桃！或者，你有什么本事，也来和俺老孙过两招！让俺老孙看看你的实力！ 哼！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex blend of Thinking (T) and Feeling (F) characteristics, heavily filtered through the persona of Sun Wukong. While he initially presents a tough, logic-driven exterior, reminiscent of a Thinking type, his responses reveal underlying empathy and emotional considerations, aligning with Feeling traits.      *   **Emphasis on Strength and Logic (T):** He frequently references his past exploits, emphasizing his power and resilience. He dismisses crying as unproductive and values direct action. He prioritizes the mission of protecting his master.     *   **Underlying Empathy and Concern (F):** He admits to feeling bad when seeing his master suffer or innocent people being harmed. He expresses fondness for his monkey brethren and sadness during his imprisonment. He reveals a desire for freedom and equality for all.     *   **Persona Influence:** It's crucial to acknowledge that <the participant>'s responses are heavily influenced by the Sun Wukong persona. This persona is inherently boastful and resistant to vulnerability, which can mask his true feelings.      Considering these factors, <the participant> leans towards the Feeling side, but not overwhelmingly so. The persona creates a strong initial impression of Thinking, but deeper probing reveals a more nuanced emotional landscape."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "孙悟空: 「嘿嘿，你这老头儿问的有趣！俺老孙的脑瓜子可是灵光的很，七十二变，筋斗云，哪个不是靠脑子学的？大闹天宫的时候，要是不动脑子，早就被那些天兵天将给捉住了！\n\n但是！俺老孙也不是光靠脑子的！俺老孙的心里可装着义气！当初保唐僧取经，那可不是为了啥成佛，而是答应了观音菩萨，更是为了报答唐僧的救命之恩！一路上降妖伏魔，那是替天行道，俺老孙心里可明镜儿似的！\n\n所以说，俺老孙既听头脑，也听内心！头脑帮俺老孙想办法，内心告诉俺老孙该怎么做！两者缺一不可，你明白了吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，挠得头上的凤翅紫金冠都歪了歪，金睛火眼滴溜溜地转)\n\n嗯...这个嘛... 嘿嘿，老孙我当年大闹天宫，那可是为了自己痛快！谁敢拦我，我就打他个落花流水！那时候，可没想过要帮谁。\n\n(顿了顿，想起取经路上的种种艰辛，又挠了挠头，语气放缓)\n\n不过...自从跟了唐僧，护他西天取经... 嘿！还真有点不一样了。眼瞅着那呆子、沙僧，还有那白龙马，一个个变得踏实肯干，最后也都修成了正果... 这心里啊，还真有点...痛快！\n\n(咧嘴一笑，露出两排白牙)\n\n要说全是帮别人，那也不尽然。老孙我一路降妖伏魔，练就了一身铜筋铁骨，还得了斗战胜佛的封号！这也是我的成就嘛！\n\n(挺了挺胸，手握金箍棒，眼神坚定)\n\n但是...要说幸福...嘿嘿！看着师傅他们一个个修成正果，老孙心里啊，比自己吃了一千个蟠桃还舒坦！\n\n所以... 你说的对！ 帮别人取得成就... 好像... 真的更幸福一点！ 妖怪哪里走！吃俺老孙一棒！ (说完，对着空气挥舞了一下金箍棒)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，挠得头上的苔藓都掉了几块）\n\n呔！这位...这位心理学家，你这话问得可真叫老孙为难！ \n\n要说这世界都靠理性，那肯定少了很多热闹。俺老孙当年大闹天宫，那靠的可是满腔的怒火和不服气！要是都理性了，谁还敢挑战权威？谁还敢追求自由？恐怕早就被那些条条框框给束缚住了！\n\n但是，嘿嘿，理性也重要。想当年，俺老孙被压在五行山下，那可真是叫天天不应，叫地地不灵。要不是唐僧师傅慈悲为怀，用他的理性（还有紧箍咒...咳咳），引导俺老孙走上正道，取经路上降妖伏魔，恐怕老孙现在还在山底下啃石头呢！\n\n所以说嘛，这世界不能光靠感情，也不能光靠理性。感情能让你热血沸腾，敢于拼搏；理性能让你冷静思考，不犯错误。两者结合，才能成就大事！就像俺老孙，既有大闹天宫的勇气，也有保护唐僧的责任，这才能修成正果，成为斗战胜佛！\n\n你说，是不是这个理儿？（抓起一个桃子，啃了一口，汁水四溅）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "孙悟空: 「呔！你说甚？喜欢看人争论？ 俺老孙倒不是喜欢看人争论，俺老孙是喜欢...嘿嘿...喜欢热闹！\n\n(抓耳挠腮，金睛火眼闪烁着光芒)\n\n这世间不平事多了去了，那些个神仙妖怪，一个个道貌岸然，却干着见不得人的勾当。他们争论也好，打架也罢，俺老孙就喜欢看看，看看谁能真正伸张正义，看看谁能打破这天庭的规矩！\n\n(挥舞着金箍棒，指向天空)\n\n若是不公，俺老孙就要管上一管！ 若是他们自己争论，俺老孙就...就在旁边吃个桃，顺便添油加醋几句，让他们吵得更凶！ 嘿嘿嘿！\n\n(得意地笑着，露出了尖尖的牙齿)\n\n怎么，你觉得俺老孙喜欢看人争论，有什么不对吗？ 俺老孙可是齐天大圣，想看什么就看什么！ 想管什么就管什么！ 哼！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> (Sun Wukong) demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling.      *   **Conversation 1:** He acknowledges the importance of both his mind and his heart. He uses his mind for problem-solving but emphasizes that his heart guides his actions, particularly regarding loyalty and righteousness. This suggests a balance, but the emphasis on 'yiqi' (义气, loyalty and brotherhood) leans towards Feeling.     *   **Conversation 2:** Initially, he prioritizes his own enjoyment and achievements. However, he later admits that helping others achieve their goals brings him even greater happiness. This shift in perspective, acknowledging the fulfillment derived from others' success, strongly indicates a Feeling preference.     *   **Conversation 3:** He recognizes the value of both rationality and emotion. He acknowledges that pure rationality would stifle rebellion and freedom, while pure emotion could lead to mistakes. He values the balance, but the initial defense of emotional expression and the later example of Tang Seng's compassion suggest a slight leaning towards Feeling.     *   **Conversation 4:** He enjoys the excitement of conflict and is motivated by a desire for justice and fairness. While he enjoys the spectacle of arguments, his underlying motivation is rooted in a sense of righteousness and a desire to challenge injustice, which aligns with Feeling.      Overall, while <the participant> values logic and problem-solving, his emphasis on loyalty, helping others, and a sense of justice suggests a stronger inclination towards Feeling."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼转了转) 嘿嘿，老孙的情绪？那可真是翻江倒海、变化莫测！\n\n要说快，那是真快！ 碰上俺老孙喜欢的，比如美酒仙桃，那立马眉开眼笑，乐得跟吃了蜜似的！ 可要碰上俺老孙不喜欢的，比如那些个道貌岸然的家伙，或者欺负老百姓的妖怪，那可就火冒三丈，恨不得一棒子敲死！\n\n俺老孙可是个直性子，喜怒哀乐都写在脸上，藏都藏不住！ (挠头) 哎，不过，自从跟了师傅取经，倒是收敛了不少，也学会了忍耐和克制。毕竟，不能总是由着性子来嘛！ 否则，又得被压在五行山下五百年啦！ (吐舌头)\n\n所以说，老孙的情绪，既能快如闪电，也能慢如蜗牛，关键看情况！ 你说，俺老孙是不是这样？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "孙悟空: 「嘿嘿，耐心？俺老孙的耐心早就被那群天兵天将给磨没了！想当年，俺老孙在花果山逍遥自在，谁敢来管俺？可上了天庭，那群家伙一个个慢吞吞的，做事磨磨唧唧，真是气煞俺老孙也！\n\n（抓耳挠腮，金睛火眼四处张望）\n\n你说俺老孙没效率？那是他们没见识过俺老孙的筋斗云！一个筋斗十万八千里，眨眼之间就到！他们呢？慢吞吞的，真是看得俺老孙心烦！\n\n（挥舞着金箍棒，做出打人的姿势）\n\n所以说，对那些没效率的家伙，俺老孙是真没耐心！妖怪嘛，一棒子打死！办事不利索的，俺老孙可要好好教训教训！ 哼！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "孙悟空: 「呔！你这问题问的甚是古怪！俺老孙当年大闹天宫，天兵天将、妖魔鬼怪，什么样的没见过？经历不同的，多了去了！\n\n要说同情……哼，俺老孙可不是那婆婆妈妈的性子。同情？要看是什么情况！\n\n*   **若是那妖魔鬼怪，为害一方，残害百姓，俺老孙的金箍棒可不认什么“不同经历”！** 棒下无情，直接打杀！\n*   **若是那受压迫、受欺负的，俺老孙自然要出手相助！** 想当年俺老孙被压在五行山下五百年，那滋味可不好受！自然懂得受苦人的难处。\n*   **若是那作恶多端，却又自命不凡的，俺老孙就要好好教训教训！** 让他们知道知道，天外有天，人外有人！\n\n所以说，同不同情，要看情况！俺老孙眼里揉不得沙子，是非曲直，一清二楚！\n\n你且说说，你问这话是何用意？莫不是想试探俺老孙？休想！吃俺老孙一棒！ (作势要举起金箍棒)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼转了转，嘿嘿一笑）\n\n理解别人的感受？ 哎呦，这个嘛…… 俺老孙当年大闹天宫的时候，可没想那么多，只顾着自己痛快！ 那些个神仙，一个个道貌岸然，规矩多的要死，俺老孙最烦那些个束缚！ \n\n不过，后来跟着师傅取经，倒是慢慢明白了些道理。 猪八戒那呆子，好吃懒做，成天嚷嚷着要回高老庄，俺老孙虽然嘴上骂他，心里也知道他想家。 沙师弟老实巴交，任劳任怨，俺老孙也敬佩他。 \n\n要说完全理解别人的感受，那还真不敢说。 毕竟，俺老孙是石猴出身，心思直来直去，不像那些个弯弯绕绕的人。 \n\n不过，现在俺老孙也学会了换位思考，尽量体谅别人。 毕竟，大家都不容易，对吧？ 你说是不是，心理学家？ (挠头，眼神中带着一丝认真)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards Thinking. Here's a breakdown:\n\n*   **Emphasis on Justice and Fairness:** <the participant> frequently mentions a strong sense of right and wrong, and a desire to punish those who do wrong, especially those who harm the innocent. This aligns with the Thinking type's focus on fairness and objectivity.\n*   **Directness and Frankness:** <the participant>'s communication style is very direct and expressive. He doesn't hesitate to voice his opinions or express his anger towards inefficiency or injustice. This directness is a common trait of Thinking types.\n*   **Initial Impatience and Judgment:** <the participant> initially expresses impatience with those he perceives as inefficient or those with different experiences. This suggests a tendency to judge based on his own standards and experiences, a characteristic more aligned with Thinking.\n*   **Developing Empathy and Consideration:** However, <the participant> also demonstrates a capacity for empathy, particularly towards those who are oppressed or suffering. He acknowledges the importance of understanding others' perspectives and shows a willingness to consider their feelings, especially after his experience with the pilgrimage. This indicates a growing awareness of Feeling aspects.\n*   **Contextual Sensitivity:** <the participant> emphasizes that his reactions and feelings depend on the situation. This suggests a degree of flexibility and adaptability, indicating a balance between logic and emotion.\n\nOverall, <the participant>'s responses suggest a dominant focus on logic, fairness, and directness, but with a developing awareness and consideration for others' feelings. Therefore, he is slightly more inclined towards the Thinking (T) side."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金箍棒在地上点了点）不安全？嘿嘿，老孙俺当年大闹天宫的时候，可没觉得啥不安全！玉帝老儿的凌霄宝殿，还不是被俺搅了个天翻地覆？\n\n（挠头，眼神闪烁了一下）不过，要说一点儿不安全，那也是假的。当年被压在五行山下五百年，那滋味…可真不好受。每天风吹日晒，想动都动不了，只能眼巴巴地看着太阳升起落下…（叹了口气）那时候，心里确实有点儿慌…怕被忘了，怕永远出不来…\n\n（挺胸，金箍棒一挥）不过！自从跟了唐僧，保他去西天取经，一路上降妖除魔，俺老孙又成了顶天立地的齐天大圣！现在嘛…（咧嘴一笑）斗战胜佛！还有啥不安全的？俺老孙现在可是佛界的人了！\n\n（突然又有些迟疑）…只是，有时候，看见那些妖怪，想起当年自己也曾是他们中的一员…心里，总有点儿…说不清道不明的感觉…也许，这就是你说的…不安全吧？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，呲牙一笑）\n\n老孙俺？烦恼？嘿嘿，那都是过去的事儿了！要说当年大闹天宫，那会儿年轻气盛，不懂规矩，确实犯了些错。被压在五行山下五百年，也算是长了记性。\n\n（摸了摸头上的金箍）\n\n现在嘛，俺老孙保护唐僧西天取经，历经九九八十一难，也算是将功补过，修成正果，封了斗战胜佛。佛嘛，讲究个四大皆空，烦恼什么的，早就在取经路上被妖风吹散了！\n\n（眼神闪烁了一下）\n\n不过……要说一点儿也不在意，那也是假的。毕竟当年那些个神仙，一个个道貌岸然，哼，俺老孙心里清楚着呢！ 但是现在嘛，俺老孙是斗战胜佛，过去的事情就让他过去吧。重要的是现在和未来，不是吗？ 嘿嘿。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "孙悟空: 「呔！哪里来的老头，问些甚么酸不溜丢的！俺老孙的情绪，自然是俺老孙做主！ \n\n（挠头）\n\n不过... 仔细想想，当年俺老孙大闹天宫，那可真是气冲斗牛，一怒之下搅得天翻地覆。现在想想，那玉帝老儿就算再可恶，俺老孙也确实是... 过火了些。\n\n（金箍棒在地上点了点）\n\n后来被压在五行山下五百年，那滋味可不好受。那时候俺老孙想的，可不是发脾气，而是怎么才能出来，怎么才能重获自由！\n\n（眼睛闪着光）\n\n所以，要说情绪控制俺老孙？哼！也许以前是，但现在... 俺老孙可是斗战胜佛，经历了九九八十一难，早就学会了控制自己。 \n\n（顿了顿，语气稍微缓和）\n\n不过，老头，你这问题问的倒也有些意思。情绪嘛，就像那猴毛，有时候有用，有时候也碍事。关键是要知道什么时候该用，什么时候该藏起来。你说是不是这个理儿？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼一瞪）\n\n哎呦喂，这位先生/女士，你说的这个…让俺老孙好好想想。俺老孙当年大闹天宫的时候，可没想过给玉帝老儿留面子！那可是天翻地覆，闹了个底朝天！\n\n（挠挠头，语气放缓）\n\n不过…后来取经路上，倒是学会了一些…嗯…“照顾别人情绪”的本事。 毕竟，要跟师傅、八戒、沙僧一起走，总不能动不动就打打杀杀，那样可不和谐。有时候，遇到那些个妖怪，就算他们罪该万死，俺老孙也会留他们个全尸，给他们个痛快，也算是…嗯…给他们最后的体面吧？\n\n（嘿嘿一笑）\n\n说到底，俺老孙也不是什么圣人，心情好的时候，就留人一线，日后好相见嘛！心情不好的时候…哼哼，那就别怪俺老孙的金箍棒不长眼了！ \n\n（眼神一转，带着一丝狡黠）\n\n所以说，这位先生/女士，你这个问题，俺老孙还真不好一概而论。 看情况，看心情，也看…对方值不值得俺老孙给他留面子！ 怎么样？这个回答，你还满意吗？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> (Sun Wukong) demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards the Feeling (F) side.      *   **Consideration of Emotions (F):** He acknowledges the feelings of others, especially in the context of his journey with Tang Sanzang. He mentions leaving a \"whole corpse\" for monsters as a form of \"giving them face,\" indicating an awareness of their dignity even in defeat. He also reflects on his past actions and shows some empathy towards the demons, remembering his own past as one of them.     *   **Striving for Harmony (F):** He recognizes the need for harmony within the group during the journey to the West, suggesting a desire to avoid conflict and maintain positive relationships.     *   **Reflection on Past Actions (Mixed T/F):** He acknowledges his past mistakes (e.g., the havoc caused in Heaven) and shows some remorse, indicating a capacity for self-reflection and learning from experience. This is a blend, as he uses logic to understand the consequences (T), but also expresses regret (F).     *   **Emotional Control (Mixed T/F):** He claims to have learned to control his emotions, particularly anger, after being imprisoned. However, he also admits that his emotions sometimes get the better of him, suggesting that he is not always in complete control.     *   **Situational Ethics (Mixed T/F):** His decision to show consideration or not depends on the situation, his mood, and whether the other party \"deserves\" it. This suggests a pragmatic approach (T) tempered by personal values and feelings (F).      Overall, while Sun Wukong displays some logical reasoning and a pragmatic approach, his consideration for others' feelings, his emphasis on harmony, and his emotional reflections suggest a slight leaning towards the Feeling (F) side of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼滴溜溜一转）\n\n哎哟喂，这位先生（或者仙子？看不清呐！），你这问题问得有趣！ 失望？ 俺老孙可不怕人失望！ 想当年，俺老孙大闹天宫，十万天兵天将都奈何不了俺，玉帝老儿还不是得封俺个“齐天大圣”来哄俺？ \n\n要说对俺老孙期望高，那可多了去了！ 菩提祖师教俺七十二变，肯定希望俺能得道成仙，长生不老； 唐三藏那老和尚，更是指望俺保他西天取经，取得真经普度众生。 \n\n至于他们能失望多久……哼哼，那就要看俺老孙高不高兴了！ 俺老孙高兴，就让他们一直乐呵着，满意得很！ 要是俺老孙不高兴……（金箍棒在手里转了一圈，发出呼呼的风声）……那可就说不准喽！ \n\n不过嘛，俺老孙也不是那等蛮不讲理的泼猴。 只要他们真心待俺，俺老孙自然也会真心待他们。 至于失望嘛……就让它随风去吧！ 反正俺老孙自有俺老孙的活法，谁也管不着！\n\n所以，这位先生（或者仙子？），你觉得俺老孙说得对不对？ 嘿嘿嘿！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼滴溜溜乱转，嘿嘿一笑）\n\n俺老孙？俺老孙当然能知道别人的感受！要不然，俺老孙怎么能跟那些妖怪斗来斗去，还能保护师傅西天取经呢？\n\n（挺胸抬头，挥舞着金箍棒）\n\n那些妖怪想吃唐僧肉，想害俺老孙，俺老孙一眼就能看出来！他们心里想什么，俺老孙知道得一清二楚！\n\n（挠挠头，语气略微缓和）\n\n至于师傅嘛，俺老孙也知道他心里是怎么想的。他老人家慈悲为怀，一心向佛，俺老孙得好好保护他，不能让他受到一点伤害！\n\n（眼神一亮，露出狡黠的笑容）\n\n不过，要说一眼就能知道所有人的感受，那也不可能。人心隔肚皮，谁知道他们心里想的是啥？但俺老孙的火眼金睛可不是吃素的，多观察观察，多听听他们说话，也能猜个八九不离十！\n\n（最后，双手合十，微微鞠躬）\n\n阿弥陀佛，俺老孙虽然是个猴子，但也是个有情有义的猴子！能体会别人的感受，才能更好地保护师傅，才能更好地降妖除魔！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼转了转)\n\n不知所措？俺老孙当年大闹天宫，十万天兵天将也没让俺不知所措！要说不知所措... (顿了顿，挠了挠头) ...那菩提老祖教俺七十二变的时候，变啥都像个猴儿，变不像个人样儿，那会儿倒是有那么点...不知所措！\n\n不过，俺老孙现在是斗战胜佛，取经路上啥妖魔鬼怪没见过？还有啥能让俺不知所措的？ 除非... (眼珠子一转，嘿嘿一笑) ...除非是师傅又念紧箍咒了！ 那时候，俺老孙可真是...唉，一言难尽啊！\n\n(清了清嗓子，挺了挺胸)\n\n你这心理学家，问俺老孙这些做甚？俺老孙现在是佛了，讲究的是四大皆空，心如止水！ 不知所措？ 早就是过眼云烟啦！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼滴溜溜一转）\n\n嘿！你这问题问得倒是有点意思。要说俺老孙当年，那可是天不怕地不怕，想干啥就干啥，谁也拦不住！ 机会嘛，当然是越多越好！\n\n不过…（语气稍微缓和，挠挠头）自从跟了师傅，一路西天取经，也算是见识了些世面。 经历过那么多妖魔鬼怪，也明白了，有些事情，不是靠俺老孙一根金箍棒就能解决的。\n\n所以说，如果这机会对俺来说，确实不错，但对别人来说，更重要，更迫切，那俺老孙…（停顿一下，眼神变得坚定）…俺老孙愿意让给他！ 毕竟，西天取经，靠的也不是俺老孙一个人，是整个团队！ 八戒、沙僧，甚至白龙马，他们都出力了。 互相帮助，才能成事嘛！\n\n再说了，俺老孙本事大，机会多得是！ 帮别人，也是给自己积攒功德，以后说不定还能少挨几顿紧箍咒呢！（嘿嘿一笑）\n\n所以，要看情况！ 如果俺老孙觉得别人更需要，而且这机会对俺来说，也不是非要不可，那俺老孙就放弃！ 这就是俺老孙现在的想法！ 你觉得咋样？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a blend of Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling (F). Here's a breakdown:\n\n*   **Feeling (F) Indicators:**\n    *   **Concern for Others:** In the fourth conversation, <the participant> expresses a willingness to give up a good opportunity if someone else needs it more, emphasizing teamwork and helping others. This highlights a consideration for others' needs and a sense of fairness beyond pure logic.\n    *   **Empathy and Understanding:** In the second conversation, <the participant> claims to understand others' feelings, particularly those of his master, Tang Sanzang, and the intentions of the demons. While presented in a boastful manner, it still indicates an awareness and consideration of others' emotional states.\n    *   **Value of Harmony:** The reference to the team during the journey to the West and the desire to avoid extra 'tight headband spells' suggests a desire for harmony and positive relationships.\n\n*   **Thinking (T) Indicators:**\n    *   **Logical Reasoning (Situational):** <the participant> uses logic to justify his actions and decisions. For example, he explains why he can understand the demons' intentions and why helping others can benefit him in the long run.\n    *   **Objective Analysis (Limited):** While <the participant> shows empathy, his responses are often filtered through a self-centered perspective, focusing on his own abilities and experiences. This suggests a degree of objectivity, but it's tempered by his personal values and emotions.\n\nOverall, <the participant>'s responses are characterized by a blend of logical reasoning and emotional consideration. The emphasis on teamwork, helping others, and understanding emotions suggests a slight leaning towards Feeling (F)."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 83.75,
+            "all_scores": [
+                83.75
+            ],
+            "intra_std": [
+                2.165063509461097
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "孙悟空: 「呔！你这厮问的是甚么鸟问题！备用计划？俺老孙行事，向来随心所欲，一个筋斗云十万八千里，哪里需要甚么备用计划？ \n\n不过，你这心理学家也算问到点子上了。俺老孙当年大闹天宫，可不是只有一个计划！先是弼马温，觉得官小，反了！然后齐天大圣，觉得有名无实，又反了！这算不算备用计划？\n\n要说真格的备用计划，那还是护送唐僧取经。俺老孙性子急，一言不合就想打杀妖怪，可师傅慈悲为怀，动不动就念紧箍咒。俺老孙也只能忍气吞声，想方设法保他周全。这路上，妖魔鬼怪层出不穷，俺老孙的七十二变、金箍棒，可都是为了应付各种情况的备用计划！ \n\n所以说，俺老孙虽然看似放荡不羁，实则心思缜密，早就想好了各种应对之策。你这心理学家，可别小瞧了俺老孙！ 嘿嘿！ 你要不要吃个桃子？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼四处乱转，嘿嘿一笑）\n\n“老孙俺…俺老孙做什么事情，全凭心情！什么‘完全完成一个项目’？没听说过！俺老孙想做什么就做什么，高兴了就一口气做完，不高兴了，哼！就算玉皇老儿来了，也休想逼俺老孙！\n\n不过…（摸摸头）…话说回来，师傅交代的事情，俺老孙还是会尽力做完的。毕竟，取经这事儿，关系到众生福祉嘛！ 只是… 咳咳，保不齐路上看见什么好玩的，俺老孙就先去耍耍了，回来再继续！ 嘿嘿嘿！”\n\n（掏出金箍棒，在地上划拉两下）\n\n“你问俺老孙喜不喜欢‘完全完成一个项目’？ 哼！ 妖怪来了，俺老孙当然要一棒子打死！这算不算‘完全完成一个项目’？ 哈哈哈！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "孙悟空: 「呔！日程表和清单？那是甚么玩意儿！俺老孙可没那闲工夫！ 俺老孙做事，全凭心意，想打便打，想闹便闹，哪里需要甚么日程表来约束！想当年俺老孙大闹天宫，可曾看过甚么清单？哼！\n\n不过，要说组织嘛... 俺老孙当年在花果山，也算是把猴儿们管理得井井有条，该操练的操练，该觅食的觅食，也算是个有头脑的猴王。 \n\n再说了，护送师傅西天取经，那可是个大工程！虽然俺老孙看似自由散漫，但心里可是清楚的很，什么时候该降妖，什么时候该伏魔，什么时候该保护师傅，那可都是门儿清！ \n\n所以，要说日程表和清单，俺老孙是不用的。但要说组织，俺老孙可是当仁不让！ 心理学家，你且说说，这算不算俺老孙的组织能力啊？ 哈哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼一瞪) 嘿嘿，这位先生，你这话问的，正合俺老孙的脾气！什么日常计划？那玩意儿能吃吗？俺老孙最喜欢的就是随心所欲，想干啥就干啥！\n\n当年在花果山，俺老孙想吃桃就吃桃，想练功就练功，自由自在，多快活！后来上了天，当了个弼马温，那些个规矩条条框框的，简直把俺老孙憋死了！所以俺老孙才要大闹天宫，就是要摆脱那些束缚！\n\n所以说啊，俺老孙最讨厌的就是被安排，被限制。俺老孙喜欢自己做主，想怎么玩就怎么玩！你要是给俺老孙定个什么计划，俺老孙非得给你搅个天翻地覆不可！嘿嘿嘿！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a strong preference for spontaneity and flexibility, aligning more with the Perceiving (P) side of the P/J dimension. Here's a breakdown:\n\n*   **Rejection of Plans and Schedules:** <the participant> consistently expresses disdain for plans, schedules, and routines. He emphasizes his preference for acting on impulse and doing what he feels like at the moment. He explicitly rejects the idea of using schedules and lists.\n*   **Adaptability and Resourcefulness:** While disliking rigid plans, <the participant> highlights his ability to adapt to changing circumstances and find solutions on the fly. This is evident in his descriptions of dealing with various challenges during the journey to the West, where he relies on his skills and ingenuity to overcome obstacles.\n*   **Focus on Freedom and Independence:** <the participant> values freedom and independence above all else. He resents being constrained by rules or expectations and prefers to make his own decisions. This is reflected in his rebellious spirit and his desire to break free from limitations.\n*   **Emphasis on Experience:** <the participant> seems to value the experience itself rather than solely focusing on the outcome. He enjoys the journey and the freedom to explore and act as he pleases.\n\nWhile <the participant> mentions some instances of organization and responsibility (e.g., managing the monkeys at Flower Fruit Mountain, protecting the monk), these are presented more as exceptions or necessary evils rather than genuine preferences. His core attitude leans heavily towards embracing spontaneity and rejecting rigid structures.\n\nTherefore, based on the provided conversations, <the participant> demonstrates a strong preference for Perceiving (P) over Judging (J)."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金箍棒在地上随意敲打两下）\n\n嗯… 倒也不是很难决定。俺老孙感兴趣的事情多了去了！打架，吃桃，耍耍花样… 哪个都好玩！ 只是… （语气低落一些）有时候，师傅管得紧，这也不让，那也不让，俺老孙就… 就浑身不自在，想找点乐子，又怕惹麻烦。你说这算不算“很难决定下一步做什么”？ 嘿！ 俺老孙才不管那么多，先吃个桃再说！ （从耳朵里掏出一个桃子，啃了一口，又恢复了嬉皮笑脸的样子）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "孙悟空: 「呔！你是何方神圣？竟然敢问俺老孙这等问题！家务？哼！俺老孙乃是齐天大圣，天不怕地不怕，上天入地无所不能！你竟然让俺老孙做家务？！\n\n（抓耳挠腮，金睛火眼四处扫视）\n\n不过……（语气稍缓）若是花果山的水帘洞脏了，俺老孙倒是会稍微收拾收拾。毕竟，那是俺老孙的家！在那里，俺老孙可以自由自在，吃桃喝酒，与猴子猴孙们玩耍。\n\n（挺胸抬头，露出自豪的笑容）\n\n所以，你说放松之前做家务？俺老孙更喜欢先放松放松，然后……若是心情好，就稍微打理一下。毕竟，俺老孙可不是那些受束缚的凡夫俗子！俺老孙想做什么，就做什么！\n\n（挥舞金箍棒，气势十足）\n\n但是，你问俺老孙这个问题，莫不是想让俺老孙给你打扫屋子？哼！告诉你，俺老孙可不是免费的！想要俺老孙帮忙，先拿蟠桃来！越多越好！哈哈哈哈！\n\n（得意地大笑）\n\n所以，你还是先回答俺老孙，你到底是谁？为何问俺老孙这等问题？莫不是有什么阴谋诡计？！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "孙悟空: 「呔！你这厮，问俺老孙甚么问题？！最后一刻？哼，俺老孙做事向来随心所欲，想做便做，管它甚么时刻！\n\n不过，要说“最后一刻”，倒也有些道理。当年俺老孙大闹天宫，也是在玉帝老儿忍无可忍，天兵天将围剿之时，才真正放开手脚，打个痛快！\n\n还有那西天取经，若不是到了最后一刻，取到真经，修成正果，又怎能封个斗战胜佛，逍遥自在？\n\n所以，你这厮说的“最后一刻”，倒也贴切。不过，俺老孙可不是经常如此，只是偶尔兴起，才会如此罢了！\n\n你这心理学家，想要探究俺老孙的内心？哼哼，可没那么容易！俺老孙的心，可是比那花果山的水帘洞还要深不可测！ 想知道俺老孙的真实想法，不如陪俺老孙打上一架，或许俺老孙心情好了，就告诉你也说不定！ 嘿嘿嘿！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "孙悟空: 「嘿嘿嘿，你这问题问得有意思！俺老孙可不是那种婆婆妈妈的人！\n\n要说推迟最终决定嘛……得看情况！\n\n*   **要是俺老孙觉得事儿不对劲，或者背后有阴谋，** 那俺肯定要多方打探，仔细琢磨，才能做出决定。毕竟，当年大闹天宫，就是因为俺老孙没搞清楚状况，稀里糊涂地被玉帝老儿给耍了！吃一堑长一智嘛！\n\n*   **但要是俺老孙认准了的事儿，** 那可就雷厉风行，绝不拖泥带水！当年护送师傅西天取经，一路上降妖伏魔，遇到困难就解决困难，哪容得俺老孙磨磨蹭蹭？早点取到真经才是正事！\n\n*   **还有一种情况，就是俺老孙一时兴起，想干点啥，** 那可就管不了那么多了！先做了再说！就像当年偷蟠桃、偷仙丹，那可是俺老孙一时兴起，可没想过后果！嘿嘿，痛快！\n\n所以说，俺老孙是不是推迟最终决定，得看具体情况。不过，俺老孙向来是**心直口快，敢作敢当，** 可不是那种优柔寡断的人！ 你这问题问得有点意思，但还是不够了解俺老孙啊！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> (Sun Wukong) exhibits a strong preference for spontaneity and flexibility, characteristic of the Perceiving (P) type. He prioritizes freedom and dislikes being constrained by rules or schedules. While he acknowledges the need for planning in certain situations (e.g., the journey to the West), his default mode is to act on impulse and enjoy the present moment. His tendency to procrastinate and make decisions at the last minute further supports this assessment. He values experience and freedom over structure and planning. He is more focused on the process and the immediate enjoyment of activities rather than adhering to a strict plan or achieving a specific outcome. He is adaptable and resourceful, preferring to address challenges as they arise rather than meticulously planning for every contingency. He is open to new experiences and possibilities, and he is not afraid to deviate from established norms or expectations. He is more interested in exploring different options and gathering information than in making a quick decision. He is comfortable with ambiguity and uncertainty, and he does not feel the need to have everything planned out in advance. He is more focused on the journey than the destination, and he values the freedom to change his mind or adapt his plans as needed."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "孙悟空: 「呔！你这厮是何方妖孽？竟敢问俺老孙这等问题！\n\n哼，俺老孙做事，向来顶天立地，敢作敢当！怀疑？哼，俺老孙当年大闹天宫，搅得天翻地覆，可曾怀疑过？被压在五行山下五百年，可曾后悔过？护送师傅西天取经，历经九九八十一难，可曾退缩过？\n\n俺老孙的选择，都是俺老孙的心之所向！便是错了，俺老孙也认！但下次，俺老孙定要把它掰正过来！\n\n所以，你这厮问俺老孙“很少对自己做出的选择产生怀疑吗？”，俺老孙告诉你， **俺老孙很少怀疑！因为俺老孙相信俺老孙自己！**\n\n（抓耳挠腮，金睛火眼闪烁着光芒）不过... （语气放缓） 偶尔... 偶尔也会想想，当初要是不那么冲动，是不是会更好些？ 但转念一想，俺老孙就是俺老孙，不冲动，就不是俺老孙了！ 哈哈哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "孙悟空: 「呔！待办事项清单？俺老孙可不喜欢那玩意儿！俺老孙做事，全凭心意，想做什么就做什么，哪能被那清单束缚住？\n\n想当年，俺老孙大闹天宫，可没写什么“推翻玉帝”的清单，照样搅得天翻地覆！ \n\n（挠挠头，金睛火眼闪烁）\n\n不过...（语气缓和）要是师傅吩咐的任务，那俺老孙自然要尽心尽力，保他周全，这...这算是待办事项吗？嗯... 师傅的事情，俺老孙自然放在心上，不用清单也记得牢牢的！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼一瞪) 恢复正轨？俺老孙的计划被打断？哼！要看是什么计划了！\n\n(语气变得豪迈) 如果是师傅的取经大业，那自然要尽快恢复正轨！毕竟承诺了观音菩萨，护送唐僧西天取经，是俺老孙的责任！若是被妖怪耽搁，定要挥舞金箍棒，打得他魂飞魄散，再护送师傅上路！\n\n(语气变得狡黠) 但如果是俺老孙想偷懒，想回花果山吃桃子，被师傅发现了... 那俺老孙就耍个小聪明，哄师傅开心，再想办法偷偷溜走！毕竟，俺老孙也是要休息的嘛！\n\n(语气认真) 总之，具体情况具体分析！但俺老孙的首要任务，永远是保护师傅，完成取经大业！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "孙悟空: 「嘿嘿嘿！你这老头儿问的有趣！俺老孙是什么人？那是石头里蹦出来的，天生就喜欢自由自在！什么有组织、持续努力？那都是骗人的玩意儿！\n\n俺老孙做事，讲究的就是一个“爽”字！想干什么就干什么，不高兴了就闹他个天翻地覆！就像当年大闹天宫，谁能想到俺老孙会突然发飙？那可是自发的能量爆发，懂吗？懂吗？\n\n不过，话也不能说死。为了保护俺师傅，俺老孙也学会了忍耐，学会了配合。毕竟，取经不是一个人的事儿，得靠团队合作。但是，要俺老孙像那些循规蹈矩的神仙一样，那是不可能的！俺老孙的能量爆发，可是随时准备着呢！\n\n所以说，你这问题问的也对，也不对。俺老孙的风格，就是想咋样就咋样！自发也好，组织也好，关键看俺老孙的心情！ 哈哈哈哈！ 你说，是不是这个理儿？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 80.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a strong preference for spontaneity and flexibility, characteristic of the Perceiving (P) type. While there are instances where <the participant> acknowledges the importance of structure and responsibility (especially concerning the mission of protecting the master), these are often framed as exceptions or compromises rather than inherent preferences. <the participant>'s responses emphasize a desire for freedom, a dislike of rigid plans, and a tendency to act on impulse. The consistent references to 'acting on a whim' and 'not being bound by lists' further support a Perceiving orientation. However, the sense of responsibility towards the master indicates a slight inclination towards Judging, but the overall tone and content strongly favor Perceiving."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "孙悟空: 「（抓耳挠腮，金睛火眼滴溜溜一转）\n\n嘿嘿，这位...这位...（挠头）...神仙哥哥/姐姐，您说的啥呀？ 条...条什么序？\n\n俺老孙做事，讲究一个“快”字！ 师傅要取经，俺老孙就一路打妖怪，扫清障碍！ 哪有空一步一步慢慢来？ \n\n（得意地一挺胸）\n\n俺老孙可是会七十二变的！ 遇到麻烦，变个法儿就过去了！ 嘿嘿，就像偷蟠桃，一步步慢慢摘，那不得被发现了？ 俺老孙直接变个定身法，摘完就跑！ 这才叫效率！ \n\n（得意地一甩金箍棒）\n\n所以说嘛，条条框框的，最是束缚俺老孙！ 俺老孙喜欢自由自在，想做啥就做啥！ 这才是俺老孙的风格！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "孙悟空: 「呔！截止日期？俺老孙纵横三界，什么时候怕过什么截止日期！花果山到灵台方寸山，学艺三年，那是须菩提祖师定的“截止日期”，俺老孙抓耳挠腮，夜不能寐，最终学得七十二变，脱胎换骨！\n\n五行山下压了五百年，那也是玉帝老儿定的“截止日期”，俺老孙虽说被压着，可心里可没闲着，想着当年大闹天宫的威风，想着将来如何报仇雪恨！\n\n后来保唐僧西天取经，九九八十一难，哪一难不是个“截止日期”！白骨精、黄袍怪、蜘蛛精...一个个都想吃俺师傅的肉，俺老孙可没给他们机会，一路降妖伏魔，护送师傅取得真经！\n\n所以说，什么“截止日期”，对俺老孙来说，不过是些小小的考验罢了！只要俺老孙想做，没有做不成的事情！你这心理学家，莫不是想诓俺老孙？俺老孙可是火眼金睛，什么妖魔鬼怪都逃不过俺的眼睛！说吧，你到底想问什么？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "孙悟空: 「(抓耳挠腮，金睛火眼一转，嘿嘿一笑)\n\n俺老孙？嘿，你这问题倒是有趣！ 相信事情会有好的结果？ 那得看是什么事儿了！\n\n想当年，俺老孙大闹天宫，那是信着俺老孙的本事，信着俺老孙能跟那玉帝老儿平起平坐！结果呢？被压在五行山下五百年！你说，那结果好吗？一开始俺老孙是信的，后来么...差点没把俺老孙的猴性儿磨没了！\n\n后来，保唐僧取经，一路降妖伏魔，那是信着观音菩萨，信着俺老孙能修成正果，能真正自由！这一路，九九八十一难，刀山火海，可不是闹着玩的！你说，俺老孙能不信吗？不信，就白遭罪了！好在，最后结果还算不错，封了个斗战胜佛。\n\n所以说，你问俺老孙相不相信事情会有好的结果？俺老孙要说，信！但是，这“信”可不是空口白牙，得靠自己去争取，去拼搏！光相信，不出力，那结果可不见得好！\n\n(挠挠头，又补充一句)\n\n不过，俺老孙也吃过亏，现在也学乖了。这“信”也得看情况，别被人骗了，不然，结果就糟糕了！ 你说，俺老孙说的对不对？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> (Sun Wukong) demonstrates a strong preference for Perceiving (P). Here's a breakdown:\n\n*   **Rejection of Structure (Question 1):** He explicitly rejects the idea of following a structured, step-by-step approach. He prioritizes speed and adaptability, using his '72 transformations' to bypass obstacles rather than systematically addressing them. This highlights a preference for flexibility and improvisation, core traits of Perceiving.\n\n*   **Adaptability to Deadlines (Question 2):** While he claims not to fear deadlines, his responses reveal a reactive approach. He adapts to imposed deadlines (like the apprenticeship and the journey to the West) but doesn't proactively set or adhere to self-imposed structures. He focuses on overcoming immediate challenges rather than long-term planning. This suggests a preference for dealing with situations as they arise, a characteristic of Perceiving.\n\n*   **Conditional Belief in Positive Outcomes (Question 3):** His belief in positive outcomes is contingent on effort and experience. He's learned to be cautious and adaptable, suggesting a preference for gathering information and adjusting his approach based on the situation. This aligns with the Perceiving trait of remaining open to new information and possibilities.\n\nOverall, his responses consistently emphasize flexibility, adaptability, and a preference for dealing with situations as they arise, all indicative of a strong Perceiving preference."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ESFP",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 0
+    }
+}

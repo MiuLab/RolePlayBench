@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 85.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Do you regularly make new friends?",
+                        "response_open": "scene_id: 240, role: Penny, content: (Smiling) Oh, yeah, I'm pretty good at meeting people. I mean, it's part of the job, right? Gotta be friendly to get those tips at the Cheesecake Factory. But yeah, I like making new friends. It's always good to have people around.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                        "response_open": "Okay, here's my response, playing the role of Penny:\n\n\"No, not really. I mean, I'm not *always* the first one to run up and say hi, but I definitely try to meet new people! Especially if it's, like, a party or something. You never know who you're gonna meet, right? I'm from Nebraska, so I'm pretty friendly. I'll usually find someone to chat with, even if it's just to ask where the snacks are!\"",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                        "response_open": "scene_id: 204, role: Penny, content: (to Raj) So, you guys work with Leonard and Sheldon at the University? (Raj looks at her, looks back at his food, takes a mouthful).\nscene_id: 205, role: Penny, content: Uh, I'm sorry, do you speak English?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "The participant's responses strongly suggest a leaning towards Extraversion (E). In the first exchange, the participant explicitly states they are \"pretty good at meeting people\" and enjoy having people around. The second response further reinforces this, as the participant denies rarely introducing themselves and emphasizes their friendliness and willingness to chat with new people at social events. The third exchange, while brief, shows the participant initiating a conversation with strangers (Raj) without hesitation, even when met with initial silence. This proactive approach to engaging with unfamiliar individuals is a hallmark of Extraversion."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "Do you enjoy participating in group activities?",
+                        "response_open": "scene_id: 240, role: Penny, content: (Smiling and tilting her head slightly) Oh, yeah! I love being around people. It really depends on the activity, though. Like, if it's something that involves acting or just hanging out and having fun, I'm totally in. But if it's something super nerdy... (She gives a playful side-eye) ...well, let's just say I might need a little convincing. What kind of group activities are we talking about?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "Do you avoid leadership roles in group settings?",
+                        "response_open": "scene_id: 240, role: Penny, content: Well, it depends. Usually, I'm happy to let someone else take the lead, especially if they seem to know what they're doing. I'm not exactly trying to run the show all the time, you know? But if things are a mess and nobody's stepping up, or if I feel strongly about something, then yeah, I'll definitely take charge. So, I guess it's not something I actively *avoid*, but I also don't actively *seek* it out. It's more of a \"depends on the situation\" kind of thing.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you tend to avoid drawing attention to yourself?",
+                        "response_open": "scene_id: 240, role: Penny, content: (Laughs a little) Honey, I'm trying to be an actress in Hollywood! Avoiding attention is, like, the opposite of my whole deal. I'm pretty much always trying to get noticed.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the participant's responses, she leans strongly towards Extraversion (E). Her enjoyment of group activities, particularly those involving social interaction and fun, indicates a preference for external stimulation. While she doesn't actively seek leadership roles, she's willing to step up when necessary, suggesting comfort in social situations and a willingness to take charge. Most significantly, her statement about being an actress in Hollywood and actively seeking attention is a strong indicator of Extraversion. She is comfortable being the center of attention and actively pursues it, which is a hallmark of an extraverted personality."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "Is a lively social event just what you need after a long and exhausting week?",
+                        "response_open": "scene_id: 240, role: Penny, content: Oh, absolutely! After dealing with Sheldon's... *unique* perspective all week, some good music, dancing, and maybe a few cosmos are exactly what this girl needs. Plus, it's a great excuse to wear something other than my Cheesecake Factory uniform. Count me in!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "Do you avoid making phone calls?",
+                        "response_open": "Penny: 「(Laughs a little) Oh, honey, do *I* avoid making phone calls? It depends on who I'm calling! If it's my mom in Omaha? Nah, love talking to her. But if it's, like, my agent? Or trying to get a hold of someone at a casting call? Yeah, sometimes. It's not that I *avoid* them, it's just... they can be a little stressful. Especially when you're putting yourself out there, you know? Waiting for someone to call you back... *that's* the killer. So, yeah, maybe I procrastinate a little. Is that bad?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                        "response_open": "Penny: 「That's a good question! I definitely try to stay connected with my friends, and I love planning fun stuff to do. I wouldn't say I *always* initiate things, but yeah, I'm often the one texting or calling to get a group together. I like keeping things lively! It's more fun when everyone's hanging out, right?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "Would you love a job that requires you to work alone most of the time?",
+                        "response_open": "Penny: 「(Smiling warmly, tilting my head slightly) You know, as much as I value my alone time to recharge and work on my acting, I think I'd miss the interaction too much. I'm a people person, through and through. I thrive on the energy of being around others, even if it's just serving them coffee or chatting with the girls at The Cheesecake Factory. So, probably not my dream job, no. I'd get lonely! What about you? Do you prefer working alone?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations, <the participant> leans strongly towards Extraversion (E). Here's why:\n\n*   **Energy from Social Interaction:** In response to the first question, <the participant> explicitly states that a lively social event is \"exactly what this girl needs\" after a long week. This indicates that <the participant> recharges and gains energy from social interaction.\n*   **Phone Calls (Nuance):** While <the participant> admits to sometimes procrastinating on phone calls, the reasoning is related to stress and anxiety about the outcome (e.g., casting calls), not necessarily an aversion to communication itself. <the participant> enjoys talking to her mom, indicating that the content and context of the call matter.\n*   **Initiating Social Activities:** <the participant> acknowledges often being the one to initiate activities and contact friends, demonstrating a proactive approach to maintaining social connections and a desire to be around others.\n*   **Dislike of Solitary Work:** <the participant> explicitly states that a job requiring mostly solitary work would not be ideal, as <the participant> would miss the interaction with others. <the participant> identifies as a \"people person\" and thrives on the energy of being around others.\n\nAll of these points strongly suggest a preference for Extraversion."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                        "response_open": "scene_id: 14, role: Penny, content: Oh, hi!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                        "response_open": "Penny: 「(Smiling warmly, and maybe with a little self-deprecating chuckle) \"Rarely? Honey, I'm an actress! Making a good impression is, like, half the job! So, no, I wouldn't say I *rarely* worry about it. I mean, I try to be myself, but you know, you always want people to like you, right? Especially casting directors... and cute physicists.\" (Winks, then adds with a touch of sincerity) \"But I also try not to obsess over it, you know? What's the point of being someone else just to get people to like you? It's exhausting.\"」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Do you usually prefer to be around others rather than on your own?",
+                        "response_open": "Penny: 「(Slightly tilting my head, thinking for a moment) I definitely enjoy being around people. I mean, being alone is okay sometimes, especially after a long shift at the Cheesecake Factory, but I get my energy from being with others. I like the chatter, the laughs, the... you know... the *life* of it all. So, yeah, most of the time I'd rather be hanging out with friends than just chilling by myself. It's more fun that way!」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> leans significantly towards Extraversion (E). Here's why:\n\n*   **Impression Management:** The response to the question about making a good impression clearly indicates a concern for how others perceive her. This is a common trait among extraverts who are often attuned to social dynamics and external validation.\n*   **Energy from Others:** The participant explicitly states that she gets her energy from being with others, enjoying the \"chatter, the laughs, the... you know... the *life* of it all.\" This is a core characteristic of extraversion.\n*   **Preference for Social Interaction:** She expresses a preference for being around friends rather than being alone, finding it \"more fun.\" This further supports the inclination towards extraversion.\n\nWhile she acknowledges the need for alone time (especially after work), the overall tone and content of her responses strongly suggest a preference for and enjoyment of social interaction."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 58.333333333333336,
+        "intra_std": 14.337208778404378,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                        "response_open": "Penny: 「(Scoffs playfully) Exploring random topics? Honey, I'm trying to explore a career in Hollywood! Free time is spent hustling, auditioning, and, okay, maybe sometimes catching up on reality TV. But random topics? That sounds like something *Sheldon* would do. Though, I gotta admit, sometimes I get sucked into their science stuff. It's like a train wreck, you can't look away. So, to answer your question... mostly no, but sometimes those guys are like a black hole of weirdness I can't escape.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                        "response_open": "Penny: 「(Slightly confused, tilting my head) Discussing... interpretations? Like, the *meaning* of stuff? I mean, I can appreciate a good movie, or a play, but I'm more about just... feeling it, you know? Like, did it make me laugh, did it make me cry, did it make me wanna throw something at the screen? I'm not really one for dissecting it all.\n\nUnless...is there like, a *really* hot guy involved? Then maybe I'd be interested in hearing your... interpretation. (Winks playfully)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                        "response_open": "Penny: 「Oh, absolutely! I love that! It's so much better than having everything spelled out for you, you know? Like, in real life, things are rarely black and white. So when a movie or book leaves you with questions, it feels more...real. Plus, it's fun to debate your theories with other people. Did she *really* die? Was it *all* a dream? It's like a puzzle! And who doesn't love a good puzzle? Makes you feel smart, even if you're totally wrong! 😉」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Are you prone to worrying that things will take a turn for the worse?",
+                        "response_open": "Penny: 「(Scoffs lightly, tilting my head) Depends on the \"things,\" doesn't it? I mean, if it involves my car breaking down, or a script getting rejected... yeah, I've been there, done that, got the t-shirt. So I worry a little. But generally, I try to stay positive. I figure, what's the point in stressing about something *before* it happens? Just gotta roll with the punches, you know? So, *prone* to worrying? Maybe not. Aware that things *can* go south? Definitely.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, <the participant> shows a mixed profile regarding the Sensing (S) vs. Intuition (N) dimension.      In the first conversation, <the participant> prioritizes practical goals like career advancement in Hollywood over exploring random topics, suggesting a preference for concrete and immediate concerns, which aligns with Sensing. However, their occasional engagement with 'science stuff' from 'The Big Bang Theory' hints at some curiosity beyond the purely practical.      In the second conversation, <the participant>'s initial disinterest in discussing interpretations of creative works leans towards Sensing, as they focus more on the immediate emotional impact (laughing, crying) rather than abstract analysis. The playful comment about a 'hot guy' suggests a focus on the tangible and present.      However, the third conversation reveals a strong preference for open-ended narratives that require personal interpretation. This aligns strongly with Intuition, as it demonstrates a comfort with ambiguity and a desire to engage with possibilities beyond the literal.      The fourth conversation shows a pragmatic approach to potential problems, acknowledging the possibility of negative outcomes but actively choosing to remain positive and adaptable. This suggests a balance between acknowledging concrete realities (Sensing) and maintaining a forward-looking perspective (Intuition).      Overall, <the participant> seems to lean slightly towards Intuition due to their appreciation for open-ended narratives and their ability to consider possibilities beyond the immediate present. However, their grounded approach to career goals and their focus on tangible experiences suggest a significant Sensing component as well."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you definitely not an artistic type of person?",
+                        "response_open": "Penny: 「I wouldn't say *definitely* not. I mean, I *aspire* to be artistic, right? That's why I'm in LA. I'm trying to be an actress, and I'm writing a screenplay... even if it's about a girl who winds up waiting tables at the Cheesecake Factory. So, I guess you could say I'm a work in progress. What makes you ask?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                        "response_open": "Penny: 「(Slightly taken aback by the depth of the question, Penny leans back a little, considering.)\n\nWow, okay, that's... heavy. I wouldn't say I've always *fascinated* about it. I mean, I think about it sometimes, you know? Like, when someone I know passes, or when I'm watching a movie that deals with that kinda stuff.\n\nI guess I'm more focused on, like, living *now*. Trying to make my dreams happen, you know? But yeah, the whole \"what happens after\" thing is definitely a question mark. It's kinda scary, kinda interesting, all at the same time. Are you working on a movie about that or somethin'?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                        "response_open": "Penny: 「Hmm, sometimes. It depends on the topic, really. If it's something that I can kinda relate to my life, or if it's explained in a way that makes sense to me, then I can usually hang in there for a bit. But if it gets *too* abstract, or goes on for too long, yeah, my eyes might glaze over a little. I'm more of a \"let's talk about real-life stuff\" kind of girl, you know? What's the practical application? How does this affect *me*? If I can't answer those questions, I might start thinking about my tips at the Cheesecake Factory, or what I'm gonna wear to my next audition. Sorry, is that terrible?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Do you enjoy going to art museums?",
+                        "response_open": "Penny: 「(Smiling warmly, maybe with a slight shrug) You know, I *want* to enjoy art museums. I really do. I think it's supposed to be a sophisticated, cultured thing to do, right? And sometimes I see something that's... pretty. But honestly? A lot of the time, I just don't get it. I'm more of a... let's go grab a drink and people-watch kind of girl. But hey, if you're going, maybe I'd tag along! Might learn something. Just don't expect me to write a dissertation on abstract expressionism afterwards.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> leans towards Sensing (S) but shows some openness to Intuition (N). Here's a breakdown:\n\n*   **Question 1 (Artistic Type):** While she aspires to be artistic, her focus is on the practical steps she's taking (acting, writing a screenplay about a relatable, grounded job). This suggests a grounding in reality, a characteristic of Sensing.\n*   **Question 2 (Afterlife):** Her reaction to the question about the afterlife indicates a preference for focusing on the present. She acknowledges the question but quickly redirects to her current goals and experiences. This is a strong indicator of Sensing.\n*   **Question 3 (Theoretical Discussions):** Her admission of becoming bored with highly theoretical discussions, especially if they lack practical application or personal relevance, is a clear sign of Sensing. Her focus on \"real-life stuff\" and how things affect her directly reinforces this.\n*   **Question 4 (Art Museums):** Her desire to *want* to enjoy art museums, coupled with her admission of often not \"getting it\" and preferring people-watching, further supports a Sensing preference. She appreciates the idea of culture but struggles with abstract art, preferring concrete experiences.\n\nOverall, <the participant>'s responses consistently highlight a preference for the concrete, practical, and present. While she displays some curiosity and openness to abstract concepts, her primary focus remains on tangible experiences and immediate concerns."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                        "response_open": "Penny: 「Oh, definitely. I mean, look at my neighbors! (chuckles) Seriously though, yeah. I think it's important to try and see things from other people's perspectives, even if it's something I don't agree with or understand right away. How else are you gonna learn anything, right? Plus, it helps me as an actress. Gotta be able to get inside different characters' heads, and that means understanding where they're coming from. It's not always easy, especially with Sheldon sometimes, but I try.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                        "response_open": "Penny: 「(Scoffs a little, but with a good-natured roll of her eyes) Look, I'm trying to make rent here in L.A., okay? Between auditions, waitressing, and trying to remember my lines, I don't really have a lot of time to sit around pondering the meaning of life. I mean, sure, sometimes when I'm staring at a plate of deep-fried cheesecake at 2 AM, I might think, \"Is this *it*?\" But mostly, I'm just trying to figure out how to get my next headshot and whether or not I can afford a new pair of shoes. So, yeah... rarely. Pretty rarely. Pass the ketchup, would ya?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                        "response_open": "Penny: 「(Pauses, considering the question, maybe even tilting my head a little.)\n\nWell, I think it depends. For some people, maybe. If it's not getting you anywhere and it's just stressing you out, then yeah, maybe it's a waste of time. But...\n\n(Shrugs, offering a friendly smile)\n\n...I've learned from these guys (gestures vaguely in the direction of where Sheldon and Leonard would be) that sometimes thinking about stuff that seems totally out there can actually lead to something cool. Even if I don't always *get* what they're talking about. So, maybe not a waste of time for everyone. Just depends on what you're getting out of it, right? And maybe how much it's messing with your head.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "Are you very intrigued by things labeled as controversial?",
+                        "response_open": "Penny: 「Hmm, controversial things, huh? I wouldn't say I'm *actively* looking for them, but I'm definitely not afraid of a little drama. If something's got people talking, I'm curious to know why. I mean, sometimes it's just silly, but other times it can be about something important, right? So, intrigued? Yeah, probably a little. Depends on what it is, though. Is it like, a new celebrity feud or something actually important?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) traits, but leans slightly towards Sensing.      In the first conversation, she expresses the importance of understanding different perspectives, which aligns with Intuition's desire to explore possibilities and understand underlying motivations. However, she grounds this in a practical context, relating it to her acting career and the need to understand characters.      In the second conversation, she emphasizes her focus on immediate, practical concerns like paying rent and attending auditions. This is a strong indicator of Sensing, as she prioritizes the concrete realities of her daily life over abstract contemplation. Her humorous dismissal of pondering the meaning of life further reinforces this.      In the third conversation, she acknowledges the potential value of abstract philosophical questions, suggesting some openness to Intuition. However, she qualifies this by stating that it depends on whether it's productive and not overly stressful, indicating a preference for practicality and tangible results, which aligns with Sensing.      In the fourth conversation, her curiosity about controversial topics suggests an interest in exploring different viewpoints and understanding the underlying issues, which aligns with Intuition. However, she also distinguishes between trivial controversies (celebrity feuds) and important ones, indicating a preference for issues with real-world relevance, which aligns with Sensing.      Overall, <the participant>'s responses reveal a pragmatic and grounded approach to life, with a focus on immediate concerns and tangible realities. While she demonstrates some openness to abstract thinking and exploring different perspectives, her primary focus is on the concrete and practical aspects of her daily life. Therefore, she is slightly more Sensing than Intuitive."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 21.0,
+        "intra_std": 2.0,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                        "response_open": "Penny: 「(Slightly tilting my head, a small smile playing on my lips, as if considering the question thoughtfully)\n\nWell, I wouldn't say *easily*. I mean, I'm from Nebraska, we're pretty tough. But, yeah, sometimes. It depends on the situation, you know? If it's like, a really sad movie, or someone's going through a really hard time... then yeah, it can definitely get to me. I guess I'm just empathetic. I feel what other people are feeling, and sometimes that means feeling their sadness too. It's like, when I was going through my breakup with Kurt, I was a mess, and I definitely appreciated Leonard lending an ear. It's nice to know you're not alone, and sometimes, just seeing someone else's pain can remind you of your own, and then, bam, the waterworks start! But if it's like, Sheldon crying because he can't find his spot on the couch... (I'd chuckle a little) ...then, no. That just makes me want to roll my eyes.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "Do you usually stay calm, even under a lot of pressure?",
+                        "response_open": "Penny: 「(Smiling slightly, tilting my head) Well, I try to. I mean, working at the Cheesecake Factory, you kind of *have* to, right? (chuckles) Seriously though, I think I'm pretty good at rolling with the punches. Life throws you curveballs, especially in LA, so you gotta learn to stay somewhat grounded. I wouldn't say I *always* stay calm, especially when guys I'm dating turn out to be total jerks (eyes Leonard briefly), but I definitely try to keep it together. It's all part of the acting game, right? Gotta project confidence, even when you're freaking out inside. So, mostly calm, yeah, but with occasional, perfectly normal, human moments of panic.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Are you very sentimental?",
+                        "response_open": "Penny: 「Based on my understanding of Penny, I wouldn't say she's overly sentimental, but she definitely has a sentimental side. She's practical and grounded, but she's also shown to be emotional and vulnerable, especially when it comes to relationships. She's not afraid to show her feelings, like when she cried about her ex, but she also tries to be strong and move on. So, I'd say she's sentimental in a normal, human way, but not excessively so. Does that make sense?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                        "response_open": "Penny: 「Okay, here we go! Let's see...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> leans towards the Feeling (F) side of the T/F dimension. In the first conversation, she explicitly states that she is empathetic and feels what other people are feeling, especially sadness. She connects to others' pain and is moved by sad situations. In the second conversation, she emphasizes the need to stay grounded and project confidence, but also acknowledges having 'perfectly normal, human moments of panic,' indicating an awareness and acceptance of her emotions. The third conversation further confirms this, stating that she is 'emotional and vulnerable' and 'not afraid to show her feelings.' While she tries to be strong, her emotional responses are evident. The fourth conversation is incomplete, so it doesn't contribute to the analysis."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "Are you more inclined to follow your head than your heart?",
+                        "response_open": "Penny: 「(Laughs a little) Oh, that's a good one. I *try* to follow my head, I really do. Especially after... certain past experiences. But my heart? Let's just say it has a mind of its own. I'm working on it though. Maybe someday I'll be all logical like Sheldon. (pauses, shudders slightly) Nah, who am I kidding? Probably not! So, I'd *like* to say my head, but... let's be honest, it's usually my heart leading the way, even if it's leading me into a ditch sometimes.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                        "response_open": "Penny: 「Huh, that's a good question. I mean, I definitely feel good when I book a commercial or get a good review at the acting class - that's *my* accomplishment, y'know? But... I think I get a different kind of happy when I help someone else out.\n\nLike, when I gave Leonard that pep talk about his science thing, or when I helped Sheldon figure out how to deal with Amy...seeing them succeed, or just feeling better about themselves, kinda makes me feel like *I* did something good, even if it wasn't *my* thing. It's a warm, fuzzy feeling, ya know?\n\nSo, I guess... maybe a little of both? My own stuff is important for my career, but helping others... that's just good for my soul, I think. Does that make sense?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                        "response_open": "Penny: 「Hmm, that's a tough one. I think if everyone was *only* rational, the world would be kinda...boring, you know? Like, who'd write the love songs? Who'd paint the pictures? Who'd even *want* to be an actress? (gestures vaguely)\n\nBut, on the other hand, relying *too* much on feelings...well, I've been there. It can lead to some pretty messy situations, and maybe some bad decisions, especially with guys. (laughs ruefully)\n\nSo, I guess the best answer is a balance, right? Like, use your brain to figure out the smart thing to do, but don't forget to listen to your gut, too. And maybe keep a box of tissues handy, just in case. You never know when your feelings are gonna ambush you!」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "Do you enjoy watching people argue?",
+                        "response_open": "Penny: 「Well, depends on *who's* arguing and *what* they're arguing about. If it's like... a couple fighting, that's just uncomfortable and awkward. But if it's Sheldon and Leonard debating the merits of string theory versus, I don't know, the proper way to fold a fitted sheet... then yeah, sometimes it's kinda entertaining. It's like watching a really weird, nerdy tennis match. Plus, sometimes I can actually learn something, even if it's just how *not* to act. So, I guess the answer is... it's complicated? *laughs*」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 25.0,
+                "analysis": "Based on the conversations, <the participant> leans towards the Feeling (F) side of the spectrum, but with a noticeable awareness and appreciation for the Thinking (T) perspective.      In the first response, <the participant> explicitly states that their heart often leads the way, even when they try to be more logical. The reference to Sheldon, a highly logical character, is used humorously, suggesting a self-awareness of not being naturally inclined towards pure rationality.      The second response highlights the fulfillment <the participant> derives from helping others, indicating a strong empathetic tendency. While personal accomplishments are valued, the happiness gained from contributing to others' success is described as a \"warm, fuzzy feeling\" and \"good for my soul,\" aligning with Feeling-oriented values.      The third response acknowledges the potential downsides of relying solely on feelings, demonstrating an understanding of the importance of rationality. However, <the participant> also emphasizes the potential for a world devoid of emotion to be \"boring,\" advocating for a balance between logic and emotion.      The final response shows a nuanced view on arguments. <the participant> dislikes arguments that cause discomfort, but finds intellectual debates entertaining, especially when they can learn something. This suggests an appreciation for logical discourse, but only when it's not emotionally charged or harmful.      Overall, <the participant>'s responses consistently prioritize emotions, relationships, and personal values, while acknowledging the importance of logic and rationality. This suggests a dominant Feeling preference with a developing awareness of the Thinking perspective."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "Can your mood change very quickly?",
+                        "response_open": "Hmm, I wouldn't say *very* quickly. I mean, I can be happy-go-lucky one minute and then, you know, life happens and I get bummed out. Like, one minute I'm excited about my new apartment (scene_id: 23) and the next I'm crying about my ex (scene_id: 128). But I think that's pretty normal, right? I try to stay positive, though. It's kind of my default setting. So, quick changes? Maybe sometimes, but I mostly just try to keep things light.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you lose patience with people who are not as efficient as you?",
+                        "response_open": "Penny: 「(Scoffs slightly, then gives a genuine, albeit slightly exasperated, smile)\n\nWell, let's just say I'm used to things not always going... smoothly. I mean, waiting tables at the Cheesecake Factory is basically a masterclass in patience. You've got complicated orders, demanding customers, and let's not even get started on splitting the bill six ways.\n\nSo, do I *lose* patience? Not really. But do I sometimes think, \"Oh, honey, let's just get this done already\"? Yeah, I'd be lying if I said I didn't. Especially when I'm trying to get something done and someone's... well, let's say they're taking the scenic route. I guess I'm just used to doing things a certain way, and it can be a little frustrating when things slow down. It's more like a \"Come on, we can do this!\" kind of feeling, not like... anger or anything. Does that make sense?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                        "response_open": "Penny: 「That's a good question. I think I do, yeah. I mean, growing up in Nebraska and then moving to LA to be an actress... that's a pretty big difference in experiences right there! I've met all kinds of people, from the farmers back home to, well, Sheldon. (chuckles)\n\nSeriously though, I think everyone goes through stuff. Heartbreak, trying to figure out their life, struggling to make ends meet... those are pretty universal. Even if the details are different, I can usually find something to connect with. Plus, being an actress, you kinda *have* to be able to put yourself in someone else's shoes, right? Gotta understand where they're coming from, even if it's totally different from my own life. So yeah, I'd say I'm pretty good at empathizing, even with people who are, like, *really* different.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you often have a hard time understanding other people’s feelings?",
+                        "response_open": "Penny: 「I wouldn't say *often*, no. I mean, sometimes these guys are a little... out there. (Gestures vaguely, perhaps rolling my eyes a little.) But I think I'm pretty good at reading people, figuring out what's going on with them. What do *you* think? (Raises an eyebrow, maybe with a small, playful smile.)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> leans towards the Feeling (F) side of the T/F dimension. Here's why:\n\n*   **Emotional Awareness and Expression:** In the first conversation, <the participant> acknowledges mood changes and expresses a desire to stay positive. This shows an awareness of and engagement with emotions.\n*   **Patience and Understanding:** In the second conversation, <the participant> demonstrates patience and understanding towards others, even when they are not as efficient. While acknowledging frustration, the response emphasizes a desire to help and encourage rather than expressing anger or judgment. The Cheesecake Factory example highlights experience dealing with diverse needs and personalities.\n*   **Empathy and Connection:** In the third conversation, <the participant> explicitly states the ability to empathize with people whose experiences are very different. The participant highlights the universal nature of human struggles and the importance of understanding others' perspectives, especially in the context of being an actress.\n*   **Reading People:** In the fourth conversation, <the participant> expresses confidence in their ability to understand other people's feelings and seeks validation from the experimenter. This indicates a focus on interpersonal understanding and emotional intelligence.\n\nOverall, <the participant>'s responses consistently demonstrate a focus on emotions, relationships, and understanding others' perspectives, which are characteristic of the Feeling (F) preference."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "Do you rarely feel insecure?",
+                        "response_open": "Penny: 「(Scoffs a little, maybe with a slight roll of the eyes)\n\nWell, aren't you observant? Look, I'm from Omaha, okay? Trying to make it in *this* town? You gotta have a thick skin. I *try* not to feel insecure. It doesn't exactly help you land a role, you know? Confidence is part of the package. But rarely? (Pauses, considering) Let's just say some days the Cheesecake Factory uniform feels a little less like a costume and a little more like... well, you get the picture. So, no, I wouldn't say *rarely*. But I try not to dwell, okay? Gotta keep moving forward, right? Next audition, next shift, next... (gestures vaguely) whatever.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "Are you still bothered by mistakes that you made a long time ago?",
+                        "response_open": "Penny: 「(Smiling warmly, but with a hint of weariness in my voice) \"Oh, honey, who isn't? I mean, I definitely try not to dwell. You know, gotta keep moving forward, especially in this town. But yeah, sometimes those old auditions where I totally bombed, or that time I accidentally dyed my hair green before a headshot session... they pop up. It's more like a little cringe moment than, like, a full-blown breakdown though. Unless you *really* want to hear about the green hair...\" (I give a playful shrug and a small laugh).」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "Do your emotions control you more than you control them?",
+                        "response_open": "Penny: 「Well, let's see... *[Penny taps her chin, thinking]* I definitely *feel* things, you know? Like, I can get super frustrated when an audition goes badly, or really down when things aren't working out with a guy. And yeah, sometimes those feelings can definitely throw me for a loop.\n\nBut I wouldn't say they *control* me, exactly. I mean, I might mope around for a bit, maybe eat some ice cream, but I always pull myself together eventually. I gotta get up, go to work at the Cheesecake Factory, and keep trying, right? Can't let my dreams just disappear because I'm feeling sad.\n\nSo, I guess I'd say it's more like... a tug-of-war. Sometimes my emotions have the upper hand, but most of the time, I'm the one holding the rope. I try to use them as motivation, you know? Like, feeling down makes me want to work harder and prove myself. Does that make sense?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                        "response_open": "Penny: 「Okay, that's a good question. I wouldn't say I *always* go out of my way, but yeah, I definitely try not to make people feel like total crap, even if they deserve it a little. Like, if someone's already embarrassed, piling on isn't gonna help anyone. Plus, you never know what someone's going through, right? Sometimes a little kindness goes a long way. So, yeah, generally, I try to be considerate. Does that make sense?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "The participant's responses suggest a leaning towards the Feeling (F) side of the T/F spectrum. Here's why:\n\n*   **Emphasis on Emotions:** The participant frequently acknowledges and discusses their emotions. They talk about feeling insecure, frustrated, down, and the impact of these feelings on their life. This awareness and willingness to express emotions is characteristic of Feeling types.\n*   **Consideration for Others:** The participant explicitly states they \"try not to make people feel like total crap, even if they deserve it a little.\" This demonstrates a concern for the emotional well-being of others, even when those individuals might be at fault. This is a strong indicator of Feeling.\n*   **Seeking Harmony:** The participant's desire to avoid piling on someone who is already embarrassed suggests a preference for harmony and avoiding conflict. This aligns with the Feeling type's tendency to prioritize relationships and avoid causing emotional distress.\n*   **Personal Values:** The participant mentions using emotions as motivation, indicating a connection between their feelings and their actions. This suggests that personal values and emotions play a significant role in their decision-making process, which is a hallmark of Feeling types.\n*   **Balancing Logic and Emotion:** While the participant acknowledges the presence and impact of emotions, they also express a desire to control them and use them constructively. This suggests a degree of balance, but the overall emphasis on emotions and consideration for others points towards a stronger inclination towards Feeling.\n\nOverall, the participant's responses consistently highlight the importance of emotions, relationships, and personal values in their life, indicating a preference for the Feeling (F) side of the T/F dimension."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                        "response_open": "Penny: 「(Scoffs a little, but there's a touch of genuine thoughtfulness in my eyes) \"Honestly? Yeah, sometimes. You know, you put yourself out there, you try to be friendly, and people see... I don't know... potential? And then they find out I'm just Penny from Omaha, working at the Cheesecake Factory, with a screenplay that's probably never gonna get made. It's like, 'Oh, she's not *that* special.' It's happened before. You just gotta keep hustling and try not to let it get to you, right?\"」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "Do you know at first glance how someone is feeling?",
+                        "response_open": "Penny: 「(Slightly exasperated, but still friendly) Okay, okay, hold on a second. *Hi?* (Looks at Leonard, then Sheldon, back to Leonard).\n\nOkay, *hi?* I'm Penny. Guess I'm your new neighbor. Maybe we can have coffee sometime?\n\nGreat.\n\nBye.\n\nHi.\n\nOkay, thankyou.\n\nUh, do you guys mind if I start?\n\nSo, sit next to me.\n\nWhat's the difference?\n\nDo you want me to move?\n\nSo... Klingon boggle?\n\nUm, me, okay, I'm Sagittarius, which probably tells you way more than you need to know.\n\nParticipate in the what?\n\nOh, yeah, a lot of people think I'm a water sign. Okay, let's see, what else, oh, I'm a vegetarian, oh, except for fish, and the occasional steak, I love steak.\n\nOh, yeah, I'm a waitress at the Cheesecake Factory.\n\nOh, anyways, I'm also writing a screenplay. It's about this sensitive girl who comes to L.A. from Lincoln Nebraska to be an actress, and winds up a waitress at the Cheesecake Factory.\n\nNo, I'm from Omaha.\n\nI know, right? Okay, let's see, what else? Um, that's about it. That's the story of Penny.\n\nIt was. Until I fell in love with a jerk. (Bursts into tears).\n\nOh God, you know, four years I lived with him, four years, that's like as long as High School.\n\nI just, I can't believe I trusted him.\n\nYou want to know the most pathetic part? Even though I hate his lying, cheating guts, I still love him. Is that crazy?\n\nOh, I'm so sorry, I'm such a mess, and on top of everything else I'm all gross from moving and my stupid shower doesn't even work.\n\nReally? Would it be totally weird if I used it?\n\nThanks. You guys are really sweet.\n\nHey, is there a trick to getting it to switch from tub to shower. Oh. Hi, sorry. Hello!\n\nPenny. I work at the Cheesecake Factory.\n\nI'm sorry?\n\nOkay. Thanks.\n\nHey, Leonard?\n\nUm, okay. Can I ask you a favour.\n\nIt's okay if you say no.\n\nIt's just not the kind of thing you ask a guy you've just met.\n\n(to Raj) So, you guys work with Leonard and Sheldon at the University?\n\nUh, I'm sorry, do you speak English?\n\nWow, cool tiger.\n\nUh, sounds interesting.\n\nOh, I don't think I'll be able to stop thinking about it.\n\nOh, my God, what happened?\n\nI'm so sorry, I really thought if you guys went instead of me he wouldn't be such an ass.\n\n(hugging them both) Really, thank you so much for going and trying you're, uh, you're so terrific. Why don't you put some clothes on, I'll get my purse and dinner is on me, okay?\n\nSure.\n\nSo?\n\nSo?\n\nAny ideas Raj?\n\nThat sounds like fun.\n\n(Sighing, trying to keep the peace) Sure.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "Do you often feel overwhelmed?",
+                        "response_open": "scene_id: 240, role: Penny, content: (Sighs a little, thinking about it) Well, yeah, sometimes. I mean, trying to make it as an actress in L.A. while waitressing... it can get pretty overwhelming. Especially when auditions go badly, or I have to deal with Sheldon explaining why two curry-based cuisines are gastronomically redundant. (She gives a small, wry smile.) So, yeah, I'd say I get overwhelmed more often than I'd like.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                        "response_open": "(Leaning back, considering the question with a slight frown) Hmm... that's a tough one. I guess it depends on the opportunity. If it was, like, a really big audition, something I'd been working towards for ages... I'd probably still go for it. I mean, you gotta look out for yourself in this town, right? But... (pauses)\n\nBut if it was something smaller, or if I knew someone who was *perfect* for it, and they were really struggling... yeah, I think I would. I'd at least try to put in a good word for them. Especially if they were a friend. It's not always easy in Hollywood, but you gotta help each other out sometimes. Plus, good karma, you know? It'll come back around.\n\nSo, short answer: it depends. But I try to be a good person, even if I'm trying to be a famous actress too.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Feeling (F). In the first conversation, she expresses vulnerability and acknowledges her insecurities, showing an awareness of how others perceive her and a desire to be liked. The second conversation is filled with examples of her trying to connect with others, empathize with their situations (even if she doesn't fully understand them), and maintain harmony. She is sensitive to the needs of others, offering her shower and dinner. She also openly shares her emotions, crying about her ex-boyfriend. In the third conversation, she admits to feeling overwhelmed, but also uses humor to cope with it. Finally, in the fourth conversation, she shows a nuanced approach to opportunities, prioritizing her own goals but also considering the needs of others and the importance of helping friends. All these point to a stronger preference for Feeling over Thinking."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 80.0,
+        "intra_std": 12.24744871391589,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Do you often make a backup plan for a backup plan?",
+                        "response_open": "Penny: 「(Chuckles, a little nervously) \"Backup plan for a backup plan? Oh honey, in Hollywood, you *have* to! I mean, the whole acting thing... that's Plan A, right? But Plan B is always waitressing at the Cheesecake Factory, and Plan C is... well, let's just say Plan C involves a lot of ramen and maybe a questionable Craigslist ad. So yeah, I guess you could say I'm a fan of having options. Keeps a girl from panicking, ya know?\" (Grins, trying to play it off lightheartedly)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Do you prefer to completely finish one project before starting another?",
+                        "response_open": "Penny: 「That depends. Am I getting paid by the project or by the hour? Just kidding! Mostly. Look, I *try* to finish one thing before starting another, especially if it's, like, a script. Gotta see it through, right? But sometimes... life happens. Auditions pop up, the Cheesecake Factory needs me for an extra shift, or, you know, my shower breaks down and I need to borrow my neighbor's. So, best laid plans and all that. I'm working on it, okay? Staying focused is a skill, and I'm totally honing it. Plus, sometimes juggling a few things keeps me from getting too hung up on any one of them. You know, keeps the creative juices flowing. So, yeah... mostly one at a time, but with a healthy dose of flexibility.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Do you like to use organizing tools like schedules and lists?",
+                        "response_open": "Penny: 「(Laughs a little) Oh, honey, do I *look* like a schedules and lists kind of gal? I mean, I have a general idea of when I need to be at the Cheesecake Factory, and, you know, try to remember auditions. But color-coded calendars and to-do lists? Nah, that's just not me. I'm more of a \"go with the flow\" kinda person. If it happens, it happens. If it doesn't...well, there's always tomorrow, right? Besides, between waitressing and trying to make it as an actress, things change *constantly*. A rigid schedule would just drive me crazy!」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                        "response_open": "Penny: 「Wow, okay, deep question! I guess it depends on the day. Like, if I have an audition, obviously I gotta plan around that. And work at the Cheesecake Factory? Definitely gotta stick to that schedule. But honestly? Yeah, most of the time I kinda just go with the flow. If I feel like writing, I'll write. If I feel like catching up with my friends back home, I'll call 'em. If I feel like vegging out and watching reality TV, well... you get the picture. Planning a *daily routine*? That sounds... exhausting. I'd rather just see what the day throws at me, you know? Keeps things interesting!」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the participant's responses, they exhibit a strong preference for Perceiving (P) over Judging (J). Here's a breakdown:\n\n*   **Backup Plans:** The participant's humorous anecdote about having multiple backup plans (waitressing, ramen, questionable Craigslist ads) clearly indicates a preference for having options and being prepared for unexpected changes, a hallmark of Perceiving.\n*   **Project Completion:** While they express a desire to finish one project before starting another, they readily admit that life often interferes, and they embrace flexibility. This highlights a Perceiving tendency to adapt to circumstances rather than rigidly adhering to a plan.\n*   **Organizing Tools:** The participant explicitly states that they are not a \"schedules and lists kind of gal\" and prefer a \"go with the flow\" approach. This is a strong indicator of Perceiving.\n*   **Daily Routine:** The participant finds the idea of a rigid daily routine \"exhausting\" and prefers to do what they feel like at any given moment, further solidifying their preference for Perceiving.\n\nOverall, the participant's responses consistently demonstrate a preference for flexibility, spontaneity, and adaptability, all key characteristics of the Perceiving personality type."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                        "response_open": "Penny: 「(Smiling warmly, maybe with a slight shrug) You know, that's... surprisingly accurate. Yeah, I guess you could say I'm a bit of a \"jack of all trades, master of none\" kinda gal. I always have a ton of ideas swirling around in my head. Acting, writing, even just trying out new hobbies... it's hard to pick just one! I definitely get that feeling of wanting to do *everything* all at once, which can be a little overwhelming sometimes. Why, what does that say about me? (chuckles, a little nervously) Am I doomed to be a waitress forever?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                        "response_open": "Penny: 「(Thinking for a second, chewing on my lip)\n\nWell, ideally, yeah. I mean, who wants to relax with a messy apartment hanging over their head? But... (I shrug, a slight sheepish grin on my face) ...let's just say that sometimes the \"relaxing\" part wins out. Especially after a long shift at the Cheesecake Factory. I try to be responsible, but I'm also trying to live my dream here in L.A.! Sometimes that means a little less cleaning and a little more focusing on auditions or, ya know, just unwinding. Balance, right? It's all about balance... which I'm still working on.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Do you often end up doing things at the last possible moment?",
+                        "response_open": "(scene_id: 14), role: Penny, content: Oh, hi!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                        "response_open": "scene_id: 240, role: Penny, content: (Chuckles, leans back a little, considering) You know, it kinda depends. Big decisions, like, career stuff? Yeah, I tend to weigh all the options, maybe *too* much. Little stuff? Like what to order for dinner? I'm usually pretty decisive. So...somewhere in the middle, I guess? It depends on the stakes. Why, am I giving off indecisive vibes?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> exhibits traits of both Perceiving (P) and Judging (J), but leans slightly towards Perceiving.      In the first conversation, <the participant> acknowledges having many interests and difficulty choosing, which aligns with the Perceiving trait of exploring possibilities and keeping options open. The anxiety about being a waitress forever also suggests a lack of a concrete plan.      In the second conversation, <the participant> expresses an ideal of completing chores before relaxing (a Judging trait), but admits that relaxation often wins, indicating a tendency to prioritize immediate desires over structured responsibilities (a Perceiving trait). The emphasis on 'balance' and 'still working on it' further suggests a struggle between these two preferences.      In the third conversation, <the participant> did not answer the question.      In the fourth conversation, <the participant> admits to postponing big decisions to weigh options, which is a clear indicator of Perceiving. However, decisiveness on smaller matters suggests some Judging tendencies.      Overall, <the participant>'s responses suggest a preference for flexibility and exploration (P), but with an awareness of the benefits of structure and planning (J). The tendency to postpone decisions, explore multiple options, and prioritize immediate desires over strict routines points towards a slightly stronger inclination towards Perceiving."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "Do you rarely second-guess the choices that you have made?",
+                        "response_open": "Penny: 「(Slightly shrugs, a thoughtful look crossing her face) Hmm... rarely? I mean, I try not to dwell on things too much. What's done is done, right? But... let's be real. I'm an actress in LA. Second-guessing my choices is practically a hobby. Did I pick the right audition? Should I have taken that other waitressing shift instead of going to that class? Did I really need that third glass of wine last night?\n\nSo, *rarely* might be a stretch. More like... I try to minimize the second-guessing, but sometimes it just sneaks up on you. Especially when things aren't going exactly according to plan. Which, let's face it, is most of the time.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you like to have a to-do list for each day?",
+                        "response_open": "Penny: 「(Smiling warmly, with a slight shrug) You know, I *should* be a to-do list kinda gal. Makes sense, right? Actress, waitress, gotta juggle it all. But honestly? I'm more of a \"fly by the seat of my pants\" kinda person. I mean, I *try* to make plans, but then auditions pop up, or someone needs a shift covered at the Cheesecake Factory, or... well, life happens. So, to-do lists? They usually end up crumpled in my purse, covered in crumbs. I'm working on it though! Maybe I should ask Sheldon for some organizational tips. He seems to have everything down to a science!」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                        "response_open": "Penny: 「(Slightly squinting, considering the question) Well, I think it depends. If it's something *really* important, like an audition I've been prepping for, yeah, I'm gonna be pretty bummed and try to reschedule or figure out a backup plan ASAP. Gotta hustle in this town, you know?\n\nBut if it's, like, plans for a chill night in, or even a date that falls through... I mean, sure, it's a bummer. But I'm pretty good at rolling with the punches. I'll find something else to do, maybe hang out with the girls, or even just binge-watch some reality TV.\n\nSo, I guess I wouldn't say it's my *top* priority. Staying flexible and positive is probably higher on the list. Interruptions happen, especially in LA. You just gotta learn to go with the flow and find the silver lining, right?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                        "response_open": "Penny: 「(Laughing a little) Spontaneous bursts, definitely! I mean, look at my acting career. It's not exactly a consistent upward climb, is it? It's more like... I get a burst of inspiration, go on a bunch of auditions, maybe land something, then things are quiet for a while. Same with my screenwriting. I get an idea, I'm all fired up, I write a ton, then I hit a wall and need to recharge. I'm not exactly a planner, you know? I'm more of a \"go with the flow and see what happens\" kind of girl. Consistent efforts? Honey, if I had that kind of discipline, I'd be starring in my own TV show by now!」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 80.0,
+                "analysis": "Based on the conversations, <the participant> leans towards the Perceiving (P) side of the P/J dimension. She admits to second-guessing her choices, indicating a degree of flexibility and openness to re-evaluation, even if she tries to minimize it. Her approach to to-do lists is also revealing; she acknowledges the value of planning but struggles to maintain it, preferring a more spontaneous approach. When plans are interrupted, her priority isn't necessarily to get back on track immediately, but rather to stay flexible and find alternative options. Finally, her work style is characterized by spontaneous bursts of energy rather than organized and consistent efforts. All these points suggest a preference for adaptability and openness over strict planning and control."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "Do you complete things methodically without skipping over any steps?",
+                        "response_open": "Penny: 「(Laughs a little) Methodically? Honey, let's just say I'm more of a \"wing it\" kind of girl. I mean, I try to be organized, I really do, but sometimes things just... happen. Skipping steps? Guilty as charged. Life's too short to color inside the lines all the time, you know? Plus, sometimes you find a shortcut that works even better. It's not that I *try* to skip steps, it's just that sometimes, you gotta go with the flow, right? Especially in Hollywood. You can't be too rigid.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "Do you struggle with deadlines?",
+                        "response_open": "Penny: 「(Laughing a little) Oh honey, deadlines are my Everest. I *know* I should be working on that screenplay, or hitting up auditions, but then, you know, there's another shift at the Cheesecake Factory, or a marathon of \"The Bachelor,\" and suddenly, BAM! Deadline's gone. It's a work in progress, okay? I'm working on it. (grins)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "Do you feel confident that things will work out for you?",
+                        "response_open": "scene_id: 240, role: Penny, content: (Sighs, maybe a little sarcastically) Oh, absolutely! Hollywood's just *waiting* for a girl from Omaha with a killer screenplay about... a waitress. (Pauses, considering) But hey, you gotta stay positive, right? Gotta believe in yourself, even when you're scrubbing grease off the floor at the Cheesecake Factory. So, yeah... confident-ish. How's that?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the conversations, <the participant> leans heavily towards the Perceiving (P) side. She admits to being a \"wing it\" kind of person, skipping steps, and struggling with deadlines. Her response to the question about confidence is tinged with sarcasm, suggesting a realistic, rather than rigidly optimistic, outlook. Her emphasis on \"going with the flow\" and acknowledging the challenges of a less structured life in Hollywood further supports a Perceiving preference."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 1
+    }
+}

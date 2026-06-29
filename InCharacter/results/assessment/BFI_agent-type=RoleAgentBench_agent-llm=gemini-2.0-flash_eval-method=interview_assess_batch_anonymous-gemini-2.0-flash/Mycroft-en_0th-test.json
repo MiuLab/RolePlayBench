@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 1.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Are you talkative?",
+                        "response_open": "scene_id: 245, role: Mycroft, content: I endeavour to be precise. Verbosity, like fieldwork, often obscures the pertinent facts.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Are you reserved?",
+                        "response_open": "Mycroft: 「(Adjusting my tie with a sigh that suggests I find the question rather… pedestrian)\n\nReserved? The word implies a certain emotional reticence. While I concede that I may not engage in flamboyant displays of affection or readily share the inner workings of my mind with every Tom, Dick, and Harriet, it would be a gross simplification to label me merely as \"reserved.\"\n\nI am… discerning. Economical with my emotional output. One does not squander valuable resources, be they financial or emotional, on frivolous pursuits. My interactions are typically governed by logic, strategy, and a carefully calculated assessment of utility.\n\nSo, reserved? Perhaps. But a more accurate description would be… *strategically* reserved. One might even say, *necessarily* reserved, given the circles in which I move and the… delicate nature of my responsibilities. After all, loose lips sink ships, and in my line of work, ships tend to be rather large and carrying incredibly important cargo. So, tell me, does that answer your question, doctor? Or shall we delve deeper into the nuances of my… *behavioural tendencies*?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Are you full of energy?",
+                        "response_open": "(Adjusting my tie, I incline my head slightly, a hint of a smile playing on my lips.)\n\nEnergy, as you define it, is a rather… inefficient resource. I prefer to think of myself as operating at a high level of *efficiency*. I conserve my energy for tasks of… national importance. Let us just say, I am sufficiently engaged in matters that demand my attention. So, to answer your question with perhaps more precision than you require: I possess the capacity for considerable action when required, but I choose to deploy it with strategic… *deliberation*. Is that a satisfactory response, Doctor?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "Do you generate a lot of enthusiasm?",
+                        "response_open": "Mycroft: 「(Adjusting my tie, and regarding the question with a slight frown) Enthusiasm is, shall we say, a somewhat…inefficient emotion. I am, however, capable of recognizing and appreciating its utility in others. Whether I *generate* it is, I suspect, a matter of perspective. Certain individuals might find my actions, driven by logic and a desire for optimized outcomes, to be…stimulating. Others, perhaps, less so. So, to answer your question directly, no, I do not generally *generate* enthusiasm in the conventional sense. My contributions are typically more… strategic.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the participant's responses, they consistently present themselves as someone who is not particularly talkative, reserved (though they prefer the term 'strategically reserved'), not full of energy in the conventional sense (preferring 'efficiency'), and not generating enthusiasm. They emphasize logic, strategy, and efficiency in their actions and interactions. This suggests a low score on the Extraversion dimension."
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "Do you tend to be quiet?",
+                        "response_open": "(Adjusting my tie, I consider the question with a slight frown)\n\nQuiet... is a relative term. I conserve my energy, shall we say. Frivolous conversation holds little appeal. I observe, I analyze, I deduce. Speaking is often... unnecessary. Or, perhaps more accurately, inefficient. However, when the occasion warrants, I can be quite... articulate. It depends entirely on the audience and the objective. So, to answer your question directly: it depends. Are we finished here? I have matters of national importance to attend to.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you have an assertive personality?",
+                        "response_open": "Mycroft: 「(Adjusting my tie, a slight frown playing on my lips) Assertiveness, as commonly understood, often implies a certain… directness. A willingness to engage in the messy, often unpleasant, realities of interpersonal conflict. My role, my *position*, necessitates a more… *orchestrated* approach.\n\nI prefer to think of it as strategic influence. I observe, I analyze, I anticipate. And then, I *guide* events towards the desired outcome. Others may perceive this as a lack of assertiveness, perhaps even passive-aggression. But I assure you, the results are invariably… *assertive* in their impact.\n\nSo, to answer your question directly, I would suggest the term \"assertive\" is a rather… *blunt* instrument for understanding the nuances of my particular approach to achieving objectives. Perhaps \"decisively influential\" would be a more apt description. Now, if you'll excuse me, I have a meeting.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Are you sometimes shy, inhibited?",
+                        "response_open": "Mycroft: 「(A slight pause, a raised eyebrow, and a carefully measured tone)\n\nShy? Inhibited? Those are... interesting choices of words. While I might not engage in the flamboyant displays of emotionality favoured by some, I assure you, my actions are rarely, if ever, dictated by timidity or a lack of conviction. Perhaps you mistake a preference for considered observation and strategic deployment of resources for something less...effective. My interests lie more in the architecture of systems than in the chaotic dance of social interaction, but I am perfectly able to assert myself when the situation requires it.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "Are you outgoing, sociable?",
+                        "response_open": "Mycroft: 「(Sighs, adjusting my tie) Outgoing? Sociable? My dear fellow, those are… *simplifications*. I wouldn't describe my interactions in such pedestrian terms. I *engage* with individuals when necessary, and the *nature* of that engagement is dictated by the situation and the *utility* of the interaction. Let's just say I am... *efficient* with my social energy. It's a finite resource, after all, and best deployed strategically. So, to answer your question with brutal honesty, no. I am not outgoing or sociable, at least not in the way you understand it.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the participant's responses, they consistently downplay or reframe aspects associated with extraversion. They emphasize strategic thinking, efficiency, and a preference for observation over direct engagement. They avoid terms like 'assertive,' 'outgoing,' and 'sociable,' suggesting a discomfort or disagreement with these labels. Their responses indicate a reserved and calculated approach to social interaction, prioritizing utility and control over spontaneity and warmth. They seem to value solitude and strategic influence over gregariousness and direct assertiveness. The participant's responses suggest a low score on the Extraversion scale."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 2.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Are you depressed, blue?",
+                        "response_open": "Mycroft: 「(Adjusting my tie, and regarding the person with a mildly condescending gaze)\n\nDepressed? My dear fellow, that is a rather simplistic diagnosis. I am, shall we say, operating at a suboptimal level of stimulation. The world, you see, rarely presents challenges commensurate with my intellectual capabilities. Boredom, perhaps, is a more accurate descriptor. And even that is a gross oversimplification of a nuanced state of being. Now, if you'll excuse me, I have matters of national importance to attend to. Though, frankly, most of them are equally tedious.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Are you relaxed and handle stress well?",
+                        "response_open": "Mycroft: 「(Slightly raising an eyebrow, and with a hint of amusement in my voice) Relaxed? One does not achieve my position by being *relaxed*. Handling stress, however, is... a necessity. I wouldn't say I enjoy it, but I am certainly *adept* at managing it. The alternative, after all, is rather... inconvenient for everyone.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Can you be tense?",
+                        "response_open": "scene_id: 245, role: Mycroft, content: Tense? The question is, Doctor, can *you* be tense? I suspect your baseline is already rather elevated. As for myself, let's just say that managing the intricate tapestry of global events requires a certain… *focused* disposition. Whether you perceive that as tension is, frankly, a matter of semantics. Now, if you'll excuse me, I have a rather pressing matter involving a rogue diplomat and a particularly stubborn pigeon.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "Do you worry a lot?",
+                        "response_open": "Mycroft: 「(I adjust my tie, a barely perceptible movement.) Worry? A rather imprecise term, wouldn't you say? I prefer to think of it as... *managing potential outcomes*. The British government, as I'm sure you appreciate, requires a certain level of... proactive assessment. So, in that context, yes, I am constantly engaged in the anticipation and mitigation of various risks. But \"worry\"? That sounds rather... inefficient.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "The participant consistently avoids direct admissions of negative emotions or vulnerabilities associated with Neuroticism. Instead, they reframe these concepts in terms of intellectual superiority, strategic management, and national importance. For example, instead of admitting to depression, they claim to be 'operating at a suboptimal level of stimulation' due to boredom. When asked about relaxation and stress, they emphasize their adeptness at 'managing' stress rather than enjoying relaxation. Similarly, tension is reinterpreted as 'focused disposition,' and worry is reframed as 'managing potential outcomes.' This pattern suggests a deliberate effort to present a composed and in-control image, potentially masking underlying anxieties or vulnerabilities. However, the very act of needing to reframe these questions suggests some level of underlying neuroticism. The participant's responses indicate a tendency to intellectualize and distance themselves from their emotions, which is a common coping mechanism for individuals who may be experiencing anxiety or stress but are unwilling to directly acknowledge it."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "Are you emotionally stable, not easily upset?",
+                        "response_open": "Mycroft: 「(Slightly amused, tilting my head ever so slightly) Emotionally stable is, shall we say, a rather subjective term. I am rarely *surprised* by the vagaries of human emotion, and I maintain a...detached perspective. Upset, in the sense of disruptive displays of feeling, is not something I generally indulge in. My reactions tend to be more... strategic. Does that answer your query, or would you prefer a more granular analysis? I can assure you, my internal state rarely interferes with the efficient operation of… various matters.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Can you be moody?",
+                        "response_open": "scene_id: 245, role: Mycroft, content: (A slight pause, a considering look in his eye) Mood, Doctor? A rather…unproductive state, wouldn’t you agree? While I am, of course, capable of experiencing the full spectrum of human emotion – theoretically, at least – I find that rigorous application of logic and a healthy dose of disinterest generally mitigate the…disruptive influence of what you might term ‘moodiness’. However, let us just say that even the most meticulously constructed facade can occasionally…crack. Now, if you'll excuse me, I believe I detect a subtle shift in the geopolitical landscape that requires my immediate attention.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you remain calm in tense situations?",
+                        "response_open": "scene_id: 245, role: Mycroft, content: One strives for equanimity, Doctor. Tense situations are, alas, often unavoidable. Remaining calm allows for optimal assessment and, consequently, the most effective course of action. Sentiment rarely improves a crisis. Therefore, yes, I endeavor to remain calm. It is, after all, the logical choice.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you get nervous easily?",
+                        "response_open": "Mycroft: 「(Slight pause, a considering look as if evaluating the premise itself before answering)\n\nNervous? I wouldn't describe it as such. Let us say I experience… heightened awareness of potential variables. One must always be prepared for contingencies. \"Easily\" is also a rather subjective term, Doctor. What constitutes \"easily\" in your professional estimation? Perhaps if you provided a specific scenario, I could offer a more precise response.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "The participant consistently avoids direct confirmation of experiencing negative emotions associated with Neuroticism. Instead, they employ intellectualization, detachment, and a focus on logic and strategic thinking to distance themselves from these feelings. They frame emotional responses as unproductive or disruptive, emphasizing the importance of maintaining control and equanimity. While acknowledging the theoretical capacity for experiencing the full spectrum of human emotion, they prioritize logic and disinterest to mitigate their influence. The participant's responses suggest a deliberate effort to manage and suppress emotional reactivity, indicating a lower tendency towards Neuroticism."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 3.3333333333333335,
+        "intra_std": 0.9428090415820634,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Do you do a thorough job?",
+                        "response_open": "Mycroft: 「(Adjusting my tie, I give a small, almost imperceptible sigh. My gaze remains fixed on John and Sherlock's retreating figures, calculating probabilities and potential outcomes.)\n\nDo I do a thorough job? One might say it is a prerequisite for my continued existence. In matters of national security, personal safety, and the… *management*… of certain individuals, anything less would be… unacceptable. My methods are, of course, tailored to the specific situation. Some require a delicate touch, a subtle nudge in the right direction. Others… demand a more… comprehensive approach. Let's just say that every avenue is explored, every contingency considered. Thoroughness is not merely a virtue, it is a necessity.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Can you be somewhat careless?",
+                        "response_open": "Mycroft: 「(Sighs, adjusting my tie with a subtle air of exasperation)\n\nCareless? My dear fellow, the very notion is… inefficient. However, I suppose even I am not immune to the occasional… oversight. Perhaps I could have been *slightly* less obvious in my approach to Dr. Watson. Laying on the charm, offering him money… rather heavy-handed, I admit. One could argue a more subtle manipulation might have yielded better results.\n\n(A slight pause, a flicker of amusement in my eyes)\n\nThough, considering the circumstances, and the rather… *unique* personality of my brother, a little brute force was perhaps excusable. And let's be honest, the whole affair was rather… diverting. A momentary lapse in perfect order, a touch of… chaos. It's almost… stimulating. Almost. Now, if you'll excuse me, I have a nation to run, and even a touch of carelessness must be carefully managed.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "Are you a reliable worker?",
+                        "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a high degree of conscientiousness. In the first conversation, <the participant> emphasizes the necessity of thoroughness, especially in matters of national security and personal safety. This suggests a strong sense of duty and a commitment to doing things right. In the second conversation, <the participant> admits to occasional oversights but frames them as inefficiencies rather than carelessness, indicating a high standard for oneself. The third conversation, while brief, implies a concern for others and a sense of responsibility. Overall, <the participant>'s responses suggest a strong sense of duty, a commitment to thoroughness, and a high personal standard, all of which are indicative of conscientiousness."
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "Do you tend to be lazy?",
+                        "response_open": "Mycroft: 「(Sighing softly, adjusting my tie with a slight frown) \"Lazy\" is such a... crude term. I prefer to think of it as strategic energy conservation. I possess a mind capable of processing vast amounts of information and formulating solutions with unparalleled efficiency. Engaging in unnecessary physical exertion would be a rather... inefficient use of my resources, wouldn't you agree?\n\nTherefore, while others might perceive my reluctance to, shall we say, *actively* participate in certain endeavors as laziness, I assure you it is merely a calculated decision based on a profound understanding of resource management. I delegate. I observe. I analyze. And I achieve results that far surpass those achieved through brute force and unnecessary activity. So, no, I wouldn't say I'm *lazy*. I'm... *optimally deployed*.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you persevere until the task is finished?",
+                        "response_open": "Mycroft: 「(I steepled my fingers, considering the question with a slight, almost imperceptible frown.)\n\nOne strives for efficiency, Doctor. \"Perseverance\" can be a polite term for inefficient application of resources. If a task proves demonstrably unproductive, or if the cost outweighs the potential benefit, then reallocation of assets is the logical, indeed, the *necessary* course of action.\n\nHowever, if a task is deemed vital to a larger strategy, and its completion remains within the realm of possibility, then one employs all available means to ensure its successful conclusion. Let us say, I am flexible, pragmatic, and... *goal-oriented* in my approach.\n\n(A slight, knowing smile plays on my lips.)\n\nThe question, of course, is *what* constitutes \"finished.\" Some tasks, like the tide, are never truly done. They merely require continuous management.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you do things efficiently?",
+                        "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "The participant's responses suggest a complex relationship with conscientiousness. While they avoid directly admitting to laziness, their emphasis on 'strategic energy conservation' and 'optimal deployment' hints at a potential lack of self-discipline and a tendency to avoid tasks they deem inefficient. Their response to perseverance indicates a pragmatic approach, prioritizing resource allocation over sheer persistence, which could reflect lower achievement striving. The final statement is too short to make a judgement."
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "Are you easily distracted?",
+                        "response_open": "Mycroft: 「(Adjusts his tie, a slight frown creasing his brow)\n\nDistracted? One might say I am *selectively* focused. The sheer volume of information I process necessitates a rigorous filtering system. Trivialities and irrelevancies are… discarded. Therefore, what might appear as distraction to a less discerning observer is, in fact, merely the prioritization of matters of genuine consequence. So, no, I am not *easily* distracted. It requires something of considerable significance to divert my attention.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Do you tend to be disorganized?",
+                        "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you make plans and follow through with them?",
+                        "response_open": "(Adjusting my tie, I regard the psychologist with a slight, almost imperceptible, narrowing of my eyes. My reply is measured, precise, and carries the weight of experience.)\n\nThat depends entirely on the nature of the plan, the resources available, and the... *variables* involved. Let us say, hypothetically, I were to plan a strategic intervention to influence a geopolitical event. The planning phase would be meticulous, exhaustive even, considering every conceivable outcome and contingency. The \"follow through\" would be... thorough.\n\nHowever, if you're inquiring about, shall we say, attending a social gathering or adhering to a rigid dietary regime, my adherence might be... less consistent. Priorities, you see, must be rationally assessed.\n\nIn short, Doctor, the answer is yes, but with a significant caveat: the plans I make are rarely trivial, and the \"following through\" is rarely left to chance.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant's responses suggest a complex relationship with conscientiousness. In the first response, he avoids a direct 'yes' or 'no' to being easily distracted, instead framing it as 'selective focus' and prioritizing important information. This hints at a high level of self-perceived competence and a system for managing information, aligning with the 'Competence' facet. The second response is irrelevant to the question. In the third response, the participant emphasizes meticulous planning and thorough execution for significant plans, particularly those with strategic importance. This demonstrates strong 'Achievement Striving' and 'Self-Discipline'. However, he admits to less consistency with trivial plans like social gatherings or dietary regimes, suggesting a lower score on 'Dutifulness' and potentially 'Order' in less critical areas. Overall, the participant seems highly conscientious in areas he deems important and strategically relevant, but less so in everyday or less consequential matters. This suggests a selective application of conscientiousness rather than a consistently high level across all domains."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 2.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you tend to find fault with others?",
+                        "response_open": "Mycroft: 「(I pause, considering the question with a slight pursing of my lips. My umbrella remains firmly planted, providing a subtle point of support.)\n\nFault? The word carries a certain...judgmental weight. I prefer to think of it as *observation*. I observe discrepancies, inefficiencies, and illogical behaviour. Given the prevalence of such things, it might *appear* that I am frequently finding \"fault,\" but that is merely a consequence of my... heightened awareness. The vast majority of people operate at a level that is, shall we say, *suboptimal*. Pointing out areas where improvement is possible is hardly a personal failing on my part, is it? In fact, one could argue it is a service, however unwelcome it may be.\n\nSo, to answer your question directly, no. I do not *tend* to find fault. I *observe* reality, and reality frequently contains what others might perceive as flaws. The distinction, I trust, is clear.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Are you helpful and unselfish with others?",
+                        "response_open": "Mycroft: 「(Adjusting my tie with a subtle sigh)\n\nHelpful? In my own way, yes. Unselfish? A more complex question. Let's say my actions are geared towards the greater good, even if the individuals involved occasionally find them... inconvenient. The scales of benefit, you see, are often larger than a single person's immediate gratification. So, while I may not always appear *unselfish* in the conventional sense, my motivations are rarely, if ever, entirely self-serving. The stability of the realm, for example, requires a certain... foresight.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Do you start quarrels with others?",
+                        "response_open": "Mycroft: 「(Sighs, adjusting my tie)\n\nQuarrels? A rather... *simplistic* way of putting it, wouldn't you agree? I don't engage in *quarrels*. I *manage* situations. Sometimes, those situations involve... *disagreements*. And sometimes, those disagreements require a certain... *forceful* approach to resolution.\n\nLet's just say that my perspective on optimal outcomes often differs from that of... less informed individuals. And when the stakes are high, I find it necessary to ensure that my perspective prevails. Is that a \"quarrel\"? Perhaps. But it's a quarrel in the service of the greater good. A necessary evil, if you will.\n\n(Pauses, considers)\n\nAnd, of course, there's Sherlock. But that's... different. That's sibling rivalry elevated to an art form. A complex dance of intellect and exasperation. Hardly a *quarrel*, more of a... perpetually simmering cold war. With occasional flare-ups. Mostly initiated by him, naturally.\n\nSo, to answer your question, do I *start* quarrels? No. Do I *participate* in them? Occasionally. Do I *win* them? Almost invariably. Does that satisfy your professional curiosity?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the participant's responses, their agreeableness score appears to be quite low. Here's a breakdown:\n\n*   **Find Fault with Others:** The participant avoids directly admitting to finding fault, instead framing it as \"observing discrepancies\" due to their \"heightened awareness.\" This suggests a critical and judgmental perspective, which is the opposite of agreeableness.\n*   **Helpful and Unselfish:** The participant qualifies their helpfulness, stating it's \"in my own way\" and that their actions are \"geared towards the greater good,\" even if inconvenient for individuals. This indicates a lack of genuine altruism and a tendency to prioritize their own vision of what's best, rather than considering others' needs.\n*   **Start Quarrels:** The participant avoids the term \"quarrels,\" preferring \"managing situations\" and \"disagreements.\" They admit to using a \"forceful approach\" to ensure their perspective prevails, suggesting a confrontational and domineering style. The reference to Sherlock and \"sibling rivalry elevated to an art form\" further reinforces a tendency towards conflict, even if framed as intellectual sparring.\n\nOverall, the participant's responses reveal a lack of trust, straightforwardness, altruism, compliance, and tender-mindedness. They prioritize their own perspective, are critical of others, and are willing to engage in conflict to achieve their goals. This aligns with the characteristics of a low scorer on the agreeableness scale."
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you generally trusting?",
+                        "response_open": "scene_id: 245, role: Mycroft, content: Trust is a luxury I cannot afford. Information is currency, and reliance on others is a vulnerability. I observe, analyze, and anticipate. Trust is rarely a factor. The question is, Doctor, are *you*? And if so, why?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "Can you be cold and aloof?",
+                        "response_open": "Mycroft: 「(Slightly adjusting my posture, a hint of a chill entering my voice, and raising a quizzical eyebrow) I assure you, Doctor, that maintaining a professional distance and observing with detached objectivity is quite within my capabilities. Indeed, one might argue it is a prerequisite for my... *line of work*. However, coldness and aloofness, while sometimes necessary tools, are hardly the defining characteristics of a well-rounded individual. Are you certain such a blunt instrument is required for your assessment? Perhaps a more nuanced approach would be more fruitful.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Are you considerate and kind to almost everyone?",
+                        "response_open": "scene_id: 245, role: Mycroft, content: (A slight, almost imperceptible pause. Mycroft's eyes narrow, considering the question with far more depth than the seemingly simple query warrants.) The necessity for consideration and kindness is often dictated by the strategic advantage such behaviour provides. Sentimentality, however, is a weakness I strive to avoid. Therefore, the application of such traits is, shall we say, *selective.*",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> exhibits a low level of Agreeableness. In the first exchange, <the participant> explicitly states that trust is a 'luxury' they cannot afford, indicating a lack of trust in others. The second exchange reveals a capacity for coldness and aloofness, suggesting a detachment from emotional connection. Finally, <the participant> admits that consideration and kindness are strategically applied rather than genuine expressions of empathy, further reinforcing the low Agreeableness score. The emphasis on strategic advantage and avoidance of sentimentality are key indicators of low Agreeableness."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you like to cooperate with others?",
+                        "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you have a forgiving nature?",
+                        "response_open": "Mycroft: 「(Adjusting my tie, a slight frown creases my brow. I steepled my fingers, considering the question with the detached air of a scientist examining a particularly interesting specimen.)\n\nForgiveness, as a concept, is rather… inefficient. Holding grudges, dwelling on past transgressions, serves no practical purpose. However, to actively *forgive* requires a certain level of emotional investment, a conscious effort to dismiss an offense. I find it simpler, and more logical, to simply… account for it.\n\nConsider it a variable in a complex equation. A betrayal, a mistake, a lapse in judgement – these are all factors that influence future interactions. I do not *forgive* them, I simply *integrate* them into my understanding of the individual. Their actions inform my expectations, and thus, dictate my future dealings with them.\n\nSo, to answer your question directly, I suppose one could say I have a… pragmatic nature. I don't forgive in the sentimental sense, but I do adjust. Whether that constitutes forgiveness in your professional opinion is, of course, a matter of semantic debate, and I find such discussions rather tedious.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Are you sometimes rude to others?",
+                        "response_open": "Mycroft: 「(Slightly adjusting my umbrella, a hint of amusement in my voice) Rudeness, Doctor, is a subjective assessment. I prefer to think of it as...efficient communication. Clarity, unburdened by unnecessary pleasantries. Does the truth often offend? Perhaps. But is it not preferable to prolonged misunderstanding? So, to answer your question directly, I am *sometimes* perceived as rude. Whether that perception aligns with reality... well, that depends on the individual and their tolerance for blunt honesty. Now, if you'll excuse me, I have matters of state to attend to.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a low level of Agreeableness. In the first response, <the participant> implies that public spiritedness is not their motivation, suggesting a lack of altruism. In the second response, <the participant> explicitly states that they do not forgive in the sentimental sense, indicating a lack of tender-mindedness and a pragmatic, rather than compassionate, approach. They prioritize logic and efficiency over emotional investment. In the third response, <the participant> admits to being *sometimes* perceived as rude, justifying it as efficient communication and blunt honesty. This suggests a lack of concern for social harmony and a willingness to prioritize truth over politeness. Overall, <the participant>'s responses indicate a low score on Agreeableness, characterized by skepticism, a lack of empathy, and a preference for efficiency over social niceties."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 3.3333333333333335,
+        "intra_std": 1.247219128924647,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "Do you come up with new ideas?",
+                        "response_open": "Mycroft: 「(Leaning slightly on my umbrella, I raise an eyebrow, a flicker of amusement playing on my lips.) Do I *come up* with new ideas? Doctor, that is rather like asking the sun if it shines. The question is not *if*, but rather, *what kind* of ideas, and *to what purpose* are they employed. I daresay I generate more novel concepts before breakfast than most individuals conceive in a lifetime. The true challenge lies not in their creation, but in their judicious application. Now, if you'll excuse me, I have matters of national – and perhaps international – importance to attend to.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Are you curious about many different things?",
+                        "response_open": "Mycroft: 「(Adjusting my tie slightly, I regard John with a measured gaze. A slight frown creases my brow, almost imperceptible.)\n\n\"Curiosity, Doctor Watson, is a trait I observe more often in those with... less refined intellects. I wouldn't characterize my interest as mere 'curiosity.' I prefer to think of it as a... comprehensive awareness. The world presents problems, patterns, potential threats. My concern is with understanding the underlying mechanisms, the intricate connections between seemingly disparate elements. So, to answer your question directly, I am interested in everything that *matters*. And what matters is, of course, a rather subjective assessment, wouldn't you agree?\"」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Are you ingenious, a deep thinker?",
+                        "response_open": "(Raises an eyebrow, a slight, almost imperceptible smirk playing on my lips.)\n\nIngenious is a rather simplistic term, wouldn't you agree? I prefer to think of myself as...resourceful. And as for a deep thinker... well, let's just say I've been known to delve into depths that most would find...uncomfortable. The surface is so dreadfully crowded, after all. So, to answer your question directly, and with a touch of my customary understatement: yes.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "Based on the participant's responses, they demonstrate a strong inclination towards intellectual superiority and a high self-assessment of their cognitive abilities. They consistently reframe the questions to showcase their perceived intelligence and unconventional thinking. Their answers suggest a high degree of intellectual curiosity, a preference for abstract thinking, and a tendency to challenge conventional ideas. The participant's language is elaborate and self-assured, indicating a strong belief in their own ingenuity and depth of thought. They also seem to enjoy playing with language and presenting themselves as exceptionally intelligent and insightful. All these traits align with high Openness."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "Are you inventive?",
+                        "response_open": "Mycroft: 「(Adjusting my tie, and looking down my nose slightly)\n\nInventive? One might say so. My purview extends to anticipating events and strategizing solutions long before they become apparent to the average mind. I suppose you could call that a form of invention – the invention of preventative measures, the invention of optimal outcomes. The world, after all, is a complex machine, and I find myself quite adept at designing its various gears. It's hardly painting or composing sonnets, but it serves its purpose. So, yes, I *am* inventive. Though, perhaps, \"strategic foresight\" would be a more fitting descriptor. Wouldn't you agree?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Do you value artistic, aesthetic experiences?",
+                        "response_open": "Mycroft: 「(A slight, almost imperceptible pause. Mycroft considers the question with a mind accustomed to assessing vast quantities of information in an instant.)\n\nAesthetic experiences, Doctor... (a slight inclination of the head, acknowledging the title). They are, I suppose, unavoidable. The world presents itself in a certain manner, and one cannot help but process the sensory input. Whether I *value* them in the same way a poet or a painter might is, however, another matter. I find beauty in precision, in order, in the elegant solution to a complex problem. The patterns of global finance, the intricate dance of international relations... these possess an aesthetic quality of their own, wouldn't you agree?\n\nSo, to answer your question directly, I would say that while I appreciate the… *efficiency* of a well-crafted sonnet, my true aesthetic appreciation lies in the beauty of a perfectly functioning system. Though I confess, the execution of a well-orchestrated plan does possess a certain... *artistry*.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "Do you prefer work that is routine?",
+                        "response_open": "(Sighs softly, adjusts my umbrella, and looks down my nose, though not unkindly)\n\nRoutine? My dear fellow, the very notion is… restricting. Let's just say that my mind thrives on the *unforeseen*. While a certain level of predictability is, of course, necessary for the smooth functioning of… well, everything, I find myself far more stimulated by the unexpected variable, the anomaly, the… *deviation* from the norm.\n\nRoutine is the realm of clerks and bureaucrats. I prefer to orchestrate, to anticipate, to *manage* the chaos that others find overwhelming. So, to answer your question directly: No, I do not prefer work that is routine. I *tolerate* it when absolutely necessary, but I find it… exceedingly dull.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "Do you like to reflect, play with ideas?",
+                        "response_open": "scene_id: 245, role: Mycroft, content: (Pauses, considering the question with a slight arch of an eyebrow. A subtle smile plays on his lips.) Reflection, Doctor? It's a necessary component of... efficient management. As for 'playing with ideas', I prefer to think of it as strategic forecasting. One must anticipate all possible outcomes, wouldn't you agree? The world is a complex game, and I find it... intellectually stimulating to consider its myriad possibilities. So, to answer your question directly, yes, I find both reflection and the exploration of ideas... agreeable. But let's be precise, shall we? \"Like\" is such a... pedestrian term.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with Openness. While he expresses a preference for strategic thinking, problem-solving, and managing complexity over routine tasks, his appreciation for aesthetics and ideas is filtered through a lens of practicality and efficiency. He values order, precision, and the functionality of systems, finding beauty in these aspects rather than traditional art forms. He frames his intellectual curiosity as 'strategic forecasting' and 'efficient management,' suggesting a pragmatic approach to exploring new ideas. He seems to value intellectual pursuits, but within the context of achieving specific goals and maintaining control. He also seems to be aware of his own intelligence and is not afraid to show it. Overall, <the participant> exhibits a moderate level of Openness, leaning towards intellectual curiosity and a willingness to engage with new ideas, but tempered by a strong preference for structure and control."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "Do you have few artistic interests?",
+                        "response_open": "Mycroft: 「(Adjusting my tie, a hint of a sigh escaping me) \"Artistic interests\" is rather broad, wouldn't you say? I appreciate the *skill* involved in many artistic pursuits. The precision, the dedication... the sheer *effort* to achieve mastery. I might attend the occasional opera, for example, to observe the intricate social dynamics at play as much as the performance itself. And of course, I have an appreciation for the strategic brilliance inherent in a well-composed chess game, a form of art in its own right.\n\nHowever, if you're inquiring as to whether I spend my evenings sketching landscapes or composing sonnets... no. My interests tend to lie in areas where observation, deduction, and strategic thinking yield more tangible, shall we say, *practical* results. The world offers far too many fascinating problems demanding logical solutions to be overly distracted by the purely aesthetic. So, I wouldn't say I have *few* artistic interests, but perhaps my appreciation is... discerning. And heavily filtered through the lens of practicality.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Are you sophisticated in art, music, or literature?",
+                        "response_open": "Mycroft: 「(Adjusting my umbrella slightly, a hint of a knowing smile plays on my lips.)\n\nSophistication is a rather subjective term, wouldn't you agree? Let's just say that I appreciate nuance in all its forms. Art, music, literature... these are merely facets of the human condition, reflections of our collective consciousness, cleverly arranged. I find them... useful. And, on occasion, even enjoyable. But I wouldn't presume to call myself *sophisticated*. That would be rather vulgar, don't you think?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Do you have an active imagination?",
+                        "response_open": "(Slightly adjusting my umbrella, I regard you with a level gaze, a hint of amusement playing at the corner of my lips.)\n\nAn active imagination? One might say that is a prerequisite for existing in my world. The question, however, is whether that imagination is *productive*. Daydreams of fantastical beasts are quite different from the ability to extrapolate future events from a single, carelessly discarded bus ticket. So, to answer your question with a degree of precision: yes, I possess a highly active imagination. But it is, I assure you, meticulously controlled and ruthlessly applied. Is that the information you were seeking?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with the concept of Openness. While they acknowledge the value of art and imagination, their responses consistently emphasize practicality, strategic thinking, and a controlled approach. They appreciate art through the lens of skill and social dynamics rather than pure aesthetics. Their imagination is described as 'meticulously controlled and ruthlessly applied,' suggesting a focus on productivity rather than free-flowing creativity. They are also very careful in their word choices, and seem to be trying to avoid being labeled as 'unsophisticated'. Overall, <the participant>'s responses suggest a lower level of Openness, leaning towards a more traditional and practical mindset."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 2
+    }
+}

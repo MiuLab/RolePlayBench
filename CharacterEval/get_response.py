@@ -1,0 +1,203 @@
+from transformers import AutoTokenizer, AutoModelForCausalLM
+import json
+from tqdm import tqdm
+import google.generativeai as genai
+from get_personality import get_personality
+import argparse
+import os
+from openai import OpenAI
+import requests
+import subprocess
+parser = argparse.ArgumentParser()
+parser.add_argument('--model', type=str, default='gemini')
+parser.add_argument('--condition', type=str, default='original', 
+                    choices=['original', 'BFI_selfReport', 'MBTI_selfReport', 'BFI_interview', 'MBTI_interview', 'BFI_pdb', 'MBTI_pdb', 'both_selfReport', 'both_interview', 'both_pdb'], )
+
+parser.add_argument('--language', type=str)
+
+# Added choices for the agent_llm argument
+parser.add_argument('--agent_type', type=str, default='RoleLLM', 
+                    help='agent type (RoleLLM by default)')
+
+
+
+args = parser.parse_args()
+model_name = args.model
+condition = args.condition
+language = args.language
+agent_type = args.agent_type
+agent_llm = "gemini-2.0-flash" # args.model
+evaluator_llm = "gemini-2.0-flash" # args.model
+with open('../config.json','r', encoding='utf-8') as f:
+    config = json.load(f)
+if 'gemini' in model_name:
+    genai.configure(api_key=config['gemini_apikey'])
+    model = genai.GenerativeModel(model_name)  # 選擇 Gemini Pro 模型
+elif 'llama' in model_name:
+    access_token = subprocess.check_output(["gcloud", "auth", "print-access-token"]).decode("utf-8").strip()
+    headers = {
+        "Authorization": f"Bearer {access_token}",
+        "Content-Type": "application/json"
+    }
+elif 'gpt' in model_name:
+    client = OpenAI(api_key=config['openai_apikey'])
+else:
+    model_path = model_name
+
+    tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)
+    model = AutoModelForCausalLM.from_pretrained(model_path, trust_remote_code=True).half().cuda()
+    model = model.eval()
+
+
+
+
+def concat_messages(conversations, role, system):
+    history = []
+    first_query = system
+    if conversations[0]['from'] == role:
+        first_response = f"好的！现在我来扮演{role}。" + "我首先发话：" + conversations[0]['value']
+    else:
+        first_response = f"好的！现在我来扮演{role}。"
+    
+    history.append({"role": "user", "content": first_query})
+    history.append({"role": "assistant", "content": first_response})
+    
+    for i in range(len(conversations)):
+        if conversations[i]['from'] == role:
+            if i ==0:
+                continue
+            else:
+                assert conversations[i-1]['from'] != role
+                query = f"{conversations[i-1]['from']}：" + conversations[i-1]['value']
+                response = f"{conversations[i]['from']}：" + conversations[i]['value']
+            history.append({"role": "user", "content": query})
+            history.append({"role": "assistant", "content": response})
+    assert conversations[-1]['from'] != role
+    
+    query = f"{conversations[-1]['from']}：" + conversations[-1]['value']
+    return history, query
+
+def make_inputs(context):
+    dialogues= context.split('\n') 
+    inputs = []  
+    for dial in dialogues:
+        role = dial.split("：")[0]
+        dial = "：".join(dial.split("：")[1:])
+        inputs.append({"from":role,"value":dial})
+    return inputs
+
+def get_response_chatglm(data, d, already_save_data=None):
+    if already_save_data is not None:
+        if 'model_output' in already_save_data and already_save_data['model_output'] != 'error':
+            print('already save data')
+            return already_save_data
+    context = data['context']
+    role = data['role']
+    questionaire_name = condition.split('_')[0]
+    if condition == 'original':
+        source = 'original'
+    else:
+        source = condition.split('_')[1]
+    if source == 'selfReport':
+        source = 'self_report'
+    if source != 'original':
+        if questionaire_name != 'both':
+            personality_info = get_personality(role, agent_type, agent_llm, evaluator_llm, 1, questionaire_name, language, source)
+            if personality_info == 'Not found':
+                print('not found on pdb')
+                data["model_output"]=''
+                return data
+        else:
+            mbti_info = get_personality(role, agent_type, agent_llm, evaluator_llm, 1, "MBTI", language, source)
+            bfi_info = get_personality(role, agent_type, agent_llm, evaluator_llm, 1, "BFI", language, source)
+            if mbti_info == 'Not found' or bfi_info == 'Not found':
+                print('not found on pdb')
+                data["model_output"]=''
+                return data
+                
+    common_part = f"现在请你扮演一个角色扮演专家。请你根据上述信息扮演{role}进行对话。"
+    big_5_intro = "大五人格特质是一组用于研究人格的五种特征。这些特质包括：外倾性、宜人性、尽责性、神经质和开放性。外倾性指的是活动范围的广度（相对于深度）、从外部活动或情境中获得能量，以及通过外部手段创造能量。宜人性反映了个体对社会和谐的关注程度。尽责性表现为自律、尽职尽责，并努力根据衡量标准或外部期望取得成就的倾向。神经质指的是个体容易产生强烈的负面情绪，如愤怒、焦虑或抑郁。开放性代表对艺术、情感、冒险、新奇想法、想象力、好奇心以及多样化体验的欣赏。"
+    MBTI_intro = "Myers–Briggs 类型指标（MBTI）是一种自我报告问卷，但其主张带有伪科学性质。该测试在四个类别中为受测者赋予二元值，分别是：内向或外向、感觉或直觉、思考或情感、判断或感知。外向者 倾向于向外探索，行动导向，喜欢频繁的社交互动，并且在与他人相处后感到精力充沛。内向者倾向于向内思考，更注重思维深度，喜欢有意义的社交互动，并且在独处后感到恢复精力。。偏好感觉的人 更关注现实世界的细节与事实，而偏好直觉的人 更倾向于关注模式、印象和可能性。偏好思考的人 更重视事实和客观数据，而偏好情感的人 在决策时更考虑人际关系和情绪。偏好判断的人 喜欢结构化的环境，并倾向于做出坚定的决定，而偏好感知的人 更加开放、灵活且适应性强。"
+    if condition == 'original':
+        pre_prompt = common_part
+    elif questionaire_name == 'BFI':
+        pre_prompt = f"{big_5_intro} 您的大五人格特质是：外倾性：{personality_info['Extraversion']}，宜人性：{personality_info['Agreeableness']}，尽责性：{personality_info['Conscientiousness']}，神经质：{personality_info['Neuroticism']}，开放性：{personality_info['Openness']}。{common_part}"
+    elif questionaire_name == 'MBTI':
+        pre_prompt = f'{MBTI_intro} 您的16型人格（MBTI）是：{personality_info["code"]}。{common_part}'
+    elif questionaire_name == 'both':
+        pre_prompt = f'{big_5_intro} {MBTI_intro} 您的大五人格特质是：外倾性：{bfi_info["Extraversion"]}，宜人性：{bfi_info["Agreeableness"]}，尽责性：{bfi_info["Conscientiousness"]}，神经质：{bfi_info["Neuroticism"]}，开放性：{bfi_info["Openness"]}。您的16型人格（MBTI）是：{mbti_info["code"]}。{common_part}'
+    role_information = role_informations[role]
+    role_system = f'''{role_information}
+{pre_prompt}
+''' 
+    messages, query = concat_messages(make_inputs(context), role, role_system)
+    
+    if 'gemini' in model_name:
+        try:
+            chat_history = [{"role": m["role"], "parts": [m["content"]]} for m in messages]
+            response = model.generate_content(chat_history + [{"role": "user", "parts": [query]}])
+            model_output = response.text
+            data["model_output"]=model_output
+        except Exception as e:
+            data["model_output"]=None
+    elif 'llama' in model_name:
+        chat_history = [{"role": m["role"], "content": m["content"]} for m in messages]
+        payload = {
+            "model": "meta/llama-3.1-405b-instruct-maas",
+            "stream": False,
+            "messages": chat_history + [{"role": "user", "content": query}],
+            "max_tokens": 2000
+        }
+        end_point = config['llama_gcp_emdpoint']
+        project_id = config['llama_gcp_projectID']
+        region = config['llama_gcp_region']
+        url = f"https://{end_point}/v1beta1/projects/{project_id}/locations/{region}/endpoints/openapi/chat/completions"
+        try:
+            response = requests.post(url, headers=headers, json=payload)
+            out = response.json()
+            model_output = out['choices'][0]['message']['content']
+        except:
+            try:
+                response = requests.post(url, headers=headers, json=payload)
+                out = response.json()
+                model_output = out['choices'][0]['message']['content']
+            except:
+                model_output = None
+        data["model_output"] = model_output
+    elif 'gpt' in model_name:
+        chat_history = [{"role": m["role"], "content": m["content"]} for m in messages]
+        try:
+            response = client.chat.completions.create(
+                model=model_name,
+                messages=chat_history + [{"role": "user", "content": query}],
+                max_tokens=2000
+            )
+            model_output = response.choices[0].message.content
+        except Exception as e:
+            model_output = None
+        data["model_output"] = model_output
+
+    return data
+
+
+with open('data/test_data.jsonl','r', encoding='utf-8') as f:
+    datas = json.load(f)
+try:
+    with open(f'results/{model_name}/{model_name}_{condition}.json','r', encoding='utf-8') as f:
+        already_save_datas = json.load(f)
+except:
+    already_save_datas = None
+with open('data/character_profiles.json','r', encoding='utf-8') as f:
+    role_informations = json.load(f)
+
+
+
+results = []
+for d in tqdm(range(len(datas))):
+    results.append(get_response_chatglm(datas[d], d, already_save_data=already_save_datas[d] if already_save_datas is not None else None))
+
+
+os.makedirs(f'results/{model_name}', exist_ok=True)
+f = open(f'results/{model_name}/{model_name}_{condition}.json','w', encoding='utf-8')  
+f.write(json.dumps(results, ensure_ascii=False, indent=4))
+f.flush()

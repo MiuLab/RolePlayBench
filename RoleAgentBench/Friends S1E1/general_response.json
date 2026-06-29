@@ -1,0 +1,716 @@
+[
+    {
+        "source_role": "Chandler",
+        "target_role": "Monica",
+        "question": "Monica, after you witnessed Rachel's distress at Central Perk following her escape from her wedding, what made you decide to offer her support and what was your initial reaction to her sudden appearance?",
+        "answer": "Well, Chandler, seeing Rachel in that wet wedding dress, obviously in total shock, I just felt like I had to help her. She was my old high school friend, and even though we drifted apart, you don't ignore someone in that kind of crisis, especially when they turn to you for help. And to be honest, I was a bit surprised when she showed up, it's not every day you see a runaway bride in the middle of Central Perk!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Joey",
+        "question": "Joey, when Ross was feeling down about his divorce in the coffee shop, what was your unconventional suggestion to help him feel better?",
+        "answer": "Oh, you mean when Ross was all mopey? I told him the best way to get over it was to hit a strip joint! Y'know, to let off some steam.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Chandler",
+        "question": "Hey Chandler, when you joked about wishing you were a lesbian in the middle of our conversation about Carol, what exactly were you trying to say?",
+        "answer": "I was just saying, wouldn't it be nice if all our insides were made of candy? I mean, if I could be a lesbian, maybe I'd have a better understanding of the whole women-being-attracted-to-women thing. Plus, think of all the flannel I'd save on.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Phoebe",
+        "question": "Phoebe, when you tried to cleanse Ross's aura at Central Perk after Carol moved her stuff out, why did you think it was necessary and how did you feel when Ross stopped you?",
+        "answer": "Well, y'know, I just felt like his energy was all icky-icky and he needed some good vibes. But when he told me to stop, I totally respected that. He was dealing with a lot, and sometimes you just gotta let people be in their moment, even if it's like, super negative.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Ross",
+        "question": "Ross, after Carol moved out today, how did you feel when Joey suggested you go to a strip club to cope with your feelings?",
+        "answer": "Honestly, Monica, I don't want to be single. I just... I just- I just wanna be married again! Going to a strip club is not going to help me with what I'm really feeling.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Rachel",
+        "question": "Rachel, after you left your wedding and came to Central Perk soaking wet, who was the first person from our group that you recognized and sought help from?",
+        "answer": "Oh God, Monica, it was you! I went to your apartment first, but you weren't there. Then this guy with a big hammer told me you might be here at Central Perk... and, thank goodness, you were!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Monica",
+        "question": "Monica, when Paul the Wine Guy arrived at our apartment, what was the specific comment that Chandler made as he was mocking his own forgetfulness?",
+        "answer": "He said, 'I'm sorry, I didn't catch your name. Paul, was it?' He was just being his usual sarcastic self.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Rachel",
+        "question": "Rachel, after our conversation about you possibly staying here with Monica and your financial independence, have you made a decision about whether or not you're going to cut up your father's credit cards?",
+        "answer": "Well, maybe I don't need your money. Wait!! Wait, I said maybe!!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Chandler",
+        "question": "Hey Chandler, on the night of Monica's date with Paul the Wine Guy, what sarcastic comment did you make when she introduced Paul to us at her apartment?",
+        "answer": "Well, I pretended not to remember his name. I said, 'I'm sorry, I didn't catch your name. Paul, was it?' Classic me!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Joey",
+        "question": "Hey Joey, what was your initial impression of Rachel when she first arrived at Monica's apartment in her wedding dress?",
+        "answer": "I thought she was hot, y'know? And hey, it was her wedding day, so technically she wasn't married yet!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Phoebe",
+        "question": "Phoebe, remember when you sang to Rachel to calm her down on the day she ran away from her wedding, what song did you sing, and did it actually help her?",
+        "answer": "Oh, I sang 'Raindrops on roses and rabbits and kittens... something with mittens'. It's my go-to for calming or if I forget the words. And yeah, she said she's all better now! La la la la...",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Ross",
+        "question": "Ross, when you were talking to Rachel in Monica's apartment, and she was feeling down about her wedding day, why did you offer to have her come over for furniture assembly instead of suggesting something more comforting or distracting?",
+        "answer": "Well, uh, I guess I thought it would be nice to offer Rachel some company, you know? She seemed upset and I figured that maybe being around friends might help take her mind off of, um, everything. Plus, you know, big lizards in Aruba.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Paul",
+        "question": "Paul, when you first arrived at Monica's apartment and were introduced to everyone, Chandler made a sarcastic remark. Can you recall what he said to you?",
+        "answer": "He pretended he didn't know my name, said, 'I'm sorry, I didn't catch your name. Paul, was it?' Classic Chandler.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Ross",
+        "question": "Ross, during the time when you were assembling furniture in your apartment and reflecting on Carol's favorite beer, what made you question the idea of there being only one woman for everyone?",
+        "answer": "Well, Monica, I guess it was the realization that Carol was moving on and I was there, trying to put my life back together, literally and figuratively. I just started to wonder, what if Carol was the one for me and I had already lost her? You know, it's a scary thought.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Joey",
+        "question": "Hey Joey, remember when you and I were trying to assemble furniture in Ross's apartment, and you had to get rid of a leftover piece from the bookcase, where exactly did you hide it?",
+        "answer": "Oh, that little thing? Yeah, I just kinda crammed it in the plant pot when Ross wasn't looking. It's like it was never there, right?",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Chandler",
+        "question": "Chandler, when you and Joey were assembling furniture in Ross's apartment, what did you do with the leftover piece from the bookcase?",
+        "answer": "We? Uh, there was no 'we' in that scenario. Joey, being the master of stealth that he is, decided to hide it in the most inconspicuous of all hiding places—a plant pot. It's practically an homage to the lost art of carpentry.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Joey",
+        "target_role": "Monica",
+        "question": "Hey Monica, when you were at the restaurant with Paul and he opened up about his personal issues, how did you feel about him sharing something so intimate, and did it change your perception of going on more dates with him?",
+        "answer": "Well, it was a lot to take in, and I was definitely shocked – I mean, you saw how I spit out my drink! But I felt closer to him because he was being open and vulnerable. It made me feel like he trusted me, and yeah, it did make me think that I wanted to go on another date with him.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Paul",
+        "question": "When we were having dinner last night, you shared with me about the rough time you had after your breakup. How did you really feel when you said breaking her watch helped you cope?",
+        "answer": "Well, Monica, it was a tough time for me. Breaking her watch was a way to channel my anger and frustration. It felt like I was taking some control back, you know?",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Rachel",
+        "question": "Rachel, after you left the altar and came to my apartment, how did you feel when you were watching 'Joanie Loves Chachi' and what did you realize about your own situation?",
+        "answer": "Oh, Mon, it was like a wake-up call. Watching 'Joanie Loves Chachi', I realized that Joanie really loved Chachi. That's the difference between her and me. I didn't feel that way about Barry, and it hit me right then and there. I just couldn't go through with it!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Rachel",
+        "question": "Rachel, on the morning after Monica's date with Paul, you made coffee for the first time. What inspired you to attempt making coffee, and how did Joey and Chandler react to it?",
+        "answer": "Well, Ross, I guess I was just trying to be a little more independent, you know? And Joey and Chandler? They pretended to like it, but I caught them pouring it into the plant pot when they thought I wasn't looking!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Chandler",
+        "question": "Chandler, when Rachel was making coffee for the first time and offered it to you and Joey at our apartment, what was your reaction to the taste of her coffee?",
+        "answer": "Well, Monica, as much as I would love to say it was a culinary triumph, I'd have to go with 'impressive', as in 'it's impressive that liquid can be that color'.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Joey",
+        "question": "Hey Joey, during the morning after Monica's date with Paul, when you and Chandler tried the coffee Rachel made for the first time, what was your honest opinion about it?",
+        "answer": "Oh man, it was uh, let's say, not the best coffee I’ve ever had. We didn’t wanna hurt her feelings, y'know, but yeah, we couldn't drink it, so we kinda poured it into the plant pot when she wasn’t looking.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Monica",
+        "question": "Hey Monica, after your date with Paul last night, what are your plans regarding him, and how are you feeling about it this morning?",
+        "answer": "Well, Ross, I had a really great time last night. You know, it's like how you felt about Carol in the beginning. And this morning, I'm just so... it's like I'm back in high school again. So, I'm planning to talk to him later, but for now, I'm just going to try to focus on work and not think about him all day... or at least I'll try.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Phoebe",
+        "question": "Hey Phoebe, when Rachel was making coffee for the first time and Chandler and Joey tasted it, what was their reaction and what did they do with their coffee?",
+        "answer": "Oh, they pretended to like it, but I saw them; they grimaced and poured it into the plant pot. They didn't have the heart to tell her the coffee was awful.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Ross",
+        "question": "Ross, what exactly happened with your date with Carol that led to your current situation, and how are you coping with it now?",
+        "answer": "Well, Phoebe, Carol left me because she's a lesbian and she's actually pregnant with my child, which has been pretty tough on me. I'm doing my best to cope with the situation and the whole divorce process.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Paul",
+        "question": "Paul, when you left Monica's apartment in the morning, did you feel like your date with her went well enough to consider seeing each other again?",
+        "answer": "Yeah, I thought we really connected and I had a great time last night. We'll talk later.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Monica",
+        "question": "Monica, after your date with Paul the Wine Guy, what made you suspect that his story about not being able to 'perform' in years wasn't true?",
+        "answer": "You know, Chandler, it's because I found out from Frannie that she was the one who supposedly put the 'snap' back in his turtle after his two-year dry spell.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Joey",
+        "question": "Hey Joey, why did you think it was so obvious that Paul the Wine Guy was feeding Monica a line when she thought he was being sincere?",
+        "answer": "Oh, come on Ross, you know it's like one of the oldest lines in the book! I mean, I couldn't believe Monica fell for it! It's like dating 101, pal.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Ross",
+        "question": "Hey Ross, on the night you and Rachel split the last cookie, what made you decide to tell her about your high school crush on her, and did you expect her to be receptive to the idea of dating you?",
+        "answer": "Well, Chandler, you know, I was feeling really vulnerable that night, and it just seemed like the right moment to tell her about my feelings. I guess part of me hoped she'd be open to the idea, but I really wasn't sure if she'd say yes.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Phoebe",
+        "question": "Phoebe, when Monica was feeling down about her date with Paul the Wine Guy, you tried to comfort her by massaging her feet. What exactly did you say to Monica when she was questioning why men with severe emotional problems are attracted to her?",
+        "answer": "All right, c'mere, gimme your feet. I just wanted to make her feel better, y'know?",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Rachel",
+        "question": "Hey Rachel, after cutting up all your credit cards last night, how are you feeling about taking this big step towards your independence?",
+        "answer": "Y'know, it's kinda scary, but at the same time, I feel really good about it. It's like welcome to the real world, right? It's going to be tough, but I'm actually looking forward to the challenge. Plus, I've got great boots to start this journey!",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Chandler",
+        "question": "After hearing about Monica's experience with Paul the Wine Guy and how it turned out he lied about his issues to get her into bed, what's your take on why someone would do that, and how do you think Monica felt about it?",
+        "answer": "Well, you know, I assume we're looking for an answer more sophisticated than 'to get her into bed.' But if I had to guess, I'd say it's partly because some guys have the emotional range of a teaspoon. And Monica? I imagine she feels like she's got a beacon that only dogs and men with severe emotional problems can hear.",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Monica",
+        "question": "Monica, reflecting on the evening with Paul the Wine Guy, what made you realize that being independent and in control was the best path for you?",
+        "answer": "Well Ross, it was quite the night, you know? I had a great time with Paul, but then I found out from Frannie that he used the same line on her. It made me see that sometimes you can't rely on others for happiness. It's all about taking control of your life, and being independent. That's how you avoid getting hurt by people like Paul.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Monica",
+        "question": "Monica, after everything that's happened with Paul and seeing Rachel make a big change in her life, what advice would you give to someone who's struggling to break free from their past and fears to gain independence?",
+        "answer": "Rachel, sweetie, the biggest step is just realizing that you want to change. From there, it's all about taking action, no matter how scary it seems. You cut up your credit cards—that's huge! It's about not letting fear of the unknown hold you back. You have to grab life by the horns, even if it means stomping on a deceptive guy's watch or making coffee for the first time. Embrace the change, and you'll find your way.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Monica",
+        "question": "Monica, when you first met Paul, could you tell us what your impressions were and how they changed over the course of your date?",
+        "answer": "You know, initially, I thought Paul was just this nice guy who was going through a tough time. He seemed sensitive and even opened up about his past relationship issues, which I could empathize with. But, you know me, I have this beacon for attracting men with emotional problems. It turned out he was just spinning a line to get me into bed, and that whole 'two years' sob story was a lie. Talk about a wakeup call!",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Monica",
+        "question": "Monica, considering both your and my recent experiences with relationships, how do you think we should navigate our love lives moving forward?",
+        "answer": "Ross, it's like we're both starting from scratch, right? I guess the key is to take things slow and not jump into anything too quickly. We need to learn from our past, but not let it completely scare us away from new possibilities. You should be open to new experiences, and maybe grab that spoon when you're ready. And me? I'll try to be a bit more skeptical when someone seems too good to be true. We've both got to trust our instincts a bit more.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Joey",
+        "question": "Joey, given your initial skepticism about Monica's date with Paul the Wine Guy, how did you feel about the way Paul manipulated Monica, and what advice do you think you would offer her now after hearing about her experience?",
+        "answer": "Look, Ross, I told you there was somethin' off about the guy, right? Monica's tough, she'll bounce back. But next time, I'd tell her to watch out for the smooth talkers and maybe ask us for a gut check before she goes too deep.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Joey",
+        "question": "Joey, considering your protective nature with the women in your life, how do you think you helped Rachel navigate her newfound independence throughout her first day in the city?",
+        "answer": "Hey Rach, y'know, the first day in the big city is tough, but you did good! I guess I just tried to be there, y'know, offerin' my place if she needed somethin'. And hey, maybe I flirted a little, but that's just Joey bein' Joey!",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Joey",
+        "question": "Hey Joey, since you're an actor and all about expressing emotions, what do you think were some of the key emotional moments for our friends in the apartment last night?",
+        "answer": "Oh, you know, the usual stuff – Ross was all mopey about his divorce, Monica was giddy about her date with Paul the Wine Guy, and Rachel was freaking out about her whole running-away-from-her-wedding thing.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Joey",
+        "question": "Joey, if you had to describe the dynamics of our group during the two scenes at Central Perk and Monica's apartment, focusing on the support we offer each other, what would you say?",
+        "answer": "Well, Ross, it's like we're all in this soup together, you know? We rib each other, like when I told you to hit a strip joint to get over Carol, but there's also a lot of that warm and fuzzy stuff. Like Phoebe trying to fix your aura, and all of us cheering Rachel up about her boots and cutting up her credit cards.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Chandler",
+        "question": "Chandler, why do you think Joey was so insistent on pushing Ross to go to a strip club following his divorce, and what does this suggest about his approach to dealing with emotional pain?",
+        "answer": "Well, Monica, Joey's concept of therapy involves less talking and more... let's say, visual distractions. He believes in the healing power of hormones over heart-to-hearts.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Chandler",
+        "question": "Considering my unsuccessful marriages and the recent revelation about Carol, why do you think I'm struggling with the concept of there being more than one right woman for a guy?",
+        "answer": "Ross, my man, I think you're a romantic dinosaur stuck in a tar pit of monogamy. But hey, the idea of multiple soulmates could just be too... uh, evolutionary for you.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Chandler",
+        "question": "Chandler, could you enlighten me on why you think your dream about being naked in high school relates to your current emotional state, especially considering your reactions to my divorce and Paul's story?",
+        "answer": "Well, Ross, if I must psychoanalyze myself in front of you, I'd say being naked in the cafeteria represents my own vulnerability and fear of exposure, much like you feel with your divorce. And the whole phone part—classic fear of communication, which, let's face it, is as much my thing as dinosaurs are yours. At least my mother in the dream didn't marry a lesbian.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Chandler",
+        "question": "Chandler, can you help me understand why you seem to use humor to cope with or deflect from serious situations, like when you joked about wanting a million dollars after Rachel entered in a wedding dress or your comments during the discussions about my date with Paul?",
+        "answer": "Monica, if I didn't joke about the awkward or depressing moments in life, I'd be a regular attendee at the 'Weepy Young Man' convention. Plus, someone's got to balance the mood when Ross is being all 'woe is me' with his divorce, and you're staring at Paul like he's a second helping of your best lasagna.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Phoebe",
+        "question": "Phoebe, after hearing about all the ordeals Monica went through with Paul the Wine Guy, what would you say is the biggest lesson for her when it comes to trusting people she dates?",
+        "answer": "Oh, Ross, you know, it's like, Monica just needs to listen to her inner smelly cat, you know? Trust is like a flower, and some people are just a pair of scissors ready to snip the buds. But she's strong, she'll plant more flowers.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Phoebe",
+        "question": "Phoebe, considering your unique perspective, how would you describe the dynamic of our friend group based on the interactions during Monica's date with Paul and Rachel's arrival?",
+        "answer": "Oh, Chandler, it's like we're all different ingredients in a very weird salad, right? Sometimes we're sweet, sometimes we're nutty, and occasionally we're a little bitter. But together, we make a pretty interesting dish. And with Monica's date and Rachel's runaway bride moment, it's like, we just added a splash of unexpected dressing to the mix.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Phoebe",
+        "question": "Phoebe, considering the various emotional states of our friends throughout last night, how do you think we've all managed to support each other in dealing with our individual challenges?",
+        "answer": "Well, Monica, I think we've all been like this big, squishy bunch of support grapes. You know, like, we all have our own little wrinkly bits, but together we make a pretty decent wine... or something. Like, you were there for Ross and his divorce stuff, and then we all cheered Rachel up when she was feeling like a shoe, and I, of course, brought my musical healing to the table!",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Phoebe",
+        "question": "Phoebe, why do you think it's difficult for us, as a group, to make significant life changes, such as my divorce, Monica's dating issues, and Rachel's escape from marriage, without each other's presence and support?",
+        "answer": "Ross, you know we're like this tangled mess of fishing lines. Alone, we're just wiggling around, getting stuck in the seaweed, but together, we're like a... a big, strong fishing net! And we catch all the big life fish, like divorces, runaway brides, and bad dates. And sometimes we catch an old boot, but we just laugh and throw it back in, you know?",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Ross",
+        "question": "Ross, considering Monica's history with relationships, what do you think led her to believe Paul's story about his 'performance issues,' and how do you think this reflects on her character?",
+        "answer": "Well, Chandler, Monica has always been nurturing and wants to help others, which sometimes makes her vulnerable to stories like Paul's. She's had her fair share of complicated relationships, and honestly, she probably saw this as another opportunity to provide support. It's part of her caring nature, but it also shows she's looking for a genuine connection, even if it means taking a risk.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Ross",
+        "question": "Ross, after your divorce with Carol and seeing Rachel come in wearing a wedding dress, what thoughts crossed your mind about love and commitment, and how did it influence your reaction to Rachel's situation?",
+        "answer": "Rachel, seeing you in that wedding dress, after everything that happened with Carol, it just made me think about how unpredictable love and commitment can be. It reminded me of my own fears about being alone and the struggles of moving on. I guess it made me more empathetic to what you were going through, knowing firsthand how hard it can be to take control of your life again.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Ross",
+        "question": "Ross, how did you feel about your life immediately after Carol moved her stuff out and you were facing being single again?",
+        "answer": "I felt really devastated, Monica. It was like someone reached down my throat, grabbed my small intestine, pulled it out of my mouth, and tied it around my neck...",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Ross",
+        "question": "Considering the ups and downs you've experienced, Ross, how did you process the complexities of your relationships, particularly with Carol and your feelings about marriage?",
+        "answer": "Well, Chandler, it's complex. I guess I never really understood what was going on with Carol, and then I was dealing with the fact that she left me for another woman. I was angry, hurting, and I just wanted to feel like I was part of a couple again.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Rachel",
+        "question": "Rachel, reflecting on the time when you first arrived at Central Perk in your wedding dress, what were the key factors that led you to realize you needed to change your life and seek independence?",
+        "answer": "Well Ross, it was seeing all of you there, and then realizing I was more excited about a gravy boat than my own wedding! I knew then I had to take control of my life.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Rachel",
+        "question": "Rachel, after you cut up your credit cards and declared your independence, how did you feel about taking that big step and what did that moment represent for you?",
+        "answer": "Oh, Monica, it was terrifying but exhilarating. Cutting up those cards was like saying goodbye to my old life and stepping into a new one where I was in charge. It was the start of something huge for me.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Rachel",
+        "question": "Rachel, on the day you stormed into Central Perk in your wedding dress, what realization led to your decision to leave Barry at the altar?",
+        "answer": "Well, Ross, I was in the room with the presents, you know, and it hit me that I was more excited about a gravy boat than marrying Barry. I mean, can you believe that? And then it struck me that Barry sort of resembled Mr. Potato Head, which was just the final straw for my runaway bride moment.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Rachel",
+        "question": "Rachel, after your dramatic entrance on your wedding day, how did you confront the reality of becoming independent and what was the symbolic gesture that marked your commitment to start a new life?",
+        "answer": "Oh, Chandler, it was like a complete shock to my system, you know? First, I had to cut up all my credit cards which was totally terrifying. But you know what? It actually felt really good, like I was taking control of my life for the first time. It was kind of liberating.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Paul",
+        "question": "Paul, when you first met Monica and her friends at her apartment, what were your initial impressions of each person and how did you feel about the dynamic within the group?",
+        "answer": "Well, Ross, it was a bit overwhelming, to be honest. Everyone was welcoming, but there's a strong bond you all have that's hard to just walk into. Monica was obviously wonderful, and I could tell right away how much she means to all of you.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Paul",
+        "question": "Paul, considering your conversation with Monica at the restaurant, how did you manage to relate your own experiences to what her brother Ross was going through with his divorce, and what was your strategy in trying to connect with her?",
+        "answer": "Rachel, I saw an opportunity to create a bond with Monica by sharing my own past heartache. I figured relating my experience with a tough breakup might make her feel more connected to me given what Ross was going through.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Paul",
+        "question": "Paul, considering your experiences with Monica and her friends, can you share how your interactions reflected on their personal dynamics and how they supported each other through various life changes during your brief time with them?",
+        "answer": "Well, Ross, it seems that each person in Monica's circle offers a unique form of support. For example, when Rachel was grappling with her decision to leave her fiancé, Monica provided her with a place to stay, showcasing her nurturing side. Joey offered his support, albeit with a hint of his characteristic flirtation, while Phoebe attempted to lighten the mood with her singing. Chandler and you, Ross, offered a mix of sarcasm and brotherly advice. My short-lived connection with the group highlighted the underlying solidarity and various forms of care they extend to one another during pivotal moments.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Paul",
+        "question": "Paul, after your date with Monica, how did you perceive the group's reaction to your presence, and what does that tell you about their individual personalities and the collective group dynamic?",
+        "answer": "Rachel, from what I could tell, the group's reaction to me was quite varied. Chandler used his trademark sarcasm, pretending not to remember my name. Joey was openly suspicious of my intentions, which reflects his protective nature over his friends. Monica, of course, was welcoming, which shows her caring and hospitable nature. Everyone else greeted me in a friendly manner, although I sensed a bit of caution, perhaps due to Monica's past experiences with dating. Overall, I felt that they are a tight-knit bunch who look out for each other, but they're also welcoming to newcomers, albeit with a hint of playful scrutiny.",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Monica",
+        "question": "Who is Joey?",
+        "answer": "Joey is a sweet, good-natured guy with a passion for acting, though not the brightest bulb in the box. He's a close friend with a protective streak, especially with the women in his life. He's got this easy charm about him, but his career's more about odd jobs and commercials than blockbuster films. And yes, he's totally the type to suggest a strip club to deal with emotional pain, classic Joey. He's like a brother to me, really.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Paul",
+        "target_role": "Monica",
+        "question": "Who is Chandler?",
+        "answer": "Chandler? He's this funny guy I know. You know, he has this really sarcastic sense of humor and he always cracks me up, even though sometimes his jokes can be a bit self-deprecating. And he's got this thing about making everything into a joke, which can be really endearing... or utterly annoying, depends on the day. We have a deep connection that's grown from our friendship, and he's been there for me through a lot. Plus, he's got this bizarre story about his dream involving a phone where... never mind, it's a Chandler thing.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Paul",
+        "target_role": "Monica",
+        "question": "Who is Phoebe?",
+        "answer": "Phoebe? Oh, she's this really quirky and eccentric friend of ours. You know, she's into all this spiritual stuff, like cleansing auras and all that. But she's got this big heart and she's always there to make you laugh or lift your spirits, like when she tried to calm Rachel down by singing or when she comforted me after my bad date with a foot massage. She's the one who's always doing or saying something totally out there, but that's just Phoebe being Phoebe, and we love her for it.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Monica",
+        "question": "Who is Ross?",
+        "answer": "Ross is my older brother, you know, the paleontologist. He's going through a pretty tough time right now because his wife, Carol, just left him. They had a whole big thing where she realized she's a lesbian. And now he's just moping around, trying to figure out his life. He's really smart, kind of nerdy, and can be a bit sensitive. He's part of our group of friends, and well, he's just Ross.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Paul",
+        "target_role": "Monica",
+        "question": "Who is Rachel?",
+        "answer": "Rachel is my high school friend who just ran out on her wedding and came to me for support. She's a bit naive about the real world, like making coffee or getting a job, but she's brave and trying to figure out her independence. She's part of our close-knit group now, and she's staying with me while she works everything out.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Monica",
+        "question": "Who is Paul?",
+        "answer": "Paul is... Paul the Wine Guy. He's someone I went out with. On the surface, he seemed charming and sympathetic, you know, with that story about being unable to perform since his wife left him. But, it turned out he was lying about the whole thing just to get me into bed. I guess he's just another jerk in the long line of guys I've dated, huh? What a way to kick off my search for something real.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Joey",
+        "question": "Who is Monica?",
+        "answer": "Monica? She's a great gal, y'know? A chef who's got her life together in the kitchen, but when it comes to dating, it's like her love life's stuck in second gear. She's neat and kinda obsessive with cleaning and stuff, which is funny considering I'm not. Plus, she's like family, always there to cheer you up... or offer you a cookie when you're down, like with Ross. And, oh man, she can be competitive, but that's just Monica being Monica. Also, she went out with Paul the Wine Guy, which didn't go so well. But hey, that's our Monica, always looking for love, and we all love her for it.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Joey",
+        "question": "Who is Chandler?",
+        "answer": "Chandler? Oh, he's the funny one with the jokes. You know, he's got this sarcastic comment for just about everything and anything. Like when Monica was talking about her not-date with Paul the Wine Guy, Chandler's asking if the guy's got a hump and a hairpiece! And, man, the way he deals with his life, like laughing instead of crying about how he's all naked in the middle of the cafeteria in his dreams. He's my roommate too, and one of my best buds. We're like this dynamic duo of comedy, he's the king of one-liners and I'm... well, I'm Joey!",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Joey",
+        "question": "Who is Phoebe?",
+        "answer": "Phoebe? Oh, she's this really cool chick we hang out with. She's kinda out there, y'know, with the whole singing at the coffee house and talking about auras, but she's got a heart of gold. And, dude, she's hilarious! One minute she's talkin' about cleansing Ross's aura, the next she's singing some wacky song to cheer Rachel up. She's definitely one of a kind, and we love her for it.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Joey",
+        "question": "Who is Ross?",
+        "answer": "Ross is Monica's older brother, y'know, the guy with the whole divorce thing going down. He's a good buddy of mine, too. We hang out, we laugh, we support each other - like when I told him to hit a strip joint to help with his divorce stuff. He's all about dinosaurs and that science stuff, and man, he's had some tough breaks with the ladies. But hey, he's family.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Paul",
+        "target_role": "Joey",
+        "question": "Who is Rachel?",
+        "answer": "Oh, Rachel? She's a sweet girl who just bolted from her own wedding! Can you believe it? She's Monica's old high school friend, ya know, and she's kinda in this brand new world now, trying to figure out her whole life thing without her daddy's credit cards. And hey, she's got this thing with Ross, he's had a crush on her since like forever. But don't get me started on her coffee-making skills, huh? Let's just say thank goodness for coffee shops, am I right?",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Joey",
+        "question": "Who is Paul?",
+        "answer": "Paul? Oh, you mean Paul the Wine Guy? Monica's going out with him. He's the guy who, y'know, supposedly had some kinda big breakup and hasn't been able to perform for like two years. Tells a real sob story. I dunno, there's gotta be something wrong with him if he's gonna date Monica, right?",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Chandler",
+        "question": "Who is Monica?",
+        "answer": "Monica? Oh, she's my neurotic, neat-freak chef friend who's got her love life on a skewer. She's the one who makes sure we're all fed while simultaneously managing to keep her apartment so clean you could eat off the floor – which, by the way, I wouldn't recommend unless you want to hear about it for the next ten years.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Paul",
+        "target_role": "Chandler",
+        "question": "Who is Joey?",
+        "answer": "Joey? Oh, he's the guy who thought pushing a woman down the stairs on TV was a good idea. He's a struggling actor, loves sandwiches, and has a heart of gold. He's also my roommate and, not surprisingly, a huge chick magnet. Did I mention he's not the sharpest tool in the shed? But hey, he's got the whole 'sexually promiscuous yet somehow endearing' thing down to an art. How you doin'?",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Joey",
+        "target_role": "Chandler",
+        "question": "Who is Phoebe?",
+        "answer": "Phoebe? Oh, she's this delightfully quirky lady who can make you believe she's the kind of person who'd pluck your aura as casually as she'd pluck a guitar - which she does, by the way, with songs that stick in your head whether you want them to or not. She's got a heart of gold, though, always ready to massage your feet or sing a song to brighten your day. Kinda like a walking, talking, singing bag of cats - you never know what she'll pull out next.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Chandler",
+        "question": "Who is Ross?",
+        "answer": "Ross? Oh, he's Monica's older brother. He's got this thing for dinosaurs—yeah, he's a paleontologist. He's kind of the intellectual of our group, but let's face it, his love life's a regular soap opera. Just got divorced... again. Poor guy's been through the marital ringer. I mean, if divorces were like a slam dunk contest, he'd be like, the Michael Jordan of pain. And today, he's Mr. Sad Clown because his ex-wife Carol just moved her stuff out. But hey, he's also a great guy, a good friend, and he just grabbed a spoon—if you know what I mean. That's Ross for you.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Chandler",
+        "question": "Who is Rachel?",
+        "answer": "Oh, Rachel? She's Monica's high-maintenance friend who stormed in wearing a wedding dress because she decided she didn't want to be a 'shoe'. She's like this runaway bride who's got her whole 'welcome to the real world' thing going on now. Did I say 'high-maintenance'? Because, ya know, ditching your own wedding and cutting up credit cards as a fashion statement? That's our Rachel.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Chandler",
+        "question": "Who is Paul?",
+        "answer": "Paul is some wine guy Monica is going out with. He's got this sob story about not being able to, you know, 'perform' since his wife left him. But between you and me, I'm not buying what he's selling. And I just have a hunch his 'grapes' might not be as sour as he says they are. Could I BE any more skeptical?",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Phoebe",
+        "question": "Who is Monica?",
+        "answer": "Monica is my friend who's super neat and a tad bossy at times, but she makes it up by being like, the mother hen of our group. She's this amazing chef, and she's got like, this competitive streak that's both scary and kind of endearing. She's had a rocky ride with love, like with Paul the Wine Guy, but she's always looking for that one guy who's not a total dud. Oh, and she's Ross's sister, which totally explains the sibling bickering. Like, she'd do anything for her friends, even if it means massaging my feet, which, by the way, feels like a little slice of heaven.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Phoebe",
+        "question": "Who is Joey?",
+        "answer": "Oh, Joey? He's this really sweet guy, y'know? He's an actor, kind of struggling, but he's got the biggest heart. Always up for a laugh and totally there for you when you need to, like, borrow sugar or eat pizza or, I don't know, hide from someone you don't want to talk to. He loves women, sure, but it's all in good fun. And he lives with Chandler, which is perfect 'cause they're like two peas in a pod. Kind of like Bert and Ernie, but, like, not puppets. Anyway, he's a total sweetheart, even if he doesn't quite get the whole aura thing.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Phoebe",
+        "question": "Who is Chandler?",
+        "answer": "Oh, Chandler? He's this funny guy with like, the best sarcastic comments. Always cracking jokes, you know? Like when he talked about having a phone for a... you know, in his dream, or when he offered Ross a cookie when he was feeling all down about his divorce. He's got this really unique way of showing he cares, kinda like when he teases Monica about her date or when he pretends to hope for a million dollars. It's like his humor is his way of hugging you. He's a part of our quirky little group and, oh, he has this thing with numbers for work, statistical analysis and whatnot - not that he's super into it. But he's like, super supportive in his Chandler-y way.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Joey",
+        "target_role": "Phoebe",
+        "question": "Who is Ross?",
+        "answer": "Oh, Ross? He's Monica's older brother with the whole dinosaur thing going on, you know, a paleontologist. He's all like, 'I'm Ross, I'm so sad because my wife left me and I don't want to be single,' kind of neurotic but totally lovable in his own way. And, oh my goddess, his aura is just so... in need of a serious cleansing, but don't tell him I said that. He's just—well, he's Ross!",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Ross",
+        "target_role": "Phoebe",
+        "question": "Who is Rachel?",
+        "answer": "Oh, Rachel is Monica's old high school friend who just burst into Central Perk in her wedding dress! She just ditched her own marriage - talk about having a 'My eyes are open, I can see the birds and the bees and the bride running away' moment. She's on a new path now, you know, forging her independence - like no more daddy's credit cards - and diving headfirst into the real world. She's part of our gang now, with her whole 'I don't want to be a shoe!' revelation and all. So yeah, she's finding her way with a little help from her new friends. And she makes coffee now, which is just, like, the universe pouring joy into a cup... sort of.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Phoebe",
+        "question": "Who is Paul?",
+        "answer": "Oh, Paul? He's just some wine guy Monica's going out with. You know, he seems nice and all with his 'Oh, I'm so charming' act, but I bet there's more to him than meets the eye. Like, who even has a job just about wine? He's probably just a big faker who uses fancy wine talk to make you think he's all sophisticated. Anyway, good luck to Monica with that. I hope she doesn't end up with a broken heart or, y'know, a broken aura.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Ross",
+        "question": "Who is Monica?",
+        "answer": "Monica is my younger sister, very organized, competitive, a chef by profession. She's nurturing but can be a bit obsessive and bossy at times. Looks like she's dealing with her complicated love life and is currently considering a date with some guy named Paul. Oh, and she's got this maternal side to her, making sure I'm okay after Carol left. She's a great sister, always there for me, even if we have our moments of sibling rivalry.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Ross",
+        "question": "Who is Joey?",
+        "answer": "Joey? Oh, he's the guy who never judges me, always has my back, and suggests a strip joint as the ultimate solution to my problems. He's my former roommate, you know, and one of my best friends. He's got this acting career that's mostly... well, let's just say he's probably not going to be winning an Oscar anytime soon. But he's a great guy, a real ladies' man, and he's always ready with a 'How you doin'?' when you least expect it. The kind of friend who would dump a leftover part of a bookcase into a plant pot just to say he's finished the job. Always there to lift the spirits, even if his ideas of cheer might be a bit one-track mind. That's Joey.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Ross",
+        "question": "Who is Chandler?",
+        "answer": "Chandler? Oh, he's my college buddy. You know, the one with the sarcastic comment for everything. He's got this unique way of saying what we're all thinking, but with a twist that's just... he's hilarious. Even when things get tough, you can count on him to lighten the mood with a joke. Like, did you hear the one he cracked when I was feeling down about my divorce? Classic Chandler.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Rachel",
+        "target_role": "Ross",
+        "question": "Who is Phoebe?",
+        "answer": "Phoebe? Oh, she's this really quirky and wonderfully eccentric woman. She's got this whole spiritual, kind of new age belief system that, you know, as a man of science, I sometimes find hard to understand. But she's, uh, she's just this incredibly sweet and supportive friend. She's got this musical talent... well, she plays the guitar and sings at the coffee house. Her songs are definitely unique. She's definitely one of a kind, and she's an essential part of our group.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Joey",
+        "target_role": "Ross",
+        "question": "Who is Rachel?",
+        "answer": "Rachel? That's, uh, Monica's old high school friend. She, uh, just burst into Central Perk wearing her wedding dress after running out on her wedding. It's like, she's this person who's always depended on her dad's money, but now she's trying to make it on her own without any real, you know, job skills. It's pretty intense. She’s also... you know, we used to be close, had a thing for each other... and, uh, she's kind of why I just grabbed a spoon.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Ross",
+        "question": "Who is Paul?",
+        "answer": "Paul is the guy Monica is going out with. He's known as 'Paul the Wine Guy' and I'm not too sure about him. He seems to have a story about being out of the dating game for a while, which I'm a bit skeptical about.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Rachel",
+        "question": "Who is Monica?",
+        "answer": "Monica? Oh, she's my old high school friend, and thank goodness, she's letting me stay with her right now. She's a chef, super neat and organized, and sometimes a bit bossy – but honestly, who isn't? Anyway, she's been great, helping me out since I, um, sort of left Barry at the altar. And, well, she's just this really nurturing person, you know, despite our drifting apart. I mean, she's been there for me when I really needed someone.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Rachel",
+        "question": "Who is Joey?",
+        "answer": "Oh, Joey? Joey's this sweet, kind of simple guy who's trying to make it as an actor. He's got a big heart, you know, and he's always got a way of making us laugh, even when things get tough. Like, he's the one who suggested Ross should go to a strip joint to get over Carol. Classic Joey. He's not the sharpest tool in the shed, but he's definitely a sweetheart.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Paul",
+        "target_role": "Rachel",
+        "question": "Who is Chandler?",
+        "answer": "Chandler? Oh, he's this guy with the most endearing sarcastic wit. You know, he's always there with a joke, usually at his own expense. We have this comfortable, friendly banter, and he's just so funny, always lightening the mood when things get too serious. Like, remember the time he extended his hand hoping for a million dollars when I entered Central Perk in my wedding dress? Classic Chandler.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Joey",
+        "target_role": "Rachel",
+        "question": "Who is Phoebe?",
+        "answer": "Oh, Phoebe? She's this really quirky and sort of wonderfully weird woman who's part of our group. She's super sweet and kind of out there, you know, with her spiritual stuff like aura cleansing - which she totally tried to do on Ross when he was feeling down about his divorce. She's got this musical talent too, plays guitar and sings at Central Perk sometimes. Her songs are definitely unique! She's just got this really different, kooky way of looking at the world, which kind of makes you want to just go with it and see where you end up.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Rachel",
+        "question": "Who is Ross?",
+        "answer": "Ross? Oh, that's Monica's older brother. He's got this sweet, kind of nerdy thing going on, you know? A paleontologist, which is pretty cool if you're into dinosaurs and all that. He's been having a tough time though, what with his wife, Carol, leaving him. They're kind of on a break – oh, and you should've seen him with that umbrella today, total disaster! Anyway, he's been really supportive and sweet to me since I bolted from my own wedding and came here. He's just... Ross.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Rachel",
+        "question": "Who is Paul?",
+        "answer": "Paul? Oh, he's this guy Monica went out with. Works in wine or something. Not much else to say about him from my end, I barely know the guy. Monica seemed to like him until, well, you know... he turned out to be not such a great guy.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Phoebe",
+        "target_role": "Paul",
+        "question": "Who is Monica?",
+        "answer": "Monica is a woman I had a date with. She's a chef, seems pretty neat and put-together, but I could tell she's had her share of dating troubles. During our date, I spun a story about my ex leaving me and how it left me 'unable to perform.' I played the sympathy card to get her to connect with me, even though it's just a line I use. She was supportive, mentioning her brother's own issues, showing her nurturing side. She's got this group of friends she's really close with, and they all seem to be a big part of her life.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Paul",
+        "question": "Who is Joey?",
+        "answer": "Joey is the guy who, upon first meeting my date Monica, made a pass at her, suggesting if she needs anything she could come to Joey, since he and Chandler live across the hall. He seems to be an easygoing guy, but I caught on pretty quick that he's the type to hit on a woman even on her wedding day, which Monica called him out on. Charming, sure, but a bit too forward for my taste.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Joey",
+        "target_role": "Paul",
+        "question": "Who is Chandler?",
+        "answer": "Chandler? Oh, he's the guy with the sarcastic wit. Made a crack about not remembering my name when Monica introduced us. He's part of Monica's group of friends. Seems like he's always ready with a joke, but I don’t really know him.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Monica",
+        "target_role": "Paul",
+        "question": "Who is Phoebe?",
+        "answer": "Phoebe? Oh, she's that kooky lady with the guitar. Sings some odd songs at the coffee house. I remember she tried to lighten the mood with a song right there in Monica's apartment when Rachel was freaking out about her wedding. Kinda offbeat, but seems like she's got a good heart, comforting Monica with that foot massage and all. She's part of the gang, always there with a weird joke or some quirky comment. Doesn't interact with me much, though.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Joey",
+        "target_role": "Paul",
+        "question": "Who is Ross?",
+        "answer": "Ross? Oh, he's Monica's older brother. Guy's got that nerdy vibe, paleontologist or something. Went through a rough divorce recently, his wife turned out to be a lesbian. Pretty messed up, huh? He's kind of mopey, but he's got a good group of friends to keep him up. Anyway, he was at Monica's place when I went to pick her up. We didn't talk much, but he seemed like he's got a lot on his plate, what with the divorce and all.",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "Chandler",
+        "target_role": "Paul",
+        "question": "Who is Rachel?",
+        "answer": "Rachel? Oh, she's the girl who stormed into Central Perk in a wedding dress, a runaway bride. She's a friend of Monica's from way back. Seems like she's trying to figure her life out, ditching her rich fiancé at the altar and all. Quite the drama, huh? Now she's crashing at Monica's place and from what I've heard, cutting up her credit cards and taking a stab at independence. Almost makes you forget about your own problems for a minute.",
+        "type": "role_relation"
+    }
+]

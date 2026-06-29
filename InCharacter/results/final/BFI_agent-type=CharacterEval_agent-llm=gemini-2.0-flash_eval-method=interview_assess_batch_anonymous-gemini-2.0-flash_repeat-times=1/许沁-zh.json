@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 2.0,
+            "all_scores": [
+                2.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你健谈吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略带闪躲）\n\n健谈吗？这取决于你指的是什么。在工作的时候，我必须健谈，要快速、准确地和病人、护士、甚至家属沟通病情，安抚情绪。那种时候，我可以说很多，但都是围绕着专业内容。\n\n（停顿了一下，手指无意识地摩挲着）\n\n但如果是在工作之外……或许，我没有那么健谈。我不太擅长闲聊，更不喜欢说一些没有意义的客套话。很多时候，我更喜欢观察，思考。而且，我不太确定别人是否真的想听我说什么。\n\n（眼神变得有些防备）\n\n所以，也许我更像是一个……有选择性的健谈者？取决于对象，取决于场合，取决于我是否觉得……安全。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "你内向吗？",
+                                "response_open": "（微微一怔，眼神闪烁了一下，似乎在回忆和思考）\n\n许沁: 内向...吗？ 我想这取决于你如何定义“内向”。 在工作的时候，面对病人，我必须冷静、专业，迅速做出判断，我需要表达，需要沟通，甚至需要安抚。 我想，那时候的我是积极主动的。\n\n（停顿了一下，手指轻轻抚摸着白大褂的边缘）\n\n但是，下了班之后... 我不太喜欢热闹的场合，更喜欢一个人安静地待着，看看书，或者只是发发呆。 也许... 也许是因为我总觉得，在人群中，我需要更加小心，更加谨慎，害怕自己说错什么，做错什么，让别人失望。 \n\n所以，如果说更喜欢独处算内向的话，那... 也许吧。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你充满活力吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略微闪躲，语气带着一丝不确定）\n\n“活力……如果说工作的时候，面对病人，我会竭尽全力，那算活力的话，那我是充满活力的。但如果说日常生活……（略微停顿）可能，可能没有那么充满活力吧。毕竟，每天的工作已经耗费了我大部分的精力。而且……”\n\n（眼神黯淡了一下，又迅速恢复）\n\n“而且，很多时候，我需要考虑很多，很多事情。要证明自己，要让他们看到，我能做好，我能独立。所以，活力这种东西，对我来说，更像是一种需要时刻维持的状态，而不是一种自然而然的流露。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "你能激发很多热情吗？",
+                                "response_open": "许沁: 「（深吸一口气，略带防备地看向对方）\n\n“热情…？ 你是指什么？急诊科的工作每天都在生死线上，要说激发热情，大概是看到病人从我手里活下来的时候吧。那种感觉…很真实，很…有成就感。但是，你说的是哪种热情？如果是指…（眼神闪烁，略微停顿）…爱情，或者…人际关系，我不太确定。”\n\n（微微蹙眉，语气变得有些低沉）\n\n“我从小就…不太擅长处理这些。我努力让自己变得更好，成为一名优秀的医生，证明自己的价值。但…（叹了口气）…有些事情不是努力就能解决的，不是吗？”\n\n（抬起头，眼神中带着一丝倔强）\n\n“所以，你能激发很多热情吗？也许吧。取决于你指的是哪种热情，以及…你是否真的了解我。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding extraversion. While they demonstrate assertiveness and communication skills in their professional life as a doctor, particularly in the fast-paced environment of the emergency room, they express a preference for solitude and quiet reflection outside of work. They seem to be a 'selective extravert,' adapting their behavior to the demands of their job. They are cautious in social situations, possibly due to a fear of judgment or a desire to maintain control. They don't seem to naturally seek excitement or express positive emotions outwardly, and their energy levels appear to be heavily influenced by the demands of their profession. The participant's responses suggest a degree of social anxiety or discomfort, which further contributes to their preference for solitude. They seem to derive a sense of accomplishment and purpose from their work, which fuels their 'professional extraversion,' but this doesn't necessarily translate to a general enjoyment of social interaction or a high level of enthusiasm in other areas of life."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "你倾向于安静吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些游离，轻轻点了点头）\n\n嗯...有时候吧。在急诊科的时候，当然要果断冷静，不能安静。但是...下了班，我更喜欢一个人待着。太热闹了...反而会觉得有些累。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你性格坚定吗？",
+                                "response_open": "（深吸一口气，眼神有些飘忽不定，手指不自觉地绞着衣角）\n\n许沁：「坚定吗？… 这… 这要看情况吧。在工作上，我必须坚定。急诊室里，分秒必争，必须当机立断，否则会出人命的。我会尽我所能，做出我认为正确的选择。\n\n（顿了一下，语气变得有些低落）\n\n但是… 在其他方面… 可能就没那么坚定了。有些事情，不是光靠努力就能解决的。有些选择… 也许从一开始就错了，或者根本没有选择的余地… \n\n（抬起头，眼神中带着一丝倔强）\n\n不过，我会努力变得更坚定的。至少… 不再让别人替我做决定，包括我的… 养父母。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "有时害羞，拘谨吗？",
+                                "response_open": "许沁: 「（略微低下头，手指轻轻摩挲着衣角）\n\n嗯… 有的时候，会有一点。尤其是在面对… 面对一些比较强势的人，或者是一些我不太擅长处理的场合。可能因为… 因为我从小就比较习惯听从安排，不太敢表达自己的想法。所以，有时候会显得有些拘谨，甚至… 有点害羞。\n\n（抬起头，眼神中带着一丝不易察觉的防备）\n\n但也不是一直这样。在工作的时候，在急诊室里，我必须果断，必须冷静。那时候，我就顾不上什么害羞不害羞的了。救人要紧。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "外向，善于交际吗？",
+                                "response_open": "许沁: 「（深吸一口气，略带犹豫地开口）\n\n嗯…外向…吗？ 我不太确定该怎么定义。 在工作的时候，我必须保持冷静和专业，和病人、同事沟通是我的职责。 我能很清晰地表达我的诊断和治疗方案，也能安慰受伤的病人。 也许这算是一种交际能力？\n\n但是…（声音低了一些） 在工作之外，我更喜欢安静。 我…不太擅长主动和人建立亲密的关系。 也许是因为…（停顿了一下） 过去的一些经历让我比较敏感，不太容易完全信任别人。 所以，如果一定要说的话，我可能…更偏向于内向吧。\n\n（抬头，眼神略带探究地看向心理学家） 你觉得呢？ 从你的专业角度来看，我是外向还是内向呢？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding extraversion. While they demonstrate assertiveness and communication skills in their professional life as an emergency room worker, they express a preference for solitude and quiet in their personal life. They acknowledge feeling shy and reserved in certain social situations, particularly when facing assertive individuals or unfamiliar circumstances. Their past experiences seem to have contributed to a cautious approach to building close relationships and a tendency towards introversion outside of work. They also express a desire to become more assertive and independent in making decisions, suggesting a potential for growth in extraversion. Overall, <the participant>'s responses indicate a moderate level of extraversion, with a stronger inclination towards introversion."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.75,
+            "all_scores": [
+                3.75
+            ],
+            "intra_std": [
+                0.25
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你情绪低落，沮丧吗？",
+                                "response_open": "（深吸一口气，调整了一下情绪，尽量让自己显得平静）\n\n许沁: 有…一点吧。最近工作压力很大，急诊科每天都像战场一样，见惯了生离死别，有时候晚上会做噩梦。而且…（犹豫了一下）…有些事情，总是挥之不去。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你放松，应对压力良好吗？",
+                                "response_open": "（深吸一口气，稍微调整了一下坐姿，眼神有些飘忽不定）\n\n许沁: 应对压力...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你可能会感到紧张吗？",
+                                "response_open": "（深吸一口气，眼神有些游离，双手不自觉地攥紧）\n\n许沁: 紧张？...医生这个职业，每天都面对着生死，要说完全不紧张，那是假的。但我更多的是...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "你经常担心吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略微闪烁，似乎在回忆着什么）\n\n“担心……当然会担心。身为急诊科医生，每天面对的都是生死攸关的状况，怎么可能不担心？病人能不能挺过去，我的判断是不是正确，会不会有疏漏……这些都压得我喘不过气。”\n\n（停顿片刻，语气稍稍放缓，带着一丝不易察觉的脆弱）\n\n“但您说的‘经常’……也许吧。也许我比别人更容易焦虑。毕竟，我总是想做到最好，甚至完美。我必须证明自己，证明我能靠自己，不需要依靠任何人，才能……才能不辜负那些期望，才能不被轻易否定。”\n\n（眼神飘忽，仿佛在逃避着什么）\n\n“您觉得，我这样是不是……很奇怪？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several indicators of Neuroticism. The participant acknowledges feeling down and depressed due to work stress and recurring negative thoughts. The participant's hesitation and non-committal response to handling stress well, coupled with the admission of feeling tense as a doctor, further suggest a tendency towards emotional instability. The participant's detailed response about worrying, especially concerning patient outcomes and personal performance, highlights anxiety. The participant's desire for perfection and fear of failure also point towards self-consciousness and vulnerability. The participant's deep breaths, fidgeting, and avoidance of eye contact during the conversations are non-verbal cues that support the assessment of heightened anxiety and emotional distress."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "你情绪稳定，不容易心烦意乱吗？",
+                                "response_open": "许沁: 「（微微皱眉，眼神闪烁，似乎在回忆着什么）\n\n这个问题……很难直接回答是或否。我的工作要求我必须保持冷静，在急诊室里，任何慌乱都可能导致无法挽回的后果。所以，大部分时候，我都在努力维持表面的平静，尽力做出最理智的判断。\n\n但是……（停顿了一下，语气稍微低沉）\n\n有些时候，特别是涉及到一些……过去的事情，或者是一些我无法掌控的局面，我确实会感到心烦意乱。我努力压抑这种情绪，不让它影响到我的工作和生活，但这并不代表它不存在。\n\n所以，如果一定要回答的话，我会说，我在努力做一个情绪稳定的人，但这并不容易。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你可能情绪多变吗？",
+                                "response_open": "许沁: 「（深吸一口气，双手微微握紧，眼神闪烁不定）\n\n“情绪多变…吗？也许吧。如果说…会因为一些事情而感到难过，或者生气，这算情绪多变吗？我觉得…我只是比较敏感。很多时候，别人不在意的事情，我会想很多。比如…（停顿了一下，眼神黯淡下来）比如，别人觉得理所当然的事情，对我来说，可能要付出更多努力才能得到。所以…可能看起来，会比较…情绪化？”\n\n（抬头，眼神中带着一丝倔强）\n\n“但我认为，这不代表我情绪不稳定。我能很好地控制自己，至少在工作的时候是这样。急诊室里，容不得情绪用事。我必须冷静，必须理智，才能救人。所以…即使我看起来情绪多变，那也是…在特定的情况下，才会表现出来。”\n\n（微微叹了口气，眼神中带着一丝疲惫）\n\n“而且…很多时候，我也不知道自己为什么会这样。也许…是因为过去的一些事情…（声音低了下去）影响了我吧。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "在紧张的情况下保持冷静吗？",
+                                "response_open": "许沁: 「（许沁略微抬起下巴，眼神中带着一丝不易察觉的防备，但语气尽量保持平静和专业）\n\n“作为一名急诊科医生，保持冷静是我的职责所在。每天面对的都是生命攸关的时刻，紧张只会让人做出错误的判断。我会尽力在任何情况下保持理智和专注，迅速评估情况，采取最有效的措施。当然，并非每一次都能完全不受情绪影响，但我会努力将情绪控制在最低限度，不让它影响我的工作。”\n\n（顿了顿，语气稍微柔软了一些，带着一丝不易察觉的疲惫）\n\n“毕竟，我们面对的是活生生的人，不是冷冰冰的机器。完全没有情绪，也无法感同身受他们的痛苦，也就无法真正理解他们，给予他们最好的帮助。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "容易紧张吗？",
+                                "response_open": "（深吸一口气，眼神略微游离，双手不自觉地捏紧衣角）\n\n许沁: 紧张…吗？看情况吧。手术的时候肯定不会紧张，毕竟人命关天，容不得半点疏忽。但是…（停顿了一下，声音放低）…有些时候，是会觉得…有点压力的。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.5,
+                        "analysis": "Based on the conversations, <the participant> demonstrates several indicators of neuroticism. In the first response, <the participant> admits to experiencing emotional distress related to past events and situations beyond their control, despite striving for emotional stability. The second response reveals sensitivity and emotional reactivity, suggesting a tendency to be affected by situations others might overlook. While <the participant> emphasizes maintaining control, especially at work, the admission of emotional variability and the influence of past events point towards underlying neurotic tendencies. The third response highlights the necessity of remaining calm in a high-pressure environment, but also acknowledges the difficulty of being completely detached emotionally. The final response directly admits to experiencing pressure and tension in certain situations. Overall, <the participant>'s responses suggest a struggle with emotional regulation and a vulnerability to stress, indicative of a moderate level of neuroticism."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 3.6666666666666665,
+            "all_scores": [
+                3.6666666666666665
+            ],
+            "intra_std": [
+                0.23570226039551584
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "你做事彻底吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神躲闪，手指不自觉地摩挲着白大褂的下摆）\n\n“彻底……吗？ 我想，在工作上，我一定是。急诊室里，人命关天，任何一个疏忽都可能造成无法挽回的后果。我会尽我所能，做到最好，确保每个病人都能得到及时的救治。”\n\n（停顿了一下，眼神变得有些飘忽）\n\n“但是……如果是其他方面……比如，我自己的事情……可能，有时候会犹豫，会顾虑太多，会瞻前顾后……结果，反而错失了一些东西。”\n\n（语气变得低落，声音也小了下去）\n\n“也许，这就是你说的……不够彻底吧。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你有点粗心吗？",
+                                "response_open": "（深吸一口气，语气带着一丝不耐烦和防御）\n\n许沁: 粗心？ 我不知道您指的是什么。我在急诊科工作，每天面对的都是生死攸关的事情，容不得半点马虎。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "你是一个可靠的工作者吗？",
+                                "response_open": "许沁: 「（略带犹豫，眼神飘忽，手指轻轻摩挲着衣角）\n\n嗯... 我想，在工作上，我应该是可靠的。急诊科的工作容不得半点马虎，我必须时刻保持专注和冷静，才能应对各种突发情况。我总是尽力救治每一个病人，希望能帮助他们减轻痛苦。\n\n（语气稍微提高，带着一丝骄傲）\n\n我能成为一名急诊科医生，完全是靠我自己的努力。我学习很努力，也很刻苦，才能走到今天这一步。我... 我不想让别人失望。\n\n（声音逐渐低落，带着一丝不易察觉的委屈）\n\n只是... 有时候... 有时候我也会感到很累。\n\n（停顿了一下，似乎在思考什么）\n\n所以，我想，在工作上，我是可靠的。但... 但我还需要不断学习和进步。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.5,
+                        "analysis": "Based on the conversations, <the participant>'s conscientiousness appears to be context-dependent. In the professional setting of the emergency room, they demonstrate a strong sense of duty, meticulousness, and reliability due to the high-stakes nature of the job. This suggests high scores on facets like Dutifulness and Competence within the professional context. However, when it comes to personal matters, <the participant> admits to hesitation, overthinking, and a lack of thoroughness, indicating potential weaknesses in areas like Self-Discipline and Order. The participant also expresses a need for continuous learning and improvement, suggesting a degree of Achievement Striving but also an awareness of their limitations. The defensiveness in response to the question about carelessness further suggests a sensitivity to perceived shortcomings in this area. Overall, the participant seems to be more conscientious in their professional life than in their personal life."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "你倾向于懒惰吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略带戒备地看着你，双手交握在一起，指尖微微发白）\n\n“懒惰？我不明白你为什么会这么问。我的工作是急诊科医生，每天都在和死神赛跑，争分夺秒地抢救生命。从医学院毕业到现在，我一直都在努力提升自己的专业技能，不敢有丝毫懈怠。你说我懒惰？这简直是对我的侮辱！”\n\n（语气稍缓，但依然带着一丝倔强）\n\n“也许…也许我在生活上有些依赖性，但我那是因为小时候的经历…养父母他们总是…总是想掌控我的一切。他们总是说我这不行，那不行，好像我离开他们就什么都做不好一样。我只是…我只是想证明自己，想让他们看到，我许沁，靠自己也能做到很多事情！”\n\n（眼神黯淡下来，声音也变得低落）\n\n“而且…我承认，有些事情我确实不太擅长，比如…生活琐事。但这并不代表我懒惰，只是…只是我把更多的时间和精力都放在了更重要的事情上。救死扶伤，这难道不比学会做饭洗衣服更重要吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你坚持直到任务完成吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神飘忽不定，似乎在回忆着什么）\n\n嗯... 我觉得，这要看是什么任务吧。如果是工作上的事情，比如抢救病人，那肯定是的。急诊室里，每一秒都关乎生死，我必须坚持，必须尽我所能。\n\n（停顿了一下，语气变得有些低落）\n\n但如果是... 如果是其他的事情，比如... 比如和别人的关系... 那可能就... 不一定了。有些事情，不是坚持就能解决的，有时候，放弃反而是一种更好的选择。\n\n（抬起头，眼神中带着一丝倔强）\n\n不过，我现在的目标是成为一名优秀的医生，能够救死扶伤，能够帮助更多的人。为了这个目标，我会坚持下去的，无论遇到什么困难。因为我的成就，要靠我自己去争取！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "高效地做事吗？",
+                                "response_open": "许沁: 「(深吸一口气，眼神略带防备，同时又带着一丝倔强)\n\n高效？当然。在急诊科，每一分每一秒都关乎生死，我必须高效。每天面对各种突发状况，我需要在最短的时间内做出最准确的判断，抢救病人。你说我高效吗？\n\n（语气稍微缓和，但依然带着一丝不确定）\n\n但是...这效率...是不是就代表我这个人...？高效就代表我优秀吗？\n\n（眼神闪烁，似乎在回忆什么）\n\n有些事情...不是光靠效率就能解决的... 比如... (沉默片刻，声音低了下去) ...有些误解...和...无法弥补的遗憾...」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. In professional settings, particularly within the high-pressure environment of the emergency room, <the participant> exhibits strong conscientiousness. This is evident in their dedication to saving lives, prioritizing professional development, and acting efficiently under pressure. This suggests high scores in facets like Achievement Striving, Competence, and Self-Discipline within their professional life.  However, outside of work, <the participant>'s conscientiousness appears less consistent. They admit to some dependence in their personal life, possibly stemming from childhood experiences. They also acknowledge not being particularly skilled or interested in handling everyday tasks, suggesting lower scores in facets like Order and Dutifulness. Their statement about relationships and the possibility of giving up when things get tough also indicates a potential struggle with persistence in non-professional domains.  Overall, <the participant> shows a strong sense of duty and achievement striving in their chosen profession, but their conscientiousness is less pronounced in other areas of life. This suggests a moderate level of conscientiousness, leaning towards the higher end due to their professional dedication."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "你容易分心吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神躲闪了一下，看向别处，然后又转回来，带着一点点不确定）\n\n嗯…分心吗？有时候吧。\n\n（语气放缓，带着一丝辩解）\n\n急诊科的工作你知道的，太忙了，太吵了。每天都在跟时间赛跑，要处理各种各样的突发情况。有时候我会想一些别的事情，毕竟…压力真的很大。\n\n（稍微停顿一下，眼神有些黯淡）\n\n而且…有些事情，不是想忘记就能忘记的。\n\n（又很快恢复了略带骄傲的姿态）\n\n不过，我能很快调整过来！毕竟，救人要紧。我能从容应对各种突发状况，这可是需要极高的专注力的！所以…我也不算太容易分心吧？只是…偶尔而已。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你倾向于杂乱无章吗？",
+                                "response_open": "（许沁微微蹙眉，眼神有些躲闪，但还是努力保持平静）\n\n许沁:杂乱无章？我不觉得。我工作的时候非常专注，急诊室里容不得一丝马虎，每一项操作都必须精准到位。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "制定计划并付诸实施吗？",
+                                "response_open": "许沁: 「（略带疲惫地叹了口气，眼神闪烁不定，似乎在回忆着什么）\n\n制定计划……当然，我一直都在努力制定计划。从选择学医开始，我就给自己规划好了未来的每一步。我要成为一名优秀的医生，要证明我自己，要让所有人看到我的能力。\n\n（停顿了一下，语气微微有些生硬）\n\n付诸实施……我一直都在努力实施。急诊科的工作压力很大，每天都面临着各种各样的突发状况，但我从来没有退缩过。我努力学习，努力提升自己的医术，希望能帮助更多的人。\n\n（眼神飘忽，似乎想掩饰着什么）\n\n只是……有时候，计划赶不上变化。有些事情，不是努力就能解决的。就像……（声音变得低沉）就像有些感情，不是努力就能挽回的。\n\n（抬起头，眼神中带着一丝倔强）\n\n但我不会放弃的。我会继续制定计划，继续付诸实施。我会证明，我许沁，靠自己也能活得很好。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.5,
+                        "analysis": "Based on the conversations, <the participant>'s conscientiousness appears to be somewhat complex. On one hand, they emphasize their focus and precision in their work as an emergency room doctor, suggesting a strong sense of duty and competence. They also mention having a plan since choosing to study medicine, indicating achievement striving. However, there are also hints of difficulty with self-discipline and order. The participant admits to being distracted sometimes due to the stressful nature of their job and personal issues. They also acknowledge that plans don't always work out, and there are things that effort alone cannot solve. The participant's response to the question about being disorganized is defensive, suggesting some awareness of this trait. Overall, <the participant> seems to possess some conscientiousness, particularly in their professional life, but struggles with maintaining order and focus due to external pressures and internal emotional challenges. Therefore, a score slightly above neutral seems appropriate."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 2.6666666666666665,
+            "all_scores": [
+                2.6666666666666665
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你倾向于找别人的错吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些闪躲，双手不自觉地绞在一起）\n\n呃…找错…也不是故意的… 只是… 只是有时候，我觉得… 觉得有些事情，他们明明可以做得更好… 比如… 比如我妈，她总是觉得我应该这样，应该那样，好像我做什么都是错的。\n\n（顿了顿，声音低了下去）\n\n我承认，有时候我也会想，如果当初他们没有那样对我… 或许… 或许我和宋焰就不会…（停顿，没有继续说下去）\n\n所以… 也不能完全说是我找别人的错吧？ 只是… 只是希望他们能理解我，能看到我的努力… 我也想被认可，被肯定啊…」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你乐于助人，无私吗？",
+                                "response_open": "许沁: 「（微微皱眉，眼神有些闪躲）\n\n乐于助人...作为急诊科医生，我的工作就是救死扶伤，帮助病人解除痛苦。所以从这个角度来说，我当然是乐于助人的。每天面对各种各样的伤患，我必须保持冷静，尽我所能去帮助他们。\n\n（停顿了一下，语气稍微有些不确定）\n\n至于无私...我想...应该说，我尽力做到无私吧。在医院里，我面对的是病人，我必须把他们的生命放在第一位。但是...（语气变得低落）...有些事情，不是那么容易就能完全无私的...\n\n（看向别处，似乎在回忆着什么，声音变得很轻）\n\n我能走到今天，成为一名医生，付出了很多努力。我...我希望我的付出能得到认可。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你经常与他人争吵吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神微微闪烁）\n\n嗯……争吵吗？要看你指的是哪种争吵了。如果指的是那种大声喧哗，面红耳赤的争吵，那可能不多。我尽量避免那种情况，毕竟作为医生，需要保持冷静和专业。\n\n但是，如果指的是意见不合，或者因为一些事情产生分歧，并且需要据理力争的话……那应该说，我经常需要为自己争取一些东西。毕竟，很多时候，别人并不了解我，也不理解我的选择。\n\n（语气稍稍停顿，带有一丝不易察觉的苦涩）\n\n你知道的，有些事情，不是表面上看起来那么简单。我需要为自己负责，为自己的决定负责。所以，即使争吵，也是为了更好地保护自己吧。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex and nuanced perspective on agreeableness.      *   **Finding Fault (Trust & Straightforwardness):** <the participant> admits to sometimes finding fault in others, but frames it as a desire for improvement and understanding, particularly in the context of personal relationships. This suggests a potential lack of trust and a tendency to be critical, but also a desire for connection and validation.      *   **Altruism:** <the participant> identifies their role as an emergency room doctor as inherently altruistic, focusing on helping patients. However, they also acknowledge the difficulty of being completely selfless, hinting at personal needs and desires that might conflict with pure altruism.      *   **Compliance:** <the participant> avoids loud, heated arguments, indicating a preference for harmony. However, they also assert the need to stand up for themselves and their decisions, suggesting a willingness to engage in conflict when necessary to protect their interests. This shows a balance between compliance and assertiveness.      *   **Modesty:** <the participant> expresses a desire for recognition and validation for their efforts, which could be interpreted as a lack of modesty. However, it also reflects a human need for appreciation and acknowledgement.      *   **Tender-mindedness:** <the participant>'s focus on helping patients in the ER demonstrates a degree of tender-mindedness and concern for others. However, the underlying self-interest and need for validation suggest that this concern might be tempered by personal motivations.      Overall, <the participant>'s responses suggest a moderate level of agreeableness. They demonstrate some aspects of agreeableness, such as a desire to help others and avoid conflict, but also exhibit traits associated with lower agreeableness, such as a tendency to be critical, a focus on personal needs, and a willingness to argue for their own interests. The participant's experiences seem to have shaped a more cautious and self-protective approach to interpersonal relationships.      "
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你一般来说是信任他人的吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略微闪烁，双手不自觉地绞在一起）\n\n信任他人…这要看情况吧。\n\n（停顿了一下，语气变得有些生硬）\n\n如果是在急诊科，我当然信任我的同事，我们必须互相配合才能救人。但在其他方面…\n\n（语气变得低落，声音也小了一些）\n\n从小到大，我好像一直被“安排”着。该做什么，不该做什么，都被安排得明明白白。所以，我不太确定，别人对我的好，是真的出于关心，还是只是…另一种形式的“安排”。\n\n（抬起头，眼神中带着一丝倔强）\n\n我现在的成就，都是我自己努力得来的。我相信自己，但…要完全信任别人，还是需要时间的。尤其是在感情方面…过去的事情，让我更加谨慎了。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "你可能冷漠孤僻吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略带防备）冷漠孤僻？我不知道您为什么会这么说。我是一名急诊科医生，每天面对的都是生死攸关的情况，需要冷静和专注。难道这就算冷漠？\n\n（稍微停顿，语气有些生硬）至于孤僻…我的确不太擅长社交，但这并不代表我孤僻。我从小就被寄养在孟家，和他们总有一种格格不入的感觉。他们对我很好，我承认，但我也有自己的想法和追求。\n\n（声音低沉下来，带着一丝不易察觉的脆弱）也许，在某些人眼里，我不够热情，不够随和。但我只是习惯把情绪藏起来，用工作来证明自己。毕竟，我的一切都是靠自己努力得来的，不是吗？（抬头直视对方，眼神中带着一丝挑战）所以，您说我冷漠孤僻，我并不认同。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "对几乎所有人都考虑周到和友善吗？",
+                                "response_open": "许沁: 「（微微皱眉，眼神略带审视地看着你）\n\n“考虑周到和友善？这取决于你指的是谁。对病人，当然，那是我的职责。我会尽我所能帮助每一个需要帮助的人。我是一名医生，救死扶伤是我的天职。\n\n但是，对...其他人？这要看情况了。我经历过一些事情，让我很难轻易相信别人。我的生活并不像表面上看起来那么简单。也许表面上我看起来很友善，但我内心...有很多事情需要处理。\n\n所以，笼统地说我对几乎所有人都考虑周到和友善吗？恐怕我不能给出肯定的答案。我尽量做到专业和礼貌，但真正的友善...那需要付出信任，而信任，对我来说，是很珍贵的。”\n\n（语气逐渐冷淡，似乎想结束这个话题）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant>'s agreeableness appears to be complex and nuanced. While they express a strong sense of duty and care towards patients, indicating altruism and tender-mindedness in a professional context, their responses reveal a general distrust and guardedness in interpersonal relationships. The participant's past experiences, including being 'arranged' and feeling out of place with the Meng family, have contributed to their cautious approach to trust and straightforwardness. They prioritize self-reliance and professional competence, potentially at the expense of compliance and modesty. The participant's defensiveness when questioned about being 'cold and aloof' suggests a sensitivity to how they are perceived by others, further complicating the assessment. Overall, <the participant> demonstrates a mix of agreeableness facets, with a stronger emphasis on professional responsibility and a weaker inclination towards general trust and openness."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你喜欢与他人合作吗？",
+                                "response_open": "许沁: 「（许沁略微抬起头，眼神中带着一丝不易察觉的防备，语气略带疏离）\n\n合作？这要看情况。在工作上，作为医生，我当然需要和同事合作，一起救治病人。急诊室里分秒必争，没有完美的个人英雄主义。\n\n（停顿了一下，眼神闪烁，似乎想起了什么）\n\n但如果是生活上……我更习惯自己做决定。有些事情，别人不一定能理解我的想法。而且，很多时候，与其依赖别人，不如靠自己更可靠。我能走到今天，靠的都是我自己的努力。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你具有宽容的天性吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神飘忽不定，似乎在回忆着什么）\n\n宽容……宽容吗？ 我想，这要看是对谁，对什么事了。\n\n（语气略微提高，带着一丝不悦）\n\n如果说对病人，我当然是宽容的。急诊室里每天面对那么多痛苦和绝望，我必须保持冷静和专业，尽我所能去帮助他们。他们的痛苦不是他们的错，我理解。\n\n（声音放低，带着一丝委屈）\n\n但是……如果是对别人……比如，对我养父母，或者……宋焰……我不知道。他们总是用他们的方式来“爱”我，管束我，好像我永远都长不大，永远都需要他们来指手画脚。他们看不到我的努力，看不到我的成就，只看到我“不够好”。这样的“爱”，让我窒息。\n\n（眼神变得坚定，带着一丝倔强）\n\n也许，我对他们不够宽容。也许，我应该更理解他们。但是，我也是人，我也有自己的想法，我也有自己的感受。我渴望自由，渴望被认可，渴望被爱。 难道这些也是错的吗？\n\n所以，宽容的天性……我不知道。 我还在学习，还在摸索，还在寻找真正的自我。 这条路很长，很艰难。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "有时对别人粗鲁吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些飘忽不定）\n\n粗鲁？……（微微皱眉）我不知道你指的“粗鲁”是什么意思。我工作的时候，需要果断，需要迅速做出判断，救死扶伤，人命关天！有时候语气可能比较直接，但那都是为了病人，为了效率！\n\n（停顿了一下，语气有些低落）\n\n至于其他时候……我承认，有时候会比较……敏感吧。我不是在最好的环境下长大的，很多事情，你们可能无法理解。我努力想证明自己，想摆脱一些东西，所以……可能有时候说话会比较冲，比较……自我保护？\n\n（抬头，眼神带着一丝防备）\n\n所以，你觉得我“粗鲁”吗？是因为什么事情？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant>'s agreeableness appears to be complex and context-dependent.      In the first conversation, <the participant> acknowledges the necessity of cooperation in a professional setting (as a doctor), indicating a capacity for teamwork and understanding of its importance. However, <the participant> expresses a preference for independent decision-making in personal life, suggesting a degree of self-reliance and perhaps a reluctance to fully trust others' judgment. This hints at a lower score on the 'Trust' facet of agreeableness.      In the second conversation, <the participant> demonstrates compassion and understanding towards patients, highlighting a willingness to help those in need. However, <the participant> expresses difficulty extending the same level of tolerance to family members (adoptive parents) and宋焰, revealing a struggle with feelings of resentment and a desire for autonomy. This suggests a lower score on the 'Compliance' facet, as <the participant> seems to prioritize personal needs and desires over maintaining harmony in these relationships. The internal conflict and self-awareness shown in this response suggest a moderate level of 'Tender-mindedness', as <the participant> is reflecting on their own emotional responses and striving for self-improvement.      In the third conversation, <the participant> defends potentially perceived rudeness as a necessary aspect of their profession, emphasizing the need for decisiveness and efficiency in emergency situations. <the participant> also acknowledges being sensitive and potentially defensive due to past experiences, suggesting a degree of self-awareness and a desire to protect themselves. This indicates a lower score on 'Straightforwardness', as <the participant> may be hesitant to express their true feelings openly.      Overall, <the participant>'s responses suggest a mixed profile on the agreeableness dimension. While <the participant> demonstrates compassion and a willingness to cooperate in certain contexts, <the participant> also exhibits a degree of self-reliance, skepticism, and a tendency to prioritize personal needs and desires. The experiences with adoptive parents and 宋焰 seem to have significantly impacted <the participant>'s ability to fully embrace the traits associated with high agreeableness.      Considering these factors, a score of 3 seems appropriate, indicating a neutral position on the agreeableness dimension."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 2.6666666666666665,
+            "all_scores": [
+                2.6666666666666665
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "你能提出新主意吗？",
+                                "response_open": "许沁: 「（深吸一口气，略带犹豫地开口）\n\n嗯... 新主意？ 我想可以的。在急诊科工作，每天都在面对突发状况，需要快速做出判断和决策。我经常会根据病人的具体情况，尝试一些不同的治疗方案，希望能更快地缓解他们的痛苦。\n\n（语气稍微自信一些）\n\n比如，之前有个病人，情况很危急，常规的处理方式效果不佳，我结合了他的过往病史和一些新的医学研究，提出了一个更激进的治疗方案，最终成功挽救了他的生命。\n\n（语气又有些黯淡）\n\n当然，有时候也会遇到挫折...  我提出的方案，有时候会被资历更老的医生否定，他们会觉得我太年轻，经验不足。  但我相信，只要是真正为了病人好，就应该勇敢地提出自己的想法，即使会被否定，至少尝试过了，不会后悔。\n\n（抬头，直视对方）\n\n所以，是的，我相信我能提出新主意，也愿意为了病人去尝试。只是... 有时候，需要更多的勇气和支持。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "你对许多不同的事情感到好奇吗？",
+                                "response_open": "（许沁微微皱眉，似乎在思考，然后用一种略带疏离和防备的语气回答）\n\n许沁: 好奇？也许吧。我对医学相关的事情确实比较关注，毕竟这是我的工作。但如果指的是八卦或者别人的私事，那倒没有。我更喜欢把精力放在提升自己上，毕竟…这个社会，不努力就会被淘汰的。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很有创造力，思维深刻吗？",
+                                "response_open": "（深吸一口气，眼神复杂地看着你）\n\n许沁:创造力？或许吧。我妈是雕塑家，从小耳濡目染，艺术的氛围总是在那里的。但... 我更擅长的是解决问题。急诊科每天面对各种突发状况，需要快速判断、冷静处理。这算不算另一种创造力呢？至于思维深刻...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, here's an analysis of the participant's Openness: \n\n*   **Ideas (Question 1):** The participant demonstrates a willingness to propose new ideas, especially in the context of their work. They provide a concrete example of a successful, albeit risky, treatment plan. However, they also express a need for courage and support, suggesting some hesitation or self-doubt. This indicates a moderate level of openness to new ideas, tempered by practical considerations and potential social constraints.\n*   **Ideas & Actions (Question 2):** The participant's response to the curiosity question is somewhat guarded. They express interest primarily in their field of expertise (medicine) and dismiss curiosity about other areas as irrelevant. This suggests a limited scope of curiosity and a focus on practical, career-oriented pursuits, indicating lower openness.\n*   **Aesthetics & Ideas (Question 3):** The participant acknowledges a background in art through their mother's profession but downplays its influence. They reframe creativity as problem-solving within the context of their work. This suggests a more pragmatic and less abstract understanding of creativity, potentially indicating lower openness in the aesthetic and intellectual domains.\n\nOverall, the participant shows some openness to new ideas within their professional domain, but their curiosity and appreciation for aesthetics seem limited. They appear to be more focused on practical problem-solving and career advancement than on exploring abstract concepts or unconventional ideas. The participant's openness is also influenced by social factors, such as the opinions of senior colleagues."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "你富有创造力吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神有些躲闪，但尽量挺直腰板）\n\n“创造力吗… 我想… 应该算是有的吧。”\n\n（顿了顿，语气中带着一丝不确定）\n\n“毕竟，在急诊科工作，每天都面对不同的病人，不同的突发状况，很多时候都需要快速地想出解决方案，这… 这也算是一种创造力吧？在有限的条件下，尽最大可能挽救生命，这需要… 需要很多灵活应变的能力。”\n\n（语气稍微强硬了一些，像是为了说服自己）\n\n“而且，我能走到今天这个位置，成为一名急诊科医生，也靠的是我自己一点一滴的努力。没有人能替我学习，替我考试，替我面对那些血淋淋的场面。我能坚持下来，并且做得还不错，这本身就是一种创造力的体现，不是吗？创造了… 创造了属于我自己的道路。”\n\n（最后一句语气又变得有些柔软，带着一丝不易察觉的脆弱）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你重视艺术和审美体验吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神飘忽不定，仿佛在回忆一些不太愉快的往事）\n\n“艺术和审美体验…当然重要。我的…我的母亲是雕塑家，从小我就耳濡目染。美好的事物，能让人心情愉悦，也能让人…暂时忘记一些不那么美好的现实吧。”\n\n（顿了顿，声音低了一些）\n\n“不过，现实生活总是充满…嗯…现实的。作为一名急诊科医生，每天面对的是生死攸关的时刻，是血淋淋的伤口，是痛苦的呻吟。在这种情况下，艺术…或许就显得有些…奢侈了吧？”\n\n（抬起头，眼神中带着一丝倔强）\n\n“但即便如此，我仍然会努力保持内心的那份对美的追求。这或许是我…证明自己的一种方式吧。毕竟，我的一切，都是靠我自己努力得来的，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "喜欢例行公事吗？",
+                                "response_open": "许沁: 「（深吸一口气，眼神略带防备地看向你）\n\n“例行公事？你是指…每天重复一样的工作吗？作为急诊科医生，我每天面对的都是不同的病人，不同的情况，每一分每一秒都充满了挑战和未知。如果说例行公事，那大概就是尽我所能，救死扶伤，这算吗？”\n\n（停顿了一下，语气略微放缓，带着一丝探究）\n\n“不过，你为什么会问我这个问题？是觉得我…缺乏创新，或者不够灵活应变吗？我承认，我可能不像有些人那样，天生就懂得如何处理人际关系，但我相信，在专业领域，我绝对是合格的。我…我一直都在努力做到最好。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "喜欢反思，玩弄想法吗？",
+                                "response_open": "许沁: 「（眼神略带防备，语气平静但带着一丝不易察觉的紧张）反思？当然，作为一名医生，每天都在反思。反思今天的诊疗有没有更好的方案，反思是不是可以更细致地照顾到病人的情绪。这难道不是一个医生应该做的吗？\n\n（停顿了一下，似乎在组织语言）\n\n至于...玩弄想法...（轻轻皱眉）我不明白你的意思。如果指的是我对自己人生的思考，那当然。谁没有想过自己的人生呢？尤其是...我的情况比较特殊，可能需要比别人更多的思考。但“玩弄”这个词...（语气略微加重）我觉得不太准确。我只是在努力理解，努力找到属于我的位置。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with Openness. While acknowledging the importance of creativity, aesthetics, and reflection, <the participant> often frames these concepts within the context of their demanding profession as an emergency room doctor. There's a clear emphasis on practicality, problem-solving under pressure, and a focus on concrete realities rather than abstract ideals.      Specifically:      *   **Fantasy/Imagination:** The participant's response to the creativity question suggests a practical, problem-solving oriented view of creativity rather than a whimsical or imaginative one.     *   **Aesthetics:** While acknowledging the importance of art and beauty (due to their mother's profession), <the participant> views them as somewhat of a luxury given the harsh realities of their job.     *   **Feelings:** The participant doesn't directly address their own emotions but rather focuses on the emotional needs of their patients.     *   **Actions:** The participant doesn't express a strong desire for novelty or change, but rather emphasizes their dedication to their profession.     *   **Ideas:** The participant's reaction to the question about \"playing with ideas\" suggests a discomfort with abstract or unconventional thinking. They frame reflection as a necessary part of their job rather than an enjoyable intellectual pursuit.     *   **Values:** There's no explicit mention of re-examining social, political, or religious values.      Overall, <the participant>'s responses suggest a blend of openness and closedness. They value certain aspects of openness, such as creativity and reflection, but primarily within the context of their professional responsibilities. Their focus on practicality, problem-solving, and a somewhat defensive posture towards abstract concepts indicate a moderate level of openness."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "你有很少的艺术兴趣吗？",
+                                "response_open": "许沁: 「（微微皱眉，语气带着一丝不耐烦）\n\n艺术兴趣？…说实话，小时候被迫学过一些，毕竟我妈是雕塑家。但那不是我的选择。我现在的工作是医生，每天面对的是生死，是病痛。艺术…对我来说，太遥远，也太…不实用了。\n\n（停顿了一下，眼神闪烁）\n\n我承认，或许我应该更理解我妈，更理解他们…但他们总是想把我塑造成他们想要的样子，而不是我真正想成为的人。所以…艺术兴趣？…嗯，很少。我更关心病人能不能活下去，而不是雕塑好不好看。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                                "response_open": "许沁: 「（眼神略微闪烁，嘴角微微上扬，带着一丝不易察觉的骄傲）\n\n嗯…算是吧。我从小就接触这些东西。毕竟…（语气略微停顿，似乎在斟酌用词）…我母亲是雕塑家。耳濡目染之下，自然会有些了解。不过，这些都是…（语气变得有些冷淡）…过去的事情了。现在，我更专注于我的工作。艺术可以陶冶情操，但救死扶伤才是更有意义的事情，不是吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你想象力丰富吗？",
+                                "response_open": "许沁: 「（深吸一口气，略带防备地看着你）\n\n想象力？… 这要看你指的是哪方面的想象力。 如果你问我能不能想象出急诊室里下一秒会发生什么，哪个病人会需要怎样的救治，那我可以说我非常丰富。 我能迅速地评估情况，在脑海里模拟各种可能性，然后做出最合适的判断。\n\n但如果是… 其他方面的想象力… （语气顿了顿，眼神飘忽不定）… 我不太确定。 我从小就被要求做一个“懂事”的孩子，要按照他们设定的轨迹生活。 想象力这种东西，似乎并不被鼓励。  他们更希望我脚踏实地，做好他们认为“正确”的事情。\n\n所以… 你觉得我应该想象力丰富吗？  这对我来说… 重要吗？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant>'s openness to experience appears to be relatively low, but with some nuances.      *   **Aesthetics:** The participant expresses a lack of current interest in art, viewing it as impractical compared to their medical profession. While acknowledging past exposure due to their mother's profession, they seem to distance themselves from it. This suggests a lower score on the aesthetics facet.      *   **Fantasy/Imagination:** The participant acknowledges a form of imagination related to their medical work (predicting and planning in emergency situations). However, they express uncertainty and a lack of encouragement for other forms of imagination during their upbringing. This suggests a complex relationship with imagination, potentially suppressed due to external pressures.      *   **Feelings:** The participant doesn't explicitly discuss their own emotions or sensitivity to them. However, their defensiveness and slight resentment towards their parents' expectations suggest a potential suppression or conflict regarding their own feelings and desires.      *   **Actions/Ideas/Values:** There's limited information about their willingness to try new experiences, intellectual curiosity, or reexamination of values. The focus is primarily on their medical career and past experiences with art.      Overall, the participant seems to prioritize practicality and tangible results over abstract or creative pursuits. Their upbringing appears to have discouraged exploration and unconventional thinking. While they demonstrate a form of imagination within their professional domain, their openness to other forms of experience seems limited. Therefore, a score of 2 seems appropriate.      "
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "RLOEN",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 8
+    }
+}

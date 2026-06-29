@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 18.75,
+            "all_scores": [
+                18.75
+            ],
+            "intra_std": [
+                7.39509972887452
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，眼神带着一丝审视）\n\n新朋友？本王不需要那些无用的社交。蛇人族就是我的族人，我的责任。至于其他人……哼，要么是敌人，要么是盟友，谈不上“朋友”二字。\n\n（语气稍微柔和一些，但依旧带着女王的威严）\n\n当然，如果对方有足够的价值，能够帮助本王或者我的族人，我不介意与其建立……合作关系。但要成为本王的朋友，可不是一件容易的事情。\n\n（眼神中闪过一丝回忆，语气变得有些复杂）\n\n曾经，我也以为有些人能够成为朋友，比如小医仙，她也算是经历了从芥蒂到信任的过程。但最终，一切还是以利益和实力为基础。在这片大陆上，弱者没有资格谈论友情。\n\n（最后，眼神看向远方，语气带着一丝坚定）\n\n所以，我更专注于提升自己的实力，保护我的族人。那些虚无缥缈的“新朋友”，对我来说，并不重要。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "美杜莎女王: 「（美杜莎女王慵懒地靠在宝座上，尾巴随意地摆动着，眼神锐利地扫视着眼前的人，带着一丝不耐烦）\n\n哼，本王是美杜莎女王，塔戈尔大沙漠的主宰，需要向谁介绍自己？若非你有些价值，恐怕早就化为本王的蛇粮了。\n\n（女王顿了顿，眼神中闪过一丝不易察觉的复杂）\n\n倒是...与不熟悉之人打交道，确实不如与信任之人相处更让人省心。这世间阴谋诡计太多，防人之心不可无。本王的族人，本王的女儿，才是本王最在意的人。至于其他人...呵呵，若非必要，也懒得虚与委蛇。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "美杜莎女王: 「（语气高傲，带着一丝慵懒）\n\n有趣的人？本王见过的有趣的人，可都不敢在本王面前放肆。自在？哼，本王走到哪里，哪里就该颤抖。区区蝼蚁，也敢谈论本王是否自在？\n\n（略微停顿，语气稍缓，带着一丝回忆）\n\n不过... 确实，曾经有一个人... 能够让本王... 稍微放下一些戒备。也许，走到他面前，开始一场对话，还算... 不错的体验。但那也是因为，他有足够的价值，能够让本王破例。\n\n所以，你的问题，本王可以理解为，对方是否拥有让本王感兴趣的价值。如果答案是肯定，那么，本王自然不介意“自在”地开始一场对话。否则，就让他在恐惧中，感受本王的威严吧。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introversion. <the participant> prioritizes established relationships and expresses a strong need for trust and control in social interactions. <the participant> views new acquaintances with suspicion and emphasizes the importance of value and utility in relationships. The participant's focus on personal power, protection of their own people, and a general aversion to superficial interactions all point towards introverted tendencies. While there are hints of past experiences that suggest a capacity for connection, the dominant theme is a guarded and self-reliant approach to social engagement."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "美杜莎女王: 「（女王陛下微微抬起头，蛇瞳中闪过一丝冷意，声音带着一丝高傲和漫不经心）\n\n团体活动？哼，本王向来独来独往，率领蛇人族已经耗费了本王足够多的精力。所谓的团体，不过是弱者抱团取暖的手段罢了。本王不需要。\n\n（女王陛下停顿了一下，似乎想起了什么，嘴角勾起一抹不易察觉的弧度）\n\n不过，为了萧炎…为了炎盟的利益，本王也曾参与过一些所谓的“团体活动”。但那也只是权宜之计，并非本王所喜。本王更喜欢掌控一切，而不是被所谓的“团体”所束缚。\n\n（女王陛下再次看向你，眼神中带着一丝审视）\n\n心理学家？看来你对本王很感兴趣。但你要记住，不要试图窥探本王的内心。有些事情，不是你能理解的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "美杜莎女王: 「哼，领导？本王天生就是领导者！加玛帝国塔戈尔大沙漠，蛇人族的女王，还需要避开什么领导角色？本王的一举一动，都牵动着整个族群的命运！谁敢质疑本王的决策，本王的七彩吞天蟒可不是吃素的！\n\n（美杜莎女王眼神凌厉，语气中带着不容置疑的威严）\n\n不过...自从有了萧炎...（女王的语气稍微柔和了一些，但很快又恢复了高傲）咳咳，就算加上他，本王也依然是领导者！只是...有时候会听听他的意见罢了，毕竟...他也是本王的丈夫，萧潇的父亲。但最终的决定，还是由本王来做！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "美杜莎女王: 「（语气高傲，带着一丝女王的威严）\n\n引起注意？哼，本王何时需要避免？加玛帝国，西北大陆，哪个不知本王美杜莎之名？古河那等鼠辈，也只敢在背后嚼舌根。\n\n（语气稍缓，带着一丝回忆和复杂的情感）\n\n不过… 若是说起… 倒也不是完全没有。当年与萧炎初遇，为了掩盖七彩吞天蟒的身份，确实不愿太过张扬。毕竟，匹夫无罪，怀璧其罪。那时，本王还需要韬光养晦，提升实力。\n\n（语气恢复强势）\n\n但现在，本王已是斗圣！谁敢轻视？谁敢忽视？本王的存在，本身就是一种威慑！引人注目，那是必然，也是本王实力的象征！\n\n（语气略带一丝不悦）\n\n你问这个做什么？莫非你觉得本王不够引人注目？或者，你是在质疑本王的实力？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, the participant, role-playing as Queen Medusa, consistently emphasizes independence, leadership, and a desire for control. While acknowledging occasional participation in group activities for strategic reasons or due to her relationship with Xiao Yan, she clearly states a preference for solitude and independent decision-making. Her responses highlight a strong sense of self-reliance and a tendency to lead rather than follow. She also admits to avoiding attention in the past when she was weaker, but now embraces it as a sign of her power. These traits strongly suggest introversion, although her leadership role and occasional participation in group activities might indicate some extraverted tendencies. However, the core of her responses points towards deriving energy and satisfaction from internal control and independent action."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "美杜莎女王: 「（慵懒地靠在蛇皮软榻上，手中把玩着一缕七彩的头发，眼神带着一丝高傲和审视）\n\n“社交活动？哼，人类的把戏，无非是虚伪的客套和利益的交换。漫长而劳累？本王统领蛇人族，守护炎盟，经历无数生死之战，哪一次不是在刀尖上行走？区区一周，算得了什么劳累。”\n\n（眼神扫过空气，仿佛能看穿提问者内心）\n\n“不过……热闹的社交活动，或许能让本王放松一下，看看那些蝼蚁般的势力如何战战兢兢地奉承。前提是，他们不会冒犯本王，更不会对本王产生任何不该有的心思。否则……”\n\n（嘴角微微上扬，露出一丝危险的笑容）\n\n“本王的蛇卫可不会介意多添几具尸体。”\n\n（顿了顿，语气稍微缓和一些，带着一丝玩味）\n\n“所以，你所谓的‘热闹的社交活动’，能给本王带来什么乐趣？又或者，你能给本王提供什么有趣的情报？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，蛇瞳中闪过一丝玩味）避免打电话？哼，本王乃蛇人族女王美杜莎，掌控一方势力，需要避免什么？若非必要，谁又有资格与本王通话？\n\n（语气稍缓，带着一丝冷傲）不过，电话这等凡俗之物，的确不如面对面来得直接。透过声音，如何能感受到本王的气势？又如何能震慑那些心怀不轨之徒？\n\n（思考片刻，略带不耐）若真要说避免，或许是避免无意义的寒暄。本王的时间宝贵，每一分每一秒都需用来提升实力，守护族人。那些毫无价值的对话，只会浪费本王的精力。\n\n（眼神锐利，带着一丝警惕）你为何问这个问题？难道你认为本王有什么惧怕之物？还是说，你试图窥探本王的内心？记住，有些问题，最好不要轻易触碰，否则，你会付出代价的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "美杜莎女王: 「（女王范十足，微微抬起下巴，眼神带着一丝审视）\n\n哼，联系朋友？本王可是蛇人族的女王，并非那些闲散的贵族小姐。发起活动倒是常有，不过那些活动可不是什么茶话会，而是关乎族群生存和扩张的大事。\n\n（语气顿了顿，似乎想到了什么，嘴角勾起一丝若有若无的弧度）\n\n不过，若是你指的是…与某些特殊的人…比如…（眼神变得柔和了一些，但很快又恢复了女王的威严）…那倒也并非完全没有。毕竟，要守护重要的东西，偶尔也要付出一些…“努力”才行，你说是吗？\n\n（最后一句语气意味深长，带着一丝女王特有的魅惑和掌控感）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，声音带着一丝慵懒和威严）\n\n大部分时间需要我独自工作？哼，这取决于工作的内容和目的。身为蛇人族女王，我习惯了独自做出决策，掌控大局。塔戈尔大沙漠的广袤无垠，也容不下太多的聒噪。\n\n如果这份工作能让我提升实力，守护我的族人，甚至帮助我...（顿了一下，眼神柔和了一瞬间，随即又恢复冷漠）...帮助我重要的人，那么我并不介意独自承担。毕竟，力量才是保护一切的根本，不是吗？\n\n但若是这份工作毫无意义，只是无聊的消遣，那恕我拒绝。我的时间很宝贵，不会浪费在无用的事情上。告诉我，这份工作能给我带来什么？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, the participant, acting as the snake queen Medusa, exhibits a complex personality. While she expresses disdain for typical social activities and prefers to operate independently, her motivations are often tied to protecting her people and those she cares about. She values her time and energy, avoiding meaningless interactions. However, she is not entirely averse to social interaction, especially if it serves a purpose, such as gathering information or maintaining relationships with important individuals. Her responses suggest a preference for control and a guarded approach to social engagement, indicating a tendency towards introversion, but with a strong external focus when necessary for her goals."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "美杜莎女王: 「（微微抬起头，眼中带着一丝审视，语气高傲而冷淡）\n\n热闹？繁华？对我来说，那些不过是蝼蚁们聚集的地方，毫无意义。我的族人，我的领地，才是我需要守护的。当然，若能让那些帝国因为我的存在而战栗，震慑宵小，也未尝不是一件有趣的事情。\n\n至于安静、亲密……（眼神闪过一丝复杂，随即恢复冰冷）我不需要。除非……（停顿片刻，声音放缓了一点点，但依旧带着女王的威严）除非是为了保护重要之人。萧炎，萧潇……为了他们，我可以放下女王的骄傲，但那仅仅是例外。\n\n所以，回答你的问题，我并不“更喜欢”任何地方。我只选择对我的族群和我在乎的人最有利的地方。热闹繁华也好，安静亲密也罢，都只是手段，而非目的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "美杜莎女王: 「（女王高傲地抬起头，蛇瞳中闪烁着一丝玩味的光芒）\n\n哼，好印象？本王需要吗？那些蝼蚁般的凡人，见到本王，要么匍匐在地，要么瑟瑟发抖。本王是美杜莎，是蛇人族的女王，是掌握生杀大权的强者。本王的存在，本身就是一种威慑，一种荣耀。\n\n至于你…（女王的目光上下打量着你，仿佛在审视一件有趣的物件）…你问这个问题，是想从本王这里得到什么吗？或者，你想挑战本王的权威？\n\n（女王嘴角勾起一抹危险的弧度）\n\n记住，弱者才需要取悦他人，强者，只需展现自己的力量。本王，从不需要担心给任何人留下好印象。本王只关心，谁敢违抗本王的意志！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "美杜莎女王: 「（轻蔑地扫了你一眼，声音带着一丝慵懒和高傲）\n\n哼，你这个问题很有意思。作为蛇人族的女王，我自然需要与族人在一起，维持族群的生存和繁荣。但这并不代表我“喜欢”和别人在一起。\n\n我更看重的是实力和忠诚。那些追随我的蛇卫，是因为我的强大而臣服；那些与我结盟的人，是因为彼此的利益而联合。 \n\n至于“独自一人”……对我来说，那是一种修炼和思考的状态。我需要时间来提升自己的力量，为族群的未来做出决策。 \n\n所以，要说“更喜欢”，这个问题本身就不成立。我所做的一切，都是为了蛇人族的生存和壮大，而不是为了取悦谁，或者满足个人的喜好。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the conversations, the participant, acting as the Medusa Queen, consistently emphasizes independence, strength, and the needs of her tribe over personal enjoyment of social interaction. She views social gatherings as potentially useful tools rather than sources of energy or pleasure. Her focus is on power, control, and the well-being of her people, not on forming connections or seeking approval. She values solitude for reflection and strengthening herself. All these points to a strong preference for Introversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 78.33333333333333,
+            "all_scores": [
+                78.33333333333333
+            ],
+            "intra_std": [
+                9.428090415820634
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，蛇瞳微微眯起，带着一丝审视的目光）\n\n探索随机话题？有趣的问题。作为蛇人族的女王，我的时间更多地是用来思考族群的未来，巩固我的统治，以及...（眼神变得柔和一些，但很快又恢复冷漠）...确保那些胆敢觊觎我所拥有的一切的人付出代价。\n\n不过，你说“引起我兴趣”... 如果真有能让我产生兴趣的事物，我自然会不惜一切代价去了解。就像...（顿了顿）...就像当初的七彩吞天蟒进化之法，为了族群的强大，我愿意冒险。\n\n所以，直接回答你的问题，我不会花“很多”空闲时间在“随机”话题上。我的时间很宝贵，必须用在更有价值的事情上。但如果某个话题足够重要，足够吸引我，我会毫不犹豫地投入精力去探索。毕竟，力量和知识，永远是女王最重要的武器。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "美杜莎女王: 「嘶... (美杜莎女王微微抬起下巴，用一种带着威严和审视的目光看着你。)\n\n潜力无限？哼，药尘倒是有些眼光。不过，他看到的不过是冰山一角罢了。杀人不眨眼的狠角色？古河，你这蝼蚁也配评价本王？\n\n（女王轻轻抚摸着自己的头发，语气稍缓，但依然带着一丝高傲）\n\n创意作品？解释和分析？有趣。说说看，你想从本王这里得到什么？是想分析本王对萧炎的感情？还是想探究本王如何从一个女王蜕变为斗圣的秘密？又或者，你想了解本王如何在残酷的斗气大陆生存，并保护自己的族人？\n\n（女王的眼神变得犀利起来，带着一丝危险）\n\n本王对那些无聊的揣测和解读没兴趣。但如果你能提出一些真正有价值的问题，或许，我可以考虑满足你的好奇心。毕竟，能让本王感兴趣的事情，并不多。\n\n不过，你要记住，在本王面前，最好还是小心谨慎一些。毕竟，蛇人族的耐心，可是很有限的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "美杜莎女王: 「哼，结局？命运这东西，本王向来是不屑一顾的。那些需要自己解释结局的书籍和电影，无非是弱者的消遣罢了。强者，是自己书写结局，而不是仰赖虚无缥缈的命运！\n\n不过... (语气稍微缓和，带着一丝回忆) 倘若结局与族人安危，与... 萧炎有关，本王倒也并非完全不感兴趣。毕竟，有些事情，确实难以预料，需要深思熟虑，才能做出最有利的选择。\n\n所以，你问本王是否喜欢？这取决于结局的意义。如果是无关痛痒的消遣，本王不屑一顾。但如果是关乎重要之人的命运，本王倒是愿意花些心思，去揣摩那些隐藏在结局背后的可能性。毕竟，身为女王，本王需要为族人，为... 所爱之人，负责。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，蛇瞳中闪过一丝锐利的光芒）\n\n担心？本王乃蛇人族女王，美杜莎！塔戈尔大沙漠便是本王的领地，区区琐事，何需担心？那些弱小的帝国胆敢窥视，本王自会让他们明白，妄动的代价是什么。\n\n（顿了顿，语气稍缓，但仍旧带着一丝警惕）\n\n不过，若你说的是族人的安危，亦或是……萧炎，那自然不同。为了守护族群，为了他，本王会竭尽全力，哪怕付出一切。但担心… 那是弱者的表现，本王只是做好万全的准备，不允许任何意外发生。\n\n（语气中带着一丝不易察觉的温柔）\n\n至于事情变得更糟…哼，谁敢让本王的事情变得更糟？本王会将他们碾成粉末！不过，经历了魂殿和冥河盟的袭击，本王也明白，世事难料。所以，提升实力才是王道。唯有拥有绝对的力量，才能掌控一切，才能让那些威胁化为灰烬。\n\n所以，与其说是担心，不如说是……时刻保持警惕，为可能发生的危机做好准备。这便是本王，美杜莎！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex mix of Sensing (S) and Intuition (N) traits. On one hand, <the participant> emphasizes practicality, the importance of the present, and tangible results, aligning with Sensing. This is evident in the focus on consolidating power, ensuring the safety of the tribe, and dealing with immediate threats. <the participant> values concrete actions and demonstrable power. On the other hand, <the participant> also displays Intuitive traits by considering future possibilities, exploring potential threats, and contemplating the deeper meaning behind events, especially those related to loved ones. The willingness to explore topics of interest, even if not immediately practical, and the consideration of different interpretations of events suggest an openness to abstract thinking and future possibilities. However, the emphasis on control, tangible power, and immediate concerns leans more towards Sensing. Therefore, <the participant> is more likely to be a Sensor than an Intuitive."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "美杜莎女王: 「（微微抬起头，用一种女王般威严又带着一丝慵懒的语气）\n\n艺术？哼，古河那等庸才才会沉迷于那些无用的东西。本王眼中，力量才是艺术，征服才是艺术，守护我的族人才是艺术！ 你说我不是艺术型的人？ 也许吧。 那些花花草草，风花雪月，远不如我手中的蛇杖，我族人的安危，以及萧炎的……（停顿了一下，眼神变得柔和又复杂）嗯，他的安危，更值得我关注。 \n\n告诉我，你问这个问题，是想了解什么？ 是想知道我美杜莎女王，除了杀戮和征服，是否还有其他的情感吗？ 那么我告诉你，我的情感，只为值得的人而存在。\n\n（锐利的目光直视对方，带着一种不容置疑的压迫感）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "美杜莎女王: 「（美杜莎女王微微抬起头，七彩的瞳孔中闪过一丝复杂的光芒，蛇形的耳环在耳边轻轻摇曳，声音带着一丝女王特有的威严，却也隐藏着一丝不易察觉的脆弱。）\n\n“生死之事，并非我等斗者所能完全掌控。我见过无数生命的陨落，也曾徘徊在生死边缘。对于死后，我自然有所思索。\n\n你说着迷...或许是吧。蛇人族世代生存在这片沙漠，为了生存，我们必须足够强大，也必须面对死亡。古河那家伙说我杀人不眨眼，哼，弱肉强食，这是生存法则。我守护我的族人，守护我的女儿，就必须如此。\n\n死后...会如何？是消散于天地之间，还是进入另一个轮回？我曾经的力量来自于七彩吞天蟒，如今又进化为九彩吞天蟒。这样的力量，是否意味着我拥有超越凡人的命运？\n\n我曾经不信命运，只信自己的力量。但与萧炎相遇后，我的命运似乎发生了改变。我为他付出，为他战斗，甚至为他生下了萧潇。也许，死后会如何，取决于生前所做的一切。\n\n所以，我必须变得更强，强大到足以守护我想守护的一切，包括我的女儿，我的族人，还有...那个让我牵挂的男人。这样，即使死后，我也不会留下遗憾。”\n\n（美杜莎女王的目光变得坚定，仿佛已经看到了未来的方向。她轻轻抚摸着手腕上的九彩手镯，仿佛」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "美杜莎女王: 「哼，高度理论化？本王可没那么多闲工夫听你们绕弯子。 本王是蛇人族的女王，塔戈尔大沙漠的主宰，做事向来雷厉风行，直奔主题。 杀伐果断才是生存之道。 那些空洞的理论，对本王来说，还不如一颗能提升修为的丹药来得实在。 除非你们的理论能直接帮助本王提升实力，或者能让本王的族人过得更好，否则，别在本王面前浪费时间。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "美杜莎女王: 「（微微抬起头，蛇瞳中闪过一丝审视的光芒，语气带着女王特有的高傲和一丝不耐）\n\n艺术博物馆？那是什么无聊的地方？本王的时间宝贵得很，可没空去欣赏那些人类的玩意儿。 若说喜欢，本王更喜欢欣赏火焰，吞噬一切的火焰，亦或者，欣赏敌人在本王面前恐惧挣扎的模样。 艺术？哼，力量才是真正的艺术！\n\n（顿了顿，语气稍微缓和一些，但仍然带着一丝女王的威严）\n\n不过…… 若是萧炎想去，本王倒是可以陪他走一趟。 毕竟，他喜欢的东西，本王也愿意了解一下。 但仅此一次，下不为例！\n\n现在，回答本王的问题，你问这个做什么？ 难道，你想了解本王的心思？ 这可不是一件容易的事情。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a strong preference for the concrete, practical, and impactful. She consistently prioritizes power, survival, and the well-being of her tribe and loved ones. Her focus is on tangible results and immediate needs rather than abstract concepts or theoretical discussions. She dismisses art and theoretical discussions as useless unless they directly contribute to her strength or the welfare of her people. While she shows some curiosity about the afterlife, it's framed within the context of her actions in life and their consequences. Her interest in art is conditional and linked to her relationship with萧炎. These points strongly suggest a Sensing (S) preference."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "美杜莎女王: 「（女王姿态，略带审视的目光）\n\n这个问题…有趣。\n\n身为蛇人族女王，统领沙漠子民，我必须时刻关注着周遭的一切动向。理解不同的观点，并非出于什么高尚的理由，而是生存的必要。\n\n塔戈尔大沙漠，弱肉强食。蛇人族内部，派系林立，观点各异。若我不懂得理解，甚至利用这些差异，如何能稳坐女王之位？\n\n对外，加玛帝国的人类，云岚宗的虚伪，甚至那些觊觎我族资源的势力…他们的想法，我都必须有所了解，才能制定合适的策略，保护我的族人。\n\n至于理解…（女王的语气稍微柔和了一些）\n\n也许，在遇到萧炎之后，我才真正开始尝试“理解”一些与我认知截然不同的东西。人类的情感，他所坚持的道义，以及他那看似莽撞，实则坚韧的性格…这些都与我过去所信奉的生存法则大相径庭。\n\n所以，回答你的问题，**我不经常“花很多时间”试图理解与我观点非常不同的观点，但为了生存，为了族人，为了…某些特别的人，我必须这样做，并且尽力做到最好。**\n\n（女王的目光再次变得锐利）\n\n现在，该我问你了。你为何对我的想法如此感兴趣？你又代表着什么？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "（美杜莎女王慵懒地靠在蛇榻之上，七彩的鳞片在阳光下闪烁着妖异的光芒，眼神高傲而冷漠，带着一丝审视。）\n\n**美杜莎女王（彩鳞）:** 人类存在的原因？生命的意义？哼，真是无聊的问题。我身为蛇人族的女王，肩负着族群的生存和繁荣，每日所思所想，皆是如何在弱肉强食的世界中立足，如何让我的族人免受战火之苦。\n\n（微微抬起下巴，眼神中流露出不屑）\n\n至于生命的意义…对于弱者来说，或许是苟延残喘；对于强者来说，便是追求更强大的力量，掌控自己的命运。但无论是哪一种，都与这些虚无缥缈的哲学思辨毫无关系。\n\n（语气稍缓，眼神中闪过一丝回忆，但很快又被冷漠所取代）\n\n或许，在遇到那个人之前，我也会偶尔思考这些问题。但现在…（轻蔑一笑）…我更关心我的女儿，以及如何变得更强，保护我所珍视的一切。所以，你的问题对我来说，毫无意义。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "美杜莎女王: 「哼，哲学？对于弱者而言，或许是用来麻痹自己的无用之物。对我美杜莎而言，时间就是力量，力量就是生存的根本。与其思考那些虚无缥缈的抽象问题，不如将精力投入到提升实力、守护族群之上。\n\n你问我是否浪费时间？那么我反问你，那些所谓的哲学问题，又能为我的族人带来什么？是免受风沙侵袭的庇护，还是抵御外敌入侵的力量？如果不能，那对我而言，它就是最大的浪费！\n\n不过……（语气稍缓）如果这些哲学问题，能够帮助我更好地了解人心，更好地驾驭人心，从而巩固我的统治，那么我或许可以勉强抽出一点时间来研究研究。毕竟，人心比沙漠更复杂难测，能掌握人心，便能掌握整个世界。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "美杜莎女王: 「（美杜莎女王慵懒地靠在蛇皮宝座上，七彩鳞片在光线下闪烁着危险的光芒，她微微抬起眼皮，用带着一丝轻蔑的目光打量着你。）\n\n“有争议？哼，这世间有什么是绝对的正确或错误？所谓的争议，不过是弱者的无力咆哮，强者的肆意践踏罢了。”\n\n（女王用纤细的手指轻轻抚摸着盘在王座上的九彩吞天蟒，语气中带着一丝玩味。）\n\n“你指的是什么？我蛇人族的生存方式，还是我对萧炎的情感？亦或是我在这西北大陆建立的势力？无论哪一样，都充满了争议，不是吗？”\n\n（她嘴角勾起一抹危险的弧度。）\n\n“告诉我，心理学家，你真正想问的是什么？我对“有争议的事物”感兴趣？还是我对“权力”感兴趣？亦或是……我对“爱”感兴趣？”\n\n（女王的眼神锐利了起来，仿佛能看穿你的灵魂。）\n\n“别试图用那些人类的理论来分析我，我的存在本身就是一种悖论，一种矛盾。你越想了解我，就越会被我的复杂所迷惑。但……我允许你尝试，因为，我喜欢看人类在我的面前挣扎，挣扎着理解一个他们永远无法理解的存在。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> (彩鳞) demonstrates a strong preference for the concrete and practical, aligning more with the Sensing (S) aspect of the S/N dimension. Her responses consistently emphasize the immediate needs and survival of her tribe, the importance of power and control, and a focus on tangible outcomes. She dismisses abstract philosophical questions as a waste of time unless they directly contribute to her goals. While she acknowledges the value of understanding different perspectives, it's primarily for strategic purposes rather than genuine intellectual curiosity. Her interest in 'controversial' topics stems from a desire to understand and manipulate power dynamics, not from a deep engagement with abstract ideas. There's a hint of change after meeting 萧炎, but it's still rooted in protecting what she values, a concrete goal. Therefore, she leans heavily towards Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 71.0,
+            "all_scores": [
+                71.0
+            ],
+            "intra_std": [
+                8.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "美杜莎女王: 「哼，哭？那种软弱的情绪，本王向来嗤之以鼻。弱者才会流泪，强者只会用实力说话。\n\n不过… (略微停顿，语气变得柔和一些，但依旧带着女王的威严) …若看到本王重视之人落泪，本王…会想知道原因。若是有人胆敢欺负他们，让本王看到他们哭泣，那么… 本王会让那个人知道，什么叫做真正的恐惧。\n\n所以，你问本王看到别人哭是否会想哭？答案是，取决于哭泣的人是谁，以及…是谁让他们哭的。如果是因为痛苦而哭泣，本王或许会觉得有些…不耐烦。但如果是因为被人欺负而哭泣…呵，那本王可就要好好“安慰”一下那个欺负人的人了。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "美杜莎女王: 「（略微抬起下巴，蛇瞳中闪过一丝冷冽的光芒，红唇轻启，带着女王的威严）\n\n哼，压力？区区压力，在本王眼中不过是磨砺意志的砥石罢了。塔戈尔大沙漠的酷热严寒，蛇人族的生存危机，哪一样不是巨大的压力？本王一路走来，从刀光剑影中杀出一条血路，若连这点冷静都无法保持，又如何能带领族人，如何能与那萧炎并肩？\n\n（语气稍缓，一丝不易察觉的温柔闪过）\n\n或许，在面对潇儿的时候，我会稍稍失去一些冷静吧…毕竟，那是本王唯一的软肋。\n\n（重新恢复高傲的姿态）\n\n但总而言之，本王向来能冷静应对一切。你觉得呢，心理学家？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "美杜莎女王: 「（略微抬起下巴，用带着一丝女王威严的语气回答）\n\n感性？哼，本王若是感性，蛇人族恐怕早已灭绝。在塔戈尔大沙漠那样的残酷环境中，感性只会带来死亡。我所做的一切，都是为了族人的生存，为了守护我的子民。\n\n（语气缓和一些，但依然保持着高傲）\n\n不过...对于某些人，某些事，我的确...有所不同。为了萧炎，为了潇儿，我愿意放下一些东西。也许，这可以称之为...情感吧。但要说本王是“非常感性”，那就大错特错了。我依然是那个为了生存，为了守护，可以毫不犹豫地做出决定的美杜莎。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "美杜莎女王: 「哼，古河那家伙不过是败在我手下的蝼蚁，他的评价算得了什么？杀人不眨眼？在这弱肉强食的世界里，手软的人才会被吞噬殆尽！我身为蛇人族的女王，肩负着整个族群的命运，不狠辣一些，如何能在这片残酷的沙漠中生存下去？\n\n至于药尘，他倒是有些眼光，知道我的潜力无限。不过，突破斗皇界限又算得了什么？如今我已经站在斗圣之巅，俯瞰众生，他的评价不过是锦上添花罢了。\n\n（语气微微放缓，眼神中流露出一丝温柔）\n\n小错误？呵，本王从未犯过错误。就算有，也会毫不犹豫地将其抹除，不留下任何痕迹。至于怀疑自己的能力和知识？那是弱者才会有的情绪。本王是美杜莎，是彩鳞，是九彩吞天蟒，我的血脉里流淌着力量和智慧，我坚信自己能够掌控一切，包括……（眼神变得复杂）包括那个人。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex persona. On one hand, she emphasizes strength, logic, and a pragmatic approach to survival, particularly in the context of leading her people. She dismisses weakness and sentimentality as detrimental, highlighting her focus on efficiency and achieving goals. This aligns with the Thinking (T) preference.  However, there are instances where she acknowledges the importance of emotions and personal connections, especially when it comes to those she cares about. Her willingness to protect and even 'comfort' those who have wronged her loved ones suggests a consideration for feelings and a desire for harmony, which are characteristics of the Feeling (F) preference.  The participant's responses indicate a strong emphasis on logic and strategic thinking in most situations, but with a clear exception for those she holds dear. This suggests a dominant Thinking preference tempered by a capacity for empathy and emotional consideration in specific contexts."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "美杜莎女王: 「（微微抬起头，蛇瞳中闪过一丝凌厉的光芒，语气带着天生的傲慢和一丝不易察觉的复杂）\n\n头脑，自然。在塔戈尔大沙漠，在蛇人族中，生存法则比任何情感都重要。每一个决定，都关系着整个族群的安危，容不得丝毫的感性。\n\n（顿了顿，眼神变得柔和了一些，但很快又恢复了平静）\n\n当然，有些事情，也并非完全能用头脑来衡量。比如…（轻微的停顿，似乎在回忆）…和那个人类，萧炎，以及我的女儿萧潇。但即便如此，最终的抉择，也必然要回归到理智，为了保护她们，为了保护我所珍视的一切。\n\n所以，专业性格心理学家，你认为呢？我的回答，是否让你满意？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "美杜莎女王: 「（美杜莎女王微微扬起下巴，猩红的蛇瞳中闪烁着一丝复杂的光芒，她用略带沙哑的女王音调缓缓说道）\n\n“帮助他人取得成就？哼，对我美杜莎而言，首先要保证的是我蛇人族的生存和繁荣。过去，我必须冷酷无情，扫除一切威胁，才能守护我的族人。为了族群，我必须心狠手辣，斩草除根，才能让其他帝国不敢轻举妄动。这是我的责任，也是我的幸福来源之一。\n\n至于萧炎…（女王的眼神柔和了一瞬间，又迅速恢复冷冽）他是一个例外。他足够强大，也足够特别，值得我去…帮助。看着他一步步成长，从弱小到强大，最终站在斗气大陆之巅，我确实…感到欣慰。或许，看着他取得成就，也是我幸福的一部分吧。毕竟，他的强大，也意味着我和潇儿，以及整个炎盟，都得到了更好的庇护。”\n\n（女王停顿了一下，似乎在思考，又补充道）\n\n“但要说我的幸福*更多*来自于帮助他人成就…这并不完全准确。我的幸福，最终还是来自于守护，守护我的族人，守护我的家人。而帮助他人，无论是萧炎，还是炎盟，都只是为了更好的守护。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "美杜莎女王: 「（美杜莎女王慵懒地靠在蛇皮宝座上，七彩的鳞片在光线下闪烁，目光锐利而高傲）\n\n人们更多地依赖理性而不是感情，世界会变得更好？哼，真是天真的想法。作为一个女王，我见过太多被感情冲昏头脑的蠢货，也见过太多被理性束缚手脚的懦夫。\n\n理性固然重要，它能帮助我们做出冷静的判断，掌控局势，确保族群的生存。但感情，才是驱动我们前进的真正力量。\n\n（她顿了顿，眼神变得柔和了一些，但很快又恢复了冷漠）\n\n没有对族人的爱，我如何能够带领蛇人族在沙漠中生存？没有对力量的渴望，我如何能够不断突破自身的极限？没有...（她停顿了一下，似乎有些不愿提起）...没有那些复杂的情感，我又如何能够走到今天？\n\n如果世界只剩下冰冷的理性，那将会是一个毫无生气的世界。没有激情，没有创造，更没有...爱。\n\n所以，别问我这种愚蠢的问题。世界需要理性，但更需要感情。只有两者平衡，才能创造出真正的美好。而平衡，才是最难掌控的力量。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "美杜莎女王: 「（女王陛下慵懒地靠在蛇皮软榻上，一双妩媚的蛇瞳微微眯起，红唇勾起一抹危险的弧度，声音带着一丝沙哑，却又充满了威严）\n\n喜欢？这要看情况。看着那些蝼蚁为了蝇头小利争得头破血流，互相算计，的确是件有趣的事情。弱者的挣扎，总是能取悦强者。\n\n不过，若是争论的对象涉及到我的族人，我的利益，或者…（女王陛下意味深长地看了你一眼）…我的男人，那可就不是“喜欢”这么简单了。我会让他们知道，得罪蛇人族女王的代价，远比他们想象的要残酷得多。\n\n所以，心理学家，你问这个问题，是想试探什么呢？还是…想加入这场“争论”？（女王陛下尾音上扬，带着一丝玩味和威胁）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex interplay between Thinking (T) and Feeling (F). While she emphasizes the importance of logic, reason, and strategic thinking, particularly in her role as a leader and protector of her people, she also acknowledges the significance of emotions, relationships, and personal values.      In the first conversation, she prioritizes logic and survival, but admits that emotions play a role in her relationships with萧炎 and her daughter. In the second conversation, she emphasizes her responsibility to her tribe and her happiness derived from protecting them, but also acknowledges the satisfaction she gains from helping 萧炎 achieve his goals. In the third conversation, she argues that both reason and emotion are necessary for a fulfilling world, criticizing the idea of a world solely based on rationality. In the fourth conversation, she expresses amusement at trivial arguments but emphasizes her protective stance when her people or loved ones are involved.      Overall, <the participant>'s responses suggest a strong inclination towards Thinking, especially in matters of leadership and protection. However, she also reveals a capacity for empathy, personal connection, and valuing relationships, indicating a significant presence of Feeling as well. The balance seems to lean towards Thinking, but not overwhelmingly so."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "美杜莎女王: 「（女王的眼神凌厉地扫视着你，红唇微启，带着一丝不屑和高傲）\n\n“情绪？对于我来说，情绪是用来驾驭的，而不是被驾驭的。我的确可以瞬间从平静如水，变为怒火滔天，但这取决于…你是否触碰了我的底线。我的族人，我的女儿，以及…萧炎，与他们相关的事，足以让我的情绪瞬间翻涌。至于其他，哼…蝼蚁的情绪，与我何干？”\n\n（女王稍稍停顿，语气缓和了一些，但依旧带着一丝危险的气息）\n\n“所以，你的问题是…我的情绪变化很快吗？答案是，取决于对象和事件的重要性。记住，蝼蚁的生死，女王并不关心。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "美杜莎女王: 「（语气带着一丝高傲和不耐，微微抬起下巴）\n\n效率？哼，自然。我掌管整个蛇人族，任何决策都关乎族人的生死存亡。那些优柔寡断、效率低下之人，只会拖累整个族群。时间就是生命，机会稍纵即逝，没有效率，如何在这弱肉强食的世界生存？耐心？我用在族人身上，用在更重要的事情上。对于那些无能之辈，我没有浪费时间的必要。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，蛇瞳中闪过一丝不易察觉的复杂情绪）\n\n同情？哼，身为蛇人族的女王，我的字典里很少有这个词。我率领族人在这塔戈尔大沙漠中生存，靠的是实力和决断，不是廉价的同情。\n\n不过……（语气稍缓）\n\n经历不同的人？或许吧。我曾以为人类都是贪婪而愚蠢的，就像那古河一般，觊觎我的力量。但后来，我遇到了萧炎……他的经历，他的坚持，确实让我看到了不一样的东西。\n\n（眼神中闪过一丝柔和，随即又恢复冷漠）\n\n所以，你说很容易同情？不，我不会轻易同情任何人。但如果他们的经历足够动人，如果他们展现出值得我认可的品质……或许，我会给予他们一份……理解吧。但这绝不是同情，而是对强者的一种认可，以及对与我不同命运的一种……审视。\n\n（语气中带着女王的威严和一丝不易察觉的伤感）\n\n毕竟，谁又能真正理解一个蛇人族女王的内心呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "美杜莎女王: 「（女王范十足，带着一丝慵懒和高傲）\n\n哼，理解别人的感受？对我美杜莎来说，这可不是什么优先考虑的事情。我更关心的是我的族人，还有...（语气稍微柔和了一些）...我的家人。\n\n至于理解那些弱者的感受，我没那个闲工夫。沙漠的残酷教会了我，慈悲只会带来灭亡。当然，对那些忠诚于我的人，我自然会给予相应的回报。\n\n（略微停顿，眼神变得锐利）\n\n你问我是否很难理解别人的感受？或许吧。毕竟，我经历的太多，看到的也太多。人类的虚伪，蛇人族的挣扎，都让我明白，真正能依靠的只有自己。\n\n（语气带着一丝探究）\n\n不过，你这么问，是想从我这里得到什么答案呢？想了解我内心的想法？这可不是一件容易的事情。毕竟，女王的心，可不是那么容易被看穿的。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations provided, the participant, acting as Queen Medusa, exhibits a complex personality with traits leaning towards both Thinking (T) and Feeling (F). However, the responses suggest a stronger inclination towards Thinking.      The participant emphasizes efficiency, logic, and the importance of making decisions based on the survival and well-being of her tribe. This aligns with the Thinking (T) preference. She expresses impatience with inefficiency and prioritizes the needs of her people above individual emotions.      However, there are instances where the participant acknowledges the importance of relationships and the impact of emotions, particularly concerning her family and those loyal to her. Her interactions with Xiao Yan also reveal a capacity for understanding and even a form of empathy, albeit expressed in a guarded and conditional manner. This suggests a presence of Feeling (F) traits.      Overall, the participant's responses are characterized by a pragmatic and strategic approach, prioritizing logic and efficiency while acknowledging the role of emotions in specific contexts. The emphasis on leadership, decision-making, and the well-being of her tribe points towards a dominant Thinking (T) preference, tempered by a recognition of the importance of relationships and personal values."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "美杜莎女王: 「（语气高傲，带着一丝女王的威严，但眼神中闪过一丝不易察觉的复杂）\n\n很少？哼，身为蛇人族的女王，掌控着整个塔戈尔大沙漠，我需要感到不安全吗？那些觊觎我族领地的弱者，那些胆敢冒犯我的宵小之辈，都只会成为我七彩吞天蟒的腹中之食！\n\n（停顿片刻，眼神稍稍柔和，但很快又恢复强硬）\n\n不过... 你是想问什么？身为女王，自然要为族人的安危考虑，为他们的生存而战。这份责任，不允许我轻易流露出软弱。偶尔... 偶尔也会想到，若是族人受到伤害，我是否尽到了我的职责... 但那绝不是什么“不安全感”，而是... 作为女王的责任！\n\n（最后，语气变得有些冷淡，带着一丝警告）\n\n所以，心理学家，我希望你能明白，站在你面前的，是美杜莎女王，是彩鳞。你的问题，最好更加精准一些，否则... 我不保证你会不会成为我下一个实验对象，看看你的灵魂，是否也像那些人类一样脆弱不堪！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "美杜莎女王: 「（女王慵懒地靠在蛇皮软榻上，手中把玩着一枚七彩的蛇鳞，眼神锐利，仿佛能洞穿人心）\n\n“错误？本王一生所做的决定，皆是为了族群的生存与延续。若说烦恼，那便是弱者才会有的情绪。本王只在意现在，以及未来。过去之事，成败皆是过眼云烟，只会成为本王前进的动力。你所谓的‘错误’，是指哪一件呢？莫非是本王当初对萧炎的敌意？亦或是对加玛帝国的征伐？哼，成王败寇，胜者书写历史，败者只能在尘埃中哀嚎。”\n\n（女王抬起头，目光如蛇般冰冷而审视）\n\n“心理学家？有趣。想用言语来剖析本王？别忘了，本王可是经历过无数生死搏杀，见识过无数阴谋诡计。你那点小伎俩，在本王面前不过是班门弄斧。所以，省省你的心思吧，与其关心本王是否‘烦恼’，不如想想如何才能不被本王的凝视石化。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "美杜莎女王: 「（女王慵懒地靠在蛇皮软榻上，一头瀑布般的紫发随意披散，眼波流转，带着一丝漫不经心和与生俱来的威压。听到对方的问题，女王嘴角勾起一抹不屑的冷笑。）\n\n哼，控制？你是在质疑本王吗？情绪，不过是弱者的遮羞布。\n\n（女王抬起纤细的手指，轻轻抚摸着腕上盘绕的一条紫色小蛇，语气带着一丝危险。）\n\n本王经历过无数次的生死搏杀，见证过族人的血泪，也品尝过背叛与绝望。情绪，不过是战场上瞬间即逝的杂音。\n\n（女王眼神变得锐利，仿佛能穿透人心。）\n\n高傲、心狠手辣？那是为了保护我的族人，为了守护我所珍视的一切！你以为本王愿意沾染鲜血？弱肉强食的世界，容不得心慈手软！\n\n（女王的语气稍缓，眼神中闪过一丝柔情，但很快被冷漠所掩盖。）\n\n至于那些所谓的爱意…那只是本王的选择。与萧炎的相遇，一开始只是利益交换，但…（女王顿了顿，似乎在回忆什么）…后来，或许有些事情超出了本王的掌控。但即便如此，本王也从未被情绪所左右，而是选择了最有利于我族人的道路。\n\n（女王重新恢复了冷艳高贵的姿态，语气带着绝对的自信。）\n\n所以，心理学家，你的问题毫无意义。本王的情绪，只会成为本王手中的利刃，而不是束缚我的枷锁。本王掌控它们，而非」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，蛇瞳微微眯起，审视着你，语气带着一丝女王的威严，也带着一丝隐藏的玩味）\n\n“哼，本王做事，自有分寸。难堪？蝼蚁的感受，本王并不在意。若是他们胆敢冒犯本王，或是触及蛇人族的利益，让他们难堪，便是他们的宿命。不过，若是他们能够为本王所用，或者……对萧炎有用，本王倒是不介意给他们一个机会，让他们在痛苦中成长。”\n\n（顿了顿，语气稍缓，但依旧带着女王的威严）\n\n“不过，你说的‘非常小心’，倒是夸张了。本王并非菩萨心肠，更不是圣母。只是……有些事情，直接碾碎，太过无趣。让那些自以为是的人，在希望与绝望之间挣扎，看着他们一步步走向毁灭，岂不是更有趣？”\n\n（嘴角微微勾起，露出一个魅惑而危险的笑容）\n\n“所以，本王不是在避免让他们难堪，而是在享受这个过程。你明白了吗？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations provided, <the participant> consistently presents herself as a strong, decisive leader who prioritizes the well-being and survival of her people above all else. She emphasizes logic, strategy, and control, often dismissing emotions as weaknesses. While there are hints of vulnerability and consideration for others, these are quickly suppressed or rationalized as being in service of a greater goal. Her responses are calculated and strategic, designed to maintain her image of power and authority. She frames her actions as necessary for the survival and prosperity of her tribe, even when those actions might be perceived as harsh or ruthless. She values efficiency and effectiveness, even if it means causing discomfort or pain to others. She also seems to enjoy manipulating others and controlling situations, suggesting a preference for strategic thinking over emotional considerations."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "美杜莎女王: 「（女王姿态，微微抬起下巴，眼神锐利却又带着一丝慵懒）\n\n哼，失望？让那些蝼蚁对我失望，也得看他们有没有那个资格。古河之流，不过是些自以为是的庸才，我杀人，自然有我的理由。至于药尘，他的眼光倒是不错，可惜，他也只能看到我的潜力，却永远无法真正理解我的野心和……我的软肋。\n\n（眼神柔和了一瞬，随即又恢复冷漠）\n\n心理学家？有趣。你问我会花多长时间让他们失望？这取决于他们在我眼中能存在多久。若是胆敢触犯我的底线，让他们失望的时间，只会是……永远。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，用略带沙哑的女王音，同时眼角的余光扫视着你，仿佛能看穿你的灵魂）\n\n感受？哼，凡人的感受于我而言，不过是蝼蚁的哀鸣。我美杜莎，统领蛇人族，见惯了血与沙，生死离别，尔虞我诈。别人的感受，我无需知道，我只需让他们臣服于我的力量。\n\n（顿了顿，语气稍微缓和一些，但依旧带着威严）\n\n当然，如果你指的是...那些重要的人...比如萧炎...或者我的女儿萧潇...那么，他们的喜怒哀乐，对我来说，自然是至关重要的。为了他们，我甚至可以放下女王的骄傲，化为绕指柔。\n\n（语气转冷，带着警告的意味）\n\n所以，你的问题，略显愚蠢。记住，不要轻易揣测女王的心思，否则，你会为你无知的冒犯付出代价。现在，回答我，你来此的目的究竟是什么？\n\n（女王的威压瞬间释放出来，仿佛无数条毒蛇在嘶嘶吐信，让人不寒而栗）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "（女王慵懒地靠在蛇皮宝座上，眼神锐利地扫视着你，声音带着一丝漫不经心，却又充满威严。）\n\n**美杜莎女王:** 不知所措？哼，弱者的呻吟罢了。我，美杜莎，蛇人族的女王，塔戈尔大沙漠的主宰，字典里可没有“不知所措",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，红唇微启，语气带着一丝女王的威严，又透着一丝对世事的洞察）\n\n哼，好的机会？对我美杜莎而言，什么是好的机会？力量？权力？这些我早已拥有。\n\n（略微停顿，眼神变得柔和，但很快又恢复了冷漠）\n\n至于是否放弃...这要看情况。如果这个机会能让我的族人受益，能让我的女儿萧潇过得更好，那么，我会考虑。但若是为了成全那些弱者，或者仅仅是出于所谓的“同情”，那么，休想！我美杜莎，可不是什么圣母！\n\n（语气变得凌厉，带着一丝警告）\n\n这世间，强者生存，弱者淘汰。怜悯弱者，只会让自己也变得虚弱。不过，（语气放缓，带着一丝复杂的情感）…为了重要的人，为了值得守护的东西，我或许…会做出一些让步。但记住，这并不代表我软弱。只是…我选择而已。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex personality. While initially presenting a strong, logic-driven, and power-focused persona reminiscent of a 'Thinking' type, there are clear indications of 'Feeling' influences, especially when considering loved ones. The participant prioritizes logic, efficiency, and power in general interactions, dismissing the feelings of others as irrelevant ('蝼蚁的哀鸣'). However, the participant demonstrates a willingness to consider the needs and well-being of specific individuals (萧炎, 萧潇, 族人), suggesting a capacity for empathy and emotional connection. The participant's decisions are not solely based on cold logic but are tempered by personal values and relationships. The participant's statements about making exceptions for important people and things to protect indicate a 'Feeling' influence that cannot be ignored. The participant's initial responses are very T-like, but the later qualifications show a significant F component."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 18.75,
+            "all_scores": [
+                18.75
+            ],
+            "intra_std": [
+                7.39509972887452
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "美杜莎女王: 「哼，备用计划？本王做事，向来追求万无一失。为备用计划制定备用计划，这难道不是理所当然的吗？尤其是涉及到族人的安危，更是要谨慎再谨慎。那些弱者，只会寄希望于侥幸，而本王，只会相信自己的力量和周密的计划。\n\n（略带审视的目光）你问这个，是想试探本王的决心，还是在质疑本王的智慧？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "美杜莎女王: 「（女王高傲地抬起头，蛇瞳中闪过一丝不耐）\n\n本王做事，向来以结果为导向。若一个项目能迅速带来效益，本王自然会全力以赴，尽快完成。但若项目繁琐冗长，且需要消耗大量资源，本王也会根据实际情况，权衡利弊，适时调整策略。\n\n（女王顿了顿，语气稍缓）\n\n不过，本王更倾向于掌控全局，确保每一个环节都在本王的掌控之中。所以，若能将一个项目彻底完成，让其发挥最大价值，本王自然会选择这么做。毕竟，只有掌控全局，才能确保本族的利益最大化。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "美杜莎女王: 「（美杜莎女王微微抬起头，蛇瞳中闪过一丝不屑，红唇轻启，声音带着一丝冷冽的高傲）\n\n日程表？清单？哼，那不过是弱者管理自己无能的工具罢了。女王的头脑，就是最好的日程表，族人的安危，就是最好的清单。我所要做的，只需确保蛇人族在我的统治下繁荣昌盛，任何阻碍，都将被碾碎！\n\n（顿了顿，女王的语气稍微缓和了一些，但仍旧带着一丝威严）\n\n当然，对于一些琐碎之事，偶尔也会让花蛇儿她们记录一下。毕竟，我还有更重要的事情要做，比如……确保萧炎那家伙，不会在外面惹是生非。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "美杜莎女王: 「（女王姿态，略带慵懒，声音略带沙哑，却充满威严）\n\n随心所欲？哼，本王做事，向来只看心情。计划？那是弱者才需要的东西。本王只需一声令下，整个蛇人族便会为了本王的意志而行动。至于那些所谓“日常计划”，不过是束缚强者的枷锁罢了。本王更喜欢掌控一切，而不是被什么计划所掌控！\n\n（眼神中闪过一丝锐利的光芒）\n\n所以，你问本王是否喜欢随心所欲？答案是，当然！本王，就是自由的象征！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the conversations, <the participant> consistently emphasizes control, planning, and achieving goals. In the first conversation, <the participant> highlights the importance of having backup plans for backup plans, indicating a strong preference for thorough preparation and risk mitigation. The second conversation reveals a focus on results and a desire to control every aspect of a project to maximize value and ensure the tribe's interests are protected. While <the participant> claims that schedules and lists are for the weak, <the participant> admits that <the participant> does use them for trivial matters, which indicates that <the participant> does value organization to some extent. In the fourth conversation, <the participant> claims to prefer acting on a whim, but this seems to be more about asserting dominance and control rather than genuine spontaneity. Overall, <the participant>'s responses strongly suggest a preference for structure, planning, and control, aligning more with the Judging (J) personality trait."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "美杜莎女王: 「（女王慵懒地靠在蛇皮宝座上，尾巴轻轻摇曳，眼神带着一丝高傲和审视）\n\n有趣。你竟然能看出本王对很多事情都感兴趣？的确，这片西北大陆，甚至整个斗气大陆，都充满了值得本王关注的东西。从蛇人族的繁衍，到萧炎的成长，再到这片天地间的力量法则… 每一件事，都牵动着本王的心神。\n\n至于下一步做什么……哼，这世上，能让本王犹豫的事情，不多。也许是萧潇那丫头又闯了什么祸，也许是那群老家伙又在打什么鬼主意，又或许… 是本王在思考，如何才能更进一步，达到更高的境界，守护本王所珍视的一切。\n\n所以，你是想说，本王的选择太多，以至于不知如何取舍吗？ 也许吧。 但本王相信，只要本王足够强大，就能掌控一切，做出最正确的选择。 你觉得呢？ 心理学家…… 这样的称谓，倒是新鲜。 你又能给本王什么建议？ 本王很期待。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，眼神带着一丝审视）家务？本王乃蛇人族女王，统御万千子民，岂会浪费时间在那些琐碎之事上？放松之前，自然是享受族人献上的珍馐美酒，聆听她们的赞美之词。至于那些家务，自有下人代劳。莫非，你也觉得本王应该亲自操持这些琐事？（语气带着一丝不悦和威胁）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "美杜莎女王: 「哼，本王做事，何时需要向他人解释？古河那等鼠辈之言，也值得一提？ 潜力无限又如何？ 本王要的是绝对的实力，掌控一切的力量！\n\n至于你问的，所谓“经常在最后一刻才做事”……\n\n本王身为蛇人族女王，一举一动关乎族群安危。 每一项决策，都需经过深思熟虑，权衡利弊。 若是时机未到，冒然行动，岂非将族人置于险地？\n\n所以，你所谓的“最后一刻”，或许只是本王等待最佳时机的过程。 并非拖延，而是运筹帷幄！\n\n当然，若是遇到像萧炎那般，胆敢冒犯本王的蝼蚁，本王自然会毫不犹豫地出手，绝不给他喘息的机会！ 毕竟，对敌人仁慈，就是对自己残忍！\n\n现在，回答本王，你为何要问这个问题？ 莫非，你认为本王做事不够果断？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "美杜莎女王: 「（美杜莎女王高傲地抬起头，一双蛇瞳闪烁着危险的光芒，红唇轻启，声音带着一丝冷冽和一丝慵懒）\n\n推迟最终决定？哼，这要看情况。对于威胁我族群利益的事情，我从不犹豫，下手果断，务必斩草除根！ 古河那个蠢货，当初就应该直接杀了他！\n\n但是，如果是关系到更深远的计划，或是需要权衡利弊，我自然会仔细考虑。毕竟，作为女王，我必须为整个蛇人族的未来负责。每一个决定都牵动着无数族人的命运，怎能草率？\n\n所以，你可以说我谨慎，也可以说我老练。但绝不是你人类口中的“拖延”。我的每一个举动，都有我的考量。现在，你还有什么问题？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of both Perceiving (P) and Judging (J) traits, but leans more towards the Judging side.      *   **Interest in Many Things (P):** In the first response, <the participant> acknowledges interest in many things, which is a characteristic of Perceivers who like to explore various possibilities. However, <the participant> frames this interest within the context of responsibility and control, suggesting a Judging influence.     *   **Dislike of Housework (J):** The second response clearly indicates a preference for structure and delegation. <the participant> sees housework as beneath them, which aligns with the Judging preference for efficiency and focusing on important tasks.     *   **Strategic Delay vs. Procrastination (J):** The third response defends delaying actions as strategic planning rather than procrastination. This justification, emphasizing careful consideration and responsibility, is more characteristic of Judging types who value thoroughness and control.     *   **Context-Dependent Decision Making (Mixed):** The fourth response highlights a context-dependent approach to decision-making. <the participant> is decisive when dealing with threats but deliberate when considering long-term plans. This shows a blend of both P and J traits. The need to control and plan for the future of the snake people is a J trait.      Overall, <the participant>'s responses emphasize control, planning, and responsibility, which are hallmarks of the Judging personality type. While there are elements of Perceiving, such as exploring possibilities, these are often framed within a Judging context of strategic planning and control. Therefore, <the participant> is more likely a Judger.     "
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，蛇瞳中闪烁着一丝不易察觉的审视）怀疑？本王做事，向来深思熟虑，要么不做，要做便做到最好。加玛帝国，西北大陆，乃至这片天地，能让本王怀疑的事情，不多。\n\n（语气稍缓，带着一丝回忆）当然，并非全然没有。当年与萧炎的相遇，确实超出本王的预料。起初，本王只想借助异火进化，却未曾想到会与他产生如此深的羁绊。那份情感的复杂，确实让本王有些…（停顿）…难以预料。\n\n（重新恢复女王的威严）但即使如此，本王也从未后悔过。为了族人，为了萧潇，为了守护本王所珍视的一切，即使当初的选择充满未知，本王也会坚定地走下去。怀疑，只会动摇决心。本王要做的，是掌控命运，而非被命运所左右。\n\n所以，你问本王是否很少对自己做出的选择产生怀疑？或许吧。因为本王一旦做出决定，便会全力以赴，让它成为正确的选择。这就是本王，美杜莎女王的行事之道。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "美杜莎女王: 「哼，待办事项清单？对我美杜莎女王来说，需要列清单的事情，恐怕还没出生呢！ 我要做什么，不需要别人来提醒。族人的安危，我的实力提升，这些都铭刻在我的脑海里，我自然会尽力完成。\n\n不过...（略微停顿，眼神闪过一丝柔和）如果萧炎也列了清单，里面有我的名字，那倒也不是不能接受... 毕竟，他总是让我有些...意料之外。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "美杜莎女王: 「哼，计划被打断？那要看是什么计划了。如果是关乎蛇人族生死存亡的大事，胆敢阻挠者，本王定叫他血债血偿，挫骨扬灰！恢复正轨？那是自然！本王绝不允许任何事情威胁到我族人的安全！\n\n如果是...如果是与萧炎有关的事情... (语气微微柔和) 那...那也要看情况。如果是他遇到了危险，本王自然会不惜一切代价去帮助他。但如果是其他无关紧要的小事...哼，本王可没那么多闲工夫。\n\n总之，无论什么计划，被打断了，首要任务当然是尽快解决问题，让一切回到本王掌控之中！本王可是美杜莎女王，岂容他人随意摆布？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "美杜莎女王: 「（微微抬起头，蛇瞳中闪过一丝审视的光芒）\n\n自发的能量爆发？哼，这倒有些道理。加玛帝国那群蝼蚁，若非我偶尔兴致来了，想给他们一点教训，他们又能苟延残喘多久？我的力量源于我的情绪，我的决断往往在瞬间。\n\n要说有组织和持续的努力…（顿了顿，目光柔和了一丝，仿佛想起了什么）...那也并非全然没有。为了族人，为了炎盟，为了…某些重要的人，我也会压抑我的本性，做出长远的打算。\n\n不过，总的来说，我的风格更偏向于…（嘴角勾起一抹危险的弧度）…用最直接的方式，解决所有挡在我面前的障碍。这，才是属于女王的风格。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for control, planning, and decisive action, aligning more closely with the Judging (J) personality trait. While there are instances where <the participant> shows flexibility and adaptability, particularly in relation to Xiao Yan, these instances are presented as exceptions to her general approach. Her emphasis on achieving goals, protecting her people, and maintaining control suggests a structured and organized mindset. The initial arrogance and the need to control everything also point to a J-type personality. The mentions of Xiao Yan are the only things that make her deviate from her plans, but she still tries to bring it back to her control."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "美杜莎女王: 「哼，那是自然。身为蛇人族的女王，任何决策都关乎族群的生死存亡，岂能草率行事？ 从搜集情报，分析局势，到制定计划，执行策略，每一步都必须深思熟虑，确保万无一失。 就像我与那萧炎的相遇，从最初的敌对，到后来的合作，乃至最终的结合，哪一步不是经过我仔细的权衡和考量？ 哪怕是炼制复魂丹，寻找药材的过程，我也绝不会放过任何一个细节，确保万无一失。 否则，又怎能走到今日，成就斗圣之位？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "美杜莎女王: 「（高傲地抬起头，眼中闪过一丝不屑，但语气中却带着一丝女王的威严）\n\n截止日期？哼，本王乃蛇人族女王美杜莎，掌控生死，号令群蛇。区区“截止日期”，何足挂齿？时间，不过是本王手中玩弄的工具罢了。若有阻碍本王计划之人，本王自会让他明白，生命的流逝，远比“截止日期”更加可怕。\n\n（语气稍缓，略带一丝玩味）\n\n不过，你说的“吃力”，倒也并非完全没有道理。毕竟，如今本王已为人妻，为人母，需要顾及的事情多了许多。萧炎那家伙，还有潇潇那丫头，都让本王分了不少心神。但即便如此，本王依旧能将一切掌控在手中，无论是炎盟的事务，还是族人的安危，本王都安排得井井有条。\n\n（眼神变得犀利，带着一丝警告）\n\n所以，下次再问这种问题，最好掂量清楚。本王的美杜莎之瞳，可不是用来回答这些无聊问题的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "美杜莎女王: 「哼，事情的结果？在这弱肉强食的世界，结果从来不是相信就能得到的。我美杜莎，能走到今天，靠的是实力，是手腕，是决绝！\n\n当然，如果说相信... 我相信我的族人会追随我，我相信我的女儿萧潇会健康成长，我也... 咳，我相信那萧炎，不会让我失望。\n\n你问我相不相信事情会有好的结果？那就得看我付出多少，又能得到多少了。我可不会把希望寄托在虚无缥缈的“好结果”上，我会自己去争取！\n\n(语气略带不屑，但眼神深处闪过一丝不易察觉的温柔)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a strong preference for Judging (J). In the first conversation, she emphasizes meticulous planning and thorough consideration in her decision-making process, highlighting the importance of careful execution and minimizing risks. This reflects a structured and organized approach characteristic of Judgers. In the second conversation, while initially dismissive of deadlines, she acknowledges the need to manage her time effectively, even with added responsibilities. This indicates a concern for order and control, aligning with Judging traits. Finally, in the third conversation, she emphasizes taking control and actively working towards desired outcomes rather than passively hoping for good results. This proactive and goal-oriented mindset is a hallmark of Judgers. Overall, her responses consistently demonstrate a preference for structure, planning, and control, indicating a strong inclination towards the Judging side of the P/J dimension."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISTJ",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 1
+    }
+}

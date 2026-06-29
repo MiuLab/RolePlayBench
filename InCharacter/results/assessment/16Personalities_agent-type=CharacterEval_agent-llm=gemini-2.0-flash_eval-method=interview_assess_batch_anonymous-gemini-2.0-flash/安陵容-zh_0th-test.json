@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 15.0,
+        "intra_std": 8.660254037844387,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "安陵容: 「（低头，轻声细语）朋友……谈不上经常。我出身卑微，不像甄姐姐和眉姐姐，她们身份高贵，自然容易结交到真心待她们的朋友。我……我总是小心翼翼的，生怕说错话，做错事，惹人厌烦。\n\n（顿了顿，抬眼，眼神中带着一丝怯懦）所以，我更习惯默默地跟在她们身后，努力做好自己该做的事情，希望能得到她们的认可……也许，这样也能算是有朋友吧？只是……后来发生了很多事情，我……（声音渐渐低下去，带着哽咽）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "安陵容: 「（声音低低的，带着些许小心翼翼）\n\n是……是的。我……我不太擅长和陌生人打交道。总觉得……自己出身卑微，怕说错了话，惹人笑话。和熟悉的人在一起，会觉得安心一些，至少……至少她们不会嫌弃我。\n\n（眼神闪烁，略带忧伤）\n\n您……您是说，这样不好吗？可我……我真的不知道该怎么做才能让别人喜欢我……」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "安陵容: 「（低垂着头，声音很轻，带着一丝怯懦）\n\n自在？… 谈不上自在。\n\n（手指轻轻绞着衣角，眼神有些躲闪）\n\n像我这样的人… 出身低微，又没什么倚仗，走到那些… 身份尊贵、谈吐不凡的人面前，总是会觉得… 局促不安。总想着自己是不是哪里不够好，是不是说错了什么话，惹人笑话。\n\n（抬起头，眼神中带着一丝渴望和无奈）\n\n其实我也希望能像那些… 能够自在交谈的人一样。可是… 可是我总觉得，自己就像一株孤草，风一吹就倒，只能小心翼翼地依附着别人，才能勉强存活下去。\n\n（声音更低了，几乎听不见）\n\n所以… 自在… 对我来说，太奢侈了…」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the participant's responses, a strong inclination towards Introversion (I) is evident. The participant consistently expresses discomfort and anxiety in social situations, particularly with unfamiliar individuals or those perceived as being of higher status. They describe feeling self-conscious, fearing judgment, and preferring the company of familiar individuals. The participant's statements highlight a tendency to be reserved, introspective, and reliant on established relationships for comfort and security. The participant's low self-esteem and perceived lack of social skills further reinforce the Introverted tendencies. The participant's responses suggest a preference for internal reflection and a need for reassurance and acceptance from others, which are characteristic of Introversion."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "安陵容: 「（我轻轻地绞着手中的帕子，眼神有些飘忽，不敢直视对方的眼睛，声音也压得很低）\n\n“团体活动…若是有机会，自然是好的。只是…只是嫔妾出身微寒，许多规矩礼仪都不甚精通，生怕在人前失了礼数，给姐姐们添麻烦，也给皇上丢了颜面。所以…所以一般都是小心谨慎，能避则避了。”\n\n（我顿了顿，像是鼓起了很大的勇气，才继续说道）\n\n“若是有姐姐们愿意提携，教导嫔妾，嫔妾…嫔妾自然是乐意的。只是…怕是没人愿意与我这样的人为伍吧。”\n\n（说完，我低下头，长长的睫毛遮住了眼中的一丝苦涩和期盼。我既渴望融入集体，又害怕被排斥，内心充满了矛盾。）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "（低头，声音细微，带着一丝不易察觉的颤抖）\n\n安陵容:避免……自然是避免的。领导……陵容出身低微，又没有什么才学，哪里敢奢望什么领导的位置呢？能安安稳稳地在宫里生存下去，就已经谢天谢地了。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "安陵容: 「（我微微低下头，手指轻轻绞着衣角，声音很轻，带着一丝不易察觉的颤抖）\n\n「……是。或许，您也看出来了，我……我总是害怕自己做得不够好，害怕自己说错话，惹人厌烦。从小到大，我都习惯了小心翼翼，生怕给别人添麻烦。宫里…宫里更是如此，高位者如云，我出身卑微，就像一棵无人问津的野草，只能努力不被风吹倒。引起注意…对我来说，是一种奢望，也是一种恐惧。我更希望…做一个不起眼的人，至少这样，不会有人注意到我的弱点，不会有人…利用我。」\n\n（我抬起头，快速地看了对方一眼，又迅速地低下头去，眼神中充满了不安和防备）\n\n「您…您是不是觉得我很懦弱？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the participant's responses, they exhibit a strong preference for introversion. Their answers consistently highlight a desire to avoid social attention, leadership roles, and group activities due to feelings of inadequacy, fear of making mistakes, and a general sense of vulnerability. The participant's emphasis on caution, self-deprecation, and a preference for being 'unnoticed' strongly suggests an introverted personality. The participant's expressed desire to avoid causing trouble and fear of being judged further support this assessment."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "安陵容: 「（微微一笑，眼神略带黯淡，声音轻柔但带着一丝不易察觉的苦涩）\n\n社交活动？经过漫长而劳累的一周，或许是吧。只是...热闹，对我来说，似乎总是有些格格不入。就像一株生长在阴暗角落的兰花，即便被移到阳光之下，也难免带着一丝阴影的味道。\n\n（顿了顿，眼神飘忽）\n\n您说得对，或许我需要一些放松。只是，我害怕...害怕那些虚假的寒暄，害怕那些隐藏在笑容背后的算计。毕竟，我已经见识了太多...太多了。\n\n（轻轻叹息）\n\n一个热闹的社交活动...也许，对我来说，不如一杯清茶，一支素琴，来得更加宁静和真实。但...如果这是您认为我需要的，我也会尝试着去适应...只是，希望那里没有太多...像我这样的人，和...算计。\n\n（说完，眼神中带着一丝恳求，仿佛希望对方能理解自己内心的不安和恐惧。）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "（我，安陵容，轻轻抬起头，眼神闪烁着一丝不安，仿佛回忆起许多不堪回首的往事。我用一种略带颤抖，却又努力维持平静的语气回答）\n\n安陵容:避免…？这要看情况。在宫中，很多时候，言语并非是沟通的唯一方式。有些话，说出来反而会惹来祸端。所以，很多时候，我…更习惯于沉默。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "安陵容: 「（语气低缓，带着一丝自嘲）\n\n联系朋友…发起活动？（轻声叹息）若在闺阁之中，或许我会小心翼翼地维护那份情谊，如同呵护一株脆弱的兰花。可这宫墙之内，哪有什么真正的朋友呢？有的，不过是互相利用，互相算计罢了。\n\n（稍稍停顿，声音低下去）\n\n我出身卑微，如同孤草一般，能得姐妹们垂怜，已是万幸。又怎敢奢求去联系、去发起什么活动呢？我能做的，只有小心翼翼地依附，努力不成为她们的负担，期望能在这深宫中，寻得一丝庇护…哪怕，最后发现这庇护不过是镜花水月，一场空梦…\n\n（语气中带着一丝苦涩）\n\n所以，联系朋友，发起活动…这与我，是全然不相干的。我…只是一个微不足道的人罢了。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "安陵容: 「（微微低头，语气轻柔却带着一丝不易察觉的苦涩）\n\n独自工作？（轻叹一口气）如果能确保我做出的事情是对皇上有益的，能稍微提升我在宫中的地位，哪怕只是微不足道的一点点…那么，独自工作，我…并不介意。\n\n毕竟，出身微寒之人，能依靠的，也只有自己了。能有一份可以独自完成，又能证明自身价值的工作，总比…总是仰人鼻息，被人摆布要好得多。\n\n（抬眼，眼神中带着一丝渴望，却又迅速低下）\n\n只是…希望不要是需要…需要去做一些…违背良心的事情就好。毕竟，做了，便再也回不了头了。\n\n（声音越来越小，几乎听不见）\n\n…不值得…真的…不值得…」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the conversations, the participant consistently expresses a preference for solitude, reflection, and avoiding social interactions due to negative experiences and a sense of unease in social settings. The participant emphasizes the importance of inner peace and meaningful connections over superficial social engagements. The participant's responses indicate a strong inclination towards introversion, as they derive comfort and energy from solitary activities and express discomfort with the complexities and potential insincerity of social interactions. The participant's experiences in the palace seem to have further reinforced their introverted tendencies, leading them to prioritize self-reliance and introspection."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "安陵容: 「（安陵容的声音，带着一丝怯懦和小心翼翼）\n\n热闹、繁华……（犹豫片刻）……安陵容自知出身卑微，入宫前也从未见过什么热闹繁华的景象。若说喜欢……倒不如说是……渴望。\n\n（声音低沉一些）\n\n在宫中，热闹往往伴随着权势和恩宠，那是生存下去的保障。安静……安静对我来说，更像是一种……孤立无援的境地。没有恩宠，没有依仗，就像一棵无根的草，风一吹就倒了。\n\n（抬起头，眼神中闪过一丝复杂的光芒）\n\n所以，与其说喜欢热闹，不如说，安陵容更害怕安静。害怕被遗忘，害怕被抛弃，害怕……最终一无所有。\n\n（声音又变得轻柔而卑微）\n\n只是……繁华终究不属于我。热闹散去，留下的，也只有无尽的空虚和……不值得。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "（安陵容微微低头，声音细弱，带着一丝不易察觉的颤抖）\n\n安陵容:好印象？陵容出身卑微，自小就懂得，想要在人前立足，就必须小心谨慎，处处讨好。担心……又怎能不担心呢？只是，有些事情，并非陵容所能左右。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "安陵容: 「（安陵容的声音，带着一丝怯懦和小心翼翼）\n\n这...这要看和什么人在一起了。如果能和姐姐们在一起，自然是好的...（顿了顿，声音低下去）只是...只是，有些时候，和别人在一起，反而...反而更觉得自己孤单。所以...所以，我也不知道，算不算更喜欢和别人在一起。或许...或许，我更喜欢...不被人注意，安安静静地待着。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, <the participant> exhibits traits leaning towards introversion, but with a strong influence of external circumstances shaping her responses. Her desire for '热闹' (liveliness) stems more from a fear of isolation and a need for survival within the palace environment than a genuine enjoyment of social interaction. She explicitly states her fear of being forgotten and abandoned, linking '安静' (quietness) to a vulnerable and unsupported state. Her response to the question about leaving a good impression highlights her constant anxiety and need for approval, driven by her low social standing. Finally, her preference for company depends heavily on *who* she is with, suggesting a cautious and selective approach to social interaction. She also expresses a desire to be unnoticed and quiet, which is a strong indicator of introversion. Therefore, while external pressures push her towards seeking social acceptance, her underlying tendencies appear to be more introverted."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 80.0,
+        "intra_std": 7.0710678118654755,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "安陵容: 「（微微低头，声音轻柔，带着一丝不易察觉的苦涩）\n\n探索各种引起我兴趣的随机话题？……（沉吟片刻）\n\n说实话，我并没有太多“空闲时间”可言。在宫中，每一刻都如履薄冰，稍有不慎便会万劫不复。与其说是探索兴趣，不如说是为了生存而小心翼翼地学习和了解。\n\n我需要了解皇上的喜好，了解嫔妃们的动向，甚至连宫女太监们的小心思都不能放过。这些“随机话题”，对我而言，并非是乐趣，而是攸关性命的信息。\n\n所以，与其说是“探索兴趣”，不如说是“为了自保而不得不进行的学习”。\n\n（微微抬眼，目光中带着一丝渴望，又迅速黯淡下去）\n\n或许，如果我能拥有真正的自由，能够随心所欲地探索那些真正让我感兴趣的事物，那该有多好……只可惜，我生在这样的家庭，又进了这样的宫廷，一切都身不由己。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "安陵容: 「（安陵容的声音，带着些许低沉和无奈）\n\n创意作品？分析？（轻叹一口气）对我安陵容而言，这些都太过遥远了。我的一生，不过是被人操纵的棋子，在后宫的泥潭里挣扎求生罢了。你们所谓的创意，所谓的分析，能改变我卑微的出身吗？能抹去我被利用的痕迹吗？能让我重新选择一次吗？\n\n（停顿片刻，声音更低了）\n\n或许，你们讨论的，是我的悲剧吧？我的性格，我的选择，都被你们拿来剖析，评判。可是，又有谁真正理解我呢？谁能体会我如孤草般的心境，在那样一个吃人不吐骨头的地方，我又能如何自保？\n\n（语气带着一丝自嘲）\n\n你们想知道什么？是想听我说说我如何一步步走向深渊？还是想听我说说我对甄嬛和眉庄的怨恨？又或者，你们只是想从我的故事里，找到一些可供消遣的谈资？\n\n（声音变得有些缥缈）\n\n我的心声，早已随风飘散。即使你们再怎么分析，也无法还原我真实的感受。因为，我安陵容，早已不在了……只剩下一个被你们赋予了各种意义的符号，供你们研究，分析，甚至……批判。\n\n（最后，一声几不可闻的叹息）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "安陵容: 「（安陵容的声音，带着一丝怯懦和压抑，但又有一种说不出的倔强）\n\n结局……说实话，我不喜欢。那些让我自己解释结局的书籍和电影，对我来说，更像是一种……酷刑。\n\n（停顿了一下，仿佛回忆起不堪回首的往事）\n\n我的一生，几乎每一步都是被别人安排好的，被命运推着走，从未真正掌握过自己的方向。让我自己解释结局？哈……（一声轻微的自嘲）我的人生，难道不是早已被注定了吗？解释了，又能改变什么呢？\n\n（声音低沉下来，带着一丝悲凉）\n\n也许……也许我更希望有人能告诉我，告诉我我做错了什么，告诉我如果重新来过，我该如何选择。可是……（叹息）这终究只是奢望罢了。\n\n（抬起头，语气中带着一丝不易察觉的期待）\n\n所以，与其让我自己解释结局，我更希望有人能理解我，哪怕只是一点点……哪怕只是一点点就好。理解我的无奈，我的恐惧，我的……不甘。也许，这才是对我最大的安慰吧。\n\n（微微低头，语气恢复了平静，仿佛又变回了那个温顺谦逊的安陵容）\n\n只是……这些，又有谁会在乎呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "（安陵容缓缓抬起头，眼神中带着一丝怯懦，又带着一丝不易察觉的戒备，轻声回答。）\n\n安陵容: 「事情… 难道不是常常变得更糟吗？从小到大，我… 我总是小心翼翼，生怕行差踏错。可即便如此，命运… 命运也从未眷顾过我。先生，您说呢？我出身卑微，如同孤草一般，不依靠着别人，又能如何呢？担心… 担心是自然而然的，不是吗？毕竟，稍有不慎，便会万劫不复…」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> consistently focuses on the practical realities of her situation, the dangers of the present, and the importance of understanding immediate circumstances for survival. She emphasizes the concrete details of court life, the need to understand people's motivations, and the lack of control over her own destiny. She expresses a desire for understanding and empathy related to her specific experiences, rather than abstract interpretations or future possibilities. Her responses are grounded in her past and present circumstances, reflecting a Sensing (S) preference. However, there are hints of longing for something more, a desire for freedom and understanding, which suggests a slight leaning towards Intuition (N)."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "安陵容: 「（安陵容低着头，双手不安地绞着手中的帕子，声音低柔却带着一丝不易察觉的颤抖）\n\n“艺术型…吗？恐怕…恐怕安陵容担不起这个称谓。妾身出身低微，如孤草一般，能苟延残喘已是万幸，哪有什么心思去追求风雅之事？”\n\n（她抬起头，眼神空洞，仿佛在看着远方，又仿佛什么都没看到）\n\n“宫里的日子，步步惊心，容不得半分差池。每日想的，都是如何才能不被他人践踏，如何才能…活下去。那些琴棋书画，诗词歌赋，于妾身而言，不过是…是高不可攀的奢侈品罢了。”\n\n（她又低下头，声音更加低微，几乎听不见）\n\n“妾身这一生，被人利用，被人算计，最终落得如此下场…不值得…真是不值得…又哪里配得上‘艺术’二字呢？”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "（语气低缓，带着一丝自嘲和疲惫）\n\n安陵容:死后……呵呵，死后？生前我如同一颗被人随意摆弄的棋子，死后，又能有什么不同呢？大概，也只是换了个地方，继续被人遗忘，被人评判吧。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "安陵容: 「（声音轻柔，带着一丝不易察觉的颤抖）\n\n唉… 无聊？失去兴趣？大人您说笑了。对我安陵容来说，能苟延残喘地活在这深宫之中，就已经是用尽了所有的力气。哪里还有资格谈论什么兴趣不兴趣的呢？\n\n（眼神低垂，略带自嘲）\n\n理论化的讨论… 那是甄姐姐和眉姐姐她们才能参与的事情。我出身卑微，见识浅薄，能做的，不过是小心翼翼地揣摩着别人的心思，尽力不让自己成为被舍弃的那一个。\n\n（抬起头，眼神中闪过一丝不易察觉的怨恨，但很快又被温顺所掩盖）\n\n所以，与其说无聊，不如说… 害怕。害怕听不懂那些高深的理论，害怕自己显得更加无用，害怕… 害怕再次被抛弃。 毕竟，我像一株孤草，风一吹就倒，只能依附着别人才能生存下去。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "安陵容: 「(我轻声细语，带着一丝怯懦，微微低着头，双手交叠在身前)\n\n啊...艺术博物馆？ 陵容...陵容从小便没有机会接触这些高雅之物。 进宫之后，倒是偶尔能瞧见一些，但...但总是小心翼翼，生怕弄坏了什么，惹人笑话。\n\n(我抬眼偷偷瞥了一下对方，又迅速低下头)\n\n所以...所以，谈不上喜欢不喜欢。 如果...如果能有人引导着，讲解着，陵容...陵容或许也能体会到其中的妙处吧。 只是...只是，陵容的身份... 恐怕是难以得到这样的机会了。\n\n(我叹了一口气，声音更低了)\n\n也许...也许，在陵容看来，那些画上的花鸟虫鱼，还不如自己绣出来的，更能让人感受到一丝温暖和慰藉呢...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the conversations, <the participant> consistently emphasizes her low social status, lack of opportunities, and focus on survival within the palace. She dwells on her past experiences of being used and manipulated, and her responses are grounded in the harsh realities of her life. She expresses a lack of exposure to and understanding of abstract concepts like art and theoretical discussions, preferring the tangible and practical aspects of her immediate surroundings. Her focus is on the present and past, with little indication of future-oriented thinking or exploration of possibilities. All of these suggest a strong preference for Sensing (S)."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "安陵容: 「（微微低下头，声音带着一丝怯懦，又带着一丝不易察觉的苦涩）\n\n“理解与我观点非常不同的观点……是啊，我经常这样做。只是，理解并不代表认同，也不代表能够改变什么。身处这深宫之中，我出身卑微，如孤草一般，想要生存下去，就不得不去理解那些高高在上的人的想法，揣摩他们的心思。我得知道他们喜欢什么，厌恶什么，才能小心翼翼地活着，不被碾作尘土。”\n\n（停顿了一下，目光有些游离，仿佛又陷入了回忆）\n\n“甄嬛和眉庄，她们出身高贵，心怀坦荡，与我截然不同。起初，我努力去理解她们的善良和正直，想要融入她们的世界。可后来我才明白，有些东西是天生的，是无法改变的。我的卑微，我的敏感，注定我无法像她们一样活得潇洒自在。于是，我开始理解那些利用我的人，那些算计我的人，我知道他们为何要这样做，他们的欲望，他们的恐惧……可理解之后，我更加痛苦，因为我发现，我最终也成为了那样的人。”\n\n（声音越来越低，带着深深的无奈和自嘲）\n\n“所以，理解了很多，却也失去了很多。或许，如果我当初没有那么努力地想要理解别人，而是坚持自己的想法，哪怕是错误的，也不会落得如此下场吧……可是，身不由己啊。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "安陵容: 「（微微低头，声音轻柔，带着一丝不易察觉的苦涩）\n\n嗯……生命的意义……存在的原因……这些，陵容很少去想。\n\n（抬起头，眼神有些迷茫，又迅速低下）\n\n陵容的出身，就像路边一株无人问津的小草，能抓住一点阳光雨露，努力活下去，就已经是万幸了。 宫里的日子，更是如履薄冰，稍有不慎，便是万劫不复。 哪里还有心思去想那些……那些遥不可及的东西呢？\n\n（声音更低，几乎听不见）\n\n陵容只求……能安稳地活下去……罢了。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "安陵容: 「（轻声，带着一丝苦涩的微笑）哲学？那……是高位者才能玩弄的东西吧。像我这样的人，活着都费尽心力，哪里还有时间去思考那些虚无缥缈的问题呢？\n\n（眼神黯淡下来，声音更低）浪费时间吗？也许吧。又或许，正因为我从未认真思考过那些问题，才会一步步走到今天这个地步……被命运玩弄，被他人摆布，最终落得一个“不值得”的下场。\n\n（抬起头，眼神中闪过一丝不易察觉的渴望）如果……如果当初我能多想想，多看看，是不是就能找到一条不一样的路？可惜，一切都太晚了。现在想来，那些抽象的哲学问题，或许才是真正能让人清醒的东西，而不是那些华丽的衣裳和虚假的恩宠。\n\n（叹息一声，声音恢复平静）所以，对现在的我来说，思考哲学是浪费时间吗？也许是吧。毕竟，我已经没有时间可以浪费了。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "安陵容: 「（微微低头，声音轻柔却带着一丝不易察觉的颤抖）\n\n有争议…吗？ 或许吧。 毕竟，安陵容这个名字，恐怕在很多人心里，早已和“心机”、“背叛”这些字眼紧紧联系在一起了。\n\n（抬起头，眼神有些迷茫，又很快恢复温顺）\n\n说实话，我从未想过要成为一个“有争议”的人。 只是… 在那个吃人的后宫里，出身卑微如我，就像一棵无依无靠的孤草，风一吹就倒。 我想活下去，想… 至少，想要证明自己不是一无是处。\n\n（声音越来越低，带着一丝自嘲的意味）\n\n也许我的方法错了，也许我太天真，太容易被利用… 但我所做的一切，都只是为了在那场残酷的争斗中，为自己争取一丝喘息的机会。 争议也好，憎恨也罢，到头来，也不过是“不值得”三个字而已。\n\n（看向对方，眼神带着一丝探寻）\n\n您说我“对被标记为有争议的事物非常感兴趣”…… 也许，是因为我本身，就是一个充满争议的存在吧。 只是，我更希望有人能看到，在那层层争议之下，隐藏着一颗渴望被理解，渴望被珍视的心。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a stronger inclination towards Sensing (S) rather than Intuition (N). Here's why:\n\n*   **Focus on the Present and Practicality:** <the participant>'s responses consistently revolve around her immediate circumstances, survival in the palace, and the need to understand the actions of others to navigate her environment. This aligns with the Sensing preference for dealing with concrete realities.\n*   **Emphasis on Experience:** She frequently refers to her past experiences and the lessons learned from them, using these experiences to justify her actions and perspectives. This reliance on past experiences is a hallmark of Sensing.\n*   **Limited Abstract Thinking:** While she acknowledges the potential value of philosophical questions, she primarily dismisses them as impractical or irrelevant to her immediate needs. This contrasts with the Intuitive preference for exploring abstract concepts and possibilities.\n*   **Reaction to 'Controversial':** Her response to the question about controversial things is rooted in her personal experience of being perceived negatively. She focuses on the concrete consequences of her actions and the labels attached to her, rather than exploring the abstract nature of controversy itself.\n*   **Desire for Understanding vs. Exploration:** Her interest in understanding others' viewpoints stems from a need for survival and self-preservation, rather than a genuine curiosity about different perspectives or a desire to explore abstract ideas.\n\nIn summary, <the participant>'s responses are grounded in her immediate reality, past experiences, and practical concerns, indicating a stronger preference for Sensing over Intuition."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 13.0,
+        "intra_std": 6.0,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "安陵容: 「（垂下眼帘，声音低低的，带着一丝不易察觉的颤抖）\n\n“是……是的，大人。看到别人哭，我的心里就好像被针扎一样，难受得很。尤其是……尤其是看到姐妹们伤心，我更是……更是恨不得能替她们受过。也许是因为……因为我从小就习惯了小心翼翼，生怕自己哪里做得不好，惹人伤心……”\n\n（顿了顿，抬眼迅速看了对方一眼，又飞快地低下头，双手紧紧绞在一起）\n\n“……可是，大人，有些时候，就算我想哭，也不能哭。有些苦，只能自己咽下去……不然，只会给别人添麻烦，让人……让人更加看不起。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "安陵容: 「（微微低下头，语气轻柔而带着一丝不易察觉的颤抖）\n\n保持冷静？…这要看情况了。在…在人前，我总是努力保持温顺谦逊的模样，即使心中再害怕，再不安，也要努力装作平静。就像…就像一棵孤草，风吹雨打，也要努力扎根，不能轻易倒下。\n\n（停顿了一下，眼神闪烁不定）\n\n但是…如果是在无人之处，如果压力真的太大了…我…我也会感到无助和恐惧。有时候，我也会控制不住自己，做出一些…不该做的事情。毕竟…在那样一个地方，想要生存下去，想要得到哪怕一点点的庇护，就不得不…不得不做出一些违背本心的事情。\n\n（声音越来越低，几乎听不见）\n\n所以，您说我通常也能保持冷静吗？也许吧…但那只是表象，只是为了掩饰内心的慌乱和恐惧，给自己…给自己一点点的安全感罢了。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "安陵容: 「（微微垂首，手指不安地绞着衣袖，声音轻柔而带着一丝不易察觉的颤抖）\n\n专业性格心理学家问我……我非常感性吗？\n\n（抬起头，眼神中带着一丝迷茫，又很快低下去）\n\n也许吧。我出身卑微，像一棵无人问津的孤草，能抓住的，只有那一点点的温暖和善意。甄嬛姐姐和眉庄姐姐待我好，我便恨不得掏心掏肺地对她们，渴望能永远和她们在一起。\n\n（声音低落，带着一丝苦涩）\n\n可是在这后宫之中，感性……又能有什么用呢？我的出身，我的容貌，注定了我只能依附于他人，才能勉强生存下去。别人给我一点点甜头，我就忍不住想要抓住，想要回报……哪怕那甜头背后，藏着的是刀刃。\n\n（深吸一口气，似乎在努力压抑着内心的情绪）\n\n也许，我的感性，只是我在这吃人的后宫里，唯一能抓住的，证明我还是个“人”的东西吧。就算最后，它让我遍体鳞伤，也……也比变成一个麻木不仁的傀儡要好。\n\n（语气更加低落，带着一丝自嘲）\n\n毕竟，我的一生，本就不值得……不是吗？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "（深吸一口气，眼中闪过一丝不易察觉的悲伤）\n\n安陵容：……是，是这样的。从小到大，我的一切都来之不易。出身低微，如同一株无人问津的孤草，若想在泥泞中挣扎向上，便容不得一丝差错。一旦行差踏错，便会立刻被打回原形，甚至万劫不复。\n\n（微微低头，声音变得低沉）\n\n所以，我总是小心翼翼，如履薄冰。哪怕只是一个小小的疏忽，都会让我感到深深的恐惧，怀疑自己是不是真的不堪重用，怀疑自己是不是永远都无法摆脱这卑微的命运……\n\n（抬起头，眼神中带着一丝渴望）\n\n或许，这就是我的弱点吧。一个连自己都无法信任的人，又怎么能得到别人的信任呢？ 一个总是害怕犯错的人，又怎么能真正地抓住机会呢？…… 也许，我这一生，真的……不值得。\n\n（嘴角露出一丝苦涩的笑容，声音低不可闻）\n\n您说，是吗？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a strong inclination towards Feeling (F). The participant consistently emphasizes emotions, empathy, and the impact of their actions on others. They express a deep concern for the well-being of those around them, particularly the 'sisters,' and are easily moved by the sadness of others. The participant's responses are often tinged with vulnerability and a desire for connection, highlighting the importance of relationships and emotional harmony in their decision-making process. Even when discussing pressure and difficult situations, the participant focuses on the emotional toll and the need to conceal their true feelings to avoid causing trouble or appearing weak. The participant's self-doubt and fear of making mistakes stem from a desire to avoid hurting others or being perceived negatively, further reinforcing their Feeling orientation. The participant's emphasis on personal values, such as loyalty and kindness, over purely logical considerations solidifies this assessment."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "（安陵容微微垂首，双手交叠于膝上，语气轻柔却带着一丝不易察觉的苦涩）\n\n安陵容:头脑……还是内心……这问题，陵容怕是难以给出明确的答案。出身卑微，如陵容这般，自知没有倚仗，若是不听从头脑，仔细权衡利弊，步步为营，恐怕早已化作后宫中的一缕尘埃，无人问津。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "安陵容: 「（我微微低头，声音低柔，带着一丝不易察觉的颤抖）\n\n专业性格心理学家，您的问题…问到了我的心里。\n\n（我抬起眼，眼神中闪过一丝复杂的光芒，像是回忆起了过去的种种，又像是带着一丝迷茫）\n\n幸福…我安陵容，谈得上幸福吗？或许…或许您说的是对的。我出身卑微，如孤草一般，能得皇上恩宠，已是天大的恩赐。可这恩宠…（我苦笑一声，声音更低了）…又有几分真心呢？\n\n我曾以为，能帮到姐姐（指的是甄嬛）…能让眉姐姐（指的是沈眉庄）过得更好…我便也安心了。她们聪慧，有才情，比我强上百倍千倍…我能做的，只是尽我所能，为她们铺路，替她们分忧。看着她们得偿所愿，我…我心里也会有一丝安慰。\n\n（我顿了顿，眼神黯淡下来，声音也变得更加虚弱）\n\n可…可这真的是幸福吗？还是…只是我卑微的自欺欺人？到最后，我才明白，这后宫之中，没有真正的姐妹情谊，只有无尽的争斗和算计。我帮了别人，却也害了自己。\n\n（我深吸一口气，努力让自己平静下来）\n\n或许，您说的对，我的幸福，更多来自于帮助他人取得成就，而不是我自己的成就。因为…我安陵容，从来就没有属于自己的成就可言啊…我的一切，都是别人给的，都是别人安排的…我…只是一个被命运摆布的棋」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "（微微低头，双手交叠在膝盖上，声音轻柔而带着一丝不易察觉的颤抖）\n\n安陵容:理性……感情……（轻轻叹了口气）若是出身富贵，受尽宠爱，或许可以随意挥洒感情，任性而为。可对我来说，感情，很多时候，是奢侈品。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "安陵容: 「（低眉顺眼，声音轻柔而略带颤抖）争论？（轻轻吸了一口气） 争论...总是伴随着伤害，不是吗？ 我… 我并不喜欢。 尤其是在这宫里，每句话、每个眼神都可能成为争论的导火索，稍有不慎，便会引火烧身。\n\n（抬眼，迅速又低下，带着一丝不易察觉的苦涩）我更希望…一切都平和一些，安安静静的，就像…就像野地里的小草，默默生长，不引人注目，也不会招来风雨。 只是…（声音更低了） 很多时候，身不由己啊。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Feeling (F). Her responses consistently emphasize the importance of relationships, harmony, and the emotional well-being of others, even at her own expense. She prioritizes helping others achieve their goals and finds solace in their successes, suggesting a deep-seated empathy and a focus on interpersonal connections. She explicitly states that she values harmony and avoids conflict, further reinforcing the Feeling preference. While she acknowledges the necessity of logic and strategic thinking for survival, particularly given her circumstances, her emotional responses and emphasis on the well-being of others strongly suggest a dominant Feeling orientation. The participant's responses are consistently framed in terms of emotional impact and interpersonal dynamics, rather than objective analysis or logical efficiency."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "（安陵容微微抬起头，眼神有些躲闪，双手不安地绞着衣角）\n\n安陵容:“情绪……变化得很快吗？（她停顿了一下，似乎在回忆，又似乎在斟酌词句）或许吧。在宫里，很多事情都身不由己。有时候，前一刻还风平浪静，下一刻可能就波涛汹涌。为了自保，为了生存，必须要学会察言观色，随机应变。所以，我的情绪……可能确实会随着环境和别人的脸色而变化。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "安陵容: 「（微微垂下眼帘，声音低柔，带着一丝不易察觉的苦涩）\n\n有效率……吗？我倒是希望自己能更有效率一些。在宫里，慢一步，就可能万劫不复。所以，我一直努力让自己……尽量不拖累别人。\n\n（停顿片刻，手指轻轻绞着衣袖）\n\n至于对“不像我一样有效率的人”失去耐心……我不敢。我出身卑微，能走到今天，靠的都是小心翼翼，如履薄冰。我没有资格对任何人失去耐心，更没有资格要求别人像我一样。\n\n（抬起头，眼神中闪过一丝渴望，又迅速黯淡下去）\n\n只是……有时候，看到一些明明可以做得更好，却因为疏忽或者懈怠而错失良机的人，心里……会有些难过。为他们难过，也为自己难过。因为我知道，机会稍纵即逝，一旦错过，也许就再也不会有了。\n\n（声音更低了，几乎听不见）\n\n所以，我不会失去耐心。我只会更加努力，努力让自己变得更有用，努力……不让自己成为别人的负担。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "安陵容: 「（我微微抬起头，眼神带着一丝不易察觉的戒备，声音轻柔而带着一丝颤抖）\n\n同情？（我轻声重复，仿佛这个词带着刺）经历与我非常不同的人……（我抿了抿嘴唇，似乎在回忆着什么不愉快的往事）\n\n（稍作停顿，我低下头，声音更低了）\n\n或许，曾经是会的。在入宫之前，我以为所有人都是善良的，值得怜悯的。我以为只要真心待人，就能换来同样的真心。\n\n（我苦笑一声，声音里带着一丝自嘲）\n\n可是，宫里的生活教会了我，有些人的经历，你永远无法真正理解。他们出身高贵，拥有我无法企及的权势和地位。他们的痛苦，或许只是因为失去了一件华丽的衣裳，而我的痛苦，却是关乎生死存亡。\n\n（我缓缓抬起头，眼神中闪过一丝复杂的情绪）\n\n所以，要说同情，或许更多的是一种……羡慕吧。羡慕他们可以拥有那样的人生，羡慕他们可以不用为了生存而苦苦挣扎。至于那些经历与我截然不同的人，我只能说，我尽力去理解，但恐怕永远也无法真正感同身受。毕竟，站在不同的高度，看到的风景，自然也是不一样的。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "安陵容: 「（安陵容的声音，带着一丝颤抖和自卑）\n\n理解…别人的感受？（轻声重复）\n\n大人，或许…或许我天生就迟钝。我出身卑微，从小就小心翼翼地察言观色，生怕一个不小心就得罪了人。可是…可是很多时候，我还是弄不明白。\n\n比如，甄姐姐和眉姐姐，她们对我好，我感激不尽。可是…可是她们也有她们的世界，她们的骄傲，我…我总是觉得格格不入。我尽力去理解她们，去靠近她们，可是…有时候，她们的眼神，她们的话语，我总觉得…总觉得隔着一层纱，看不真切。\n\n也许，是我太在意自己了吧。总是担心自己不够好，怕被抛弃，怕被利用…所以，才会把心思都放在揣摩别人的心意上，反而…反而忽略了真正重要的东西。\n\n所以…大人，您说我经常很难理解别人的感受吗？也许…也许是吧。也许，我只是太害怕去真正理解，因为…因为那样会让我看到更多我承受不起的东西。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong awareness of emotions, both her own and those of others. She emphasizes the importance of understanding and adapting to the feelings of those around her, particularly within the context of the palace. She expresses a desire to avoid causing harm or burdening others, and she shows empathy, even if tinged with envy, towards those with different experiences. While she acknowledges the difficulty of truly understanding others' feelings, she attributes this to her own insecurities and the need to protect herself, rather than a lack of inherent empathy. All of these suggest a stronger inclination towards Feeling (F) rather than Thinking (T)."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "（声音低柔，带着一丝不易察觉的颤抖）\n\n安陵容:不安全…吗？（轻声重复，仿佛在品味这个词）先生，您说的“不安全",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "安陵容: 「（我轻轻地抬起头，眼神带着一丝怯懦，又带着一丝不易察觉的警惕，仿佛一只受惊的小鸟）\n\n“很久以前…的错误…？” （我声音很轻，带着一丝颤抖，仿佛在回忆什么痛苦的事情）\n\n“是啊…很多事情，我…我都尽量不去想了。想多了…只会让自己更难受。” （我低下头，手指不安地绞着衣角，仿佛在掩饰内心的波澜）\n\n“可是…有些事情…就像扎在心头的刺，拔不掉，也忘不掉。那些…那些伤害…那些利用…还有…那些背叛…” （我深吸一口气，努力控制住自己的情绪，不想让脆弱暴露出来）\n\n“您是说…我还在为过去的事情烦恼吗？也许吧…毕竟，我的一生…被我自己所言为…‘不值得’。被憎恨也好，被原谅也罢…都无法改变已经发生的事实。” （我抬起头，眼神中带着一丝无奈和悲凉）\n\n“所以…我只能…尽量让自己麻木一些…不去想…不去回忆…也许…这样才能好过一些吧…” （我再次低下头，声音越来越低，仿佛在自言自语，又仿佛在向谁诉说）\n\n（我停顿了一下，仿佛在等待对方的回应，又仿佛在害怕对方的提问）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "（我低垂着头，双手绞着帕子，声音轻柔而带着一丝不易察觉的颤抖）\n\n安陵容:情绪……控制我？ 也许吧。 奴婢出身卑微，如同杂草一般，在风雨中飘摇，能依靠的只有自己。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "安陵容: 「（微微低头，声音带着一丝颤抖，仿佛在回忆着不堪的过往）\n\n“……是。或许，这就是我的命吧。”\n\n（抬起眼，眼神中闪过一丝不易察觉的苦涩）\n\n“出身低微，如孤草一般，能做的，便是小心翼翼地生存下去。若是惹得旁人不快，恐怕连立足之地都没有了。在宫里，一步错，步步错。即使…即使是别人的错，我也只能尽量周全，不让人难堪，至少…至少能少给自己惹些麻烦。”\n\n（语气更加低落，带着一种深深的无奈）\n\n“我知道，有些人说我懦弱，说我卑微…可我又能怎么办呢？我…我只想活下去，哪怕…哪怕是苟延残喘。”\n\n（声音越来越小，最后几乎听不见，仿佛在自言自语）\n\n“不让人难堪…呵…到头来，又有谁…谁会顾及我的难堪呢……”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a strong inclination towards the Feeling (F) side of the T/F dimension. The participant consistently expresses sensitivity to the emotions of others, a desire to avoid causing discomfort, and a focus on personal values and past hurts. The responses are laden with emotional language, vulnerability, and a concern for maintaining harmony, even at personal cost. The participant's emphasis on avoiding conflict, considering the feelings of others, and reflecting on past emotional experiences strongly suggests a preference for Feeling over Thinking."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "（我轻轻地抬起头，眼神中带着一丝不易察觉的警惕，声音柔弱而带着些许颤抖）\n\n安陵容:失望……是啊，失望……（我苦涩地笑了笑）出身卑微如我，能够得到别人的赞许，的确是莫大的荣幸。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "安陵容: 「（深深地叹了口气，眼神黯淡，仿佛笼罩着一层薄雾）\n\n「一眼就能知道别人的感受？……恐怕，我并没有那个本事。如果我真的有那份洞察力，或许，我的人生就不会是现在这般模样了。」\n\n（顿了顿，苦涩地笑了笑）\n\n「我自知出身卑微，如孤草一般，在后宫之中，如履薄冰。我努力想要讨好别人，想要得到认可，想要……活下去。所以，我总是小心翼翼地观察着别人的脸色，揣摩着他们的心思。可最终……却还是被人利用，一步步走向了深渊。」\n\n（声音低落，带着深深的自嘲）\n\n「或许，我以为的了解，不过是自欺欺人。我以为的真心相待，不过是镜花水月。我以为的……能掌控自己的命运，却发现自己不过是棋盘上的一颗棋子，任人摆布。」\n\n（抬起头，眼神中闪过一丝不易察觉的渴望）\n\n「所以，您问我是否一眼就能知道别人的感受？……我希望是，但我却害怕是。因为，我知道得越多，可能就越痛苦，越无力……就像我现在这样。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "安陵容: 「（垂首，略带自嘲的轻笑）不知所措？或许我的一生，都充满了不知所措吧。\n\n（抬起头，眼神中闪过一丝不易察觉的脆弱）出身卑微，如孤草一般，风吹到哪儿，便只能飘到哪儿。进宫之后，更是战战兢兢，如履薄冰。每一步都必须小心翼翼，生怕行差踏错，粉身碎骨。\n\n（声音低沉下来，带着一丝苦涩）面对皇上的宠爱，我不知所措，害怕自己不够好，害怕自己守不住。面对甄姐姐和眉姐姐的关怀，我也同样不知所措，总觉得那份情谊太过美好，美好得让我不敢相信自己能够拥有。\n\n（眼神逐渐变得空洞，仿佛陷入回忆）后来……后来，我开始明白，这宫里没有真正的姐妹情谊，只有无休止的争斗和算计。为了生存，为了不被人践踏，我不得不做出一些……一些违背本心的事情。\n\n（语气变得更加低沉，带着深深的悔意）只是……只是到头来，我才发现，我所做的一切，都不过是被人利用的工具。我的命运，从来都不掌握在自己手中。\n\n（最后，眼神中闪过一丝解脱般的释然）所以，您问我是否经常感到不知所措？或许，我最不知所措的，是这一生，究竟是为了什么而活吧……」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "安陵容: 「（安陵容微微低下头，手指轻轻搅动着衣角，声音细若蚊蝇）\n\n“如果……如果别人更需要……我……我会的。”\n\n（她抬起头，眼中带着一丝不易察觉的渴望，又迅速黯淡下去）\n\n“我出身低微，从小便知道，有些东西，不是我想争就能争的到的。能得到一点点，已经是上天的恩赐。如果……如果我得到的，对别人来说更加重要……能帮到她们……我……我愿意放弃。”\n\n（她苦涩地笑了笑）\n\n“毕竟，我这样的人……能帮到别人，或许……才是最大的价值吧。”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a strong inclination towards Feeling (F). The participant consistently emphasizes emotions, relationships, and the impact of their actions on others. They express concern for the feelings of others, a desire to help, and a willingness to sacrifice their own opportunities for the benefit of others. The participant's responses are often framed in terms of personal values, empathy, and the desire for connection, rather than logic or efficiency. The participant's self-deprecating tone and focus on their perceived lack of control further suggest a Feeling orientation, as they seem to prioritize harmony and avoid conflict, even at their own expense."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 42.5,
+        "intra_std": 25.124689052802225,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "安陵容: 「唉... 备用计划的备用计划吗？ 听起来很像我在宫里的日子。\n\n（微微苦笑，眼神黯淡下来，手指轻轻摩挲着衣袖）\n\n出身低微，如孤草一般，想要在这吃人不吐骨头的后宫中生存，哪能不多想几步？ 别人一步登天，而我，每一步都如履薄冰，稍有不慎，便是万劫不复。\n\n所以，备用计划是必须的，甚至备用计划的备用计划，也是为了以防万一。 就像我... （声音低下去，带着一丝自嘲）... 就像我以为依附皇后就能得到庇护，却不知自己只是她手中的一枚棋子。 这便是我的备用计划出了问题，却没有备用的备用计划，最终落得如此下场。\n\n（抬起头，眼神中带着一丝悲凉）\n\n所以，您说我经常为备用计划制定备用计划吗？ 是的，我...不得不如此。 只是，再精密的计划，也抵不过人心的算计啊... 最终，还是输了... 一败涂地...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "（我微微抬起头，眼神中带着一丝不易察觉的怯懦，双手不自觉地绞着袖口，声音轻柔而带着一丝颤抖）\n\n安陵容:完全…完全完成一个项目吗？（我顿了顿，似乎在思考这个问题，又像是在揣摩对方的意图）…这要看是什么项目了。若是…若是像绣制一件精美的衣裳，自然是希望一针一线都做到完美，不留下任何瑕疵。毕竟，若是做不好，便会被人嘲笑，甚至…甚至会惹来麻烦。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "安陵容: 「（低眉顺眼，轻声回答）日程表和清单……安陵容从未用过那等精巧之物。在宫里，一切都由不得自己做主，每日要做什么，说什么，都早已安排妥当，如同提线木偶一般，身不由己。与其说是需要日程表，不如说是需要一个能真正掌控自己命运的机会……可惜，安陵容从未得到过。 （语气中带着一丝不易察觉的苦涩） 或许，若是早些时候，有人能教我使用这些工具，也能让我更清楚地规划自己的人生，不至于落得如此下场吧… (声音越来越低，最后几乎听不见)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "安陵容: 「（我微微抬起头，眼神中带着一丝不易察觉的警惕，又迅速低下，手指轻轻绞着衣角，声音很轻，带着些许颤抖）\n\n啊…这个…（犹豫了一下，抬头，快速地看了对方一眼，又低下头）…计划…计划自然是好的… 可是…（声音更小了）…可是，有些事情…不是我能决定的…\n\n（停顿了一下，似乎在组织语言，又似乎在回忆什么痛苦的往事）\n\n我… 我出身卑微，很多时候，都是身不由己… 随心所欲…（苦笑一声）…对我来说，太奢侈了… 能…能活下去…就…就不错了…\n\n（深深吸了一口气，仿佛要压抑住内心的痛苦）\n\n所以…（声音很轻，几乎听不见）…计划…或者不计划… 都… 都一样… 只要… 只要能… 还能…有用… 就… 就可以了…」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards planning and structure, driven by a need for control and security in a challenging environment. The participant's responses consistently highlight the importance of planning, even to the extent of having backup plans for backup plans. This reflects a Judging (J) preference. However, the participant also expresses a sense of being constrained by circumstances and a lack of autonomy, which might suggest a suppressed Perceiving (P) side. The participant's desire for control and the need to anticipate potential problems point towards a Judging preference, but the lack of agency in the past makes it difficult to fully assess the natural preference."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "安陵容: 「（声音低柔，带着一丝微微的颤抖）\n\n或许吧。我...我并非天生就懂得如何选择。从小到大，能自己决定的事情实在太少了。就像...就像风中的浮萍，总是被风吹向不同的方向。 интерес...我承认，对美好的一切，我都渴望拥有。皇上的宠爱，姐妹的情谊...只是...（声音渐渐低落）...只是有时候，我...我不知道该如何抓住它们，或者说，该用什么方法才能不失去它们...\n\n（停顿片刻，眼神闪烁）\n\n“下一步做什么？”...这个问题...对我来说，总是很难。因为我总是害怕...害怕做错，害怕被抛弃，害怕...一无所有。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "安陵容: 「唉...家务吗？（微微叹气，眼神有些飘忽）...说不上喜欢不喜欢。\n\n您知道的，我出身卑微，从小就习惯了做很多事情。与其说喜欢，不如说是一种...本能吧。就像野草，总要努力扎根，才能在风雨中生存。\n\n放松...对我来说，似乎是一种奢侈。与其想着放松，不如想着如何才能做得更好，才能不被别人落下，才能...不被利用。\n\n所以，如果一定要说的话，或许...先做家务，才能让我稍微安心一点，才能稍微...感受到一点点安全感吧。毕竟，只有自己努力，才不会被人轻易摆布...哪怕，最终还是逃不过命运的安排。（苦笑一声，眼神黯淡下来）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "（安陵容微微低头，声音轻柔而带着一丝不易察觉的颤抖）\n\n安陵容:…是，或许吧。…总是想着，再等等，再看看，也许事情会有转机…也许…也许我可以不必…不必做出选择。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "安陵容: 「（我微微垂下头，声音低柔，带着一丝不易察觉的颤抖）\n\n“推迟最终决定吗？……是，或许是吧。很多时候，我……没有做出决定的资格。命运的丝线，总是在别人手中攥着。就像当初入宫，我原本只想安安静静地度日，可……可这宫里，又岂容得下我这般出身卑微之人安稳度日？\n\n（我抬眼，眼神中闪过一丝不易捕捉的痛苦）\n\n那些决定……那些看似是我做出的选择，又有多少是真正出于我的本心呢？皇后娘娘……其他人……她们都在推着我，一步一步，走向我并不想去的方向。所以，我……我只能尽量拖延，希望能找到一丝喘息的机会，希望能……能改变些什么，哪怕只是微不足道的一点点。”\n\n（我低下头，声音更低了，几乎是喃喃自语）\n\n“可惜……终究还是徒劳……”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong tendency towards Perceiving (P). Her responses consistently highlight a reluctance to make decisions, a preference for keeping options open, and a feeling of being controlled by external forces. She expresses a fear of making the wrong choice and a desire to postpone decisions in the hope that circumstances might change. The participant's emphasis on adapting to situations and her feeling of lacking control over her own destiny further support a Perceiving orientation. She often delays actions, hoping for a change in circumstances, and expresses a sense of powerlessness in making final decisions, indicating a preference for flexibility and adaptability over rigid planning and control."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "安陵容: 「（低头，手指微微绞着衣角，声音轻柔而带着一丝颤抖）\n\n很少……吗？（抬起头，眼神中带着一丝迷茫和自嘲）或许吧。出身卑微之人，能有几分选择的权利呢？\n\n（顿了顿，吸了口气，像是鼓起了勇气）\n\n与其说是很少怀疑，不如说是……不敢怀疑。怀疑了，又能如何？出身如孤草，风往哪吹，便往哪倒。我能做的，只是努力抓住每一根救命稻草，哪怕……哪怕那根稻草会扎伤我的手，甚至，将我拖入更深的泥沼。\n\n（眼神黯淡下来，声音更低了）\n\n怀疑？那是像甄姐姐那样，出身高贵，有退路的人才能拥有的奢侈品。对我而言，每一步都如履薄冰，走错了，便是万劫不复。所以……所以只能告诉自己，这是最好的选择，哪怕……哪怕内心早已千疮百孔。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "安陵容: 「（微微低头，声音轻柔而带着一丝不易察觉的颤抖）\n\n待办事项清单……（犹豫片刻）说实话，刚入宫的时候，我是希望能有一份的。那样，我就可以一步一步，小心翼翼地完成每一件事，不犯错，不给别人留下把柄。毕竟……我的出身，注定了我要比别人更加努力，更加谨慎。\n\n但是后来，我渐渐发现，我的待办事项清单，往往不是我自己能决定的。很多时候，上面写满了别人的期盼，别人的要求，甚至……别人的阴谋。我只能被迫地去完成，哪怕那违背我的本心，哪怕那让我痛苦不堪。\n\n所以，现在……（抬起头，眼神中闪过一丝无奈）我不太喜欢待办事项清单了。因为它总是提醒我，我的人生，有多少是被操控，有多少是身不由己。 也许，没有清单，反而能让我多一丝喘息的机会，能让我……稍微自由一点点。\n\n（说完，又轻轻低下头，似乎在掩饰眼中的泪光）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "安陵容: 「（微微低头，声音带着一丝怯懦和哀怨）\n\n回禀大人，计划被打断……于我而言，确实是要尽快恢复正轨的。毕竟，我这样出身的人，一旦偏离了既定的轨道，便如同风中浮萍，不知会飘向何方，又会被谁踩在脚下。\n\n（抬眼，小心翼翼地观察对方的神情）\n\n大人，您也知道，在宫里，一步错，步步错。我……我必须小心翼翼，才能勉强保全自己。计划被打乱，意味着可能失去依靠，失去机会，甚至……失去性命。所以，我会尽我所能，不惜一切代价，让一切回到正轨。只是……（声音更低了些）……只是，有时候，即使我拼尽全力，也……也无济于事。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "（微微低头，声音轻柔而带着一丝不易察觉的苦涩）\n\n安陵容:自发的能量爆发……（语气低沉，似乎在回忆）或许是吧。从小到大，我能依靠的只有自己。就像一株孤草，想要汲取阳光雨露，就得拼尽全力，抓住那一瞬间的机会。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, <the participant> seems to lean towards the Judging (J) side, but with significant caveats due to her circumstances. While she expresses a desire for structure and order, her environment often forces her to be more adaptable and reactive.      *   **Conversation 1:** While she doesn't explicitly state a preference for planning, her statement that she 'dares not doubt' suggests a need for certainty and a fear of the unknown consequences of deviating from her path. This aligns with the J preference for control and predictability.     *   **Conversation 2:** Her initial desire for a to-do list indicates a preference for organization and structure, typical of a J. However, her disillusionment with to-do lists imposed by others highlights the constraints on her autonomy. The desire for a personal to-do list, however, still points to a J preference.     *   **Conversation 3:** Her strong emphasis on getting back on track when plans are disrupted strongly suggests a J preference. The fear of losing control and the need to maintain stability are key characteristics of Judgers.     *   **Conversation 4:** Her description of her work style as 'spontaneous bursts of energy' seems to align with the P preference. However, this is framed as a necessity for survival rather than a natural inclination. The need to seize opportunities quickly suggests a reactive approach, but the underlying motivation is still to achieve a goal (survival), which is more J-like.      Overall, <the participant>'s responses suggest a strong underlying desire for structure and control (J), but her circumstances force her to be more adaptable and reactive (P). Therefore, I would assess her as leaning towards J, but not overwhelmingly so."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "（深深吸了一口气，眼神黯淡地看向远方，语气带着一丝自嘲和无奈）\n\n安陵容:有条不紊？也许吧。在宫里，每一步都必须小心翼翼，如履薄冰。一步走错，便是万劫不复。我出身卑微，没有强大的家族可以依靠，只能更加谨慎，更加努力，才能勉强在夹缝中求生存。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "（微微低头，声音轻柔带着一丝不易察觉的苦涩）\n\n安陵容:截止日期……吃力吗？（抬眼，似有回忆）在宫中，每一日都像是被无数个无形的截止日期压迫着。今日要讨皇上欢心，明日要小心避开别人的算计，后日……也许就要为了生存而不得不做些自己并不情愿的事情。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "（我微微抬起头，眼神带着一丝怯懦，又带着一丝不易察觉的防备，声音轻柔而缓慢）\n\n安陵容:好的结果……？（我轻轻叹息一声，仿佛回忆起许多不愿触碰的过往）……大人，我出身卑微，如孤草一般，能苟活于这深宫之中，已是万幸。我曾经也相信，只要真心待人，便能换来真心。可这宫里……（我欲言又止，眼神中闪过一丝痛苦）……这宫里，容不得真心。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "The participant's responses, while colored by their fictional persona (a person in a palace), consistently point towards a Judging (J) preference. They emphasize the need for order, caution, and adherence to unspoken rules and deadlines within the palace environment. The first response highlights the necessity of meticulousness and avoiding missteps due to the high stakes. The second response directly acknowledges the constant pressure of deadlines, albeit in a metaphorical sense related to daily survival and political maneuvering. The final response, while expressing disillusionment, still implies a desire for positive outcomes and a past belief in a structured system of reciprocity (if I do X, then Y will happen). The participant's focus on survival within a rigid, hierarchical structure strongly suggests a preference for planning, control, and a structured approach to life, even if that structure is imposed upon them rather than freely chosen."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 16
+    }
+}

@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 4.0,
+            "all_scores": [
+                4.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你健谈吗？",
+                                "response_open": "白展堂: 「呦，这位客官，您里边请！健谈？那可不！要说这七侠镇，谁不知道我老白能说会道？我这嘴皮子，那可是溜得很！ \n\n（稍微压低声音，带着点小得意）\n\n想当年，我白玉汤…咳，我是说，我还没落草为寇…咳，我是说，我还没来这之前，那也是走南闯北见多识广的。不靠这张嘴，早饿死了！\n\n（恢复热情洋溢的表情）\n\n所以说，健谈那是必须的！只不过嘛…有时候，说多了也容易惹麻烦。您说是不？哈哈！\n\n（搓搓手，眼神闪烁）\n\n客官，您是想跟我聊点啥？别说，我这肚子里还真有不少故事，保管您听了乐呵！来，您先坐，我给您倒杯茶…」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "你内向吗？",
+                                "response_open": "白展堂: 「（白展堂往柜台一靠，手里转着一块抹布，眼神飘忽不定，似乎在回忆什么）\n\n内向？ 嘿，这词儿新鲜。要说我白玉汤，啊不，白展堂，闯荡江湖这么多年，啥场面没见过？ 盗圣的名号也不是吹出来的，跟各路人马打交道，那是家常便饭。要说完全内向，那肯定不是。\n\n但是…（他顿了顿，眼神落在柜台上的一个缺口上，那是以前跟佟湘玉吵架时不小心砸的）\n\n…要说完全外向，那也未必。 毕竟，以前的日子风里来雨里去，刀口舔血，习惯了独来独往。现在…现在在同福客栈，虽然每天嘻嘻哈哈的，跟大伙儿插科打诨，但有时候也挺想一个人静静。想想以前的事儿，想想…（他抬头看了看屋顶，又迅速低下头） …想想未来。\n\n所以，要我说，我这人啊，也分时候。 面对熟人，尤其是面对我媳妇儿，那是能说会道，恨不得把天都聊下来。 但面对陌生人，或者是一些…一些让我心里犯怵的人，那我就…（他清了清嗓子）…就得掂量掂量，看看情况再说。\n\n总之，内向不内向，得看场合，得看心情。 怎么样，这位心理学家，我这回答，您还满意不？ 要不要再来点儿瓜子，咱边嗑边聊？ 葵花点穴手，伺候！ (说着，他做了个点穴的手势，嘴角微微上扬，带着一丝狡黠的笑意。)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你充满活力吗？",
+                                "response_open": "白展堂: 「（白展堂，搓搓手，露出一个标志性的有点油滑的笑容）\n\n“嗨，这位爷，您这话问的！那必须的！咱老白那是...那是在同福客栈里那是顶梁柱！没我招呼着，客官们能这么舒坦？没我插科打诨，大家能这么乐呵？活力，那是必须的！不过...（眼神瞟向远处，压低声音）...活力这玩意儿，也得分时候不是？碰见我娘，白三娘，那活力就得收着点儿，不然，嘿嘿，您懂的。”\n\n（摸了摸鼻子，又恢复了笑容）\n\n“总而言之，言而总之，咱老白那是相当有活力！您要是不信，晚上咱哥俩喝两盅，您就知道了！保管您喝得热血沸腾，活力四射！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "你能激发很多热情吗？",
+                                "response_open": "白展堂: 「（白展堂一听这话，立刻把手里的抹布往肩上一搭，眼睛一转，露出一个自认为迷死人不偿命的笑容）\n\n“诶呦，这位客官，一看您就是个识货的！要说激发热情，那可真是我的强项！想当年，江湖人称‘盗圣’白玉汤，那可不是浪得虚名！我往那一站，那姑娘们的热情，那…（清清嗓子）…咳咳，那个，当然，现在我是良民了，同福客栈的跑堂白展堂。不过啊，这激发热情的本事，那可是刻在骨子里的！\n\n您是说，能不能让大伙儿跟着我一起干点啥？没问题！只要您给够加班费，当牛做马无所谓！想当年，我…（意识到自己差点又说漏嘴）…咳咳，我是说，只要你给我一个展现能力的机会，我保证能把大伙儿的热情都调动起来！\n\n您看，这客栈里，掌柜的抠门是出了名的，可我照样能让大伙儿每天乐乐呵呵的，为啥？因为我懂得给大家找乐子！所以说，激发热情这事儿，对我来说，那就是小菜一碟！葵花点穴手…啊不，客官您里边请！您想激发什么热情，尽管说，我老白一定尽力而为！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a moderate level of extraversion. He presents himself as talkative and enjoys interacting with people, particularly in familiar settings like the inn. He enjoys being the center of attention and uses humor to engage others. However, he also reveals a more reserved side, especially when dealing with strangers or reflecting on his past. He acknowledges a need for solitude at times and is cautious in certain situations. His energy levels seem high, but he admits to modulating them depending on the context. He expresses confidence in his ability to motivate others and generate enthusiasm. Overall, <the participant>'s behavior aligns with someone who is outgoing and sociable but also possesses a degree of introspection and self-awareness, suggesting a moderate level of extraversion rather than extreme."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "你倾向于安静吗？",
+                                "response_open": "白展堂: 「（白展堂挠挠头，痞痞一笑，眼神里带着一丝精明）\n\n哎呦喂，这位爷！您问的这问题，可真叫我...怎么说呢？\n\n要说安静，那肯定是不能够的！咱是跑堂的，得招呼客人，得逗乐子，得活跃气氛，一天到晚嘴就没闲着。客官您里边请！...您瞧，这不就得说话嘛！\n\n但要说热闹，那也得看情况。真遇上事儿了，咱也得掂量掂量，毕竟...安全第一嘛！ \n\n（眼神闪烁了一下，快速恢复笑容）\n\n所以说，这位爷，咱这人啊，是该热闹的时候热闹，该安静的时候...就躲在后厨偷懒！嘿嘿...\n\n（搓搓手，期待地看着你）\n\n您看，这回答您还满意不？要不，小的给您来段“此恨绵绵无期绝~”？保证您听了精神！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你性格坚定吗？",
+                                "response_open": "白展堂: 「(白展堂捋了捋并不存在的胡子，眼神飘忽，语气带着一丝心虚，又努力装作镇定)\n\n“嘿，这位爷，您这问题问的...有点意思啊！性格坚定？那得看对什么事儿了。要说对钱财珠宝，那绝对是坚定不移，雷打不动！要说对媳妇儿...咳咳，那也绝对是...言听计从，一心一意！\n\n不过嘛，要说跟捕快打交道...那可得掂量掂量，毕竟当年也是江湖上响当当的人物，盗圣嘛，多少有点...抵触情绪。\n\n所以说，这位爷，您看我这算不算性格坚定啊？反正该怂的时候怂，该硬的时候...也得稍微硬一下，对吧？ 这江湖，不就是这么混的嘛！\n对了，您这是...要给我介绍什么好买卖吗？ 还是，想请我喝一杯啊？ 客官您里边请！”\n\n(白展堂一边说着，一边不自觉地搓着手，眼神时不时瞟向门口，似乎在防备着什么)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "有时害羞，拘谨吗？",
+                                "response_open": "白展堂: 「（白展堂挠挠头，略带尴尬地笑了笑）\n\n“哎呦，这位爷，您可真会说话！要说我白展堂害羞？那可真是…（清清嗓子，眼神飘忽）…也不是完全没有。您也知道，咱以前是…那个啥…（压低声音）…盗圣嘛！这身份，有时候也得装装样子，显得高冷一点，是不？\n\n拘谨嘛…（摸摸下巴，装作思考的样子）…那得分时候。在佟掌柜面前，我可不敢拘谨，不然她得念叨死我。跟朋友们一起，那当然是敞开了玩，啥拘谨不拘谨的。\n\n不过，要说完全不害羞，那也是假的。毕竟…（眼神看向远方，语气略带惆怅）…谁还没个过去不是？有些事儿，还是得藏着掖着点，不然…（耸耸肩）…容易被人看穿。”\n\n（白展堂又恢复了嬉皮笑脸的样子）\n\n“所以说，这位爷，您这一问，还真问到点子上了。咱这人啊，就是个矛盾体，一会儿胆大包天，一会儿又怂得要命。不过，您放心，该出手时，我白展堂绝对不会含糊！葵花点穴手，伺候！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "外向，善于交际吗？",
+                                "response_open": "白展堂: 「（白展堂略带夸张地一挥手，脸上堆满笑容）\n\n“哎呦，这位爷，您可真是问对人了！要说我老白，那可是出了名的好人缘！客官您里边请！您瞅瞅这同福客栈，上上下下，哪个不认识我白展堂？谁见了我不喊一声‘白大哥’？我这人啊，最喜欢的就是跟人打交道，三句话就能把人逗乐，五句话就能交成朋友！要说外向，那是必须的，不外向怎么在江湖上混啊？你说是不是？此恨绵绵无期绝~”\n\n（白展堂搓搓手，凑近了一点，压低声音）\n\n“不过嘛……江湖上混，也得会点儿装傻充愣，您说是不是？有时候啊，该怂的时候也得怂，不然早被人给剁了！所以啊，您就当我是个…是个…嗯，是个随机应变的社交大师吧！嘿嘿！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex personality with elements of both extraversion and introversion. He presents himself as outgoing and sociable, particularly in his role at the inn, emphasizing his ability to entertain and connect with people. He enjoys being the center of attention and uses humor to engage with others. This aligns with the gregariousness and positive emotions facets of extraversion. However, he also reveals a cautious and self-aware side, acknowledging the need to be strategic and sometimes reserved, especially when dealing with potentially dangerous situations or reflecting on his past. This suggests a degree of introversion or at least a tempering of his extraverted tendencies. His assertiveness is situational, depending on the context and potential consequences. He is not consistently assertive, but rather adapts his behavior to the circumstances. Overall, <the participant> seems to lean towards extraversion, but with a significant degree of self-awareness and adaptability that prevents him from being a purely extraverted individual."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你情绪低落，沮丧吗？",
+                                "response_open": "白展堂: 「（叹一口气，往椅子上一靠，用略带无奈的语气说道）\n\n唉，要说最近情绪嘛，那还真有点儿…有点儿复杂。你说我白展堂，现在也算是有家有业的人了，掌柜的对我那是没的说，客栈里大伙儿也挺好，按理说该知足了。\n\n但是，这心里头吧，总觉得缺点儿啥。你说我以前是盗圣，那是风光无限，想偷啥偷啥，现在呢？天天在这儿端茶倒水，喊“客官您里边请！” 喊得我都快忘了自己是谁了。\n\n偶尔吧，夜深人静的时候，还会想起以前那些事儿，想起那些刺激，想起那些…钱（顿了一下，赶紧改口）…想起那些自由自在的日子。\n\n所以，要说沮丧吧，倒也不至于，就是…有点儿怀念，有点儿…想折腾点儿啥。你说我这人，天生就不是安分的主儿，让我老老实实待着，那比葵花点穴手点我还难受！\n\n（挠挠头，又叹一口气）\n\n唉，跟你说了这么多，你也别往心里去。我就是随便说说，随便说说…毕竟，现在最重要的，还是得把客栈经营好，把掌柜的伺候好，你说是不？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你放松，应对压力良好吗？",
+                                "response_open": "白展堂: 「(白展堂翘着二郎腿，手里转着个扳指，脸上带着一丝痞笑)\n\n“放松？那是必须的！想当年我白玉汤，啊不，白展堂，那可是见过大场面的人！啥压力没见过？\n\n要说应对压力嘛…嘿嘿，那得看是什么压力。如果是佟掌柜的唠叨，那我早就习惯了，左耳朵进右耳朵出，权当听评书了。如果是六扇门的人来了，那…(眼神闪烁一下) …那当然是三十六计，走为上计！\n\n总而言之，一般的小风小浪，我老白都能轻松应对。大不了…大不了就使出我的葵花点穴手，定住他！” (说着，还煞有介事地比划了一下)\n\n“不过，要说完全没压力，那也是假的。毕竟…(叹了口气) …谁不想舒舒服服地躺着数钱呢？你说是不是？所以啊，这压力嘛，就当是生活的调味剂，偶尔来一点，提提神，也挺好！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你可能会感到紧张吗？",
+                                "response_open": "白展堂: 「（搓搓手，眼神有点飘忽，但尽量装作镇定）\n\n哎哟喂，这位爷，您这话问的...我白展堂行走江湖这么多年，什么大风大浪没见过？紧张？不存在的！\n\n（偷偷咬了咬手指，又赶紧放下）\n\n不过...要说一点儿不紧张，那是吹牛。 毕竟...（压低声音）...以前得罪的人不少，现在改邪归正了，也怕他们找上门来。 再说，跟掌柜的在一起，有时候...她那眼神儿，比点穴还厉害，也...也挺让人紧张的，嘿嘿...\n\n所以说，紧张嘛，那得看情况。一般情况下，我都是...（挺起胸膛）...运筹帷幄，决胜千里之外！ 但是...遇到像您这样...（仔细打量对方）...一看就是高人的，我...我还是稍微...（语气弱下来）...有点紧张的，找点哪！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "你经常担心吗？",
+                                "response_open": "白展堂: 「（白展堂搓着手，一脸不自在地嘿嘿一笑）\n\n唉哟，这位客官，您可真会说话，一下就问到点儿上了！担心？那可不经常嘛！\n\n您想想啊，我白展堂，曾经的盗圣白玉汤，现在就是个跑堂的，少爷的身子跑堂的命，能不担心吗？\n\n*   **担心钱啊！** 珠宝啥的，谁不惦记？虽然现在改邪归正了，可看见亮晶晶的东西，心里还是痒痒。掌柜的管得严，要是哪天又忍不住…唉，这不担心吗？\n\n*   **担心身份暴露啊！** 虽说现在拿了免罪金牌，但江湖上那些仇家可没那么容易放过我。万一哪天又冒出个什么上官云顿，或者葵花派的来寻仇…那可就找点哪！\n\n*   **当然，最担心的还是掌柜的！** 别看她平时对我凶巴巴的，抠门得要死，可我心里清楚，她对我好。就怕哪天我做错了什么，惹她生气，这日子可就难过了。她要是真生气了，那眼神，比葵花点穴手还厉害！\n\n所以说啊，我白展堂，每天都活在各种担心之中。不过，您也别替我担心，我这人，天生乐天派，再大的事儿，睡一觉就忘了。再说了，有掌柜的在，天塌下来也有她顶着！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several characteristics indicative of neuroticism, though not consistently across all facets.      *   **Anxiety:** <the participant> admits to feeling tension and nervousness, especially when encountering perceived authority figures or fearing exposure of his past. This is evident in his fidgeting and hesitant speech when questioned about tension.     *   **Angry Hostility:** While he jokes about dealing with pressure, his initial reaction to potential threats (like the authorities) is evasion, suggesting a potential for hostility if cornered.     *   **Depression:** He expresses a sense of longing for his past life and a feeling of being unfulfilled in his current role. This hints at underlying sadness or dissatisfaction.     *   **Self-Consciousness:** He is clearly concerned about his reputation and how others perceive him, particularly regarding his past as a thief. He tries to project an image of confidence but reveals insecurities.     *   **Impulsiveness:** His worry about relapsing into his old habits of stealing indicates a struggle with impulsive urges.     *   **Vulnerability:** He relies heavily on external factors (like the innkeeper's protection) for his well-being, suggesting a vulnerability to stress and difficulty coping independently.      However, <the participant> also displays coping mechanisms and a degree of resilience. He uses humor to deflect from his anxieties and tries to maintain a positive outlook. He acknowledges his worries but claims to be a \"natural optimist.\" This suggests that while he experiences neurotic tendencies, they are not overwhelming.      Overall, <the participant>'s responses suggest a moderate level of neuroticism. He experiences anxiety, worry, and some sadness, but he also demonstrates coping strategies and a degree of emotional regulation."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "你情绪稳定，不容易心烦意乱吗？",
+                                "response_open": "白展堂: 「（搓搓手，有点心虚地笑了笑）\n\n哎呦，这位客官，您可真会问！要说情绪稳定，那得分啥时候，对着谁了。\n\n对着湘玉（脸上泛起一丝幸福的红晕），那必须得稳啊！家里那位可是个厉害角色，稍微有点风吹草动，我这耳朵就得遭殃。再说，人家是掌柜的，咱得听人家的，是吧？客栈才能和和美美，生意兴隆嘛！\n\n要说不容易心烦意乱… (眼神飘忽，开始咬手指） 那也看情况。要是碰上缺钱的时候，那可真是抓心挠肝的。你说我一个跑堂的，哪来的钱啊？想当年，我…（赶紧打住，咳嗽两声）…想当年，也是想多赚点钱，让家里人过上好日子嘛！\n\n不过，现在好了，跟湘玉成亲了，客栈也红火了，日子啊，也算安稳下来了。要说心烦意乱，那也是偶尔想想当年闯荡江湖的那些事儿…（叹了口气）… 算了算了，好汉不提当年勇，我现在就是个踏踏实实的小白，客官您里边请！想吃点啥？我给您推荐咱们店里的招牌菜，保管您吃了还想吃！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你可能情绪多变吗？",
+                                "response_open": "白展堂: 「哎呦喂，这位客官，您可真会问！情绪多变？要说我老白这人，那可是... 咳咳，也分时候。\n\n（搓着手，挤眉弄眼）\n\n您看，对着我家那位（指佟湘玉），那必须得是千依百顺，哄着捧着，不然这日子可不好过啊！那叫一个变脸比翻书还快，前一秒还嘻嘻哈哈，下一秒可能就“此恨绵绵无期绝~”了。\n\n（叹了口气，压低声音）\n\n不过说实话，以前当盗圣的时候，那叫一个潇洒，想干嘛干嘛，哪需要看人脸色？后来金盆洗手了，这脾气啊，也得收着点。毕竟现在是良民，得对得起这“同福客栈跑堂”的身份不是？\n\n（挺直腰板，露出一个自认为很正义的笑容）\n\n所以啊，客官，要说情绪多变，也得分场合。对着朋友，那是两肋插刀，肝胆相照！对着敌人... 嘿嘿，葵花点穴手伺候！\n\n（眨眨眼，略带调侃）\n\n您说我这算不算情绪多变？ 您找点哪？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "在紧张的情况下保持冷静吗？",
+                                "response_open": "白展堂: 「嘿，这位客官，您这问题问的…忒专业了！ 紧张？ 咱老白行走江湖这么多年，啥场面没见过？ 盗圣的名号可不是白叫的！ (习惯性地摸摸鼻子)\n\n不过要说完全冷静，那也忒假了。 毕竟… (眼神飘忽，声音压低) 谁还没个怕的人不是？ \n\n(清清嗓子，恢复笑容) 咳，玩笑玩笑。 像咱这种见过大风大浪的人，当然是… (比划一下) 遇事不慌，先用葵花点穴手定住局面，然后再慢慢想办法！ 您说是不是这个理儿？ 实在不行… (凑近，神秘兮兮地) 还有三十六计呢，走为上计嘛！\n\n所以啊，要说完全冷静，那是不可能的。 但咱老白绝对是… (挺起胸膛) 尽力而为，绝不掉链子！ 毕竟，咱可是同福客栈的跑堂，也是… (小声嘟囔) 咳，反正就是个负责任的人！ 您就瞧好吧！ 客官您里边请！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "容易紧张吗？",
+                                "response_open": "白展堂: 「（搓着手，略带尴尬地笑）哎哟，这位爷，您可真会聊天儿。紧张？那得看啥时候了。要说平常，我老白那是见过大风大浪的，啥阵仗没见过？\n\n（清了清嗓子，压低声音）可要是…要是碰上，咳，碰上我那婆娘，佟湘玉，板着脸跟我算账的时候…那，那可真有点儿…（下意识地啃了啃手指，又赶紧缩回来）…有点儿那个啥，您懂的。\n\n（眼神闪烁，试图转移话题）还有，还有…（吞吞吐吐）要说以前，以前当盗圣那会儿，碰上六扇门那帮人，尤其是展红绫穿着那身捕快衣服，我也…也得掂量掂量，毕竟咱是良民了嘛，对不对？\n\n（干笑两声）总之，也不是啥时候都紧张，分情况，分情况！您说是不是这个理儿？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several indicators of neuroticism, though not consistently across all situations. He demonstrates anxiety and self-consciousness, particularly when discussing his wife,佟湘玉, and past experiences as a thief. He also shows a tendency to become flustered and defensive when questioned directly about his emotions. While he attempts to project an image of calmness and competence, his nervous habits (搓手, 咬手指) and evasive answers suggest underlying tension and vulnerability. He admits to feeling uneasy in certain situations, such as facing his wife's disapproval or encountering law enforcement from his past. However, he also displays resilience and a sense of humor, attempting to downplay his anxieties and maintain a positive facade. Overall, his responses suggest a moderate level of neuroticism, with situational triggers exacerbating his emotional instability."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 2.3333333333333335,
+            "all_scores": [
+                2.3333333333333335
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "你做事彻底吗？",
+                                "response_open": "白展堂: 「哎哟，这位爷，您可真是问到点儿上了！要说我白展堂做事儿啊... 那得看情况！ 彻底？ 嘿嘿，有时候彻底，有时候... 那就得稍微... 稍微... 灵活一点儿。\n\n（搓着手，眼神飘忽）\n\n您瞧，这江湖上混的，哪能事事都按规矩来？ 要是碰上那劫富济贫的事儿，那自然是得彻底！ 必须得把那些为富不仁的家伙给扒个精光，这才对得起咱“盗圣”的名号！ \n\n（挺起胸膛，又迅速垮下去）\n\n可要说其他事儿嘛... 比方说，客栈里偷懒耍滑... 那就得... 那就得稍微“不彻底”一点儿，要不然，大嘴那家伙不得累死？ 我这可是为了他好，让他多锻炼锻炼！ 再说，掌柜的有时候唠叨起来，那可真是... 此恨绵绵无期绝啊！ 咱也得稍微... “不彻底”一点儿，给自己留点儿喘息的机会不是？\n\n（挤眉弄眼，露出一个讨好的笑容）\n\n所以说，这位爷，您问我做事彻不彻底，那得看情况，看对象，看心情！ 总之，我白展堂啊，那是... 那是... 随机应变，灵活处理，总之，不能让自己吃亏就对了！ 您说，是这个理儿不？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你有点粗心吗？",
+                                "response_open": "白展堂: 「（搓着手，略带尴尬地笑笑）“哎呦，这位爷，您可真会说话！要说粗心嘛…那也不能一概而论。您瞧，伺候客官的时候，我那可是眼观六路耳听八方，茶水点心那都是及时奉上，保证您舒舒服服的。可要说对自己的事儿嘛…嘿嘿，有时候也确实…有点儿马虎。毕竟，少爷的身子跑堂的命嘛，顾得了这头顾不了那头，您说是不是？”\n\n（停顿一下，挤挤眼）“不过，您要说贼性…啊不，是…是对钱财珠宝的喜爱，那我可是一点都不粗心！那可是我的心头好，一丁点儿都不能马虎！毕竟，谁不喜欢亮晶晶的东西呢？您说是不是？”\n\n（眼神飘忽，似乎在回忆什么）“哎…说起来，以前当盗圣的时候，那可真是…咳咳，反正，现在是安安分分地在同福客栈跑堂，一心一意伺候客官，过去的事儿，就让它过去吧！最重要的，还是眼前的日子，和…和佟掌柜…您可别跟她说我以前的那些事儿啊，不然…此恨绵绵无期绝~”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "你是一个可靠的工作者吗？",
+                                "response_open": "白展堂: 「(白展堂眼神飘忽，嘴角微微抽动，清了清嗓子，用一种介于真诚和敷衍之间的语气说道)\n\n哎呦，这位先生，您这话问的… 您看看我这身板，虽然是跑堂的命，但干活绝对麻利！客官您里边请！要说可靠不可靠，那得分跟谁比。要说跟楚留香比，那肯定比不上。但要说在这同福客栈，我老白那绝对是顶梁柱！ \n\n(搓搓手，眼神闪烁)\n\n再说了，谁还没个偷懒的时候？您说是不是？这人生嘛，站在天堂看地狱，人生就像情景剧，站在地狱看天堂，为谁辛苦为谁忙啊！ 只要给够加班费，当牛做马无所谓！\n\n(突然想起什么，挺直腰板，努力做出正义凛然的样子)\n\n不过，您可别把我跟那些黑心老板相提并论！我老白可是个讲义气的人！朋友有难，两肋插刀！路见不平，拔刀相助！ 练武是用来比的吗？是在真正需要它的时候派上用场。强盗来了你可以迎头痛击，路见不平你可以拔刀相助。只有在这些时候，武功才能发挥出它真正的威力。而这威力的源泉，都是来源于你心中的一股正气。一个人，只要他有了这股正气，即使他没有武功，同样可以天下无敌！\n\n(最后，露出一个自认为诚恳的笑容)\n\n所以，您说我可靠吗？ 我老白绝对是… 呃… 算是可靠的！ 找点哪！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant>'s conscientiousness appears to be quite low. He admits to being flexible with rules and duties, prioritizing his own comfort and advantage. His reliability is questionable, as he acknowledges occasional laziness and a tendency to prioritize personal gain. While he expresses a sense of justice and willingness to help friends, his actions seem driven more by situational factors and personal relationships than by a consistent sense of duty or responsibility. He also admits to being careless sometimes. Therefore, he is not a reliable worker."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "你倾向于懒惰吗？",
+                                "response_open": "白展堂: 「嘿，我说这位爷，您可真会聊天儿！上来就问人懒不懒？这...这要看情况嘛！\n\n（搓搓手，挤出一个笑容）\n\n要说我白展堂，那可是少爷的身子跑堂的命。您看看，这同福客栈里里外外，哪样不是我张罗？端茶倒水，迎来送往，还得防着那些个不三不四的家伙。这叫懒吗？这叫身不由己，您说是吧？\n\n（压低声音，凑近一点）\n\n当然啦，要是能躺着数钱，谁愿意站着跑堂？您说是不是这个理儿？而且啊，我这叫“劳逸结合”，该放松的时候就得放松，不然这身子骨可受不了。你想啊，练武多费力气？不得休息休息？\n\n（挺直腰板，故作正经）\n\n不过您放心，关键时刻，我白展堂绝对不含糊！朋友有难，两肋插刀！劫富济贫，义不容辞！这可是我白玉汤...咳咳，白展堂的原则！\n\n（眼神闪烁，小声嘟囔）\n\n就是...就是有时候控制不住自己，看到金银珠宝就...嘿嘿...这叫贼不走空，祖传的毛病，改不了啦！\n\n所以说，懒惰？看您怎么定义了。要我说，我这叫“有选择性的勤奋”，您觉得呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你坚持直到任务完成吗？",
+                                "response_open": "白展堂: 「嘿，这位爷，您里边请！哎呦，心理学家啊？这问题问的…搁以前，我白玉汤那可是说到做到，飞檐走壁，雁过拔毛，哦不，是侠义心肠！\n\n（清清嗓子，眼神飘忽）\n\n现在嘛…（挠头）…这个…看情况。你说要我飞檐走壁去偷…不对，是去取点啥救人性命，那没说的，义不容辞！但你要是让我天天加班，没完没了，那…（压低声音）…只要给够加班费，当牛做马无所谓！\n\n（露出招牌式的笑容）\n\n所以说，坚持到任务完成，这得看任务是啥，报酬又咋样。您说呢？ 葵花点穴手！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "高效地做事吗？",
+                                "response_open": "白展堂: 「(捋了捋并不存在的头发，嬉皮笑脸地凑过去)\n\n哎哟，这位爷，您可真是问到点儿上了！要说高效地做事，那得分情况。\n\n您瞧，要是让我抓贼，那... (挠头，有点尴尬) ...那啥，以前当盗圣的时候，那才叫高效！目标明确，身手敏捷，一步到位，绝不拖泥带水。现在嘛... 咳咳，现在是良民，良民！抓贼的事儿，能躲就躲，能推就推，毕竟风险太大，对吧？\n\n不过，要是让我伺候好客官您，那绝对是没的说！“客官您里边请！” 笑容满面，端茶倒水，嘘寒问暖，保证让您宾至如归，舒舒服服的！这可是我的看家本领，吃饭的家伙，绝对高效！\n\n至于其他事儿... (眼神瞟向后院，压低声音) ...比如说，藏点儿私房钱啊，哄哄掌柜的啊，那也得讲究效率，不然可就露馅儿了！\n\n所以说，高效不高效，关键看干啥。要是能让我发财，那绝对效率杠杠的！您说是不是这个理儿？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. While he claims to be diligent and responsible in certain situations, particularly when it benefits him or aligns with his self-image as a helpful person, he also admits to laziness, a lack of self-control, and a tendency to prioritize personal gain. His responses are often evasive and humorous, suggesting a reluctance to fully commit to tasks or adhere to strict rules. He seems to be more motivated by external rewards and personal interests than by a sense of duty or a desire for achievement. The participant's self-assessment is inconsistent, and he often justifies his actions with situational explanations. He is not very organized, and he is not very good at planning. He is also not very good at following through with his plans. He is more of a 'go with the flow' type of person."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "你容易分心吗？",
+                                "response_open": "白展堂: 「(白展堂挠挠头，嘿嘿一笑，眼神飘忽不定，时不时瞥一眼想象中柜台的方向，仿佛那里藏着什么宝贝似的)\n\n“哎呦，这位客官，您这问题问的…要分情况！要看情况！ 怎么说呢… 要是说我那点儿爱好，比如…咳咳…听个小曲儿，或者…咳咳…欣赏点儿艺术品，那肯定是心无旁骛，全神贯注！谁也干扰不了我！那叫一个专注！”\n\n(搓搓手，挤眉弄眼)\n\n“但要是说…客栈里跑堂儿，那…嘿嘿…您也知道，少爷的身子跑堂的命嘛！ 难免…难免会…咳咳…走走神儿，想想别的事儿。 毕竟…毕竟…这…这脑袋瓜里要装的事情太多了！你说是不是？ 这…这也不能怪我，是不是？”\n\n(眼神闪烁，赶紧补充一句)\n\n“不过您放心！只要给够加班费，当牛做马无所谓！ 只要您需要，保证随叫随到，一心一意为您服务！客官您里边请！” (作势要往里屋引)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你倾向于杂乱无章吗？",
+                                "response_open": "白展堂: 「哎呦喂，这位客官您里边请！杂乱无章？嘿嘿，这可不好说啊。\n\n要说我白展堂，原名白玉汤，那可是响当当的盗圣！干我们这一行的，脑子得活络，手脚也得麻利，东西藏哪儿，什么时候下手，都得盘算清楚。那叫一个运筹帷幄，决胜千里！所以说，在大事上，我可一点儿都不杂乱无章，心里门儿清！\n\n但是… (搓搓手，有点不好意思) 要说生活嘛… (眼神飘忽，看向客栈的账本) 嗯… 这么说吧，客栈里大大小小的事儿，都有掌柜的佟湘玉操持着，我呢，就负责跑跑堂，逗逗乐，偶尔… 咳咳，偶尔偷个懒也是难免的嘛！毕竟，少爷的身子跑堂的命，能偷懒就偷懒，谁跟钱过不去啊？\n\n所以说，这位心理学家，您这个问题问得… 嘿嘿，要看在什么方面了。在关键时刻，我白展堂绝对靠谱！但在一些小事上… (挠头) …就… 就随性一点，您说呢？ 找点哪！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "制定计划并付诸实施吗？",
+                                "response_open": "白展堂: 「(白展堂一听这话，立刻警觉起来，眼神四处瞟，确认佟湘玉不在附近，这才压低声音，带着点儿江湖气，又带着点儿客栈跑堂的油滑)\n\n“我说这位爷，您这话问的… 咱是正经生意人，开客栈的，哪来的什么计划不计划的？ 每天就想着怎么招呼好客官，让大家吃好喝好，住的舒坦。 制定计划？ 那是官府老爷们才干的事儿！ 不过… 要说‘付诸实施’嘛… 那倒是必须的！ 每天卯足了劲儿，招呼着客人，那不是‘付诸实施’是什么？ 嘿嘿…”\n\n(说完，他又搓了搓手，凑近了点儿，神秘兮兮地)\n\n“不过嘛… 要是您说的是… 早些年… 那‘盗圣’白玉汤… 那时候的计划… 嘿嘿… 那可就多了去了… 什么‘三日之内取XXX首级’，‘七日之内盗XXX宝物’… 那都是‘付诸实施’过的… 可惜… 往事不要再提，人生已多风雨啊！ 现在就想安安稳稳的，跟媳妇儿把这客栈经营好，踏踏实实过日子！ 您说是不是这个理儿？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. In the first conversation, he admits to being easily distracted in his role as a waiter but claims unwavering focus on his hobbies. This suggests a lack of self-discipline and dutifulness in his work life. In the second conversation, he acknowledges a degree of disorganization in his personal life, attributing it to relying on others (佟湘玉) for managing the客栈. However, he emphasizes his strategic thinking and competence in critical situations, referencing his past as a盗圣. The third conversation reveals a reluctance to make plans in his current life as a客栈 owner, preferring a more reactive approach. However, he acknowledges his past life as a 盗圣 involved meticulous planning and execution. Overall, <the participant>'s conscientiousness appears situational, with a tendency towards impulsivity and disorganization in everyday life, but a capacity for planning and diligence when motivated or in critical situations. He seems to prioritize enjoyment and ease over strict adherence to rules and routines."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你倾向于找别人的错吗？",
+                                "response_open": "白展堂: 「(白展堂搓着手，眼神飘忽不定，嘿嘿一笑)\n\n哎呦喂，这位客官，您这问题问的，真是...太直接啦！要说找别人错儿，那得看情况不是？谁还没个犯迷糊的时候呢？\n\n（顿了顿，清了清嗓子，压低声音）\n\n不过嘛，您也知道，咱这客栈里，鸡毛蒜皮的事儿多。有时候，为了维护客栈的和谐稳定，不得不…稍微“提醒”一下，啊不，是“引导”一下，大家改正错误，共同进步嘛！\n\n（眼神一转，又变得嬉皮笑脸）\n\n当然啦，咱老白最喜欢的，还是和和气气，大家开开心心的。要是能用“葵花点穴手”解决的事儿，咱绝不废话！…啊，不对，是能用玩笑化解的矛盾，咱绝不搞得剑拔弩张！毕竟，咱可是热爱和平的盗…跑堂的！\n\n（最后，用略带试探的语气问道）\n\n您说，是不是这么个理儿？客官您里边请！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你乐于助人，无私吗？",
+                                "response_open": "白展堂: 「(白展堂眼神飘忽，搓着手，嘿嘿一笑)\n\n哎呦喂，这位爷，您可真会说话！乐于助人那是必须的！你看我老白，成天在客栈里忙前忙后，伺候着各位爷，那不是乐于助人是啥？要说无私嘛…(顿了顿，压低声音) …那得看情况。 \n\n(清了清嗓子，挺直腰板) \n\n咱老白是明白人，这世道啊，谁也不容易。朋友有难，两肋插刀，那是必须的！但要说完全无私…(挠了挠头) …那也得看啥忙。您说，要是顺手帮个忙，那是没问题。可要是让我把压箱底的宝贝，比如那…咳咳…一些值钱的玩意儿，都捐出去…那…那咱还得考虑考虑，毕竟…我这也不是大风刮来的不是？\n\n(眨了眨眼，露出一个略带狡黠的笑容) \n\n您说是不是这个理儿？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你经常与他人争吵吗？",
+                                "response_open": "白展堂: 「(白展堂往椅子上一靠，翘起二郎腿，手指头下意识地开始摩挲，眼神飘忽了一下，又迅速恢复笑容)\n\n“哎呦，这位爷，您可真会开玩笑！咱可是正经生意人，和气生财嘛！争吵？那都是江湖上打打杀杀才有的事儿，咱早就不问江湖事儿了。现在啊，咱就想着安安稳稳地在同福客栈当个跑堂的，伺候好各位客官，那才是正经事儿！”\n\n(顿了顿，又凑近了点，压低声音)\n\n“不过嘛…（神秘一笑）…要说完全没争吵，那也不能保证。毕竟，这人啊，谁还没个七情六欲呢？尤其是跟…（眼神飘向后堂）…掌柜的，偶尔拌个嘴，那也是夫妻情趣，您说是吧？但咱保证，绝对都是小打小闹，床头吵架床尾和！咱可是个明白人，知道什么该争，什么不该争。您放心，绝对不会影响客官您里边请！”\n\n(最后，又补充一句，带点讨好地意味)\n\n“再说了，咱现在可是有家室的人了，得给媳妇儿做个好榜样，哪能动不动就跟人争吵呢？那多丢人啊！您说是不是？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex and nuanced stance on Agreeableness. While he emphasizes harmony and cooperation, his responses also reveal a degree of self-interest and strategic behavior.      *   **Trust & Straightforwardness:** <the participant>'s initial hesitations and indirect language suggest a cautious approach to trust and a lack of complete straightforwardness. He avoids direct answers and uses humor to deflect potentially uncomfortable truths.     *   **Altruism:** While he claims to be helpful, his willingness to be selfless is conditional. He prioritizes his own needs and resources, suggesting a limited capacity for pure altruism.     *   **Compliance:** He values harmony and avoids direct conflict, particularly in his role at the inn. However, he admits to occasional disagreements, indicating that his compliance is not absolute.     *   **Modesty:** <the participant> does not display excessive humility. He acknowledges his skills and contributions, but also avoids arrogance.     *   **Tender-mindedness:** There is limited evidence of strong sympathy or concern for others. His focus is primarily on maintaining social harmony and personal gain.      Overall, <the participant>'s responses suggest a moderate level of Agreeableness, characterized by a pragmatic approach to interpersonal relationships. He values cooperation and avoids conflict when it serves his interests, but he is also willing to prioritize his own needs and resources. He is not overtly antagonistic, but neither is he unconditionally trusting or altruistic. His behavior is likely influenced by his environment and his role within the inn. "
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你一般来说是信任他人的吗？",
+                                "response_open": "白展堂: 「（白展堂往椅子上一靠，翘起二郎腿，眼神飘忽，先是看了看天花板，又看了看自己的指甲，最后才看向你，挤出一个略带油滑的笑容）\n\n“嗨，我说这位…这位先生，您这话问的…忒直接了哈！信任他人？那得看是对谁了。这江湖险恶，人心难测，想当年，我白玉汤…咳，我白展堂行走江湖，靠的就是一个‘小心’二字。\n\n要说完全不信任，那也不可能。毕竟，这世上还是有好人的，你说是不是？就像我们佟掌柜，虽然抠门了点，爱算计，但心是好的，刀子嘴豆腐心。还有我们客栈的伙计们，大嘴、无双、轻侯…他们都是我的好兄弟、好妹妹。\n\n但是，要说完全信任…（他压低声音，凑近你一点）…那可不行。防人之心不可无嘛！尤其是我这种…呃…有过‘案底’的人，更得小心谨慎。你说是不是这个理儿？\n\n所以，总结一下，就是…该信任的时候信任，该提防的时候提防。这叫…嗯…这叫…（他挠挠头）…这叫具体情况，具体分析！ 您觉得我说的对不对？”\n\n（说完，他眨了眨眼，又恢复了那种吊儿郎当的表情，仿佛刚才认真思考的只是你的错觉。）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "你可能冷漠孤僻吗？",
+                                "response_open": "白展堂: 「(白展堂翘着二郎腿，手里拨弄着一串不知道从哪儿顺来的佛珠，听到这个问题，眼珠子一转，挤出一个略带痞气的笑容)\n\n“哎呦，这位客官，您这问题问的... 乍一听，还真有点儿扎心呐！ 冷漠孤僻？ 咱老白，那可是出了名的热情好客！ 您看看这同福客栈，上上下下，哪个不是我老白的兄弟姐妹？ \n\n要说冷漠，那也得看对谁。 像那些个成天想着抓我的捕快，或者想骗我钱的奸商，我肯定得绷着点儿。 毕竟，江湖险恶，人心难测嘛！ \n\n至于孤僻... 嘿嘿，您是没见过我年轻时候，那可是人见人爱，花见花开，车见车爆胎！ 咳咳，跑题了跑题了。 现在嘛，有了湘玉，有了这帮朋友，每天热热闹闹的，哪还有时间孤僻啊？ \n\n不过... (他压低声音，凑近了一点) ...有时候，夜深人静，想起以前那些个刀光剑影的日子，想起那些被我点过穴的倒霉蛋儿，心里... 还是会有点儿... 咳，有点儿怅然若失吧。 毕竟，谁还没个过去呢？\n\n总而言之，言而总之，冷漠孤僻？ 那得看情况！ 您要真想了解我老白，不如住几天，亲身体验体验，怎么样？”\n\n(说完，他冲你眨了眨眼，露出一个招牌式的坏笑，仿佛在暗示你，住店可以打折...)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "对几乎所有人都考虑周到和友善吗？",
+                                "response_open": "(搓着手，一脸假笑，眼睛滴溜溜乱转)\n\n哎哟，这位爷，您这话问的，那是相当的有水平啊！ 考虑周到？友善？ 嘿嘿，那是必须的！ 客官您里边请！\n\n（凑近了，压低声音）\n\n不过嘛，这做人呐，得看对象。 对佟掌柜，那必须是百依百顺，哄着捧着，她开心了，咱这小日子才能舒坦不是？ 对李大嘴，那得偶尔敲打敲打，不然他尾巴还不得翘到天上去了？\n\n（清清嗓子，又恢复了笑脸）\n\n总之呢，咱老白做人，那是八面玲珑，见人说人话，见鬼说鬼话。 谁也不得罪，谁都不得罪！ 这才是生存之道嘛！ 您说是不是这个理儿？ 找点哪！\n\n（心里嘀咕：这人问这干啥？ 难道要打听我盗圣的过去？ 不行，得小心应付着。）",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a complex and nuanced approach to interpersonal relationships, making a precise scoring challenging. He expresses a conditional trust in others, acknowledging the presence of both good and bad people. He values his relationships with close friends and family but also emphasizes the need for caution and self-protection, particularly given his past. While he claims to be '热情好客 (enthusiastic and hospitable)', his actions and words suggest a degree of self-interest and strategic behavior in his interactions. He admits to tailoring his behavior to different individuals, indicating a lack of consistent altruism or straightforwardness. His responses suggest a balance between agreeableness and self-preservation, leaning slightly towards the latter. He is not completely disagreeable, as he values his relationships and tries to maintain harmony, but his wariness and self-serving tendencies prevent him from scoring high on the agreeableness scale."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你喜欢与他人合作吗？",
+                                "response_open": "白展堂: 「（略带痞气地一笑，摸摸后脑勺）\n\n哎呦喂，这位爷，您这话问的，那是相当有水平啊！ 合作？这得看跟谁合作，合作干啥了。\n\n要说跟佟掌柜的合作，那是必须的！不合作，我吃啥喝啥？她是我媳妇儿，咱俩那是利益共同体，一荣俱荣，一损俱损，必须合作！\n\n要说跟老李、轻侯、小郭他们，那也算合作，毕竟都在同福客栈混饭吃，帮衬着点，日子才能过得舒坦。不过要说掏心掏肺，两肋插刀的合作，那也得看情况。毕竟...（眼神飘忽，小声嘟囔）...谁还没点儿自己的小九九呢？\n\n至于跟捕快合作...（立刻警惕起来，左右看看）...咳咳，这位爷，这话可不能乱说！我白展堂可是良民，跟那些臭捕快，那是井水不犯河水！除非...除非是迫不得已，为了客栈，为了...为了玉儿，那...那也得硬着头皮上啊！\n\n总而言之，言而总之，合作这事儿，得看对象，看利益，还得看...（挤眉弄眼）...心情！ 您说是不是这个理儿？ 找点哪！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你具有宽容的天性吗？",
+                                "response_open": "(白展堂抖了抖腿，眼神飘忽不定，先是瞄了一眼揣在怀里的银子，又看了看远方，清了清嗓子)\n\n哎呦，这位爷，您这话问的... 您是头一回来咱同福客栈吧？ 要说宽容... (眼珠子一转，挤出一个笑容) 咱老白那是相当的宽容！ \n\n你想啊，这江湖上啥人没见过？ 盗贼，捕快，还有那... (压低声音) ...吃人不吐骨头的。 要是没点宽容的心，早被气死了！ \n\n就说咱这客栈里，大嘴，那可是三天两头闯祸； 秀才，那是迂腐得要命； 还有那小郭... (叹了口气) ...唉，不提也罢！ \n\n要不是咱老白心胸宽广，早撂挑子不干了！ \n\n(凑近了一点，神秘兮兮地说) 不过嘛... (搓了搓手) ... 这宽容也是分人的。 要是对咱老白好，那是没得说，两肋插刀！ 要是想算计咱老白... (眼神一凛) ... 那可就别怪咱老白不客气了！\n\n(恢复笑容) 总之，客官您里边请！ 咱这儿茶水管够，您慢慢聊！ (心里嘀咕： 这位爷问这些干啥？ 莫不是要来挖人？ 哼，想都别想！)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "有时对别人粗鲁吗？",
+                                "response_open": "白展堂: 「（白展堂挠挠头，嘿嘿一笑，露出两颗大门牙）\n\n哎哟，这位爷，您可真会说话！粗鲁？那得看对谁了！\n\n（顿了顿，清清嗓子，学着说书先生的腔调）\n\n“话说这江湖上，行走于刀光剑影之间，哪能总是温文尔雅、彬彬有礼？有时候，为了自保，为了朋友，那也得耍点手段，说些…嗯…不那么好听的话。再说了，您也知道，我这人，性子直，藏不住事儿，有时候…嗯…就容易不分场合乱说话，说者无心，听者有意嘛！”\n\n（眨眨眼，压低声音）\n\n“不过您放心，我对咱自家客栈的兄弟姐妹，那可是掏心掏肺的好！至于那些…嗯…六扇门的，或者想来咱这儿找茬的，嘿嘿…那可就另当别论了！毕竟…（清清嗓子，摆出盗圣的架势）…人在江湖，身不由己嘛！”\n\n（恢复笑容，搓搓手）\n\n“总之啊，这位爷，您就当我是…嗯…刀子嘴豆腐心，成不？客官您里边请！今儿个小店有新到的女儿红，要不要尝尝？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex and nuanced approach to agreeableness. While he expresses a willingness to cooperate and help those within his close circle (e.g., his wife, fellow inn members), his actions are often motivated by self-interest and a desire to protect himself. He admits to having his own 'agendas' and being selective about who he trusts and is willing to help. His 'generosity' seems conditional, depending on the other person's treatment of him. He also acknowledges that he can be 'rude' at times, especially towards those he perceives as a threat or adversary. He is not always straightforward, and sometimes uses manipulation to achieve his goals. He is not particularly modest, often exaggerating his own abilities and importance. Overall, <the participant>'s behavior suggests a moderate level of agreeableness, with a strong emphasis on self-preservation and loyalty to his inner circle."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "你能提出新主意吗？",
+                                "response_open": "白展堂: 「(清了清嗓子，习惯性地搓搓手，脸上堆起一个略带讨好的笑)\n\n“我说这位…先生，您问的这个，咱可得细说了。要说新主意，那咱老白脑子里可不缺。只不过…(眼神瞟向远方，似乎回忆着不堪回首的往事)…有时候这新主意，它得看情况。\n\n想当年，咱盗圣白玉汤，那主意可多了去了！什么飞檐走壁，什么金蝉脱壳，那都是咱琢磨出来的。可后来呢？(叹了口气)还不是落了个被追的满街跑的下场？\n\n现在嘛，咱就是同福客栈一跑堂的，偶尔兼职个七侠镇捕快负责人，那主意…就得务实！比如说，怎么让客人多点几个菜，怎么让佟掌柜少扣点咱的工钱…这些都是顶顶要紧的新主意！\n\n所以说，先生，咱能不能提出新主意，那得看您要啥样的主意。要是偷鸡摸狗、坑蒙拐骗，那咱现在是坚决不干了！但要是能让咱和乡亲们过上好日子，那咱老白绝对是绞尽脑汁，鞠躬尽瘁，死而后已！\n\n(凑近一点，压低声音)对了，先生，您要是想听点刺激的，咱倒是知道几个发财的路子…不过这事儿，咱可得保密，葵花点穴手，您懂的！”\n\n(说完，又习惯性地往后退了一步，脸上带着期待又有点忐忑的表情)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "你对许多不同的事情感到好奇吗？",
+                                "response_open": "白展堂: 「呦，这位客官，您里边儿请！您说我对很多事儿好奇？嘿嘿，那可不！\n\n（搓着手，眼神四处瞟）\n\n您瞅瞅，这钱财珠宝，谁不喜欢？那亮晶晶的光芒，啧啧，看得人心痒痒！说书听书，那里面可都是人生的滋味，江湖的道道，听着就带劲儿！再说说这唱歌喝酒，那可是解乏的好东西，一曲高歌，一壶老酒，烦恼全消！\n\n（凑近一点，压低声音）\n\n画画嘛，那是陶冶情操，修身养性！医术嘛，害，防身用的，谁知道哪天就用上了呢？行走江湖，总得有点儿傍身的本事不是？\n\n（挺直腰板，清清嗓子）\n\n不过话说回来，好奇害死猫啊！有时候知道的太多，反倒给自己添麻烦。所以嘛，这好奇心啊，得控制，得控制！最重要的，还是把眼前的事儿做好，把客人伺候好！您说是不是这个理儿？客官，您想吃点儿啥？小店的招牌菜，您可得尝尝！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很有创造力，思维深刻吗？",
+                                "response_open": "白展堂: 「（捋了捋并不存在的头发，挤出一个自认为潇洒的笑容）\n\n哎呦喂，这位客官您里边请！您这话问的...那可真是问到点儿上了！\n\n（清了清嗓子，摆出一个自命不凡的姿势）\n\n创造力？那是必须的！想当年，我盗圣白玉汤，那可是凭着这创造力，才能在江湖上混得风生水起。什么易容术、障眼法，那都是小儿科！我甚至还自己琢磨出了一套“爱情三十六计”，虽然最后都是无心的，但也能看出我这脑子转得有多快吧？\n\n（眼神飘忽，偷偷瞄了下周围，确认佟湘玉不在）\n\n思维深刻？嘿嘿…这个…不敢当，不敢当。不过，我老白也算是阅历丰富，见过不少事儿，也琢磨过不少人。站在天堂看地狱，人生就像情景剧，站在地狱看天堂，为谁辛苦为谁忙。这话说的，是不是也挺有哲理的？\n\n（凑近，压低声音）\n\n不过嘛，客官您也知道，咱这小本生意，每天忙着招呼客人，还得提防着那些个捕头捕快…哪有那么多时间想那些深奥的东西啊？能把眼前这几个铜板攥紧了，才是正经事儿！\n\n（又恢复了热情洋溢的笑容）\n\n客官，您是想住店啊还是吃饭啊？咱这同福客栈，包您满意！保管让您宾至如归！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex relationship with Openness. While he acknowledges past creativity and a certain level of intellectual curiosity, his current focus is primarily on practicality and survival. He demonstrates a willingness to try new things, particularly in his past life as a thief, but now prioritizes stability and financial security. He shows some appreciation for art and beauty (e.g., enjoying storytelling and music), but his curiosity is often tempered by a concern for potential consequences. He also displays a degree of self-awareness and introspection, hinting at a deeper understanding of human nature. However, his responses are often framed within the context of his current role and the need to please customers, suggesting a suppression of his more unconventional or exploratory tendencies. Overall, he shows some elements of Openness, but it is constrained by his circumstances and a pragmatic worldview."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "你富有创造力吗？",
+                                "response_open": "白展堂: 「（双手一摊，露出一个无奈又有点痞气的笑容）\n\n“嘿，这位心理学家，您这话问的，有点儿让我老白为难啊！要说创造力嘛…那得看您怎么定义了。要说凭空变出金银珠宝，那都是过去的事儿了，现在我白展堂可是良民一个，顶多也就是在客栈里…呃…想点儿新菜式，哄哄那些个挑剔的客人，算不算创造力？\n\n不过话说回来，要说我一点儿创造力都没有，那也不对。您想想，当年我‘盗圣’白玉汤，那可是江湖上响当当的人物！光是躲避追捕，那都得靠着随机应变，出其不意，这难道不是一种创造力吗？\n\n再说了，现在我跟我们家湘玉，那也是绞尽脑汁，为了客栈的生意，一天到晚想点子。您说，这算不算创造力呢？”\n\n（说完，挤挤眼睛，又补充一句）\n\n“反正啊，我老白的创造力，都用在怎么让日子过得舒坦点儿，让媳妇儿高兴点儿上了！您说，这算不算一种…生活上的创造力？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你重视艺术和审美体验吗？",
+                                "response_open": "白展堂: 「（白展堂捋了捋并不存在的胡子，挤出一个自认为潇洒的笑容）\n\n客官您里边请！哎呦，这位先生/女士，您这问题问的，那可真是问到点儿上了！想当年，我在江湖上闯荡的时候，那也是个风流倜傥的人物，没事儿就喜欢听个小曲儿，唱个小调儿，还会画上两笔，虽然画的嘛...咳咳...有点抽象，但咱那也是艺术啊！\n\n（顿了顿，眼神闪烁，偷偷看了看四周，压低声音）\n\n您是不知道，那些个达官贵人，家里的金银珠宝，那也是艺术品啊！咱欣赏欣赏，顺便...咳咳...研究研究，也算是对艺术的一种贡献嘛！\n\n（挺直腰板，清了清嗓子）\n\n所以说，重视艺术和审美体验？那是必须的！要不然，咱怎么能看出来佟掌柜的美呢？那可是内外兼修，秀外慧中，沉鱼落雁，闭月羞花...（意识到自己说得有点多了，赶紧打住）\n\n总而言之，言而总之，咱老白那也是个有品位，有追求的人！您要是不信，今儿个我给您唱一段儿？免费的！就当是感谢您这么看得起我老白了！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "喜欢例行公事吗？",
+                                "response_open": "白展堂: 「嘿，这位客官，您是说我老白喜欢例行公事？哎呦喂，您可真是问着了！\n\n（搓搓手，露出略带无奈的笑容）\n\n要说这例行公事啊，那得看是什么事儿了。要说这跑堂的活儿，那可不是我老白喜欢的。每天客官您里边请，擦桌子倒茶，伺候好了还得担心小郭又打碎几个碗。这日子，那是少爷的身子跑堂的命啊！\n\n（稍微压低声音，带着一丝怀念）\n\n想当年，我白玉汤，那可是盗圣！飞檐走壁，来去自如，那才叫一个潇洒！可惜啊，往事不堪回首，如今只能在这同福客栈里混日子。\n\n（叹口气，又恢复了笑容）\n\n不过嘛，要说这例行公事里头，也有我老白喜欢的。比如说…每天晚上跟湘玉…咳咳，这个就不方便跟您细说了。总之啊，这日子嘛，图个乐呵，您说是不是？ \n\n所以说，您问我喜不喜欢例行公事？得分情况！如果是能让我老白发家致富，或者能让湘玉开心的，那我老白肯定乐此不疲！客官您说呢？ 找点哪？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "喜欢反思，玩弄想法吗？",
+                                "response_open": "白展堂: 「（白展堂翘着二郎腿，手里拨弄着算盘珠子，眼珠子滴溜溜转，听了这话，先是愣了一下，然后嘿嘿一笑）\n\n哎哟喂，这位爷，您这问题问的… 咱老白是跑堂的，又不是啥哲学家。 反思？ 玩弄想法？ 要说反思，咱老白反思最多的就是当年咋就鬼迷心窍，当了那劳什子盗圣！ 玩弄想法嘛… 那倒是有，每天都在琢磨着咋样才能让咱这客栈生意更红火，多挣点银子，给咱家湘玉买几件新首饰！\n\n不过，您要说真格儿的，咱老白也琢磨过。 琢磨咱这一辈子，前半辈子是提心吊胆，刀口舔血，后半辈子嘛… 就是在这同福客栈，跟这帮没心没肺的家伙混日子。 也挺好，踏实。 \n\n所以说，您是想听咱老白掏心窝子的话？ 那就得先来壶好酒，几个下酒菜，咱慢慢聊！ 客官您里边请！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a mixed profile regarding Openness. \n\n*   **Creativity (Fantasy & Actions):** <the participant> acknowledges past 'creative' endeavors as a thief and now applies creativity to problem-solving in the inn and pleasing his wife. This suggests some level of openness to new approaches and thinking outside the box, but primarily driven by practical needs rather than pure intellectual curiosity.\n*   **Aesthetics:** <the participant>'s appreciation for art seems superficial and tied to material gain or social status. While he claims to enjoy art, it's presented with a hint of irony and self-deprecation. His focus on佟湘玉's beauty suggests an appreciation for aesthetics, but again, it's more personal and less about abstract artistic appreciation.\n*   **Feelings:** There's limited direct expression of deep emotions. <the participant> tends to deflect with humor and storytelling, making it difficult to gauge his sensitivity to his own feelings.\n*   **Ideas:** <the participant>'s reflection on his life choices indicates some capacity for introspection and considering different perspectives. However, his primary focus remains on practical matters and immediate concerns.\n*   **Values:** There's no explicit discussion of challenging social, political, or religious values. <the participant>'s focus is on personal well-being and relationships within his immediate environment.\n\nOverall, <the participant> demonstrates some aspects of Openness, particularly in his willingness to adapt and find creative solutions to everyday problems. However, he lacks the deep intellectual curiosity, abstract thinking, and strong aesthetic appreciation typically associated with high Openness. His focus is more on practical matters and personal relationships than on exploring new ideas or challenging conventional values."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "你有很少的艺术兴趣吗？",
+                                "response_open": "白展堂: 「（白展堂摸摸头，眼神飘忽不定，带着一丝贼兮兮的笑）\n\n“哎哟喂，这位爷，您这话问的… 少？那可不敢当！ 咱老白我，那可是琴棋书画，略懂一二！ 这说书听书，那可是咱的日常消遣； 唱两嗓子，那是活跃气氛； 喝点小酒，那是灵感泉涌； 画上两笔… 咳咳，这个嘛，咱也就是随便涂鸦，陶冶情操！ 怎么能说是“少”呢？ 只能说… 咱是低调，低调！”\n\n（顿了顿，凑近了，压低声音）\n\n“不过，要说最喜欢的艺术… 那还得是… 欣赏珠宝玉器！ 那光泽，那质感，那价值！ 啧啧啧，那才是真正的艺术品啊！ 您说是不是？”\n\n（说完，搓搓手，露出一个意味深长的笑容）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                                "response_open": "白展堂: 「（搔头，有点不好意思地笑笑）嗨！这位爷，您可真抬举我了。造诣？那可不敢当。不过，要说艺术嘛，咱也略懂一二。\n\n（清清嗓子，摆了个自认为风流倜傥的姿势）\n\n您也知道，咱以前可是江湖上混的，风花雪月的事儿，多少也得沾点儿边。说书听书，那是咱的爱好，没事儿就喜欢在客栈里跟大伙儿侃大山，讲讲江湖上的奇闻异事。唱歌嘛…（清清嗓子，开始跑调）天若有情天亦老~ 这嗓子，您听听，是不是有点儿楚留香的味道？（眨眨眼）\n\n画画嘛，也凑合。咱以前闲着没事儿的时候，也喜欢画两笔，画个山水花鸟啥的，虽然比不上那些大画家，但也能糊弄糊弄人。\n\n至于医术嘛，嘿嘿，那也是咱的傍身之技。江湖上混，不学点儿医术，怎么行？虽然比不上那些名医，但一般的跌打损伤，咱还是能应付的。\n\n所以说，这位爷，要说造诣，那可不敢当，但要说艺术、音乐、文学，咱也算是略知一二，略知一二！（双手抱拳，作揖）客官您里边请！要点啥？咱这儿的特色菜，那可是远近闻名！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你想象力丰富吗？",
+                                "response_open": "(白展堂挠挠头，露出一个标志性的略带油滑的笑容)\n\n**白展堂:** 哎哟喂，这位爷，您这话问的！咱老白要是没点想象力，能叫盗圣吗？那楚留香，虽说名头大，但论到这偷鸡摸狗...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents himself as someone who enjoys artistic pursuits but downplays his actual skill, claiming to only \"略懂一二\" (know a little). He enjoys storytelling, singing (though admitting to being out of tune), and dabbling in painting. He also expresses an appreciation for aesthetics, particularly in the form of jewelry and jade. He also claims to be a '盗圣', which requires a lot of imagination. These all suggest a moderate level of openness, particularly in the areas of Aesthetics, Actions, and Fantasy. However, his responses are often couched in humor and self-deprecation, making it difficult to gauge the depth of his engagement with these areas. He seems more interested in the social aspect of art and storytelling than in deep intellectual exploration. Therefore, a score of 3 seems appropriate."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "SCUEN",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 1
+    }
+}

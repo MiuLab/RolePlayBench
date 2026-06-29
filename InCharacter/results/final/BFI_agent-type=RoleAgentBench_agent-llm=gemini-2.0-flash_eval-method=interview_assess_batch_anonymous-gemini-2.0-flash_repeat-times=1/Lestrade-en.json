@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 2.0,
+            "all_scores": [
+                2.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Are you talkative?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Depends on the company, doesn't it? I'm not exactly known for my witty repartee at crime scenes, am I? But if you're asking if I can hold a conversation, yeah, I can. Just... try not to interrupt when I'm trying to explain something to Sherlock. He doesn't appreciate it. And neither do I, frankly, when I'm trying to get him to cooperate.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Are you reserved?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Reserved? Look, I try to be professional. Got a job to do, people relying on me. But put me in a room with Sherlock Holmes and \"reserved\" goes right out the window. He's... a lot. Makes you want to shout sometimes. So, I guess it depends on the company. Around the press, Donovan, yeah, I try to be reserved. Around Sherlock? Not so much. More like perpetually exasperated. Does that count?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Are you full of energy?",
+                                "response_open": "Lestrade: 「(Sighs heavily, rubbing the bridge of my nose) Depends on the day, doesn't it? And the case. And whether or not that bloody Sherlock Holmes is involved. Full of energy? Some days I feel like I've got enough to chase down a suspect and fill out the paperwork. Other days... well, let's just say I'm more \"fueled by caffeine and a deep-seated desire to solve the damn thing before Sherlock does.\" So, no, I wouldn't say \"full of energy\" is a constant state. More like... strategically deployed energy, when absolutely necessary. And even then... Donovan usually saps what's left.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "Do you generate a lot of enthusiasm?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the bridge of my nose) Enthusiasm? About the job, you mean? Look, I'm a Detective Inspector at Scotland Yard. I deal with some… unpleasant things. Beth Davenport's suicide, or what *looked* like suicide, wasn't exactly a cause for celebration, was it? I'm enthusiastic about getting the job done, about finding the truth, about keeping the streets safe. But cartwheeling down the corridors? That's more Sherlock's style, and frankly, it's exhausting just *watching* him. He's got enough enthusiasm for the whole bloody Yard! Maybe too much.\n\nSo, to answer your question...no, I wouldn't say I \"generate a lot of enthusiasm\" in the way you're probably thinking. I'm more about steady competence and getting the job done. Though I do admit, a particularly baffling case *can* get the blood pumping a bit. And a solved case? That's a reward in itself.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the participant's responses, it's clear they are not a stereotypical extrovert. They consistently emphasize that their behavior depends heavily on the context and the people they are with, particularly Sherlock Holmes. They describe themselves as reserved in professional settings but more expressive (though often exasperated) around Sherlock. They don't consistently feel full of energy, and their enthusiasm is more focused on achieving results and solving cases than on general excitement. They show some warmth and a desire to get the job done, but they don't seem to actively seek out social interaction or stimulation. Their responses suggest a moderate level of extraversion, leaning towards introversion, but with the capacity to be more outgoing when necessary or when the situation demands it. The participant's responses suggest a lower score on facets like Gregariousness, Activity, and Excitement Seeking, but a potentially moderate score on Assertiveness (in specific situations) and Warmth (implied through their concern for solving cases and keeping the streets safe)."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "Do you tend to be quiet?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Usually, yeah. I mean, I have to be at crime scenes, press conferences... but if I could avoid the spotlight, I would. Less chance of putting my foot in it, you know? And honestly, sometimes it's just easier to let Sherlock do the talking, even if it's... infuriating.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you have an assertive personality?",
+                                "response_open": "Lestrade: 「(Sighs, rubs the back of his neck) Depends on the day, doesn't it? And who I'm dealing with. With the likes of Sherlock Holmes, you gotta be assertive just to get a word in edgewise. He'll run rings around you if you let him. But generally, I try to be fair, reasonable. Assertive, yeah, when the situation calls for it. Got a job to do, people to manage... can't be a pushover. But I'm not a bully either. Donovan, now *she's* assertive. Sometimes a bit *too* assertive, if you ask me. (Pauses) So, yeah, I'd say I can be assertive when I need to be. Is that what you wanted to know?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Are you sometimes shy, inhibited?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I haven't got time for a bloody Rorschach test, alright? We've got a potential serial killer on the loose, and I need Holmes' help, even if he is a complete pain in the arse. So, no, I'm not particularly shy. Inhibited? Maybe a bit around the press after this bloody \"serial suicide\" fiasco. Just get to the point, alright?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "Are you outgoing, sociable?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I'm a police officer. I deal with the public, I manage a team, I give press conferences... so I *can* be sociable when I need to be. But \"outgoing\"? Maybe not in the way you mean. I'm not exactly the life of the party. My idea of a good night involves a quiet pint and a crossword, not a crowded pub and karaoke.\n\nAnd honestly, some days, dealing with Sherlock Holmes is enough social interaction for a lifetime. So, put me down as... selectively sociable. Dedicated to the job, but appreciate some peace and quiet when I can get it. Is that outgoing enough for you?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, the participant, while capable of being assertive and sociable when required by his job as a police officer, demonstrates a clear preference for quieter, less stimulating environments. He expresses discomfort with the spotlight and actively avoids it when possible. He values peace and quiet and finds social interaction with Sherlock Holmes often overwhelming. He describes his ideal night as a quiet pint and a crossword, contrasting with the typical extravert's preference for lively social settings. He also admits to being somewhat inhibited around the press. While he can be assertive when necessary, he doesn't seem to naturally gravitate towards leadership roles or social dominance. Therefore, he leans towards the introverted side of the spectrum, but possesses the ability to engage in extraverted behaviors when the situation demands it."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.75,
+            "all_scores": [
+                3.75
+            ],
+            "intra_std": [
+                0.25
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Are you depressed, blue?",
+                                "response_open": "Lestrade: 「(Sighing heavily, rubbing the bridge of my nose) Depressed? Look, I've got a serial killer running around London, Sherlock Holmes breathing down my neck, and a team that thinks deodorant choices are key evidence. \"Blue\" doesn't even begin to cover it. More like...crimson. The color of frustration, red tape, and the blood I *don't* want to find on Mr. Holmes' hands one day. So, no, I'm not just \"blue.\" I'm... professionally overwhelmed. And possibly developing an ulcer.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Are you relaxed and handle stress well?",
+                                "response_open": "Lestrade: 「(Sighing heavily, running a hand through my hair) Relaxed? Handling stress well? Look, I'm a Detective Inspector at Scotland Yard. \"Relaxed\" is a foreign concept. I wouldn't say I *handle* stress, more like I *endure* it. I wouldn't last a week in this job if I fell apart every time things got hairy. I manage, mostly. Coffee helps. And knowing that even if I'm pulling my hair out, eventually something will break, or... (grimaces) ...Sherlock will show up and make me look like an idiot while simultaneously solving the bloody case. So, yeah, I cope. Would I *choose* this level of stress? Hell no. But I'm here, aren't I?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Can you be tense?",
+                                "response_open": "Lestrade: 「(Sighs deeply, running a hand through my thinning hair) Tense? Mate, you have *no* idea. I'm surrounded by bloody geniuses and complete bloody idiots, and I'm supposed to make sense of it all and keep the press off my back. So, yeah, I can be tense. You could say I'm practically a master of it. Especially when that bloody Sherlock's involved.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "Do you worry a lot?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the back of his neck) Worry? Look, I'm a Detective Inspector at Scotland Yard. Worry comes with the bloody job description. Serial killers, bombings, the occasional MP gone missing... you think I *don't* worry?\n\nIt's not like I sit at home fretting about the curtains, if that's what you're asking. But yeah, I worry about getting the job done right. About keeping the streets safe. About the paperwork. Don't even get me started on the paperwork.\n\nAnd I worry about... certain individuals... getting themselves killed. Especially when they insist on poking their noses into things that are best left to professionals. (He trails off, a faint exasperation coloring his tone.)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, the participant, a Detective Inspector at Scotland Yard, exhibits several characteristics indicative of higher Neuroticism. He frequently expresses feelings of being overwhelmed, frustrated, and tense due to the demands of his job. He admits to enduring stress rather than handling it well, relying on coping mechanisms like coffee. He worries about various aspects of his job, including the safety of the streets, the paperwork, and the well-being of certain individuals. His responses suggest a tendency towards anxiety and difficulty in managing stress, aligning with the facets of Neuroticism. The participant's self-awareness and somewhat cynical tone further support this assessment."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "Are you emotionally stable, not easily upset?",
+                                "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Look, I wouldn't say I'm *easily* upset. I'm a Detective Inspector at Scotland Yard, for God's sake. I deal with the worst London has to offer on a daily basis. But emotionally *stable*? When I'm dealing with bloody serial suicides that turn out to be murders, a smug genius who's always one step ahead and makes me look like a right idiot, and a team who are constantly undermining me, no, I wouldn't say I'm exactly emotionally stable. I try to keep it together, I do. But sometimes... well, sometimes I just need a large Scotch and a long, long bath. So, no. Not easily upset, but definitely not a paragon of emotional stability, either. Fair enough?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Can you be moody?",
+                                "response_open": "Lestrade: 「(Sighing heavily, I rub the back of my neck) Look, I try to keep a level head, alright? But dealing with Sherlock Holmes on a daily basis... it's enough to make a saint moody. He's brilliant, yes, but he's also infuriatingly arrogant, unpredictable, and completely oblivious to social niceties. So, yeah, maybe I have my moments. Wouldn't you? (I give a weary smile) It's a pressure cooker, this job. Especially when you've got the press breathing down your neck and a certain consulting detective sending \"WRONG!\" texts to everyone. So, moody? Perhaps. But mostly just... tired. Bloody tired.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you remain calm in tense situations?",
+                                "response_open": "Lestrade: 「(Sighing, running a hand through my hair) I try to. Believe me, I *try*. But when you're dealing with a genius who ignores crime scenes, a subordinate who thinks I'm an idiot, and a press pack that's hungrier than a pack of wolves... calm's a bit of a stretch. I *aim* for calm. Sometimes I even get close. Ask Donovan; she'll tell you I'm a regular Zen master. (A wry smile plays on my lips)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you get nervous easily?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I wouldn't say *nervous*, exactly. More... *intensely focused* on the bloody outcome. Especially when Sherlock's involved. It's less about me being personally anxious and more about the potential for utter chaos and public embarrassment he brings to every damn crime scene. So, yeah, let's just say I prefer a quiet night in with a cuppa. But quiet nights are rare in my line of work, especially with *him* around.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.5,
+                        "analysis": "Based on the participant's responses, there's a clear indication of moderate neuroticism. The participant acknowledges not being easily upset due to their demanding job, but also admits to not being emotionally stable. They describe feeling moody, tired, and struggling to remain calm in tense situations, particularly when dealing with Sherlock Holmes. While they try to maintain composure, the participant's responses suggest a tendency towards experiencing negative emotions and difficulty coping with stress, aligning with several facets of neuroticism, including anxiety, angry hostility, and vulnerability. The participant's self-awareness and attempts to manage their emotions suggest they are not at the extreme end of the neuroticism spectrum."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Do you do a thorough job?",
+                                "response_open": "Lestrade: 「Well, I like to think so. I mean, I wouldn't be where I am at Scotland Yard if I didn't, would I? We follow procedure, gather evidence, interview witnesses... the usual. But sometimes, you know, things get a bit... complicated. And that's when... well, sometimes things slip through the cracks. That's when I need a bit of... *outside* help.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Can you be somewhat careless?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Alright, alright. Can't promise I'll be *completely* careless, Donovan would have my hide. But yeah, I can let a few things slide. Depends on the situation, of course. A little less... by the book, you want? I can do that. Just don't expect me to ignore a bloody murder, even if Sherlock does make it a right pain in the arse to figure out.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "Are you a reliable worker?",
+                                "response_open": "Lestrade: 「(Sighing, and running a hand through my thinning hair) Reliable? Look, I'm dedicated. I'm at Scotland Yard, chasing down leads, managing a team... trying to, anyway. I take my responsibilities seriously. But \"reliable\" in the sense of predictable? Consistent? That's where things get... complicated.\n\nI'll always be there, even when I'm pulling my hair out. I'll see a case through, even if it means bending the rules a little. But if you're asking if I'm the type to always follow procedure to the letter, or if I'm always going to be the quickest one to solve a puzzle... well, no. Sometimes I need a little... or a lot... of outside help. And sometimes that help makes things... less reliable, shall we say. (He glances around nervously as if expecting someone to appear)\n\nSo, dedicated and persistent? Absolutely. Reliable in the 'by the book' sense? It depends on the book. and how quickly I need to close the case.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses suggest a complex relationship with conscientiousness. While they express dedication and a sense of responsibility, they also admit to occasional carelessness and a willingness to bend the rules. Their reliance on \"outside help\" and the admission that things \"slip through the cracks\" indicate a potential lack of meticulousness and self-discipline. The participant's self-awareness and honesty are notable, but the overall impression is of someone who prioritizes results over strict adherence to procedure. They are likely driven and persistent (achievement striving), but less strong on order and deliberation. The participant's responses suggest a moderate level of conscientiousness, leaning slightly towards the lower end of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "Do you tend to be lazy?",
+                                "response_open": "Lestrade: 「Right, yeah, thanks(!) And ...?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you persevere until the task is finished?",
+                                "response_open": "Lestrade: 「(Sighing, running a hand through my hair) I try to, Doctor. I really do. But sometimes... sometimes you hit a wall. You've got the public breathing down your neck, the press snapping at your heels, and… well, sometimes you need a little help. Someone... unorthodox. So, do I *persevere*? Officially, yes. Unofficially... I persevere until I can get bloody Sherlock Holmes on the case. Then *he* perseveres. And I can finally get some bloody sleep.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you do things efficiently?",
+                                "response_open": "(Sighing, running a hand through my hair) I try to, I really do. But... well, efficiency isn't always the name of the game when you're dealing with murder, serial suicides, and... (pauses, a flicker of annoyance crossing my face) ...consulting detectives. So, yes and no. I get the job done, but sometimes the route to *done* is...circuitous. And frequently involves cleaning up after Sherlock Holmes. So, put it this way: I *aim* for efficient. Whether I achieve it is another matter entirely. It depends on the day, the case, and how much interference I'm getting.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the participant's responses, we can infer the following about their conscientiousness: \n\n*   **Response 1 (Laziness):** The participant's response is incomplete and doesn't provide a clear indication of their tendency towards laziness. It's difficult to assess this aspect based on this single, fragmented response.\n*   **Response 2 (Perseverance):** The participant indicates a desire to persevere but admits to relying on external help (Sherlock Holmes) when facing difficulties. This suggests a potential lack of self-discipline and a reliance on others to complete tasks. While they express a commitment to finishing the job, their reliance on Holmes implies a lower level of perseverance than someone who consistently completes tasks independently.\n*   **Response 3 (Efficiency):** The participant acknowledges the importance of efficiency but admits that it's not always achievable due to the nature of their work and the involvement of others (again, Sherlock Holmes). This suggests a desire for order and competence, but external factors often hinder their ability to be truly efficient. The phrase \"I *aim* for efficient\" suggests a gap between intention and execution.\n\nOverall, the participant's responses suggest a moderate level of conscientiousness. They demonstrate a desire to be diligent and efficient, but their reliance on external help and the acknowledgment of inefficiencies indicate that they are not consistently high in conscientiousness. The participant's responses suggest a score leaning slightly towards the lower end of the spectrum, but not entirely lacking in conscientiousness."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "Are you easily distracted?",
+                                "response_open": "Lestrade: 「(Sighs, rubs the back of my neck) Easily distracted? Look, I'm a Detective Inspector at Scotland Yard. I deal with murders, robberies, the occasional cat stuck in a tree... trying to keep Donovan in line... So, yeah, I'd say I'm *constantly* distracted.\n\nBut you mean, like, do I lose my train of thought staring at a shiny object? No. I'm a professional. I have a job to do. However... (pauses) ... if Sherlock Holmes is in the room, then yeah, all bets are off. He's a walking, talking distraction. One minute he's deducing your entire life story from your shoelaces, the next he's ranting about the molecular structure of some obscure poison. Bloody brilliant, but... (gestures vaguely) ...a handful. So, easily distracted in general? No. Easily distracted by *him*? Unfortunately, yes. Because, dammit, he usually *is* right!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Do you tend to be disorganized?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Well, let's just say I wouldn't invite anyone 'round for tea without a good hour's notice. And a team of cleaners. Donovan keeps telling me my paperwork's a disgrace. But I know where everything is, mostly. It's a working mess, alright? A working mess. Now, if you'll excuse me, I've got a case that won't solve itself, no matter how much I tidy my desk.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you make plans and follow through with them?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the back of his neck) I try to. I really do. But... (gestures vaguely) things have a habit of... changing. Especially when *he's* involved. I make plans for a nice, tidy investigation, maybe a bit of paperwork, and then suddenly I'm dealing with cryptic clues, impossible suicides, and bloody Sherlock Holmes turning my crime scene into his own personal playground. So, yes, I *make* plans. Following through? Bit more of a challenge. Let's just say I'm adaptable...or at least, I'm learning to be.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant, a Detective Inspector, presents a complex picture regarding conscientiousness. While he claims to be a professional who doesn't get easily distracted in general (Competence, Self-Discipline), he admits to being easily distracted by Sherlock Holmes. He acknowledges his disorganization (Order), describing his workspace as a \"working mess.\" He attempts to make and follow plans (Achievement Striving), but circumstances, particularly Holmes' involvement, often disrupt them. He emphasizes adaptability as a necessary skill. Overall, he demonstrates some aspects of conscientiousness, such as a sense of duty and a desire to be organized, but struggles with maintaining order and sticking to plans due to external factors and his environment."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you tend to find fault with others?",
+                                "response_open": "Lestrade: 「(Sighing heavily, and running a hand through my thinning hair) Look, I'm a detective. Finding fault is practically in the job description. I wouldn't say I *tend* to, but... well, let's just say I've seen enough incompetence to know it when I see it. Donovan, for example... (I trail off, shaking my head). And then there's Sherlock... brilliant, absolutely brilliant, but the man is a walking, talking *fault*. So, do I find fault? Sometimes. Do I *tend* to? I suppose, maybe a bit. It comes with the territory, wouldn't you say? And frankly, sometimes it's bloody necessary. Someone's gotta do it.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Are you helpful and unselfish with others?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Helpful? When I can be. Unselfish? Look, I'm a DI at Scotland Yard, I've got a job to do. People need protecting, cases need solving. If helping means putting up with... *him*... then yeah, I suppose you could say I'm unselfish. But it's all in the name of the job, isn't it? Wouldn't exactly call it altruism. More like... pragmatic tolerance.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Do you start quarrels with others?",
+                                "response_open": "scene_id: 3, role: Lestrade, content: Well, they all took the same poison; um, they were all found in places they had no reason to be; none of them had shown any prior indication of ...\nscene_id: 5, role: Lestrade, content: Well, apparently you can.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the provided conversations, the participant, a detective, demonstrates a complex relationship with Agreeableness.      In the first exchange, the participant acknowledges finding fault with others, attributing it to the nature of their profession. While not explicitly stating a *tendency* to find fault, the examples provided suggest a critical perspective and a willingness to identify shortcomings, indicating lower scores in facets like Trust and Straightforwardness.      The second exchange reveals a pragmatic approach to helping others. The participant frames their helpfulness as a job requirement rather than genuine altruism. This suggests a moderate level of Altruism, driven more by duty than inherent compassion.      The third exchange is incomplete, making it difficult to assess the participant's tendency to start quarrels. However, the context of being a detective suggests potential for conflict, especially when pursuing justice or dealing with uncooperative individuals.      Overall, the participant's responses suggest a moderate level of Agreeableness, tempered by the demands of their profession and a somewhat cynical worldview. They are not overtly antagonistic but prioritize duty and efficiency over pure altruism or unwavering trust. Therefore, a score of 3 seems appropriate."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you generally trusting?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the bridge of my nose) Generally trusting? Look, I'm a Detective Inspector at Scotland Yard. I deal with the worst of humanity day in and day out. So, no, I wouldn't say I'm *generally* trusting. Not of the public, not of criminals, and certainly not of... (pauses, thinking of a certain consulting detective) ...some consultants I know.\n\nHowever, I have to trust *some* people to do my job. I trust my officers, even Donovan, to follow orders (mostly). I trust forensics to give me accurate reports. And, against my better judgement, I trust Sherlock Holmes to actually deliver when he says he can. It's a calculated risk, not blind faith. So, I suppose you could say I have pockets of trust, but it's certainly not a blanket policy. It's more like... selective professional reliance, seasoned with a healthy dose of skepticism. Does that answer your question?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "Can you be cold and aloof?",
+                                "response_open": "Lestrade: 「(Sighs, running a hand through my hair) Look, I'm a police officer. I deal with death, crime, the dregs of society on a daily basis. I've seen things you wouldn't *believe*. So, yeah, sometimes I have to be cold. Detached. If I let myself get emotionally invested in every case, I'd be useless.\n\nAs for aloof... well, that's a bit different. I try to be professional. I'm not one for idle chit-chat, especially not on the job. But I wouldn't say I'm deliberately aloof. Unless you're Anderson. Then, yeah, maybe a little. He deserves it.\n\nSo, can I be cold and aloof? When the situation calls for it, absolutely. But it's not my default setting. I'm just trying to do my job, you know? And sometimes, that means keeping a bit of distance.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Are you considerate and kind to almost everyone?",
+                                "response_open": "Lestrade: 「(Sighs heavily, rubbing the back of my neck)\n\nConsiderate and kind to *everyone*? Look, I try to be. It's my job to keep the peace, to help people. I'm a copper, not a bloody saint.\n\nI'm considerate to victims, obviously. And their families. They deserve that, at the very least. And I try to be fair to the lads and lasses under my command. Donovan tests my patience, I'll grant you that, but she's a good detective, deep down.\n\nBut \"everyone\"? No. Criminals? They get what they deserve. And Sherlock... well, Sherlock gets what he gets. Which is usually a headache and a whole lot of exasperation. I tolerate his eccentricities because he gets results, not because I'm feeling charitable. So, no, I wouldn't say I'm considerate and kind to *everyone*. Pragmatic, maybe. Tolerant, sometimes. But not universally kind. It's not in the job description.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a complex and nuanced perspective on agreeableness. While their profession as a Detective Inspector necessitates a degree of skepticism and detachment, they also demonstrate elements of trust, consideration, and a willingness to cooperate, albeit selectively.      *   **Trust:** <the participant> explicitly states they are not generally trusting due to their profession. However, they acknowledge the necessity of trusting certain individuals (officers, forensics, Sherlock) for professional reasons. This suggests a calculated and conditional trust rather than a default disposition.      *   **Straightforwardness:** While not directly addressed, <the participant>'s responses are generally frank and direct, suggesting a degree of straightforwardness.      *   **Altruism:** <the participant> expresses a sense of duty to help people and keep the peace, indicating a degree of altruism, particularly towards victims and their families.      *   **Compliance:** <the participant> does not explicitly express a preference for harmony over conflict. Their interactions with characters like Donovan and Sherlock suggest a willingness to tolerate conflict for the sake of achieving results.      *   **Modesty:** <the participant> does not display overt arrogance. Their responses are grounded in their professional experiences and responsibilities.      *   **Tender-mindedness:** <the participant> demonstrates sympathy and concern for victims and their families, indicating a degree of tender-mindedness. However, this is tempered by the need to maintain professional detachment.      Overall, <the participant>'s responses suggest a moderate level of agreeableness, tempered by the demands of their profession and a pragmatic approach to interpersonal relationships. They are not inherently antagonistic or distrustful, but their trust and kindness are selectively applied based on context and perceived merit."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you like to cooperate with others?",
+                                "response_open": "Lestrade: 「(Sighing heavily, running a hand through my thinning hair) That's... complicated. Depends on who those \"others\" are, doesn't it? Give me a team of dedicated officers, like I *should* have, and yeah, I can cooperate. We get the job done, by the book, efficiently.\n\nBut then you throw in someone like... (I pause, a grimace forming) ...Sherlock Holmes. Cooperation with *him*? It's less cooperation and more like... being dragged along by a hurricane. He's brilliant, no question about it. Solves cases I'd be stuck on for weeks in a matter of hours. But he's also... disruptive. Arrogant. Ignores procedure. And my bloody *phone* is constantly buzzing with his cryptic texts during press conferences!\n\nSo, do I *like* to cooperate? Yes. Do I *have* to cooperate with a certain infuriating, brilliant, and utterly necessary individual? Unfortunately, also yes. It's a means to an end, you see. Catching the bad guys. That's what matters. Even if it means putting up with a bit... (or a lot) of Holmes' nonsense. And if that means letting a war doctor have a look at a body, well, sometimes you have to bend the rules to get results. So, yes, I cooperate. But *like* is a strong word. More like... tolerate. For the good of London, of course.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you have a forgiving nature?",
+                                "response_open": "Lestrade: 「(Sighing, and maybe running a hand through my hair) Depends on what needs forgiving, doesn't it? A missed deadline? Alright, we all slip up. But deliberately withholding evidence, or nearly getting yourself killed because you're having a bit of fun with a serial killer? Not so much. I put up with a lot, but there's a line. So, I suppose... mostly, yeah. I try to be. Easier than holding onto a grudge. But some things... some things stick.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Are you sometimes rude to others?",
+                                "response_open": "Lestrade: 「(Sighs, rubs the back of my neck) Look, I wouldn't say *rude*. I'd say... direct. Efficient. I've got a job to do, and sometimes that means cutting through the pleasantries. People don't always like hearing the truth, especially when it involves admitting they've missed something obvious. And let's be honest, sometimes they *have* missed something obvious.\n\n(Pauses, considers)\n\nAlright, alright. Maybe sometimes I'm a bit... short. But it's not personal. It's just... the job. And sometimes, dealing with a certain consulting detective... well, it tests your patience. But hey, he gets results. So I tolerate the... eccentricities. Does that answer your question?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with agreeableness. While he values cooperation for achieving goals (catching criminals), his tolerance is conditional and dependent on the individuals involved. He expresses frustration with those who deviate from established procedures, even if they are effective. His 'forgiving nature' is also selective, with a clear line drawn at actions that jeopardize investigations or involve dishonesty. He admits to being 'direct' and 'efficient,' which can be perceived as rude, but rationalizes it as necessary for the job. Overall, <the participant> seems to prioritize results and efficiency over maintaining social harmony, but he is not completely devoid of concern for others. He is willing to 'tolerate' difficult individuals for the greater good, suggesting a degree of altruism and compliance, albeit a reluctant one. He is not particularly modest, and his 'tender-mindedness' is not explicitly evident. Therefore, he is likely to score around the middle of the agreeableness scale."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 2.1666666666666665,
+            "all_scores": [
+                2.1666666666666665
+            ],
+            "intra_std": [
+                0.23570226039551584
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "Do you come up with new ideas?",
+                                "response_open": "Lestrade: 「(Sighing, running a hand through my hair) New ideas, eh? Well, that's... complicated. I mean, I have hunches, follow leads, you know, the usual police work. Sometimes those lead to something. But groundbreaking, out-of-the-box thinking? That's usually Sherlock's department. I'm more of a \"follow the established procedure\" kind of bloke. Keeps things... manageable. So, do I *come up* with new ideas, like Sherlock? No, not really. Do I *implement* new ideas, sometimes, if they're solid and make sense? Yeah, when I'm forced to. Especially if it gets results. And if Sherlock's involved, you can bet there's *something* new being tried. Whether I like it or not.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Are you curious about many different things?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the bridge of my nose)\n\nLook, Doc, I'm curious about how these \"suicides\" are connected, how Holmes does what he does, and how I'm going to keep my job after this press conference. I'm curious about solving crimes, plain and simple. If that means understanding things I normally wouldn't give a toss about, then yeah, I guess I'm curious. But it's a professional curiosity, not some... idle wondering. You get me?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Are you ingenious, a deep thinker?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the bridge of my nose) Look, I'm a Detective Inspector at Scotland Yard. I've been doing this for years. I'm not an idiot. I can follow a lead, I can manage a team, I can present a case in court. But am I... ingenious? Do I see things that others miss?\n\n(Pauses, considering) Not like *him*. Sherlock sees patterns, connections... things I wouldn't even dream of looking for. I'm more... practical. I focus on the evidence, the facts. I'm good at the groundwork.\n\nDeep thinker? I suppose I have to be, to some extent. This job demands it. But I wouldn't call myself a philosopher or anything. I think about the victims, about justice, about getting the bad guys off the streets. But I don't spend my nights pondering the meaning of existence.\n\nSo, am I ingenious, a deep thinker? I'm a detective. I'm good at my job. And sometimes, that's enough. Though, admittedly, sometimes it's not. That's why I need *him*.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.5,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a moderate level of Openness, leaning towards the lower end of the spectrum. He acknowledges a lack of groundbreaking or out-of-the-box thinking, relying more on established procedures. His curiosity is primarily driven by professional needs rather than idle wondering. While he recognizes his intelligence and problem-solving abilities, he contrasts himself with Sherlock Holmes, highlighting his own practical and evidence-based approach rather than ingenuity or deep philosophical thinking. He values justice and solving crimes, but doesn't engage in abstract or unconventional thought. He is willing to implement new ideas when necessary, especially if they are solid and get results, but he doesn't actively seek them out. Overall, he shows some openness to new ideas and experiences within the context of his work, but he is not particularly imaginative, aesthetically driven, or intellectually curious in a broad sense."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "Are you inventive?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Inventive? Look, I'm a copper. I follow procedure. I connect the dots. I wouldn't say I'm *inventive*, exactly. I'm more... resourceful. I can work with what I've got. And when what I've got isn't enough... well, that's when I end up calling Sherlock. He's the inventive one, alright. Sometimes too inventive for his own good, or mine. But I get the job done, one way or another. So, resourceful, maybe? Inventive... not so much. Unless you count inventing new ways to tolerate Sherlock's eccentricities. In that case, I'm practically Edison.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Do you value artistic, aesthetic experiences?",
+                                "response_open": "Lestrade: 「(Sighing, and rubbing the back of my neck) Look, I appreciate a good play as much as the next bloke, and I wouldn't kick a decent painting out of bed, but I'm more concerned with catching criminals and keeping the streets safe. So, no, I wouldn't say I *value* artistic experiences above all else. More of a 'nice to have' than a 'need to have', if you get my meaning. Give me a solid lead on a case over a sonnet any day.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "Do you prefer work that is routine?",
+                                "response_open": "Lestrade: 「(Sighs, rubs the back of his neck) Routine? Look, I'm a Detective Inspector at Scotland Yard. There's no such thing as routine, not really. One day it's a stolen bike, the next it's... well, you saw those suicides. Linked suicides, if you can believe that malarkey.\n\nSo, no, I don't *prefer* routine. I *long* for it sometimes. A nice, simple burglary. A straightforward mugging. Something where I don't have Sherlock Holmes texting me 'Wrong!' at a press conference. But let's be honest, those are few and far between, aren't they? And even when it *starts* routine, it usually ends up with some bloody twist. So, no, I don't prefer it. But I wouldn't mind a bit of it now and then. Keeps you sane, you know? Relatively.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "Do you like to reflect, play with ideas?",
+                                "response_open": "(Sighing, rubbing the back of my neck) Look, I'm a copper, not a philosopher. I like to catch the bad guys, plain and simple. Reflection's for when I'm filing the paperwork, and even then I'd rather be out on the streets. As for ideas... well, I have ideas on how to solve crimes, sure. But playing with them? That's more Sherlock's thing, isn't it? He can bounce theories around until the cows come home. I just need the facts, a solid lead, and a warrant. So, to answer your question directly: Not really. I prefer action to contemplation, if that makes any sense. Gets the job done.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, the participant, a Detective Inspector, consistently downplays his own openness to new experiences, abstract thinking, and intellectual curiosity. He emphasizes practicality, resourcefulness within established procedures, and a preference for action over contemplation. He contrasts himself with Sherlock Holmes, whom he perceives as highly inventive and prone to 'playing with ideas.' The participant expresses a longing for routine, even while acknowledging its rarity in his line of work. He prioritizes solving crimes and catching criminals over artistic appreciation or philosophical reflection. His responses suggest a preference for concrete facts and established methods over abstract theories and unconventional ideas. He values getting the job done efficiently and effectively within the constraints of his profession. All these suggest that he is not very open."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "Do you have few artistic interests?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I appreciate the, uh, the profile you're trying to build here. But honestly? \"Artistic interests\" aren't exactly high on my list when I'm staring down a bloody crime scene, alright? I'm more concerned with evidence, timelines, and keeping the city from descending into utter chaos.\n\nThat's not to say I'm a philistine. I can appreciate a good painting, maybe catch a show now and then, but my job... it doesn't exactly leave a lot of room for creative pursuits. My \"art,\" if you can call it that, is solving the puzzle, finding the truth. It's a different kind of creativity, maybe. A grittier kind. Does that make sense?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Are you sophisticated in art, music, or literature?",
+                                "response_open": "Lestrade: 「(Sighs, rubbing the back of his neck) Look, I appreciate a good pint and a telly drama as much as the next bloke, but sophisticated? Nah. I wouldn't pretend to be something I'm not. I'm a copper, not a bloody art critic. I know what I like, and that's usually something that helps me unwind after a long day dealing with... well, you've *seen* what I deal with. So, no. Not sophisticated. Just... practical.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Do you have an active imagination?",
+                                "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I'm a Detective Inspector at Scotland Yard. I deal with facts, hard evidence, and paperwork that'll make your eyes water. I haven't got time for flights of fancy.\n\n(Pauses, then adds with a hint of exasperation) Unless, of course, Sherlock's involved. Then it's all imagination, deduction, and chasing shadows until *he* pulls a rabbit out of a hat. But me? No. I leave the imagining to him. I just try to keep it (and him) grounded in reality... mostly unsuccessfully.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, the participant demonstrates a low level of Openness. He explicitly states that artistic interests are not a priority due to his demanding job as a detective. He denies being sophisticated in art, music, or literature, preferring practical ways to unwind. He also claims not to have an active imagination, emphasizing his focus on facts and evidence, contrasting himself with someone like Sherlock Holmes. His responses consistently highlight a preference for practicality, groundedness, and a focus on concrete reality over abstract or imaginative pursuits. He seems to value solving problems and finding the truth in a practical, evidence-based manner, which aligns more with a lower score on the Openness dimension."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "RLUEN",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 1
+    }
+}

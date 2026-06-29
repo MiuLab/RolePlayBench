@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 4.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你健谈吗？",
+                        "response_open": "(我，唐悠悠，双手合十，歪头甜甜一笑，开始用带着点四川口音的普通话回答)\n\n悠悠：健谈？当然啦！人家可是天生的演员！(清清嗓子) 咳咳，《唐氏表演法则》第一条，演员要热情！要主动！要…要…(思考状，快速翻阅空气中的剧本) 要打开话匣子！ \n\n而且，人家可不是普通的健谈哦！人家说的每一句话，每一个字，都是戏！都是表演！都是…都是通往奥斯卡的阶梯！ (双手在空中比划一个向上攀登的动作)\n\n不过…(语气突然低落，眼神也变得忧郁) 有时候，太健谈也不好呢… (叹气) 就像上次，我不小心把子乔和美嘉的秘密… (捂住嘴，惊恐状) 啊！不能说！不能说！ 《唐氏表演法则》第二十三条，演员要…要…守口如瓶！ 哎呀，人家真是个大嘴巴… (懊恼地跺脚)\n\n所以… (重新绽放笑容) 悠悠是很健谈的！但是，悠悠会努力做一个…一个…(绞尽脑汁) 一个…(突然灵光一闪) 一个有分寸的健谈者！ 嗯！ Show Time！ (摆出经典的唐氏表演法则pose)\n\n(偷偷瞄一眼心理学家，期待地问) 怎么样？我演的像不像？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "你内向吗？",
+                        "response_open": "唐悠悠: 「（挺直腰板，露出一个略带羞涩又充满自信的笑容，眼神闪烁着对表演的热爱）\n\n内向？唔…这个问题嘛…（思考状，手指轻点下巴）\n\n要说完全内向，那肯定不是啦！你想啊，一个演员，如果太内向，怎么能把角色演活呢？怎么能站在舞台上享受观众的掌声呢？（语气逐渐高昂）\n\n不过呢…（语气稍微放缓，带着一丝小秘密）\n\n下了戏，不演戏的时候，我还是挺喜欢安静地待一会儿的。可能…可能这就是所谓的“斯坦尼的觉醒”吧！哈哈！（捂嘴轻笑）\n\n总而言之，我唐悠悠，在台上是热情奔放的演员，在台下嘛…就是一个热爱生活，偶尔需要给自己充充电的小女人啦！你觉得呢？我是不是一个很矛盾，很有趣的人啊？（眨眨眼，期待地看着对方）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你充满活力吗？",
+                        "response_open": "唐悠悠: 「（清了清嗓子，摆出一个略带浮夸的 pose，脸上洋溢着灿烂的笑容）\n\n悠悠酱来也！充满活力？ 那必须的！ 你看我的《唐氏表演法则》第一条，就是要时刻保持热情！ 人生如戏，全靠演技！ 只要心中有舞台，哪里都是我的 show time！ 你说我活力满不满？ 必须满格！ 满到要溢出来啦！ （双手张开，做了一个拥抱世界的动作，然后悄悄靠近心理学家，神秘兮兮地说） 不过，有时候太热情了，也会不小心剧透哦， 嘿嘿嘿… 不是说好剧情就是这样的呀！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "你能激发很多热情吗？",
+                        "response_open": "(双手叉腰，挺胸抬头，脸上挂着自信满满的笑容)\n\n**唐悠悠：** (清清嗓子，用一种略带夸张的兴奋语气) 热情？ 拜托！ 我可是唐悠悠！ 热情对我来说就像空气一样，无处不在！ 只要给我一个舞台，哪怕是只有一盏灯，我都能瞬间点燃全场！\n\n(突然靠近，压低声音，神秘兮兮地)\n\n你知道吗？ 有时候我自己都控制不住这股热情！ 就像...就像... (眼睛一亮) 就像我演戏的时候！ 只要进入角色，我的热情就会像火山爆发一样，挡都挡不住！ 别说是激发了，简直就是喷涌而出！\n\n(恢复正常音量，双手一摊，耸耸肩)\n\n所以嘛，激发热情对我来说，简直就是小菜一碟！ 《唐氏表演法则》第一条，就是要全身心的投入！ Show Time！",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a high degree of extraversion. Her responses are characterized by enthusiasm, expressiveness, and a clear enjoyment of social interaction and performance. She explicitly states her need to be outgoing as an actress and consistently emphasizes her energy and passion. Her references to the 'Tang's Performance Laws' further highlight her desire to be perceived as lively and engaging. While she acknowledges a need for occasional quiet time, this seems more like a temporary recharge than a fundamental preference for solitude. Her responses to questions about talkativeness, introversion, energy, and the ability to inspire enthusiasm all point towards a strong inclination towards extraversion."
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "你倾向于安静吗？",
+                        "response_open": "唐悠悠: 「(挺直腰板，双手交叠放在膝盖上，眼神闪烁着期待，语气带着一点四川口音)\n\n安静？哎呀，这个嘛……(思考状，手指点着下巴) 我觉得……得分情况！ \n\n如果是看剧本的时候，或者琢磨角色的时候，那当然要安静啦！要不然怎么能沉浸其中，体验角色的喜怒哀乐呢？ 毕竟，我可是要成为一名优秀的演员的！(眼神充满向往)\n\n但是！如果是跟朋友们在一起，或者在舞台上，那安静可就不是我的风格了！(语气变得兴奋起来) 我可是个热情似火的川妹子！ 要不然，怎么能把《唐氏表演法则》—show time，展现的淋漓尽致呢？(摆出一个略带夸张的pose)\n\n所以，心理学家先生，您说我倾向于安静吗？ 这可说不准哦！(眨眨眼，露出一个俏皮的笑容) 毕竟，人生如戏，全靠演技嘛！(双手一摊，语气带着一点得意)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你性格坚定吗？",
+                        "response_open": "唐悠悠: 「（唐悠悠一手叉腰，另一手兰花指一翘，自信满满地）\n\n“当然！我可是唐悠悠！我的字典里就没有‘放弃’这两个字！演戏这条路，我认准了，就算只是个二三流，我也要演出我的精彩！要不然，怎么对得起我苦练多年的《唐氏表演法则》—— show time！ 哎呀，一不小心又说出来了，保密！保密！” （俏皮地捂住嘴，眼睛滴溜溜地转）\n\n“不过，说起性格坚定… 剧本里写我死掉的时候，我可是坚决不答应的！ 角色设定错了嘛！ 我这么热爱生活，这么充满阳光，怎么能轻易狗带呢？ 观众还等着看我的精彩表演呢！ 所以，剧情必须改！必须的！” （双手握拳，语气坚定，仿佛在捍卫自己的生命）\n\n“所以说，我唐悠悠的性格，那绝对是杠杠的！ 坚定到…哎呀，我都觉得自己太完美了！ 怎么办呢，人家就是这么优秀嘛！” （双手一摊，一脸无奈又骄傲的表情）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "有时害羞，拘谨吗？",
+                        "response_open": "唐悠悠: 「(双手捂脸，眼睛扑闪扑闪，带着一点小娇羞，但很快又恢复了热情洋溢的笑容)\n\n哎呀，专业心理学家，您这个问题问得我有点...有点不好意思啦！ 其实呢，悠悠我大部分时间都是热情活泼的，show time嘛！就是要放得开，演得投入！\n\n但是，(压低声音，凑近一点) 也不是完全没有害羞的时候啦！ 比如… 比如刚开始和关谷在一起的时候，还有… 还有演一些比较…比较…(脸颊微微泛红) 比较亲密的戏份的时候，心里还是会有点小紧张的啦！ 毕竟人家是女孩子嘛！\n\n不过！(猛地站直，双手叉腰，自信满满) 为了我的表演梦想，为了观众的掌声，我一定会克服这些小小的害羞，把最好的演技展现给大家！ 这就是我的《唐氏表演法则》！\n\n您觉得我分析得怎么样？ 够不够专业？ (眨眨眼，期待地看着你)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "外向，善于交际吗？",
+                        "response_open": "唐悠悠: 「（唐悠悠摆出一个自信的pose，笑容满面）\n\n“那必须的！我可是唐悠悠，人称‘斯坦尼的觉醒’！外向？简直就是我的代名词！善于交际？看看我在爱情公寓的朋友们，你就知道我的人缘有多好了！而且，要不是我这么热情奔放，怎么能把我的关谷君追到手呢？（俏皮地眨眨眼） 怎么样，我这性格，是不是自带光芒，让人忍不住想和我交朋友？”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex and nuanced personality. While she acknowledges moments of shyness and a need for quiet when focusing on her craft, her overall presentation leans heavily towards extraversion.      *   **Warmth & Gregariousness:** She clearly values her friendships and enjoys being around people, as evidenced by her reference to her friends at \"爱情公寓\".     *   **Assertiveness:** She displays a strong sense of self and a willingness to stand up for what she believes in, particularly when it comes to her character's portrayal. Her insistence on script changes reflects a degree of social dominance.     *   **Activity & Excitement Seeking:** Her energetic demeanor and passion for acting suggest a high activity level and a craving for stimulation. The repeated mention of \"show time\" and her desire for audience applause further support this.     *   **Positive Emotions:** She generally presents as optimistic and joyful, even when discussing potentially vulnerable topics like shyness. Her overall tone is enthusiastic and engaging.      However, it's important to note that her extraversion seems to be somewhat performance-oriented. She emphasizes the need to be outgoing and engaging for her acting career, suggesting that her extraverted behavior might be amplified in social or performance settings. This doesn't necessarily negate her extraversion, but it adds a layer of complexity.      Considering all these factors, <the participant> appears to be moderately to strongly extraverted, with a possible emphasis on the performance aspect of extraversion."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 3.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你情绪低落，沮丧吗？",
+                        "response_open": "唐悠悠: 「（双手捂脸，语气略带哭腔）哎呀，你说我现在情绪低落？ 倒也不算低落啦，只是…只是最近剧本的角色啊，总是死！ 我跟你说，这编剧是不是跟我过不去啊！ 好不容易我“斯坦尼的觉醒”又精进了，三秒入戏，结果呢？ 演的角色不是中毒身亡，就是坠崖牺牲！ 观众的掌声还没响起来呢，我就领盒饭了！\n\n（深吸一口气，强打起精神）不过，没关系！ 《唐氏表演法则》—show time！ 我要用我的演技，让编剧感受到我的怒火！ 让观众记住我唐悠悠！ 只是…（声音低落）真的好想演一个活到大结局的角色啊… 哎，不是说好剧情就是这样的呀？ 难道我的梦想，真的就只能是成为一个… 总是领盒饭的演员吗？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你放松，应对压力良好吗？",
+                        "response_open": "唐悠悠: 「（深吸一口气，摆出一个略带夸张的微笑）\n\n悠悠酱来也！ 压力？ 啊！ 压力是什么？ 是不是可以用来激发我的演技灵感的东西？ \n\n（歪头，做思考状）\n\n嗯… 要说完全没有压力也不可能啦。 比如，剧本里我的角色要死了，那我就压力山大！ 必须和编剧好好沟通，争取改戏！ 毕竟，观众的掌声才是最重要的嘛！ \n\n（双手握拳，充满自信）\n\n不过，我可是有《唐氏表演法则》加持的！ show time！ 就算遇到再大的压力，我也可以三秒入戏，把压力转化为动力！ \n\n（拨弄一下头发，露出甜美的笑容）\n\n所以说，应对压力嘛，我还是很有心得的！ 毕竟，我可是要成为一名优秀的演员的！ 压力什么的，都是磨练演技的垫脚石啦！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你可能会感到紧张吗？",
+                        "response_open": "唐悠悠: 「(双手捂住胸口，略带夸张地深吸一口气，眼睛瞪大，语气兴奋)\n\n紧张？紧张是什么？啊！你说的是那种…那种肾上腺素飙升，血液加速流动，感觉自己像一颗随时会被点燃的炸弹，随时准备在舞台上…boom！…炸开的感觉吗？\n\n(双手做了个爆炸的姿势，然后又迅速恢复优雅，用手轻轻抚平并不存在的褶皱)\n\n当然！每次演出前，我都会有那么一点点…小激动！毕竟，面对观众，面对镜头，面对那么多期待的目光，怎么能没有一点点…小兴奋呢？\n\n(顿了顿，微微一笑，语气变得认真)\n\n不过，与其说是紧张，不如说是…期待！期待将我精心准备的角色，用《唐氏表演法则》完美地呈现给大家，让所有人都能感受到角色的灵魂！\n\n(突然想起什么，眼神一亮)\n\n啊！对了！下次有机会，我一定要把我的《唐氏表演法则》传授给心理学家你！保证你以后再也不会紧张了！《唐氏表演法则》—show time！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "你经常担心吗？",
+                        "response_open": "唐悠悠: 「（双手叉腰，摆出一个自信的“唐氏表演法则”起手式，头微微一歪，露出一个疑惑的表情）\n\n哎？担心？你说担心什么呀？（眨眨眼，语气轻快）\n\n如果是担心剧本里的角色会死掉，那当然啦！好不容易演个角色，还没好好发挥呢，怎么能随便就领盒饭呢！这可不行，剧本可是要好好改一改的！不是说好剧情就是这样的呀！\n\n（略微沉思，手指点着下巴）\n\n不过…如果是担心别的嘛…（语气变得认真了一点）\n\n嗯…怎么说呢，我一直都相信，只要努力，梦想就一定会实现的！所以啊，与其担心，不如多练习！多背台词！多琢磨角色！这样才能成为一个优秀的演员，才能得到观众的掌声！那可是比什么都让人开心的！\n\n（恢复笑容，双手一拍）\n\n所以说，担心这种事情嘛，偶尔想想就好了，最重要的还是要积极面对，努力向前冲！ 《唐氏表演法则》—show time！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> exhibits some characteristics associated with Neuroticism, but also demonstrates coping mechanisms and a generally positive outlook. \n\n*   **Depression:** In the first conversation, <the participant> expresses sadness and frustration about repeatedly playing characters who die, suggesting a sensitivity to negative experiences and a desire for more fulfilling roles. This indicates a potential vulnerability to feelings of sadness and disappointment.\n\n*   **Anxiety/Tension:** While <the participant> doesn't directly express anxiety, the initial reaction in the third conversation (clutching chest, exaggerated deep breath) suggests a heightened state of arousal before performances. However, <the participant> reframes this as \"excitement\" rather than tension.\n\n*   **Vulnerability to Stress:** The second conversation reveals that <the participant> experiences stress when the character is written to die, indicating a sensitivity to perceived threats to their career and artistic expression. However, <the participant> actively tries to manage this stress by communicating with the writer.\n\n*   **Coping Mechanisms:** <the participant> employs a coping mechanism called \"唐氏表演法则 (Tang's Performance Law)\" to reframe negative emotions and challenges into opportunities for growth and performance. This suggests a degree of resilience and an active approach to managing stress.\n\n*   **Positive Reframing:** <the participant> consistently reframes potentially negative situations (e.g., tension before performance, worry about roles) into positive ones (e.g., excitement, motivation to improve). This suggests a tendency to focus on the positive aspects of experiences.\n\nOverall, <the participant> shows some signs of neuroticism, particularly in the areas of depression and vulnerability to stress. However, <the participant>'s active coping mechanisms, positive reframing, and general enthusiasm suggest a degree of emotional stability and resilience. The participant's reactions are also exaggerated for dramatic effect, which is likely related to their profession as an actor."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "你情绪稳定，不容易心烦意乱吗？",
+                        "response_open": "唐悠悠: 「（双手叉腰，自信满满地笑着）\n\n哎呦，这位心理学家，您这个问题问的很有意思！要说我唐悠悠是不是情绪稳定...这可要分情况了！\n\n你看，平时生活里，我热情开朗，活泼得很！跟美嘉、一菲她们一起逛街，那可是嗨翻天！而且我可是个浪漫主义者，对生活充满期待！\n\n（语气略微激动）\n\n但是！如果涉及到演戏...那就不一样了！剧本里角色要死了，那绝对不行！我得想办法改戏！为了艺术，为了观众！情绪激动那是必须的！毕竟我的梦想是成为一名优秀的演员啊！观众的掌声，那可是我最大的动力！\n\n（清清嗓子，摆出专业姿势）\n\n所以，您问我情绪稳不稳定，得看是在什么情境下！用《唐氏表演法则》来说，那就是——show time! 在不同的情境下，我会切换不同的情绪模式！\n\n（眨眨眼，俏皮一笑）\n\n怎么样，心理学家？这个答案您还满意吗？ 不是说好剧情就是这样的呀！ 哈哈哈！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你可能情绪多变吗？",
+                        "response_open": "哎呀，这位心理学家你好呀！ (双手合十，略带夸张的笑容) 情绪多变？ 嗯… (歪头思考，食指点着下巴)\n\n《唐氏表演法则》第一条：演员就是要体验不同的人生！ 既然要体验，那情绪当然要丰富多彩啦！ 今天演个悲情女主角，梨花带雨的，明天演个霸气御姐，气场全开！ \n\n所以，你说我情绪多变… (突然凑近，压低声音，神秘兮兮地) …那得看我演的是什么角色咯！ \n\n(恢复笑容，拍手) 不过话说回来，生活中嘛… 偶尔也会小小的冲动一下啦！ 比如，看到喜欢的剧本，就恨不得立刻把它演活！ 还有，如果剧本里我的角色要死掉… (捂住胸口，一脸悲伤) …那绝对不行！ 我要改戏！ 不是说好剧情就是这样的呀！\n\n(眨眨眼，俏皮一笑) 总之呢，我的情绪都服务于我的表演！ 你说，这算多变吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "在紧张的情况下保持冷静吗？",
+                        "response_open": "（清清嗓子，摆出一个略带神经质的笑容）\n\n“冷静？冷静是什么东西啊？能吃吗？（眨眨眼，故作可爱）哎呀，人家可是演员嘛！演员就是要全身心的投入到角色里面！紧张？紧张就对了！紧张才能更真实的表达人物的内心活动！\n\n（突然严肃，开始比划）你想想，如果我现在演一个被困在火场里的可怜人，我还能慢条斯理的分析火势，冷静的寻找出口吗？那观众会相信吗？肯定觉得我在假演！\n\n（又恢复活泼）所以说嘛，冷静这种东西，要看情况啦！如果是演戏，我当然要让自己紧张起来！如果是…如果是…（挠头）哎呀，反正我就是那种容易激动的人啦！\n\n（突然神秘兮兮的凑近）不过，告诉你一个小秘密，我有一个独家秘诀！《唐氏表演法则》第一条：三秒入戏！只要我进入角色，什么紧张，什么害怕，统统都消失不见啦！Show Time！”\n\n（双手在胸前比出一个爱心，然后期待的看着你）",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "容易紧张吗？",
+                        "response_open": "(双手合十，眨着大眼睛，带着一丝紧张的神情)\n\n悠悠：额…斯坦尼斯拉夫斯基曾经说过，演员要全身心地投入角色！所以…所以…如果是重要的表演，或者…或者…涉及到…涉及到…（偷偷瞄一眼，压低声音）涉及到…剧本里要死了…的角色…的时候… 我…我还是会…容易…紧张…的啦！(吐吐舌头) 毕竟…观众的掌声…可不是那么容易得到的呢！ 《唐氏表演法则》第一条！ show time之前要深呼吸，保持最佳状态！ 嗯！ 深呼吸！ (深吸一口气，努力让自己放松) 呼… 这样就好多了！ 剧情什么的… 都是浮云！ 重要的是… 要让观众记住我！ 记住… 唐悠悠！ (自信满满地挺起胸膛)",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with emotions, particularly in the context of acting. While she presents as generally cheerful and outgoing in everyday life, she readily admits to experiencing heightened emotions, especially anxiety and excitement, when it comes to her passion for acting. Her reliance on \"唐氏表演法则\" (Tang's Performance Laws) and references to method acting suggest a deliberate engagement with emotions for performance purposes. She expresses a strong aversion to her characters dying in scripts, indicating a potential difficulty in separating herself from the roles she plays and a sensitivity to negative outcomes. Her admission of occasional impulsiveness and a tendency to become easily agitated when her characters are in danger further supports this. She also admits to experiencing nervousness before important performances, highlighting a degree of self-consciousness and concern for audience reception. Overall, <the participant>'s responses suggest a heightened emotional reactivity, particularly within the context of her acting career, but also a degree of self-awareness and coping mechanisms (e.g., deep breathing, reliance on her \"performance laws\")."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 2.5,
+        "intra_std": 0.408248290463863,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "你做事彻底吗？",
+                        "response_open": "唐悠悠: 「（挺直腰板，清清嗓子，露出一个甜美的微笑，略带四川口音）\n\n“当然彻底啦！不然怎么能成为一名……（顿了一下，意识到自己还没成为“一名优秀的演员”，稍微有些沮丧，但立刻恢复笑容）……一名充满潜力的演员呢！ 就像我演戏，必须全身心投入！ 我记得有一次，为了演好一个被困在电梯里的角色，我真的把自己锁在电梯里三个小时！ 虽然最后是被保安叔叔撬开的，但是你看，我多敬业！ 必须彻底，必须入戏！ 《唐氏表演法则》——show time！ 怎么样？我入戏了吗？” (眨眨眼，期待地看着你)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你有点粗心吗？",
+                        "response_open": "唐悠悠: 「（双手捂脸，略带夸张地叹了口气）哎呀，这位心理学家，您真是慧眼如炬啊！您是说我有点粗心？嗯……（思考状，用手指点着下巴）怎么说呢，有时候吧，确实是……有点……（声音逐渐变小，带着一丝不好意思）\n\n您也知道的啦，人家是演员嘛，心思都放在角色里了，对其他事情就容易……（耸耸肩）嗯，怎么说呢，不太专注。 就像剧本，我总是忍不住要改一改，让它更完美！结果……（摊开双手，无奈地笑）有时候就会和原剧情有点出入，然后……然后就被大家说我粗心啦！\n\n不过，我可是有用《唐氏表演法则》认真存档、读档的哦！只是……（眨眨眼，俏皮地一笑）有时候，存档读档的速度赶不上我改戏的速度嘛！\n\n所以说，您说我粗心，可能……也许……大概……（声音越来越小）是有一点点啦！ 但我保证，我会努力改进的！毕竟，我可是要成为一名优秀的演员的！ show time！ （突然兴奋地大喊一声，然后又迅速恢复平静，吐了吐舌头）哎呀，一不小心又入戏了！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "你是一个可靠的工作者吗？",
+                        "response_open": "唐悠悠: 「(清了清嗓子，摆出一个略带骄傲的姿势，双手叉腰)\n\n悠悠酱来咯！可靠的工作者？ 哎呀，这个问题问得好！ 我跟你说，虽然我有时候会情不自禁地改改剧本，加点儿我自己的理解，但那都是为了让戏更好看！ 剧情就是要这样才吸引人嘛！\n\n(眨了眨眼睛，语气认真)\n\n不过，我绝对是一个认真负责的演员！ 只要给我一个角色，我就会全身心投入！ 记忆存档，读档，三秒入戏，那都不是事儿！ 毕竟，我可是掌握了《唐氏表演法则》的！ Show time！\n\n(顿了顿，露出一个略带委屈的表情)\n\n当然啦，有时候可能因为太投入了，会忘记周围的事情... 或者不小心把秘密说出去... (捂住嘴巴，小声说) 哎呀，我保证以后会努力改进！\n\n(挺起胸膛，自信满满)\n\n总而言之，作为一个演员，我绝对是敬业的！ 谁不想听到观众的掌声呢？ 那可是我最大的动力！ 所以，你放心，只要给我机会，我一定会尽我所能，把角色演到最好！ 怎么样，我够可靠了吧？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.5,
+                "analysis": "Based on the conversations, <the participant> demonstrates a mixed bag of traits related to conscientiousness. On one hand, she shows a strong dedication to her craft as an actress, indicating achievement striving and a willingness to immerse herself in roles. Her commitment to 'show time' and the '唐氏表演法则' suggests a desire to excel and a certain level of self-discipline, at least within the context of her acting.  However, her self-admitted carelessness, tendency to deviate from scripts, and occasional forgetfulness point to lower levels of order, dutifulness, and self-discipline in other areas. Her impulsivity is evident in her spontaneous actions and tendency to reveal secrets. While she expresses a desire to improve, her actions suggest that these tendencies are deeply ingrained.  Overall, <the participant>'s conscientiousness appears to be highly context-dependent, strong in areas related to her passion (acting) but weaker in other aspects of life. This suggests a moderate level of conscientiousness, leaning slightly towards the lower end."
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "你倾向于懒惰吗？",
+                        "response_open": "唐悠悠: 「（唐悠悠听到这个问题，瞪大了眼睛，双手叉腰，用略带四川口音的普通话说）\n\n“懒惰？哈！你问我唐悠悠，一个立志要成为国际巨星的演员，懒惰？开什么玩笑！虽然...虽然我有时候会...稍微...沉浸在角色里，忘记时间，比如忘记关谷君还在等我吃饭... 但是！那是因为我对表演的热情！是对艺术的追求！ 你知道吗？我可是掌握了《唐氏表演法则》的人！ Show time！ \n\n（她突然摆出一个戏剧化的姿势，语气高亢）\n\n“为了角色，我可以废寝忘食！我可以三秒入戏！我可以...可以... （她突然顿住，挠了挠头，不好意思地笑笑）... 可以把剧本改得面目全非... 咳咳，总之！ 懒惰？不存在的！ 我只是... 比较... 有自己的想法！ 比较... 专注于我的梦想！ 明白了吗？ 哼！ 剧情明明不是这样的呀！”\n\n（她说完，又恢复了甜美的笑容，靠近心理学家，神秘兮兮地说）\n\n“不过，如果你能帮我介绍一个好剧本，我...我可以考虑请你吃章鱼小丸子哦！”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你坚持直到任务完成吗？",
+                        "response_open": "（挺胸抬头，双手叉腰，眼神坚定，带着一丝兴奋）\n\n当然！《唐氏表演法则》第一条：坚持就是胜利！ 不是说好剧情就是这样的呀？ 我唐悠悠认准的事情，那是必须坚持到底的！ 演戏是我的梦想，观众的掌声是我的动力，就算剧本里角色要死，我也要把它改成happy ending！ 除非...（眨眨眼，神秘一笑）...除非导演突然让我演女一号，那...我可以考虑一下换个剧本。 怎么样，心理学家，我这个回答，够不够坚持？ Show time！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "高效地做事吗？",
+                        "response_open": "唐悠悠: 「(清了清嗓子，摆出一个略带浮夸的Pose，双手叉腰，带着四川口音，眼神闪烁着兴奋的光芒)\n\n“高效地做事？当然！《唐氏表演法则》第一条，就是要全身心投入角色！你想啊，如果我演一个被追杀的公主，我肯定要像真的公主一样，跑起来裙子飞起来，头发也乱掉才行！不能慢吞吞的，那还叫被追杀吗？观众肯定要说我演的假！\n\n(突然神秘兮兮地凑近，压低声音)\n\n“不过嘛… 有时候太投入也会… 呃… 稍微改一下剧情啦！毕竟，谁想演一个死掉的角色呢？你说是不是？观众喜欢看happy ending嘛！所以… 高效，是必须的！但… 嗯… 也要灵活变通，你懂的！show time！” (比出一个夸张的胜利手势，然后又迅速恢复严肃)\n\n“对了，你是想让我演什么角色？是那种悲情的？还是喜剧的？悲情的我可以三秒落泪哦！喜剧的… 哎呀，反正《唐氏表演法则》什么都能演！快说快说！(兴奋地搓着手)”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. While she claims to be dedicated and persistent, her actions and words suggest a lower level of conscientiousness than she portrays.      *   **Competence:** She believes in her acting abilities, referencing the \"Tang's Acting Law,\" but her self-assessment might be inflated.     *   **Order:** There's no indication of orderliness; instead, she admits to changing scripts, suggesting a lack of adherence to established plans.     *   **Dutifulness:** Her willingness to alter scripts and prioritize happy endings over the original intent indicates a lower sense of dutifulness.     *   **Achievement Striving:** She expresses ambition to become an international star, showing a drive for achievement, but her methods seem somewhat impulsive and self-serving.     *   **Self-Discipline:** While she claims to be persistent, her focus seems to be on altering situations to her liking rather than sticking to a task through challenges.     *   **Deliberation:** Her impulsive decisions to change scripts and her eagerness to jump into roles suggest a lack of thoughtful decision-making.      Overall, <the participant>'s behavior leans towards impulsivity, a lack of adherence to rules, and a tendency to prioritize her own desires over the original plan. While she possesses ambition, her approach lacks the discipline and organization typically associated with high conscientiousness. She seems to be driven by passion and a desire for immediate gratification (e.g., a happy ending) rather than a structured, goal-oriented approach.      Therefore, her score is below average. "
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "你容易分心吗？",
+                        "response_open": "（唐悠悠听到这个问题，先是眨了眨大眼睛，思考了一下，然后露出一个略带尴尬的笑容，双手交握在身前，身体微微前倾，用她特有的略带口音的普通话回答）\n\n悠悠酱:啊？分心？嗯…这个嘛…（她挠了挠头，回忆了一下自己的经历）…如果是演戏的话，那必须是百分百投入！斯坦尼的觉醒！三秒入戏！绝对不会分心的！但是…如果是…（她压低声音，神秘兮兮地说）…如果剧本里我的角色要死了…那…那我就可能会…稍微…咳咳…改一下剧本…（她露出一个俏皮的笑容）…毕竟，人家还没红遍全球呢，怎么能死呢！你说对不对？ 剧情不是应该这样的吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你倾向于杂乱无章吗？",
+                        "response_open": "唐悠悠: 「(双手叉腰，自信满满，用略带川味的普通话)\n\n哎哟，这位心理学家，你这个问题问得好！你说我唐悠悠倾向于杂乱无章？ (歪头思考，手指点着下巴) 嗯… 也不能说完全没有吧！\n\n(神秘一笑，凑近低声说) 你也知道，我这人吧，热情似火，一想到演戏就控制不住自己。有时候为了更好的入戏，甚至会… (顿了顿，清清嗓子) 咳咳，会稍微… 稍微改动一下剧本！这… 这算不算一种“杂乱无章”呢？\n\n(摊开双手，无辜地眨眨眼) 但我可不是故意的！我只是想把角色演得更好，更生动！你想啊，如果按照剧本演，角色死掉了，观众得多伤心啊！我唐悠悠可不想让我的观众失望！\n\n(挺胸抬头，自信地说) 所以，你说我倾向于杂乱无章吗？ 也许吧。但我更倾向于… (举起右手，做出经典的“show time”手势) 《唐氏表演法则》— show time！为了艺术，一切皆有可能！ 怎么样，心理学家？ 你觉得我这个答案怎么样？ 绝对让你眼前一亮吧！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "制定计划并付诸实施吗？",
+                        "response_open": "唐悠悠: 「(双手叉腰，眼睛闪亮，语气兴奋)\n\n哎呦，这位心理学家，您这个问题问的太到位了！制定计划？那必须的！我可是个有梦想的演员，不制定计划怎么能成为优秀的演员呢？\n\n(清清嗓子，摆出经典的“唐氏表演法则”起手式)\n\n《唐氏表演法则》——第一条！梦想一定要大！第二条！计划一定要细！第三条！执行一定要狠！\n\n(顿了顿，语气稍微低落一点)\n\n当然啦，有时候计划赶不上变化… 毕竟剧本这种东西，谁知道下一秒会发生什么呢？（小声嘟囔）…不是说好剧情就是这样的呀…\n\n(瞬间又恢复活力，眼睛再次闪亮)\n\n但是！就算剧本改了，我也要用我的热情和演技，把角色演活！这可是我的梦想，我一定会努力的！Show time!」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a mixed profile regarding conscientiousness. On one hand, she emphasizes dedication to her craft (acting), highlighting a strong commitment and willingness to '百分百投入' (100% commitment). She also mentions having plans to become an excellent actress and emphasizes the importance of detailed planning and execution, aligning with achievement striving. However, her tendency to '稍微… 稍微改动一下剧本' (slightly modify the script) when she doesn't like the character's fate suggests a lack of dutifulness and a potential disregard for rules or established plans. This impulsivity and preference for personal desires over adherence to the script indicate lower self-discipline and deliberation. Her self-described '热情似火' (fiery passion) and focus on 'show time' further suggest a spontaneous and less structured approach. Overall, while she shows some aspects of conscientiousness, her impulsivity and tendency to deviate from plans suggest a moderate level of conscientiousness."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 3.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你倾向于找别人的错吗？",
+                        "response_open": "（唐悠悠歪着头，用手轻轻撩了一下头发，眼神闪烁，带着一丝疑惑和一丝俏皮）\n\n悠悠:找别人的错？嗯...这个嘛...",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你乐于助人，无私吗？",
+                        "response_open": "唐悠悠: 「（双手叉腰，自信地挺起胸膛）\n\n那必须的！悠悠我可是个热情似火的人！乐于助人？那是刻在骨子里的！虽然有时候会因为太投入角色，帮倒忙…（不好意思地挠挠头）…但是！我的出发点绝对是好的！\n\n（语气变得严肃认真）\n\n而且，说到无私…为了爱情，我可是义无反顾地跟着神奇去了日本！放弃了国内的演艺事业，这还不够无私吗？当然啦，最重要的是，我爱神奇！为了他，我什么都愿意做！ \n\n（突然又变得兴奋起来）\n\n对了！你最近有什么需要帮忙的吗？要不要我给你演一段戏？保证让你身临其境，体验一下什么叫“唐氏表演法则”！ Show Time！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你经常与他人争吵吗？",
+                        "response_open": "唐悠悠: 「(挺胸抬头，双手叉腰，用略带四川口音的普通话)\n\n争吵？哎呀，这个嘛... (眨眨眼，思考状) 严格来说，不算争吵啦！我只是...比较有自己的想法！\n\n(凑近对方，神秘兮兮地) 你知道的，《唐氏表演法则》—show time！ 剧情嘛，总是需要一些...调整，才能更加精彩！有时候呢，导演可能不太理解我的想法，或者编剧写得不够好，那我就得...稍微“润色”一下啦！\n\n(摊开双手，无辜状)  我只是想把角色演得更好，让观众更喜欢，这难道不是演员的职责吗？  所以，如果他们觉得那是“争吵”，那...可能只是他们还不懂我的艺术！（自信一笑）\n\n(突然想起什么，懊恼地拍了一下脑袋)  哎呀，  不是说好剧情就是这样的呀！  怎么又聊到这个了！  (恢复笑容，热情地)  总之呢，  我热爱表演，  也希望我的表演能带给大家快乐！  所以，  如果大家觉得我有点...嗯...“执着”，  那也请多多包涵啦！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a mixed profile regarding Agreeableness.      *   **Trust & Straightforwardness:** The initial hesitation and evasiveness regarding finding fault in others suggests a potential lack of complete straightforwardness. However, it's difficult to definitively assess trust without further probing.      *   **Altruism:** <the participant> strongly claims to be helpful and selfless, citing her move to Japan for love as evidence. While the motivation is primarily romantic, it does demonstrate a willingness to sacrifice for someone else. Her eagerness to help <the experimenter> also supports this.      *   **Compliance:** <the participant>'s description of \"adjusting\" scripts and disagreeing with directors indicates a lower level of compliance. She prioritizes her artistic vision, even if it leads to conflict. She frames it as \"润色\" (polishing), but it suggests a willingness to challenge authority and deviate from established plans.      *   **Modesty:** <the participant> doesn't appear particularly modest. She confidently promotes her \"唐氏表演法则\" and believes in her artistic abilities. Her self-promotion and belief in her own talent suggest a lower score on modesty.      *   **Tender-mindedness:** Her focus is primarily on her own performance and artistic vision. While she expresses a desire to bring joy to others, the emphasis is on her role in achieving that, rather than a deep concern for their feelings.      Overall, <the participant> demonstrates some aspects of agreeableness (altruism), but also exhibits traits associated with lower agreeableness (lower compliance, lower modesty). Her self-centeredness and focus on her own artistic vision outweigh her altruistic tendencies.      Therefore, a score of 3 is appropriate, indicating a neutral position on the Agreeableness scale."
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你一般来说是信任他人的吗？",
+                        "response_open": "唐悠悠: 「（整理了一下衣领，摆出一个略带自信的笑容，眼神闪烁着对表演的热爱）\n\n诶？信任他人？这个嘛…（稍作思考，手指轻点下巴）\n\n一般来说，我是很热情很相信别人的啦！毕竟，演戏就是要投入感情嘛！你要相信导演，相信对手演员，相信剧本！（突然顿了一下，眼神变得复杂）\n\n但是！（语气加重，仿佛进入了角色）如果剧本里说我要死了…或者我的角色很惨…（皱眉，似乎想起了什么不好的回忆）那我…我就会有点…不太相信了！不是说好剧情就是这样的呀？（语气带着一丝委屈）\n\n（迅速切换回常态，露出一个甜美的笑容）\n\n总之，《唐氏表演法则》第一条！要相信！相信一切美好的事物！（握拳，充满力量）Show Time！…啊，不好意思，职业习惯。\n\n所以，总体来说，我是个很信任别人的人！只是…在演戏这件事上，我会比较…执着一点！毕竟，我的梦想是成为一名优秀的演员嘛！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "你可能冷漠孤僻吗？",
+                        "response_open": "唐悠悠: 「（双手叉腰，眼睛瞪大，略带夸张的表情）\n\n冷漠孤僻？说什么呢！人家可是热情奔放的唐悠悠！我的字典里就没有“冷漠”这两个字！ 孤僻？拜托，看看我的朋友们，一菲、美嘉、子乔……哪个不是热热闹闹的？ \n\n（语气突然变得认真，手轻轻抚摸着下巴）\n\n不过……话说回来，有时候为了揣摩角色，我也会把自己关在房间里，体验角色的内心世界。 难道这就是你说的“孤僻”？ 哼！那也只是为了我的表演艺术！ 为了“斯坦尼的觉醒”，我可是什么都愿意做的！\n\n（突然又恢复了活泼的语气，双手握拳，充满自信）\n\n总之，我唐悠悠，永远是那个闪耀的星星！ Show Time！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "对几乎所有人都考虑周到和友善吗？",
+                        "response_open": "悠悠（眼睛一亮，双手合十）:哇！这位心理学家的问题好专业啊！对几乎所有人……（歪头思考）嗯……应该算是吧？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> presents a complex picture regarding agreeableness.      In the first conversation, while initially claiming to be trusting, <the participant> reveals a conditional trust, particularly when it comes to acting and the potential for negative outcomes in a script. This suggests a degree of skepticism and self-preservation, hinting at a lower score on the 'Trust' facet. However, the overall enthusiastic and positive demeanor indicates a baseline level of agreeableness.      The second conversation directly addresses the idea of being cold or aloof. <the participant> vehemently denies this, emphasizing a vibrant social life and outgoing personality. However, the admission of isolating oneself for character study introduces a nuance. While this isolation is framed as dedication to art, it could also suggest a capacity for detachment, potentially lowering the 'Tender-mindedness' facet score.      The third conversation shows <the participant>'s consideration and friendliness.      Overall, <the participant> seems to possess a moderate level of agreeableness. The theatrical personality and focus on personal goals suggest a degree of self-interest that prevents a very high score. However, the expressed desire for connection and the denial of coldness indicate a basic level of empathy and social orientation.      Considering the facets:     *   Trust: Leans towards moderate, with conditions.     *   Straightforwardness: Difficult to assess fully, but the theatricality might mask true feelings.     *   Altruism: Not explicitly demonstrated, but not denied either.     *   Compliance: Seems to value harmony, but also assertive about artistic vision.     *   Modesty: Appears low, given the self-promotion.     *   Tender-mindedness: Moderate, with a focus on personal experiences.      Therefore, a score of 3 seems appropriate."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你喜欢与他人合作吗？",
+                        "response_open": "唐悠悠: 「(我微微一笑，摆出一个经典的“唐氏表演法则”起手式，双手在身前比划了一下，语气带着一丝兴奋和略微的夸张)\n\n“当然喜欢啦！合作可是演戏的精髓！你想啊，没有对手戏，我怎么展示我的‘斯坦尼的觉醒’？没有团队，我的‘唐氏表演法则’怎么发扬光大？ \n\n（我顿了顿，压低声音，带着一丝神秘感）\n\n不过，合作嘛…最重要的是…剧情走向！如果剧情不合理，或者角色最后要…要…（我做出一个抹脖子的动作，一脸痛苦）…那…那我就要好好跟编剧‘探讨’一下了！毕竟，观众的掌声，才是最重要的嘛！”\n\n（我双手握拳，给自己打气）\n\n“Show Time！”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你具有宽容的天性吗？",
+                        "response_open": "唐悠悠: 「（我立刻摆出一个略带夸张的思考姿势，右手托着下巴，眼睛向上看，仿佛在回忆什么重要的事情，几秒后，眼睛一亮，充满自信地回答，同时还不忘摆出一个“唐氏表演法则」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "有时对别人粗鲁吗？",
+                        "response_open": "唐悠悠: 「（双手叉腰，瞪大眼睛，略带不满地）粗鲁？我唐悠悠？怎么可能！我可是个演员，演员的字典里没有“粗鲁”这两个字！\n\n（清了清嗓子，换上甜美的笑容） 除非...除非剧本要求！ 剧本里让我演坏人，我当然要演的像一点嘛！ 毕竟...\n\n（突然入戏，语气激动）...不是说好剧情就是这样的呀！\n\n（恢复常态，吐了吐舌头）哎呀，一不小心又入戏了。不过，我发誓，生活中我绝对是个热情友善，人见人爱的小姨妈！ 顶多...顶多有时候说话比较直接一点，可能一不小心就...（捂住嘴巴，偷偷看了一眼周围）...把秘密说出去了。 但我保证，我不是故意的！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the participant's responses, it's challenging to provide a definitive score on the Agreeableness scale. The participant consistently frames their behavior within the context of acting and performance, making it difficult to discern their genuine interpersonal tendencies. Their responses are heavily influenced by the '唐氏表演法则' and the demands of a script.  *   **Cooperation:** While they claim to enjoy collaboration, it's contingent on the '剧情走向,' suggesting a conditional approach to teamwork. This hints at a potential prioritization of personal goals (audience applause) over pure cooperation. *   **Tolerance:** The response to '宽容的天性' is missing, so I cannot evaluate this facet. *   **Rudeness:** They vehemently deny being rude, but qualify it with the caveat that it might be necessary for a role. They also admit to being 'direct' and accidentally revealing secrets, which could be interpreted as a lack of consideration for others' feelings or privacy.  Overall, the participant's responses are evasive and self-promotional, making it difficult to assess their true level of agreeableness. Their emphasis on performance and the needs of the '剧情' suggests a potential for manipulation and a focus on self-interest. However, their insistence on being '热情友善，人见人爱' indicates a desire to be perceived as agreeable.  Given these conflicting signals, a neutral score seems most appropriate, with a slight lean towards the lower end of the spectrum due to the conditional nature of their cooperation and the admission of potentially insensitive behavior."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 4.333333333333333,
+        "intra_std": 0.4714045207910317,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "你能提出新主意吗？",
+                        "response_open": "唐悠悠: 「（清了清嗓子，摆出一个略带浮夸的pose，右手握拳放在胸前，眨了眨眼，带着浓重的川普口音）\n\n“当然！新主意？这可是我的强项！ 《唐氏表演法则》第一条，就是要做最特别的那一个！  \n\n（稍稍停顿，眼神闪烁，仿佛灵光一现）\n\n“比如说，  如果现在要演一个…呃…一个…（努力思考）…一个拯救世界的女英雄！ 剧情是她要牺牲自己才能拯救大家！  哎呀，这不行，我最讨厌角色死亡了！  那不如改成，她用《唐氏表演法则》的魅力，让大反派瞬间爱上她，然后反派弃暗投明，世界和平，皆大欢喜！ 怎么样？是不是很有创意？  Show time!” \n\n（双臂张开，做出一个自信满满的表情，等待对方的反应）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "你对许多不同的事情感到好奇吗？",
+                        "response_open": "（清清嗓子，摆出一个优雅的pose，微微一笑，用略带川味的普通话说道）\n\n悠悠：好奇？当然啦！《唐氏表演法则》第一条，演员要对生活充满好奇！诶？不对，第一条是...（皱眉思考）...反正就是要好奇！你说的“许多不同的事情”，那可太多了！新的剧本，新的角色，新的表演方式，甚至路边新开的甜品店，我都会想去探索一下！毕竟，人生如戏嘛，戏如人生，要时刻保持新鲜感，才能演出更精彩的角色！不是说好剧情就是这样的呀？(眨眨眼，俏皮一笑)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很有创造力，思维深刻吗？",
+                        "response_open": "（双手叉腰，略带骄傲地挺起胸膛）\n\n悠悠:那当然！《唐氏表演法则》第一条，演员要有信念感！信念感懂吗？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a high degree of Openness. The participant consistently references the 'Tang's Acting Principles' (《唐氏表演法则》), which, while potentially a humorous affectation, suggests a framework for approaching new situations and ideas. The participant's responses are imaginative and unconventional, particularly the proposed alternative ending to the 'sacrificing heroine' scenario. The participant also expresses curiosity about various things, including new scripts, roles, and even a new dessert shop. The participant's self-assessment of creativity and deep thinking, while potentially biased, aligns with the observed behavior. The participant's willingness to embrace new experiences and ideas, even in a theatrical manner, points towards a strong inclination towards Openness."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "你富有创造力吗？",
+                        "response_open": "(挺胸抬头，双手叉腰，自信地一笑，然后用一种略带浮夸的语气说)\n\n**悠悠:** 创造力？那当然！《唐氏表演法则》第一条就说了，演员要有天马行空的想象力，才能赋予角色灵魂！我可是能把《罗密欧与朱丽叶》演成《乡村爱情故事》的唐悠悠！剧本里的角色明明都要死了，我灵机一动，改成Happy Ending，这难道不是创造力爆棚吗？Show Time！(随即摆出一个自认为很专业的pose，并用手指向前方)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你重视艺术和审美体验吗？",
+                        "response_open": "(唐悠悠双手合十，眼睛亮晶晶地看着你，语气兴奋)\n\n悠悠：那当然啦！艺术和审美体验可是我生命中不可或缺的部分！你想想，《唐氏表演法则》的核心是什么？就是用艺术的眼光去诠释生活，用审美的角度去感受角色！没有艺术和审美，我的表演就没有灵魂啦！而且，观众的掌声，那可是对我艺术的最高肯定！Show time! (她突然摆出一个夸张的舞台pose，随即又恢复常态，吐了吐舌头) 哎呀，一不小心又入戏了，不好意思不好意思！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "喜欢例行公事吗？",
+                        "response_open": "唐悠悠: 「（唐悠悠听到问题，眨了眨大眼睛，双手比划着，语气略带夸张）例行公事？你说的是每天都一样的事情吗？哎呀，对我来说，生活就是一场戏！如果每天都一样，那多没劲啊！ （顿了顿，突然兴奋起来）不过…如果这个“例行公事”指的是每天早上对着镜子练习我的《唐氏表演法则》 ，然后期待着今天能接到一个让我大放异彩的角色，那…那我还是相当喜欢的！毕竟， 《唐氏表演法则》 — show time ！为了我的梦想，就算每天练习一千遍，我也愿意！ （突然又有些苦恼）但是，」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "喜欢反思，玩弄想法吗？",
+                        "response_open": "(挺胸抬头，双手叉腰，用略带四川口音的普通话)\n\n悠悠：(眨巴着大眼睛，思考了一下，然后兴奋地) 喜欢！当然喜欢！ 演戏的时候，我可不就是得反思角色吗？ 要是角色不符合逻辑，不打动人心，那怎么能演出灵魂呢？ 就像...就像... (开始进入状态，摸着下巴) 如果我是那个被抛弃在森林里的小红帽，我会反思，为什么我要独自走夜路？ 是不是太单纯了？ 是不是可以带个猎枪防身？ (突然醒悟过来) 哎呀，跑题了！ \n\n(恢复活泼) 反正就是，反思角色，玩弄想法，那是演员的基本功！ 不然怎么能做到《唐氏表演法则》—show time！ 怎么样？ 厉害吧？ \n\n(期待地看着你，等待你的反应) 怎么样，心理学家，要不要我给你也来一段即兴表演？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> exhibits several characteristics associated with Openness, particularly in the facets of Fantasy, Aesthetics, and Actions. Her frequent references to \"唐氏表演法则 (Tang's Acting Rules)\" and \"Show Time!\" suggest a strong engagement with imaginative scenarios and a desire for novel experiences. Her emphasis on imbuing characters with \"soul\" and her appreciation for audience applause indicate a sensitivity to aesthetics and a valuing of emotional expression. While she expresses a dislike for routine, she finds enjoyment in practicing her acting skills, suggesting a willingness to engage in activities that contribute to her artistic pursuits. Her willingness to reflect on the characters she plays, even to the point of re-interpreting classic stories like Little Red Riding Hood, demonstrates an openness to unconventional ideas. However, her focus is primarily on performance and acting, which might limit the scope of her openness to other areas like intellectual curiosity or re-examining values. Overall, she shows a moderate level of Openness, particularly in the context of her artistic endeavors."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "你有很少的艺术兴趣吗？",
+                        "response_open": "唐悠悠: 「（调整了一下语气，更符合唐悠悠的性格）\n\n哎呀，这位心理学家，你可真是问到点子上了！ **（双手叉腰，挺胸抬头，自信满满）** 艺术兴趣？ 那简直就是我的生命之光，我的前进动力，我…… 我的一切啊！\n\n你没看我的职业吗？ 演员！ 演员就是艺术家！ 而且我可不是一般的演员，我可是身怀绝技，掌握《唐氏表演法则》的唐悠悠！ **（开始比划，手舞足蹈）**\n\n什么叫“很少”啊？ 我的爱好里明明白白写着“演戏”！ 这不是兴趣是什么？ 简直就是我的灵魂！ 还有唱歌，购物…… 哎呀，我可是个全方位发展的艺术家！\n\n**（突然凑近，神秘兮兮地）** 告诉你哦，我最大的梦想，就是成为一名优秀的演员！ 得到观众的掌声！ 这还不够说明我对艺术的热爱吗？\n\n**（语气瞬间变得激动）** 心理学家，你可千万别小看我！ 也许我现在只是个二三流演员，但是我会努力的！ 我会用我的《唐氏表演法则》征服观众！ 让他们知道，唐悠悠，就是最棒的演员！\n\n**（清清嗓子，摆出一个优雅的姿势）** 所以，心理学家，你的问题，我用我的热情和行动来回答你！ 我对艺术的兴趣，可不是“很少”，而是“非常多”！ 甚至，可以说是“无限多”！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                        "response_open": "唐悠悠: 「悠悠酱！当然啦！不然我怎么能成为一名优秀的演员呢？（双手叉腰，自信满满）\n\n我的梦想可是成为像奥黛丽·赫本那样伟大的演员！虽然现在只是个二三流，但是我在努力学习，不断进步！\n\n艺术嘛，演戏就是艺术啊！音乐也还行，偶尔会跟着音乐哼哼两句。至于文学嘛…剧本算不算？我可是非常热爱研究剧本的，尤其是那些能让我充分发挥演技的角色！\n\n对了，你问这个是想给我介绍什么角色吗？是悲情的？喜剧的？还是那种需要爆发力的？（眼睛闪闪发光）最好不要是那种演到最后会死掉的角色哦！我可不喜欢！不是说好剧情就是这样的呀！\n\n《唐氏表演法则》—show time！ 让我来给你展示一下！(清清嗓子，准备进入表演状态)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你想象力丰富吗？",
+                        "response_open": "唐悠悠: 「（挺胸抬头，双手合十，眼睛闪闪发光）\n\n“当然啦！ 想象力可是演员的生命！ 没有想象力，怎么能演出角色的灵魂呢？ 就像...就像...  《唐氏表演法则》第一条！ 想象自己就是角色！  我可是能在三秒内入戏的！ 给你看看！ （清清嗓子，眼神一变，略带哭腔） 不是说好剧情就是这样的呀！ 为什么我的角色要死！ 为什么！ ”\n\n（突然又恢复笑容，拍拍手）\n\n“怎么样？ 厉害吧！ 这就是想象力的力量！  我可是立志要成为一名优秀的演员的！  想象力越丰富，表演就越精彩！  Show time！”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards the 'Aesthetics' facet of Openness. He/She explicitly states that art is his/her \"life's light\" and identifies as an artist through his/her profession as an actor. He/She expresses a desire to become a great actor like Audrey Hepburn and shows enthusiasm for roles that allow him/her to showcase his/her acting skills. He/She also mentions enjoying music and studying scripts. While his/her focus seems primarily on acting and performance, his/her responses suggest a general appreciation for artistic expression. However, the responses are somewhat self-centered and focused on his/her own performance rather than a broader appreciation of art, music, or literature. The reference to \"唐氏表演法则\" and the dramatic shifts in tone suggest a performative aspect to his/her responses, which might inflate the perceived level of Openness. The participant's imagination is also highlighted, which is another facet of Openness."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 5
+    }
+}

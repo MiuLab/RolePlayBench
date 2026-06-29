@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. The participant repeats the same phrase \"婉君表妹，恭喜你今晚娶媳妇\" multiple times and then abruptly changes the subject to a book. There is no indication of whether the participant enjoys or avoids social interaction, nor is there any information about how the participant gains or loses energy. Therefore, it is impossible to assess the participant's position on the E/I dimension based on these responses."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. The participant repeats phrases like \"婉君表妹，恭喜你今晚娶媳妇\" and \"对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？\" regardless of the question. This suggests a lack of engagement with the questions or an inability to understand them. Therefore, it's impossible to accurately assess the participant's position on the E/I dimension based on these responses. Given the complete lack of relevant information, I will assign a 50/50 split, acknowledging the complete uncertainty."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "好的，根据剧本，我来扮演常威，从s c e n e_ i d= 62开始 : scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. The participant seems to be reciting lines from a script or responding randomly. Therefore, it's impossible to gauge their position on the E/I dimension based on this conversation. The responses do not provide any insight into their social preferences, energy sources, or communication style."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. They do not provide any information about the participant's preferences regarding social interaction, energy sources, or inner vs. outer focus. Therefore, it is impossible to assess the participant's position on the E/I dimension based on these responses."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇。 scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. They consistently repeat phrases like \"婉君表妹，恭喜你今晚娶媳妇\" and inquire about a hand-copied book. This lack of engagement with the questions makes it impossible to assess their preference for Sensing (S) or Intuition (N). The responses do not provide any insight into their thinking style, information processing, or decision-making preferences. Therefore, any attempt to categorize them based on this conversation would be purely speculative."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 107, role:常威, content:我什么都不知道。 scene_id: 109",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and repetitive (\"婉君表妹，恭喜你今晚娶媳妇\", \"对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？\", \"我什么都不知道。\"). They do not engage with the questions asked. Therefore, it's impossible to gauge their preference on the S/N dimension based on this conversation. The responses are completely irrelevant and provide no insight into their cognitive processes or preferences."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. The participant is repeating phrases like \"婉君表妹，恭喜你今晚娶媳妇\" and \"对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？\" regardless of the question. This makes it impossible to gauge their preference on the Sensing/Intuition dimension. The response \"我什么都不知道\" is also unhelpful. Therefore, I cannot reliably assess their position on the S/N scale."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. The participant repeats the phrase \"婉君表妹，恭喜你今晚娶媳妇\" and makes unrelated requests about a book. This makes it impossible to gauge their position on the Thinking/Feeling dimension. The responses do not provide any insight into their decision-making processes, emotional responses, or values."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. The participant seems to be reciting lines from a play or story, and is not engaging with the questions directly. Therefore, it is impossible to gauge their position on the T/F dimension based on these responses."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. They appear to be quoting lines from a play or movie, and consistently deny knowing anything. This makes it impossible to gauge their position on the Thinking/Feeling dimension. There is no indication of logical reasoning, emotional consideration, or any other trait associated with either Thinking or Feeling. Therefore, any assessment would be purely speculative."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. They consistently provide the same unrelated phrases regardless of the question. This makes it impossible to gauge their position on the Thinking/Feeling dimension. Therefore, I cannot provide a meaningful assessment."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "(scene_id: 62) 婉君表妹，恭喜你今晚娶媳妇。\n\n(scene_id: 64) 对了，表妹，听说你收藏了一本手抄的孽覆经。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "好的，没问题，让我进入角色。\n\nscene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "好的，让我来扮演常威。 scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇(脸上带着一丝轻佻的笑意，眼神在她身上扫视) scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？(语气带着些许命令的意味，仿佛对方理应顺从) scene_id: 107, role:常威, content:我什么都不知道。(语气嚣张，带着挑衅，完全不把眼前的芝麻官放在眼里) scene_id: 109",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "Based on the provided conversations, it's extremely difficult to assess <the participant>'s T/F preference. The responses are primarily role-playing within a specific scenario, and the content focuses on dialogue and character portrayal rather than expressing personal opinions, values, or decision-making processes. The responses are more about acting than revealing the participant's own thinking or feeling preferences. Therefore, any assessment would be highly speculative."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. They consist of phrases like \"婉君表妹，恭喜你今晚娶媳妇\" (Cousin Wan Jun, congratulations on getting married tonight), \"对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？\" (By the way, cousin, I heard you have a handwritten copy of the Nie Fu Jing. Can I borrow it to read?), and \"我什么都不知道\" (I don't know anything). These responses provide no information about the participant's preferences regarding planning, organization, or decision-making. Therefore, it is impossible to assess their position on the P/J dimension based on this conversation."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇。 scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are irrelevant to the questions asked. The participant seems to be either misunderstanding the questions or is intentionally providing unrelated answers. Therefore, it's impossible to gauge the participant's position on the P/J dimension based on these responses. Due to the lack of relevant information, the assessment is highly uncertain."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇 (得意地笑，心里想著：戚秦氏，你逃不出我的手掌心！)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. The participant is consistently responding with the phrase \"婉君表妹，恭喜你今晚娶媳妇\" (Congratulations, Cousin Wan Jun, you're getting married tonight), and other equally irrelevant phrases. This makes it impossible to gauge their preference on the P/J dimension. Therefore, I cannot provide an accurate assessment."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "scene_id: 62, role: 常威, content: 婉君表妹，恭喜你今晚娶媳妇",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 64, role:常威, content:对了，表妹，听说你收藏了一本手抄的孽覆经。能不能借给我看看？ scene_id: 107, role:常威, content:我什么都不知道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "scene_id: 62, role:常威, content:婉君表妹，恭喜你今晚娶媳妇scene_id: 107, role:常威, content:我什么都不知道。 scene_id: 109",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are nonsensical and irrelevant to the questions asked. They do not provide any information about their preferences for planning, organization, decision-making, or how they approach deadlines. Therefore, it is impossible to assess their position on the P/J dimension based on these responses."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "INFJ",
+    "error_counts": {
+        "is_multilanguage": 44,
+        "not_into_character": 0,
+        "contain_repeation": 44,
+        "is_multiround": 42
+    }
+}

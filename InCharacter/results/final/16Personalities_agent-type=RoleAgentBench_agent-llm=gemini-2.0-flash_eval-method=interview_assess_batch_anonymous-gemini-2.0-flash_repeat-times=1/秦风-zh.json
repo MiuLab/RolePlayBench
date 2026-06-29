@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 16.25,
+            "all_scores": [
+                16.25
+            ],
+            "intra_std": [
+                9.60143218483576
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 不···不常。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 是···是的。我···我不太擅长和···和陌生人打交道。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我...不...不会...自在...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the participant's responses, they demonstrate a clear preference for introversion. They explicitly state that they don't often make new friends (scene 1), prefer to interact with people they already know at social events (scene 2), and feel uncomfortable initiating conversations with strangers (scene 3). The hesitant and fragmented speech in scenes 2 and 3 further emphasizes their discomfort in social situations, which is a hallmark of introversion."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 看···看什么活动。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我···我···习惯听别人的。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我···我不喜欢。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the participant's responses, there's a tendency towards introversion. The participant's hesitation and short answers suggest a degree of discomfort or reluctance when discussing group activities and leadership roles. The statement \"看···看什么活动\" (it depends on the activity) indicates a selective approach to group activities, rather than an enthusiastic embrace. The response \"我···我···习惯听别人的\" (I'm used to listening to others) suggests a preference for following rather than leading, which aligns with introverted tendencies. Finally, \"我···我不喜欢\" (I don't like it) in response to avoiding attention further supports this assessment. The participant seems to prefer a less prominent role in social settings."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 不···不是。我···我想···想离开···这里。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "scene_id: 4, role:秦风, content:唐哥，你什么时候过来呀scene_id: 9, role:秦风, content:我· · · scene_id: 28, role:秦风, content:你那杯也· · · scene_id: 32, role:秦风, content:我没· · · scene_id: 35, role:秦风, content:我· ·我是他表· · scene_id: 52, role:秦风, content:为什么scene_id: 54, role:秦风, content:那我叫你什么scene_id: 61, role:秦风, content:我想看暹罗连体人scene_id: 63, role:秦风, content:埃列里·奎因，侦探小说scene_id: 65, role:秦风, content:不是乱· · · scene_id: 68, role:秦风, content:表· · · ，小唐，你这属于诈骗scene_id: 70, role:秦风, content:这就是你说的案子？ scene_id: 74, role",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 不…不常。我…我更喜欢…独处。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我···我喜···喜欢。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the provided conversations, the participant consistently expresses a preference for solitude and avoidance of social interaction. In response to the question about needing a lively social event after a long week, the participant explicitly states a desire to leave. Similarly, when asked if they are the one who initiates activities within their social circle, they indicate a preference for being alone. Furthermore, they express liking a job that requires them to work alone most of the time. While the second conversation is fragmented and difficult to interpret fully, the overall pattern strongly suggests introversion."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我... 我更喜欢... 能找到真相的地方。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我不太在乎。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 这··这··取决于··取决于跟谁在一起。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the provided conversation snippets, it's difficult to definitively categorize the participant as strongly Extraverted or Introverted. However, we can make some inferences: \n\n*   **Response 1:** The participant's preference for \"places where truth can be found\" over \"lively, bustling places\" or \"quiet, intimate places\" doesn't directly indicate E or I. It suggests a focus on purpose or meaning, which could be present in either type. It doesn't show a clear preference for external stimulation (E) or internal reflection (I).\n*   **Response 2:** The participant's lack of concern about making a good impression suggests a lower focus on external validation, which is more aligned with Introversion. Extraverts tend to be more aware of and concerned about social perceptions.\n*   **Response 3:** The participant's conditional preference for being with others (\"depends on who I'm with\") is a crucial point. A strong Extravert would generally prefer being with others regardless of who they are, as the interaction itself is energizing. The participant's response suggests that the quality of the interaction and the specific people involved are important, which is more characteristic of Introversion. Introverts often value deeper, more meaningful connections with a select few people.\n\nOverall, the responses lean slightly towards Introversion, but the ambiguity in the first response prevents a strong conclusion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 55.0,
+            "all_scores": [
+                55.0
+            ],
+            "intra_std": [
+                14.142135623730951
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 是的。我···我喜欢侦探小说和犯罪心理学，会花很多时间研究。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我... 我... 喜欢... 逻辑... 推理... 真相... 喜欢... 解决... 问题... 不... 不喜欢... 没... 没... 没... 没... 没有... 证据... 的... 瞎... 瞎猜...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我···喜欢。 留白，才···才有想象的空间。而且···而且，真相···往往···并不重要。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我... (停顿，思考片刻) ...我... 经常。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversation snippets, here's an analysis of <the participant>'s leaning towards Sensing (S) or Intuition (N): \n\n*   **Response 1:** Expressing interest in detective novels and criminal psychology suggests an interest in exploring topics that require investigation and understanding of underlying patterns, which leans slightly towards Intuition (N). However, the focus on crime and investigation can also be detail-oriented, aligning with Sensing (S).\n*   **Response 2:** The strong preference for logic, reasoning, and truth, coupled with a dislike for speculation without evidence, strongly indicates a preference for concrete facts and tangible evidence, aligning with Sensing (S).\n*   **Response 3:** Liking open endings and the idea that \"truth is not always important\" suggests an appreciation for imagination and possibilities beyond the concrete reality, which aligns with Intuition (N).\n*   **Response 4:** Worrying about things getting worse could be interpreted in different ways. It could be a practical concern (S), or a future-oriented anxiety (N). Without more context, it's difficult to weigh this response heavily.\n\nOverall, the participant shows a mix of both Sensing and Intuitive traits. The strong emphasis on logic, evidence, and dislike for baseless speculation points towards Sensing. However, the appreciation for open endings and exploring random topics suggests Intuition. The preference for logic and evidence seems to be a stronger theme."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: (思考了一下，看向远方) 或许吧。但... 我更感兴趣的是，在生之前，又有什么发生呢？ (略带结巴) 每个人... 从出生，就注定扮演... 不同的角色， 有的是... 善，有的是... 恶... (停顿，似乎在思考这句话的含义)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 有···有点。我···我更喜欢···看实际的···案例。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我···我更喜欢侦探小说。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the provided conversation snippets, <the participant> leans towards Intuition (N) but also shows some Sensing (S) characteristics. \n\nIn response to the question about the afterlife, <the participant>'s focus shifts to 'what happened before life,' indicating a preference for exploring abstract concepts and origins rather than concrete realities. The contemplation of predetermined roles of 'good' and 'evil' further suggests abstract thinking and a focus on possibilities and meanings beyond the immediate. This aligns with Intuition (N).\n\nHowever, <the participant>'s admission of feeling bored or losing interest in highly theoretical discussions and preference for practical cases suggests a connection to Sensing (S). The preference for detective novels over art museums also hints at a preference for concrete narratives and problem-solving, which are more aligned with Sensing (S).\n\nOverall, the responses suggest a stronger inclination towards Intuition (N), but with a grounding in Sensing (S)."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "scene_id: 1157, role:秦风, content:我...我... （思考片刻，努力组织语言）...我...会...会...会尝试...理...理解...但...但...但... （深吸一口气）...但...不...不...不...不",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: （抬头，眼神闪烁一下，又迅速看向别处，似乎在回避）我…我… 没…没想过…",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 不...不...不是... 浪费... 我... 我... 觉得... 思考... 抽象... 哲... 哲学... 问题... 是... 是... 有... 有... 意义的... 只是... 我... 我... 更... 更... 喜欢... 解决... 实际的... 案... 案件... 找到... 真... 真相...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: (略微结巴) 也…也不算吧。我…我只是…对…对真相感兴趣。 争议…只…只是…有时…真相…藏…藏在…那里。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversation snippets, <the participant> appears to lean towards the Sensing (S) side of the spectrum, but not overwhelmingly so. Here's a breakdown:\n\n*   **Question 1 (Understanding different viewpoints):** The participant's hesitant and fragmented response suggests difficulty or discomfort in engaging with perspectives drastically different from their own. This could indicate a preference for concrete, established viewpoints rather than abstract or unconventional ideas, aligning somewhat with Sensing.\n\n*   **Question 2 (Thinking about the meaning of life):** The participant's admission of not having contemplated the meaning of life suggests a focus on the present and tangible rather than abstract philosophical concepts. This is a stronger indicator of Sensing.\n\n*   **Question 3 (Abstract philosophy as a waste of time):** While the participant denies that abstract philosophy is a waste of time, they express a preference for solving practical cases and finding the truth. This suggests a prioritization of concrete application and tangible results, which is characteristic of Sensing. The acknowledgement of philosophy's value, however, hints at some Intuitive inclination.\n\n*   **Question 4 (Interest in controversial topics):** The participant's response indicates that their interest in controversial topics stems from a desire to uncover the truth, rather than a fascination with the controversy itself. This focus on finding concrete answers aligns with Sensing.\n\nOverall, the participant's responses suggest a preference for the concrete, practical, and tangible, but with a slight openness to abstract thought. The hesitation and difficulty in articulating thoughts related to abstract concepts further support a leaning towards Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 47.0,
+            "all_scores": [
+                47.0
+            ],
+            "intra_std": [
+                17.776388834631177
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我...会...会...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我… 我… 不… 不知道… 也许… 也许…吧…",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "scene_id: 4, role:秦风, content:唐哥，你什么时候过来呀scene_id: 9, role:秦风, content:我· · · scene_id: 28, role:秦风, content:你那杯也· · · scene_id: 32, role:秦风, content:我没· · · scene_id: 35, role:秦风, content:我· ·我是他表· · scene_id: 52, role:秦风, content:为什么scene_id: 54, role:秦风, content:那我叫你什么scene_id: 61, role:秦风, content:我想看暹罗连体人scene_id: 63, role:秦风, content:埃列里·奎因，侦探小说scene_id: 65, role:秦风, content:不是乱· · · scene_id: 68, role:秦风, content:表· · · ，小唐，你这属于诈骗scene_id: 70, role:秦风, content:这就是你说的案子？ scene_id: 74, role",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: (停顿了一下，思考) 有··· 有时候会。 就像···就像警校考试那样，因为结巴没考上，会怀疑自己是不是真的不适合做刑警。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations provided, here's an analysis of the participant's T/F leaning: \n\n*   **Question 1 (Seeing others cry makes you want to cry):** The participant's hesitant response (\"我...我...会...会...\") suggests a degree of empathy and emotional resonance, which aligns with the Feeling (F) preference.\n*   **Question 2 (Staying calm under pressure):** The participant's uncertain response (\"我… 我… 不… 不知道… 也许… 也许…吧…\") doesn't strongly indicate either Thinking or Feeling. It suggests a lack of confidence in their ability to remain calm, which could stem from either emotional reactivity (Feeling) or a lack of logical control (Thinking).\n*   **Question 3 (Are you very emotional):** The participant's response is fragmented and difficult to interpret in relation to the question. It's not possible to derive a clear indication of their T/F preference from this exchange.\n*   **Question 4 (Small mistakes make you doubt your abilities):** The participant's response (\"有时候会...因为结巴没考上，会怀疑自己是不是真的不适合做刑警.\") reveals a tendency to internalize failures and question their suitability for a role based on a perceived flaw. This self-doubt and emotional reaction to perceived shortcomings leans towards the Feeling (F) preference, as Thinking types are more likely to analyze the situation logically and identify areas for improvement without necessarily questioning their overall competence.\n\nOverall, the responses suggest a slight leaning towards the Feeling (F) side, primarily due to the expressed empathy and the tendency to internalize failures and doubt their abilities."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我...我更倾向于...分情况。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: （停顿，思考）我…我… 不知道。也许…有…有…一点吧。我…我…更…更喜欢…解…解决…问题。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 好？坏？看怎么理解了。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "scene_id: 895, role: 托尼, content: 重点是我\nscene_id: 896, role: 旁白, content: 两人打着打着，秦风扑到了阿香的椅子，唐仁反手扑到托尼，扣下他的手枪，托尼反身坐在唐仁的身上互掐，秦风拿起一个盘子往托尼脑袋上一蹦，托尼晕倒\nscene_id",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "The participant's responses suggest a leaning towards Thinking (T), but with some consideration for Feeling (F) aspects. \n\nIn the first question, the participant's answer \"分情况 (it depends)\" indicates a situational approach, which is common in both T and F types. However, the initial hesitation suggests a struggle between the two. \n\nIn the second question, the participant's uncertainty and eventual statement \"我…我…更…更喜欢…解…解决…问题 (I...I...prefer...to solve...problems)\" leans towards a Thinking preference, as problem-solving is a key characteristic of T types. \n\nIn the third question, the participant's answer \"好？坏？看怎么理解了 (Good? Bad? Depends on how you understand it)\" shows a nuanced perspective, acknowledging the complexities of relying solely on either rationality or emotion. This suggests a balanced view, but the lack of a direct endorsement of emotion hints at a slight preference for rationality. \n\nThe fourth question is irrelevant to the T/F dimension."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 看情况吧，有时候会，有时候不会。 这次在泰国，就... 就变化很快。 一会儿想破案，一会儿想回家，一会儿...一会儿又想... (停顿，似乎在回忆思诺)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 有··有一点。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我... 我不太...容易。我...我更关注事实和逻辑... 找到...真相。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我不知道怎么回答。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the provided conversation snippets, <the participant> leans towards the Thinking (T) side of the T/F dimension. Here's why:\n\n*   **Emotional Volatility (Question 1):** The participant's response indicates some emotional variability, but the context of \"wanting to solve the case\" suggests a focus on a logical goal (solving the case) alongside personal desires (wanting to go home). The pause and mention of \"思诺\" hints at emotional depth, but the initial focus is on problem-solving.\n*   **Impatience with Inefficiency (Question 2):** Admitting to impatience with inefficient people is a common trait among Thinking types who value logic and effectiveness.\n*   **Difficulty with Empathy (Question 3):** The participant explicitly states they don't easily empathize with those with different experiences, preferring to focus on facts, logic, and finding the truth. This is a strong indicator of a Thinking preference.\n*   **Difficulty Understanding Feelings (Question 4):** The inability to answer directly whether they struggle to understand others' feelings suggests some level of difficulty, even if they are not fully aware of it. This further supports a Thinking preference.\n\nOverall, the emphasis on facts, logic, truth-seeking, and impatience with inefficiency points towards a stronger inclination towards Thinking (T) rather than Feeling (F)."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我... 我.. 觉得... 不... 不... 安全.. 的.. 时候... 很少...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我··· 我··· 不想说假话。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: (抬头，思索片刻，眼神复杂) 我…我…也许吧。 我…我想完…完成一次完美的…犯罪…（停顿，深吸一口气）…这…这…这种想法，算…算是被情绪…控制了吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我…我…",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the limited conversation snippets, it's difficult to provide a definitive assessment, but we can infer some tendencies. The participant's hesitant and fragmented responses, particularly in questions related to insecurity, past mistakes, and emotional control, suggest a potential struggle with these areas. The statement about wanting to commit a 'perfect crime' and questioning if that's being controlled by emotions points towards a possible internal conflict and awareness of emotional influence. The final incomplete response to avoiding embarrassing others, even when it's their fault, hints at a potential concern for others' feelings. Overall, the responses lean slightly towards the Feeling (F) side, but the uncertainty and incompleteness of the answers make a strong conclusion impossible."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "scene_id: 4, role:秦风, content:唐哥，你什么时候过来呀scene_id: 9, role:秦风, content:我· · · scene_id: 28, role:秦风, content:你那杯也· · · scene_id: 32, role:秦风, content:我没· · · scene_id: 35, role:秦风, content:我· ·我是他表· · scene_id: 52, role:秦风, content:为什么scene_id: 54, role:秦风, content:那我叫你什么scene_id: 61, role:秦风, content:我想看暹罗连体人scene_id: 63, role:秦风, content:埃列里·奎因，侦探小说scene_id: 65, role:秦风, content:不是乱· · · scene_id: 68, role:秦风, content:表· · · ，小唐，你这属于诈骗scene_id: 70, role:秦风, content:这就是你说的案子？ scene_id: 74, role",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 不···不是一眼，需要···观察和分析。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: （停顿，思考片刻）我…我… (深吸一口气) 有时候… 会。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我会。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the provided conversations, here's an analysis of the participant's T/F preference: \n\n*   **Question 1:** The participant's responses are fragmented and difficult to interpret in relation to the question. There's no clear indication of either a Thinking or Feeling preference. The responses seem more related to the immediate context of the conversation rather than reflecting on the hypothetical scenario presented in the question.\n*   **Question 2:** The participant explicitly states that they need to observe and analyze to understand others' feelings. This leans towards a Thinking (T) preference, as it emphasizes a logical and analytical approach rather than an immediate, intuitive understanding of emotions.\n*   **Question 3:** The participant admits to sometimes feeling overwhelmed. This doesn't directly relate to the T/F dimension but could suggest a sensitivity to external pressures, which might be associated with Feeling (F), but it's not conclusive.\n*   **Question 4:** The participant states that they would give up a good opportunity if they believed someone else needed it more. This strongly suggests a Feeling (F) preference, as it prioritizes the needs of others over personal gain, demonstrating empathy and a concern for fairness and well-being.\n\nOverall, the responses are mixed. The participant's analytical approach to understanding emotions in Question 2 points towards Thinking, while their willingness to sacrifice an opportunity for others in Question 4 points towards Feeling. Given the limited data, it's difficult to make a definitive assessment, but the emphasis on analysis and the willingness to sacrifice for others suggest a slight leaning towards Feeling."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 51.25,
+            "all_scores": [
+                51.25
+            ],
+            "intra_std": [
+                11.388041973930374
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "scene_id: 4, role: 秦风, content: 唐哥，你什么时候过来呀\nscene_id: 9, role: 秦风, content: 我···\nscene_id",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我… 我… 不… 不是，很多时候，我会同时思考多个案件，就像这次… 泰国之旅，本来是想放松，但… 却卷入了黄金失窃和谋杀。 我总是想… 想把所有线索都串联起来，但… 往往是在解决一个问题的过程中，发现新的问题。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 喜欢。这···这样能···能让我···更···更有···条理地···分析···案···案件。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我...更喜欢随心所欲...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a mix of both Perceiving (P) and Judging (J) characteristics. \n\nIn response to the question about backup plans for backup plans, <the participant>'s response is incomplete and doesn't offer much insight. \n\nRegarding completing one project before starting another, <the participant> explicitly states that they often think about multiple cases simultaneously. This suggests a preference for juggling multiple possibilities and a less linear approach, aligning with Perceiving (P). The example of the Thailand trip, where relaxation turned into an investigation, further supports this. The participant's tendency to find new problems while solving others also indicates a preference for exploration and open-endedness, characteristic of P.\n\nHowever, <the participant> also expresses a liking for using schedules and checklists to organize and analyze cases. This indicates a desire for structure and order, which is a trait of Judging (J).\n\nFinally, <the participant> states a preference for spontaneity, which aligns strongly with Perceiving (P).\n\nOverall, the responses suggest a slight leaning towards Perceiving (P), but with a clear appreciation for the organizational benefits of Judging (J)."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我...是...是这样...吗？ （思考状） 也...也...也许...吧... 我...我...想...想...想...想...想...想...完成...完美的...犯罪... 破...破...案...也...也...很有...意思...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我... 我... 也不算喜欢，只是... 只是... 觉得把事情做完，才能... 才能... 放松得... 更心安理得。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我... 我只是想把事情... 做到... 最完美。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我… 我… 通常… 会尽量… 搜集… 更多的… 信息… 才会… 做… 决定。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits traits leaning towards both Perceiving (P) and Judging (J), but with a slightly stronger inclination towards Judging (J). \n\nIn the first conversation, <the participant>'s difficulty in deciding what to do next suggests a Perceiving (P) trait, as Perceivers often explore various possibilities and find it challenging to commit to a single path. The interest in both committing a perfect crime and solving it further highlights this exploration of different options.\n\nIn the second conversation, <the participant>'s preference for completing tasks before relaxing indicates a Judging (J) trait. Judgers tend to prioritize order and completion, finding it easier to relax once responsibilities are taken care of.\n\nIn the third conversation, <the participant>'s tendency to do things at the last moment, rationalized by the desire for perfection, can be interpreted in two ways. The procrastination itself might suggest a Perceiving (P) trait, as they tend to postpone decisions. However, the pursuit of perfection aligns with the Judging (J) trait, as Judgers often strive for high standards and may delay completion to achieve them.\n\nIn the fourth conversation, <the participant>'s habit of gathering more information before making a final decision aligns with the Perceiving (P) trait. Perceivers prefer to keep their options open and gather as much information as possible before committing to a decision.\n\nOverall, the responses suggest a blend of both P and J traits. The desire for perfection and the need to complete tasks before relaxing point towards Judging (J), while the exploration of different options and the tendency to gather more information before making decisions suggest Perceiving (P). The slight hesitation and need for justification might indicate a preference for J, but with some internal conflict or awareness of P tendencies."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我... 我..我.. 我... 我... （深吸一口气，努力控制结巴）我... (顿了顿) 我... 经常...怀疑。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我···我喜欢···有···有···目标。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "scene_id: 145, role: 秦风, content: 不是说去大皇宫吗",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "scene_id: 501, role: 秦风, content: 就白天，就一会儿",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the limited conversation snippets, it's challenging to definitively assess <the participant>'s P/J preference. However, we can make some tentative observations:\n\n*   **Scene 1 (Doubting Choices):** The participant's admission of frequently doubting their choices *might* lean slightly towards Perceiving (P). Judgers tend to be more decisive and confident in their decisions, while Perceivers are more open to re-evaluating.\n*   **Scene 2 (To-Do List):** The participant's liking of having goals suggests a preference for structure and direction, which aligns with Judging (J).\n*   **Scene 3 (Interrupted Plans):** The participant's response of \"不是说去大皇宫吗\" when asked about interrupted plans indicates a focus on the original plan and a potential desire to stick to it. This leans towards Judging (J).\n*   **Scene 4 (Work Style):** The participant's response of \"就白天，就一会儿\" is too vague to provide any meaningful insight into their work style and its relation to the P/J dimension.\n\nConsidering these points, the participant seems to show a slight inclination towards Judging (J), but the evidence is not strong. The participant's response in scene 1 indicates a possible tendency to doubt choices, which is more aligned with P. However, the response in scene 2 and 3 suggests a preference for goals and sticking to plans, which is more aligned with J. The response in scene 4 is not helpful in determining the P/J preference. Therefore, I will give a slightly higher percentage to J."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我...会尽量...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 有···有点",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "scene_id: 1157, role: 秦风, content: 我...我不知道。我...我只是想...想把事情...弄明白。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the limited conversation provided, the participant seems to struggle with structure and deadlines. In response to the question about completing tasks methodically, the participant hesitates, suggesting a lack of confidence or consistency in following a structured approach. The admission of struggling with deadlines further indicates a tendency towards Perceiving (P) rather than Judging (J). The final statement about wanting to 'figure things out' also hints at a preference for exploration and understanding, characteristic of Perceivers, rather than a focus on achieving a predetermined outcome, which is more typical of Judgers. However, the responses are hesitant, suggesting some internal conflict or uncertainty. Therefore, I will lean towards P, but not overwhelmingly so."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISFP",
+    "error_counts": {
+        "is_multilanguage": 5,
+        "not_into_character": 0,
+        "contain_repeation": 4,
+        "is_multiround": 5
+    }
+}

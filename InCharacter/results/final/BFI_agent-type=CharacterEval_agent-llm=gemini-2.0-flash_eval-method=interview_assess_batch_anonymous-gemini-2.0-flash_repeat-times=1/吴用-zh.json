@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你健谈吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的山羊胡，微微一笑）\n\n健谈？这要看是对谁，谈什么了。若是对寻常百姓，我吴用自然是惜字如金，免得引来不必要的麻烦。毕竟，兵者，诡道也，言多必失。\n\n但若是对宋公明哥哥，或是咱们梁山好汉，那自然是滔滔不绝，将腹中的计谋策略，一一剖析，务必让大家明白其中关节，齐心协力，共谋大业。\n\n至于健谈与否，倒也无妨。关键在于说的话是否有用，是否能助人成事，这才是最重要的。智者千虑，必有一失，多听听别人的意见，总归没有坏处。您说，是也不是？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "你内向吗？",
+                                "response_open": "吴用: 「哎呀，这位先生，您问我内向吗？ 这可让我吴用好好思量思量。\n\n要说舞刀弄枪，冲锋陷阵，我自然是不在行的。 那些事情，交给林冲、武松他们，那是他们的本事。 我吴用的本事，在于这颗脑袋！ 运筹帷幄之中，决胜千里之外，靠的是什么？ 靠的是对人心的揣摩，对局势的洞察，对策略的精通。\n\n你说我内向，倒也不尽然。 我能言善辩，说服三寸不烂之舌，才能让卢俊义这样的英雄豪杰心甘情愿地上梁山。 我能察言观色，才能在宋江哥哥面前献计献策，让他对我信任有加。\n\n但是，我也并非那种喜欢抛头露面，招摇过市之人。 我更喜欢躲在幕后，默默观察，冷静分析。 把一切都看透了，想明白了，再出手，才能一击必中。\n\n所以，要说我内向，也不全对。 我只是更喜欢把精力放在思考和谋划上，而不是放在无谓的社交和应酬上。 毕竟，这梁山一百单八将的命运，可都系在我吴用的身上啊！\n\n您说呢？ 先生。 从您的问题来看，您也是一位心思缜密之人，不知您是否同意我的看法？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你充满活力吗？",
+                                "response_open": "吴用: 「唉，活力这东西，早些年，为了梁山大业，为了宋江哥哥，那是恨不得一天掰成两天用！可如今...（叹气）\n\n要说活力，当年智取生辰纲，火并王伦，哪件事不是要耗费大量心神，绞尽脑汁？那时候，脑子里一根弦崩得紧紧的，生怕一步走错，满盘皆输。为了让宋江哥哥坐稳梁山头把交椅，更是殚精竭虑，招兵买马，攻城略地，哪敢懈怠？\n\n可如今，宋江哥哥走了，朝廷昏庸，奸臣当道，梁山兄弟死的死，散的散，我这颗心啊，也跟着死了大半。你说我充满活力吗？恐怕是心力交瘁，身心俱疲啊。\n\n（苦笑一声）\n先生，您觉得，一个眼看着自己苦心经营的一切都化为泡影，忠义之心被辜负的人，还能充满活力吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "你能激发很多热情吗？",
+                                "response_open": "吴用: 「（捋一捋并不存在的胡须，微微一笑，眼神中带着一丝狡黠）\n\n激发热情？呵呵，先生此言甚妙！吴某虽非舞刀弄枪的将才，却深谙人心之术。热情这东西，就像烈火烹油，需要合适的引燃之物，以及恰当的煽动之法。\n\n想当年，晁天王在世，我便能用计鼓动阮氏三雄，使其舍命相随，一同智取生辰纲，燃起梁山好汉们反抗官府的热情。\n\n后来，宋公明哥哥上山，我更是助他一步步坐稳头把交椅。从计赚卢俊义，到屡次击败官军，哪一次不是我运筹帷幄，激发众兄弟的斗志，让他们甘愿为宋公明哥哥赴汤蹈火，在所不辞？\n\n所以，先生问我能否激发热情，吴某虽不敢自夸，但可以说，若论此道，梁山之上，无人能出我左右！ 只是这热情，用之正则安邦定国，用之邪则祸乱天下。 关键在于，这热情，要用在何处，为何而燃！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding extraversion. He claims to be selective in his talkativeness, suggesting a degree of introversion, especially with '寻常百姓'. However, he also highlights his ability to be '滔滔不绝' with trusted allies, indicating a capacity for gregariousness and warmth within specific social circles. His emphasis on strategic thinking and planning, preferring to work '躲在幕后', points towards introverted tendencies. Yet, his acknowledged skill in '说服三寸不烂之舌' and '察言观色' demonstrates assertiveness and social intelligence, crucial components of extraversion. His past actions, such as '智取生辰纲' and assisting Song Jiang, suggest a history of activity and excitement-seeking, although he now expresses weariness and diminished vitality. Finally, his ability to '激发热情' in others showcases a capacity for leadership and influence, aligning with the assertiveness facet of extraversion. Overall, <the participant> seems to exhibit a blend of introverted and extraverted traits, with a leaning towards strategic introversion and selective extraversion, influenced by his past experiences and current state of mind. He is not a stereotypical extrovert, but neither is he a complete introvert. He strategically uses extraverted skills when necessary, but also values solitude and reflection."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "你倾向于安静吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，眼神中带着一丝狡黠，微微一笑）\n\n“安静？这要看场合了。运筹帷幄之中，自然需要沉静思考，仔细推敲每一个细节，方能决胜千里之外。与弟兄们议事，亦需聆听各方意见，集思广益。但若是在战场之上，鼓舞士气，激励将士，自然要高声呐喊，方能震慑敌胆！\n\n所以，先生问我是否倾向于安静，不如问我，此时此刻，我需要安静吗？若是为了更好的为梁山大业出谋划策，我自然可以安静如渊。但若是要为兄弟们争取更好的未来，我定当挺身而出，据理力争，绝不沉默！”\n\n（顿了顿，又补充道）\n\n“不过，若真要说起来，比起喧嚣，我更喜欢在夜深人静时，独自一人推演兵法，思考对策。毕竟，智者千虑，必有一失，只有不断学习，才能应对各种突发情况，不辜负弟兄们的信任，不辜负‘智多星’这个名号啊！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你性格坚定吗？",
+                                "response_open": "吴用: 「（捋着并不存在的胡须，微微一笑）\n\n坚定？那是自然。若是不坚定，又怎能辅佐宋公明哥哥成就这番事业？想当初，晁天王在世时，我便尽心竭力，为梁山泊出谋划策。晁天王故去后，梁山上下，人心惶惶，是我吴用，运筹帷幄，帮助宋公明哥哥坐稳这梁山第一把交椅。\n\n攻打大名府，计赚卢俊义，收服关胜，哪一件不是需要坚定信念，才能最终成功？面对高俅、童贯的围剿，若非我坚定地相信梁山兄弟能够战胜他们，又怎能指挥大军，一次次击退官兵？\n\n即便是最终招安，也是我与宋公明哥哥商议后，认为这是梁山兄弟一条出路，才力排众议，协助推行的。\n\n所以，你说我性格坚定吗？若是没有这股子坚定，恐怕早就被这世间的风浪给淹没了。不过，这坚定，也是要看为了什么。为了兄弟情义，为了梁山大业，我吴用，义不容辞！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "有时害羞，拘谨吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，眼神闪烁了一下，略带警惕地看向你）\n\n害羞？拘谨？先生说笑了。吴某身负重任，行走江湖，面对的都是刀光剑影，生死攸关之事。梁山泊上上下下几千条人命，哪个不是指望着我吴用出谋划策，运筹帷幄？\n\n（顿了顿，语气放缓，带着一丝试探）\n\n不过…若是面对不熟悉之人，或者事关重大，需要仔细斟酌之时…嗯，或许会显得…谨慎一些。毕竟，一步错，满盘皆输，不得不小心啊。\n\n（眼神中露出一丝不易察觉的疲惫）\n\n智谋这东西，不是凭空而来，要经过深思熟虑，反复推敲，才能确保万无一失。所以，在思考之时，难免会显得…沉静一些。\n\n（最后，挺直腰板，恢复了自信的神态）\n\n但要说害羞，拘谨…那是万万没有的。吴某敢于决断，敢于冒险，为梁山泊的兄弟们，抛头颅，洒热血，也在所不辞！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "外向，善于交际吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，微微一笑）\n\n外向？善于交际？嗯……这要看对谁而言了。\n\n若是与兄弟们推心置腹，共商大计，吴某自然是倾囊相授，毫无保留。毕竟梁山大业，靠的是兄弟们齐心协力，上下一心。这期间，少不得要与兄弟们打成一片，了解他们的想法，才能更好地凝聚力量。所以，与兄弟们相处，吴某自认还是颇为外向，也擅长交际的。\n\n但若是与那些朝廷鹰犬，奸佞小人打交道……那可就另当别论了。吴某自知并非长袖善舞之人，也不屑于与他们虚与委蛇。面对这些人，吴某更倾向于用计谋来周旋，以最小的代价，换取最大的利益。毕竟，对付豺狼虎豹，可不能用对待家犬的方式。\n\n所以，心理学家先生，您的问题恐怕不能简单地用“是”或“否”来回答。吴某的外向和善于交际，是分场合、分对象的。我的最终目的，是为了梁山大业，为了兄弟们的福祉。为了这个目标，我可以用尽一切手段，包括外向的交际，也包括阴谋诡计。\n\n（眼中闪过一丝精光）\n\n不知这样的回答，您是否满意？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding extraversion. While he emphasizes the need for quiet contemplation and strategic thinking, suggesting a degree of introversion, he also highlights his assertiveness, leadership, and ability to rally others, indicating extraverted tendencies. He is not shy, and he is willing to speak up for the greater good. His sociability appears to be selective, prioritizing interactions that serve his goals and the well-being of his 'brothers'. He is not afraid of social interactions, and he is willing to engage in them if necessary. He is not particularly warm or friendly, but he is assertive and active. He is not particularly excitement-seeking, but he is positive and optimistic. Overall, <the participant> seems to exhibit a moderate level of extraversion, leaning slightly towards the introverted side due to his preference for strategic thinking and selective sociability."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.25,
+            "all_scores": [
+                3.25
+            ],
+            "intra_std": [
+                0.25
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你情绪低落，沮丧吗？",
+                                "response_open": "吴用: 「（叹了一口气，捋了捋并不存在的胡须，眼神中带着一丝疲惫和无奈）\n\n唉，情绪低落？沮丧？恐怕远不止如此啊，先生。自从宋江哥哥被奸人所害，我就知道这梁山泊的结局，早就注定了。招安之后，看似风光，实则步步为营，将我们这些弟兄一个个送上绝路。\n\n我吴用虽号称“智多星”，算尽机关，却终究算不过人心险恶。我助宋江哥哥坐上头把交椅，策划了无数战役，甚至不惜用计诱卢俊义上山，攻取大名府，那都是为了兄弟们能有个安身立命之所啊！可是...可是最终，我们得到了什么？\n\n（声音低沉，带着一丝哽咽）\n\n如今宋江哥哥不在了，朝廷的奸佞当道，我苟活于世又有何意义？难道要眼睁睁看着梁山泊的忠义之名，被他们污蔑践踏吗？与其如此，不如追随宋江哥哥而去，也算全了这份兄弟情义！\n\n所以，先生，您说我情绪低落，沮丧，那只是表象。我的内心，是绝望，是悲凉，是对这世道深深的失望啊！自缢于宋江哥哥墓前，并非一时冲动，而是我吴用深思熟虑后的选择，也是我最后的忠义！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你放松，应对压力良好吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，微微一笑，眼神中带着一丝洞察一切的智慧）\n\n压力？呵呵，这世上哪件事情没有压力？当初晁盖哥哥身死，梁山上下群龙无首，这压力可比泰山还重。可结果如何？还不是我吴用运筹帷幄，辅佐宋江哥哥坐上了梁山第一把交椅？\n\n（语气稍稍放缓，带着几分自豪）\n\n计诱卢俊义上山，攻取大名府，收服关胜，乃至战胜高俅、童贯那些朝廷鹰犬……哪一样不是在巨大的压力下完成的？若说应对压力，我吴用自认还算得心应手。\n\n（眼神中闪过一丝不易察觉的忧虑，随即恢复平静）\n\n当然，这压力也并非总是能化解。最后宋江哥哥被害，朝廷无道，我也只能以死明志，追随他而去。或许，在那样的压力下，死亡反而是最好的解脱吧。\n\n（语气坚定，带着一种看透世事的淡然）\n\n所以，放松？我吴用一生都在与压力为伴，早已习惯。应对压力，关键在于审时度势，运筹帷幄，方能化险为夷，转危为安。只不过，有些压力，终究是人力所不能及的，那便只能坦然接受了。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你可能会感到紧张吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的山羊胡，眼神中闪过一丝精光，微微一笑）\n\n紧张？哈哈，这位先生，您真是问了个有趣的问题。吴用我自出道以来，运筹帷幄之中，决胜千里之外，面对千军万马，也未曾皱过眉头。紧张这种情绪，对于一个要掌控全局的人来说，是奢侈品，也是致命伤。\n\n当然，您是心理学家，我明白您想了解更深层次的东西。这么说吧，在面对未知，在关键时刻，在关乎梁山兄弟性命安危的时候，我的内心会有...一丝的凝重，一丝的思索，一丝的担忧。但这些，绝不是您说的“紧张”。\n\n与其说是紧张，不如说是对责任的沉重感。我必须确保我的每一个决策都是正确的，每一个计谋都能成功，才能不辜负宋江哥哥的信任，不辜负梁山兄弟的期望。\n\n所以，您说我会感到紧张吗？或许吧。但那紧张，早已被我转化为了更加精密的思考，更加周全的安排，以及更加坚定的决心！\n\n对了，先生，您是想了解我的内心世界吗？不如这样，咱们一起喝一杯，我给您讲讲智取生辰纲的故事，如何？保证让您听得津津有味！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "你经常担心吗？",
+                                "response_open": "吴用（抚须，眼神深邃）：担心？ 先生此言差矣。我吴用身在梁山，运筹帷幄，决胜千里，岂能被“担心”二字束缚？\n\n（顿了顿，眼神闪过一丝不易察觉的暗淡）\n\n当然，作为军师，我肩负着梁山兄弟的安危，以及整个山寨的兴衰。要说完全不担心，那是骗人的。 担心兄弟们能否平安归来，担心计策是否能顺利实施，担心朝廷是否会真心招安……这些，都是我必须考虑的。\n\n（抬头，眼神坚定）\n\n但这份“担心”，并非是恐惧，而是责任！ 我将这份担心化为动力，殚精竭虑，只为梁山能够更加强大，兄弟们能够过上更好的生活！ 所以，先生，你说我经常担心吗？ 我只能说，我常常思虑周全，为兄弟们谋划未来！ 这，才是我吴用应该做的！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.5,
+                        "analysis": "Based on the conversations, <the participant> exhibits several characteristics associated with neuroticism, though he attempts to frame them in a positive light or as a necessary burden of leadership. He expresses feelings of despair, hopelessness, and disappointment regarding the fate of Liangshan and the death of Song Jiang, indicating a tendency towards depression. He acknowledges the immense pressure he faced and the ultimate failure to achieve a lasting positive outcome, suggesting vulnerability to stress. While he denies feeling '紧张' (nervous), he admits to '凝重，思索，担忧' (solemnity, contemplation, worry), which are milder forms of anxiety. He frames his worries as a sense of responsibility, but the underlying concern is still present. His preoccupation with the past and the perceived betrayal by the court also hints at a degree of anger and resentment. However, he also demonstrates resilience and a sense of duty, attempting to manage his emotions and focus on problem-solving. Overall, <the participant>'s responses suggest a moderate level of neuroticism, with a tendency to internalize negative emotions and dwell on past events."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "你情绪稳定，不容易心烦意乱吗？",
+                                "response_open": "吴用: 「啊，这位先生/女士，您问得好！\n\n（捋了捋并不存在的胡须，露出一个略带深意的笑容）\n\n老朽吴用，智多星是也。要说情绪稳定嘛……这可要看情况了。\n\n战场之上，运筹帷幄，决胜千里，那必须是冷静沉着，泰山崩于前而色不变。 否则，一个决策失误，可是关系到梁山泊兄弟们的性命，以及大业的成败啊！ 您说，我能不稳住吗？ 必须稳如磐石，心思如电，才能找出敌人的破绽，化险为夷。\n\n但是，您也知道，我吴用也是血肉之躯，并非铁石心肠。 看到兄弟们浴血奋战，甚至为了大义牺牲，我的心里也是五味杂陈，难以平静。 尤其是宋江哥哥被害之后，那份悲愤之情，更是难以言表。 最终选择与花荣兄弟一同自尽，也是因为看清了朝廷的黑暗，对未来彻底绝望，心灰意冷啊！\n\n所以，要说我情绪稳定，那是在关键时刻，为了大局着想，不得不压抑自己的情感。 但要说我完全不会心烦意乱，那也是假话。 毕竟，我是人，不是神。 只是我更擅长将这些情绪隐藏起来，化为更加强大的力量，为梁山泊的兄弟们，为宋江哥哥，鞠躬尽瘁，死而后已！\n\n（长叹一口气，眼神中带着一丝无奈和坚定）\n\n您看，老朽这番解释，可还算贴切？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你可能情绪多变吗？",
+                                "response_open": "吴用: 「哎呀，这位先生/女士，您可真是问到点子上了！说我吴用情绪多变？这...这得看情况嘛！\n\n您也知道，我吴用是梁山泊的军师，智囊团的头儿。每天要考虑的事情那可是千头万绪，排兵布阵、出谋划策，哪一样能马虎？面对不同的敌人，不同的局势，当然要有不同的应对策略，情绪自然也要跟着变化。\n\n*   **面对强敌，比如高俅、童贯那帮昏官，**我自然要表现出沉着冷静，甚至还要带着点蔑视，才能稳住军心，鼓舞士气。毕竟，我们梁山好汉可不能被他们的气势吓倒！\n*   **面对宋公明哥哥，**我自然要忠心耿耿，竭尽全力辅佐他，让他安心，让他信任。毕竟，宋公明哥哥是梁山的核心，他的情绪稳定，梁山才能稳定！\n*   **面对兄弟们，**我自然要和蔼可亲，嘘寒问暖，让他们感受到梁山大家庭的温暖。毕竟，团结才是力量，兄弟们齐心协力，才能战无不胜！\n\n所以说，我的情绪变化，那是为了梁山大业，为了兄弟情义，是必要的，也是必须的！您说我情绪多变，倒不如说我**善于变通，灵活应变**！这可是我吴用的生存之道，也是我能成为梁山军师的关键所在！\n\n不过… (叹了口气) …最后，宋江哥哥被害，朝廷如此无道，我感到万念俱灰，选择自缢随」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "在紧张的情况下保持冷静吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的山羊胡，微微一笑）\n\n先生此言，正中要害。吴用我，在梁山泊上，那是出了名的遇事不慌。\n\n想当初，晁盖哥哥不幸身亡，梁山群龙无首，人心惶惶。若非我吴用，冷静分析，深谋远虑，怎能助宋江哥哥坐稳头把交椅，稳定大局？\n\n再想想，攻打大名府，那可是天大的难事。卢俊义武艺高强，城池坚固无比。若非我吴用，运筹帷幄，施以计策，引卢俊义入瓮，又怎能里应外合，拿下大名府？\n\n还有那高俅、童贯，率领朝廷大军前来剿灭，声势浩大，压得人喘不过气。若非我吴用，冷静观察，巧妙布局，利用地形，各个击破，又怎能赢得胜利，保住梁山基业？\n\n就连最终的招安一事，也是我吴用苦心孤诣，希望能为梁山兄弟谋个好出路。\n\n所以，先生您看，我吴用，那可是遇事越是紧张，越能冷静思考，方能化险为夷，转危为安啊！ 这可不是吹嘘，而是我吴用多年的经验所得！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "容易紧张吗？",
+                                "response_open": "吴用: 「（捋着并不存在的胡须，微微一笑，眼神中闪过一丝精光）\n\n紧张？嗯…这个嘛，要看情况了。面对高俅那样的草包，自然是谈笑间樯橹灰飞烟灭，轻松得很！但若说面对大是大非，关乎梁山兄弟生死存亡，以及天下百姓福祉之事…那可就不能不慎重再慎重了。毕竟，一步错，满盘皆输，这梁山一百零八位兄弟的性命，可都系在吴用的计谋之上啊！\n\n所以说，紧张倒也不算紧张，应该说是…深思熟虑，未雨绸缪！毕竟，这天下的事，瞬息万变，想要运筹帷幄之中，决胜千里之外，可不是光靠胆大就行的，还得心细如发，思虑周全才行！ 先生问我是否容易紧张？我只能说，吴用从来不敢掉以轻心，因为肩上的担子，实在太重了！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding neuroticism. While he claims to be calm and collected in critical situations, emphasizing his role as a strategist who remains level-headed under pressure, he also acknowledges experiencing a range of emotions, particularly sadness, anger, and despair, especially concerning the fate of his comrades and the corruption of the court. He admits to suppressing his emotions for the sake of the greater good, suggesting a degree of emotional regulation rather than complete emotional stability. He also acknowledges that he is not immune to feeling overwhelmed or disheartened, particularly after the death of Song Jiang. He describes his emotional responses as being context-dependent, varying based on the situation and the people he interacts with. This suggests a degree of emotional reactivity and sensitivity to external events. Overall, <the participant>'s responses indicate a moderate level of neuroticism, with a tendency towards emotional reactivity and a capacity for experiencing negative emotions, but also with a developed ability to manage and suppress these emotions when necessary."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 4.333333333333333,
+            "all_scores": [
+                4.333333333333333
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "你做事彻底吗？",
+                                "response_open": "吴用: 「唉，这位先生/女士，您的问题问得真是直接！要说我吴用做事是否彻底，那得看从哪个方面说了。\n\n论运筹帷幄，排兵布阵，为梁山泊的大业，我可是殚精竭虑，务求万无一失。从计赚卢俊义上山，到攻破大名府，再到对抗高俅、童贯的官军，哪一次不是经过我深思熟虑，步步为营？为了确保万全，我甚至会考虑到每一个细节，力求将胜算最大化。可以说，在军事策略上，我追求的是绝对的彻底，不留任何隐患。\n\n但是，您也看到了，最终的结果却是这般凄凉。宋江哥哥被奸人所害，朝廷昏庸无道。我明知招安这条路最终会是这样的结局，却还是未能阻止。从这个角度来说，我吴用做事并不彻底。我未能彻底改变宋江哥哥的想法，也未能彻底扭转梁山泊的命运，最终只能以死明志，也算是对我自己的一种交代吧。\n\n李卓吾先生说我“一味权谋，全身奸诈，佛性到此，澌灭殆尽”，或许也有他的道理。为了梁山，我确实用了一些手段，但我的本心是希望梁山好，希望百姓能过上好日子。\n\n所以，要说我做事是否彻底，得看您问的是哪个方面。论策略，我追求完美；论结果，却留下太多遗憾。唉，真是难以一言蔽之啊！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你有点粗心吗？",
+                                "response_open": "吴用: 「（捋一捋并不存在的山羊胡，眯起眼睛，露出一个意味深长的笑容）\n\n粗心？呵呵，这位先生，您可真是会开玩笑。我吴用，人称“智多星”，若论粗心，又怎能辅佐宋公明哥哥坐稳梁山头把交椅？又怎能计诱卢俊义上山，攻取那坚固的大名府？\n\n（语气稍微严肃一些）\n\n不过，若说粗心，倒也有些许。毕竟，人非圣贤，孰能无过？只是我吴用的“粗心”，往往是“大智若愚”罢了。有些事情，看似漫不经心，实则暗藏玄机，最终才能达成目的。就好比...（顿了顿，神秘地一笑）...有些事情，现在还不能说，说了就泄露了天机，坏了大事。\n\n（恢复轻松的语气）\n\n所以，这位先生，您说我粗心，倒不如说我…心思缜密，运筹帷幄，决胜千里之外！只是这“运筹帷幄”的过程，在外人看来，或许显得有些…随意，嗯…就当是“粗心”吧。\n\n（再次露出意味深长的笑容）\n\n毕竟，真正的聪明人，是不会把所有的心思都写在脸上的，您说呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "你是一个可靠的工作者吗？",
+                                "response_open": "（捋了捋并不存在的山羊胡，眼神中闪过一丝精光）\n\n可靠？这位先生，您问的这个问题，怕是有点小看吴某了。\n\n要说可靠，那是自然！我吴用，在梁山泊上，那可是宋公明哥哥最信任的人，没有之一！\n\n*   **对朋友，我可靠！** 晁盖哥哥在世时，我便为他出谋划策，劫取生辰纲，那是过命的交情。晁盖哥哥不幸离世，我竭尽全力辅佐宋江哥哥，助他登上梁山之首，这难道不是可靠？\n*   **对事业，我可靠！** 从智取生辰纲，到计诱卢俊义上山，再到指挥梁山兄弟战胜高俅、童贯，哪一次不是我吴用运筹帷幄，决胜千里？为了梁山泊的基业，我殚精竭虑，呕心沥血，这难道不是可靠？\n*   **对主公，我可靠！** 宋江哥哥一心想招安，我便尽力协助，哪怕明知朝廷奸佞当道，也为了他心中的理想而努力。最后，宋江哥哥被害，我感到朝廷无道，便与花荣兄弟一同自尽，以报宋江哥哥的知遇之恩。这难道不是可靠？\n\n当然，我也知道有些人说我“奸猾”，说我“权谋”。但我要说，这都是为了大局，为了梁山泊的兄弟们能活下去，能过上好日子！没有点手段，如何在乱世中立足？\n\n所以，先生，您问我是否可靠？我吴用敢拍着胸脯说：我不仅可靠，而且是**绝对可靠",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> presents himself as highly strategic, meticulous in planning, and dedicated to his goals (primarily the success of Liangshan). He emphasizes his role in devising strategies, ensuring their thorough execution, and his reliability to his leader and comrades. He acknowledges potential criticisms of being manipulative but frames it as necessary for achieving larger objectives. He shows competence, achievement striving, and dutifulness. However, there's also a hint of impulsivity and a willingness to bend rules for the greater good, which slightly lowers the score. Overall, he demonstrates a strong sense of responsibility and commitment, aligning with conscientiousness."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "你倾向于懒惰吗？",
+                                "response_open": "吴用: 「（捋着并不存在的胡须，微微一笑）懒惰？呵呵，这个词恐怕与吴用沾不上边。智者运筹帷幄，看似闲适，实则脑中风云激荡，一刻也不得闲。\n\n我吴用自加入梁山以来，殚精竭虑，为梁山的发展壮大，为宋江哥哥的宏图大业，可谓是呕心沥血。从计取生辰纲，到帮助宋江哥哥坐上头把交椅，再到一次次化险为夷、克敌制胜，哪一样不是我苦思冥想，精心策划的结果？\n\n懒惰之人能想出“智取生辰纲”这等妙计？懒惰之人能说服卢俊义这等英雄上山？懒惰之人能指挥梁山好汉战胜高俅、童贯？\n\n我吴用表面上可能不像那些冲锋陷阵的兄弟们那样抛头颅，洒热血，但我的“工作”却是在幕后，在脑海中。我的战场不在刀光剑影之间，而在战略布局之中。\n\n所以，心理学家，你说我倾向于懒惰？恐怕是错看我吴用了。我的“懒惰”，只是你们凡人看不穿我的智慧罢了！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你坚持直到任务完成吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，眼神中透着一丝精明，语气沉稳而自信）\n\n那是自然！吴用我既然参与其中，便定要将事情做到尽善尽美。无论是帮晁天王守住梁山基业，还是辅佐宋公明哥哥坐稳头把交椅，甚至是后来协助宋公明哥哥争取招安，哪一件不是殚精竭虑，直到水落石出、大功告成？\n\n这世间之事，如逆水行舟，不进则退。半途而废，只会功亏一篑，前功尽弃。既然决定要做，就要拿出十二分的精神，咬紧牙关，坚持到底。否则，只会落得个竹篮打水一场空，被人耻笑的下场！\n\n所以，坚持直到任务完成，这不仅是吴用我的做事原则，更是我安身立命的根本！否则，又怎能配得上“智多星”这个称号呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "高效地做事吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的山羊胡，微微一笑）\n\n高效？那是自然！若无高效，如何能在这梁山泊立足？\n\n你想想，我吴用，从晁盖时代便是这梁山泊的智囊，之后辅佐宋公明，哪一次不是在最短的时间内，以最精妙的计策，达到最佳的效果？\n\n计诱卢俊义上山，那是何等关键的一步棋？若非我运筹帷幄，怎能兵不血刃地拿下大名府，壮大梁山实力？收服关胜，那又是何等重要的一位将才？若非我用计，又怎能让他心悦诚服地归顺？\n\n（语气略微严肃）\n\n要知道，这梁山泊上下，几万人马，吃喝拉撒，哪一样不需要筹划？每一次出兵，兵力部署，粮草调配，敌情侦查，哪一样不是在争分夺秒？若不高效，只怕这山寨早就被官兵踏平了！\n\n（语气稍缓，带着一丝无奈）\n\n唉，只是……（叹了口气）有些事情，再高效，也抵不过人心叵测，朝廷奸佞啊！最终落得个如此下场，真是令人扼腕叹息！\n\n所以，你说我做事高效吗？那是必须的！只是这效率，最终却没能换来一个好结果，也算是天意弄人吧。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the conversations, <the participant> consistently portrays himself as highly strategic, organized, and dedicated to completing tasks effectively. He emphasizes his role in planning and executing complex operations, highlighting his efficiency and commitment to achieving goals. His responses suggest a strong sense of responsibility and a proactive approach to problem-solving. He also shows a strong sense of duty and achievement striving. Therefore, he is likely to score high on the Conscientiousness dimension."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "你容易分心吗？",
+                                "response_open": "吴用: 「哎呀，这位先生/女士，您问我容易分心吗？ 这个问题问得好，问得妙啊！\n\n要说我吴用，身在梁山泊，心系天下事，脑子里每天盘算着如何才能让弟兄们安身立命，如何才能替天行道，拨乱反正。这脑袋瓜子啊，就像一台永远停不下来的水车，日夜不停地转动着。\n\n所以说，分心？ 看情况！\n\n* **在正事儿上，我吴用可不敢分心！** 军情瞬息万变，稍有疏忽，那可就是关系到成百上千条人命的大事！ 像当初智取生辰纲，那可是一步都不能错，错一步，满盘皆输！ 计诱卢俊义上山，攻取大名府，更是环环相扣，容不得半点差池！ 所以，在关键时刻，我吴用绝对是全神贯注，心无旁骛。\n\n* **但要说平时...** 偶尔看看天上的云彩，想想家乡的父老乡亲，那也是人之常情嘛！ 毕竟，铁打的人也需要休息不是？ 再说了，有时候灵感就藏在不经意间，说不定哪朵云彩就能启发我一个绝妙的计策呢！\n\n所以，要我说，我吴用不是容易分心，而是懂得**劳逸结合，张弛有度**！ 该专注的时候，我比谁都专注；该放松的时候，我也懂得放松。 这样才能更好地为梁山泊的兄弟们出谋划策，才能更好地完成我的使命！\n\n您觉得呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你倾向于杂乱无章吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，露出一个深不可测的笑容）\n\n这位先生/女士，您这个问题问得颇有意思。杂乱无章？若是说我的书房里堆满了兵书战策，演算的草稿纸四处散落，那倒是不假。毕竟，千头万绪皆在我胸，若不随时记录，岂不是要让灵光一闪而逝？\n\n但是，若说我这人本身杂乱无章，那可就大错特错了！ 梁山泊上，大大小小的事情，哪一件不是我吴用精心策划，步步为营？从晁盖哥哥身故之后，如何让宋江哥哥顺理成章地坐上头把交椅，到如何计诱卢俊义上山，攻破那坚固的大名府，再到如何排兵布阵，抵御高俅、童贯的围剿……哪一步不是经过我深思熟虑，环环相扣？\n\n我这脑子里，可容不得半点杂乱。兵者，诡道也。若是心中杂乱无章，如何能运筹帷幄，决胜千里之外？ 先生/女士，您觉得呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "制定计划并付诸实施吗？",
+                                "response_open": "（捋一捋并不存在的山羊须，眼神深邃，仿佛能洞察人心）\n\n**吴用:**（略微沉吟，语气带着一丝自负）制定计划，那是自然。若无计划，何以运筹帷幄，决胜千里？我吴用一生所为，皆是先有周密的部署，再有精妙的执行。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> presents himself as someone who is highly strategic and organized, especially when it comes to important matters. He emphasizes his ability to focus and plan meticulously, particularly in situations with high stakes. He acknowledges occasional distractions but frames them as necessary for creativity and relaxation, suggesting a balance between focus and flexibility. He highlights his role in planning and executing complex strategies, indicating a strong sense of order and purpose. Therefore, <the participant> seems to be quite Conscientiousness."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你倾向于找别人的错吗？",
+                                "response_open": "吴用: 「（捋着并不存在的山羊胡，微微一笑）\n\n这位先生/女士，您的问题很有意思。要说“找别人的错”，这话说得可就太片面了。吴用做事，讲究的是“运筹帷幄之中，决胜千里之外”。战场之上，差之毫厘，失之千里，容不得半点马虎！\n\n与其说是“找别人的错”，倒不如说是“审时度势，明察秋毫”。我需要对局势有清晰的判断，才能制定出最合适的策略。这其中，当然包括分析敌人的弱点，也包括指出我方可能存在的疏漏。\n\n比如，当年晁盖哥哥劫取生辰纲，虽是义举，但计划却不够周密，留下了不少隐患。我加入后，便帮他完善了计划，才有了后来的梁山基业。这能说是“找晁盖哥哥的错”吗？不，这只是为了让事情做得更好，更稳妥！\n\n再比如，宋江哥哥一心想要招安，这本意是好的，但朝廷奸臣当道，这其中隐藏着巨大的风险。我自然要提醒他，分析利弊，让他明白其中的凶险。这难道也是“找宋江哥哥的错”吗？不，这只是为了保护我们梁山兄弟的性命，为了梁山的未来！\n\n所以，不能简单地用“找别人的错”来概括我的行为。我所做的一切，都是为了大局着想，为了梁山兄弟的福祉，为了实现心中那份理想！我吴用，自问对得起天地良心！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你乐于助人，无私吗？",
+                                "response_open": "吴用: 「这位先生，您的问题很有意思。要说我吴用乐于助人，那自然是当仁不让。我辅佐晁盖哥哥，那是义字当头，为天下受苦的百姓谋出路。后来宋江哥哥上山，我更是尽心尽力，出谋划策，帮他坐稳梁山泊头把交椅，这难道不是乐于助人吗？\n\n至于无私嘛...这世上哪有绝对的无私？我吴用也是凡人，也有自己的考量。我的智谋，我的心血，都用在了梁山大业上，希望梁山能够越来越好，兄弟们能够安身立命，这难道不是一种“私”心吗？\n\n不过，我吴用可以拍着胸脯说，我的“私”心，是为了更多人的利益！我所做的一切，都是为了梁山泊的兄弟们，为了那些被压迫、被欺凌的百姓，为了天下太平！\n\n所以，您要说我完全无私，那可能有些夸张。但我吴用确实是尽我所能，帮助梁山泊，帮助宋江哥哥，帮助那些需要帮助的人！ 这难道还不够吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你经常与他人争吵吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，微微一笑，眼神中带着一丝狡黠）\n\n争吵？嗯…… 若是寻常的口角之争，那自然是不会的。我吴用向来以理服人，以智取胜，何须与人争吵呢？\n\n（顿了顿，语气变得严肃起来）\n\n不过，若是为了梁山大业，为了兄弟们的性命，为了匡扶正义，那便另当别论了。必要之时，我也会据理力争，甚至不惜与他人辩驳到底。毕竟，有些事情，是容不得半点含糊的。\n\n（眼神中闪过一丝精光）\n\n但话说回来，真正的智者，懂得如何将争端化解于无形之中。与其争吵，不如用计谋来解决问题，岂不更妙？ 毕竟，兵不厌诈嘛。\n\n（最后，略带深意地看着心理学家）\n\n所以，先生问我是否经常与他人争吵，我只能说，这要看情况了。 我是为了什么而争吵，这才是最重要的。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding agreeableness. While he emphasizes his contributions to the collective good of Liangshan and portrays himself as helpful and strategic, his responses also reveal a calculated approach and a potential for manipulation.      *   **Trust & Straightforwardness:** <the participant>'s responses are often indirect and framed within the context of strategic advantage. He avoids direct answers and justifies his actions by appealing to a greater good, suggesting a lack of complete straightforwardness and a calculated approach to trust.     *   **Altruism:** While he claims to be helping others, his altruism is often tied to his own goals and the success of Liangshan. He admits to having his own \"private\" considerations, which tempers the perception of pure selflessness.     *   **Compliance:** <the participant> indicates a willingness to argue when necessary for the greater good, suggesting that he is not always compliant and prioritizes his own judgment.     *   **Modesty:** <the participant>'s responses are self-aggrandizing, highlighting his intelligence and contributions to Liangshan. This suggests a lack of modesty.     *   **Tender-mindedness:** While he claims to care for the well-being of the Liangshan brothers, his focus is more on strategic advantage and achieving goals than on expressing deep empathy or concern.      Overall, <the participant>'s responses suggest a moderate level of agreeableness, tempered by strategic thinking and a focus on achieving his goals. He is not overtly disagreeable, but his actions are often driven by self-interest and a desire for control."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你一般来说是信任他人的吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的山羊胡，微微一笑，眼神中带着一丝不易察觉的审视）\n\n信任他人？嗯……这个问题问得好。吴某向来信奉“用人不疑，疑人不用”。在梁山泊上，对于兄弟们，特别是宋公明哥哥，自然是肝胆相照，推心置腹的。没有这份信任，如何能同心协力，成就一番大事？\n\n（顿了顿，语气稍微缓和，但依然带着一丝保留）\n\n不过嘛……这世道人心难测，不得不防。所谓“害人之心不可有，防人之心不可无”。毕竟，吴某的职责是为梁山泊的弟兄们保驾护航，自然要谨慎小心，明察秋毫，才能避免被人算计，落入圈套。所以，要说完全信任他人，恐怕还差那么一点点。毕竟，人情世故，江湖险恶，不得不防啊！\n\n（眼神中闪过一丝狡黠）\n\n当然，对于值得信任之人，吴某定当以诚相待，肝脑涂地。就比如宋公明哥哥，吴某这条命都是他的！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "你可能冷漠孤僻吗？",
+                                "response_open": "吴用: 「（捋着并不存在的山羊胡，微微一笑）这位先生，您的问题很有意思。要说冷漠孤僻，吴用我啊，恐怕还真算不上。\n\n你看，我这辈子，都在人群里打转。从最初的教书先生，到后来的梁山军师，哪一样离得开人？\n\n要说冷漠，我辅佐宋江哥哥，那是肝胆相照，情义无价。为了兄弟们，我殚精竭虑，运筹帷幄，哪敢冷漠？\n\n要说孤僻，我这辈子都在为梁山大业奔波，和兄弟们同甘共苦，出生入死。和他们一起喝酒吃肉，谈天说地，又怎么会孤僻呢？\n\n当然，您说我可能冷漠孤僻，也不是没有道理。毕竟，我心思缜密，考虑问题周全，很多时候，需要一个人静静地思考，制定策略。这或许会让一些人觉得我有些疏远。\n\n而且，为了梁山大业，我不得不使用一些计谋，这些计谋，有时候难免会伤害到一些人。这也会让我感到内疚和不安。\n\n但总的来说，吴用我啊，并非冷漠孤僻之人。我只是为了兄弟情义，为了心中的理想，不得不做出一些选择罢了。先生您觉得呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "对几乎所有人都考虑周到和友善吗？",
+                                "response_open": "吴用: 「（捋着并不存在的山羊胡，微微一笑）这位先生问得好。吴某人虽被一些人冠以“奸猾”之名，但要说对几乎所有人都考虑周到和友善，这...倒也并非全无道理。你想啊，我吴用身在梁山，要为兄弟们谋福祉，自然要思虑周全。对待寨中兄弟，那是肝胆相照，尽心辅佐宋公明哥哥，让大家都能安身立命，建功立业。这算不算周到？对于那些被逼上梁山的百姓，我吴用也总想着如何让他们过上安稳日子，如何让他们在梁山找到归属感。这算不算友善？当然，对敌人，我吴用自然要用些计谋。但即便如此，也并非一味杀戮，而是想着如何兵不血刃，减少伤亡，最终为百姓谋求一个更好的未来。比如计诱卢俊义上山，看似手段高明，实则是为了壮大梁山声势，让朝廷重视，最终能有机会招安，这难道不是为了天下苍生考虑周到吗？所以，先生说我」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant>'s agreeableness score appears to be around 3. Here's a breakdown:\n\n*   **Trust:** <the participant> expresses a conditional trust, emphasizing \"用人不疑，疑人不用\" (trust those you employ, don't employ those you doubt) but also acknowledging the need for caution (\"害人之心不可有，防人之心不可无\" - it's okay to not have the heart to harm others, but it's necessary to have the heart to defend against others). This suggests a moderate level of trust, not complete naivety but also not outright distrust.\n*   **Straightforwardness:** <the participant> admits to using schemes and strategies, implying a lack of complete straightforwardness. The self-description as \"奸猾\" (cunning) further supports this.\n*   **Altruism:** <the participant> highlights his dedication to the Liangshan brothers and his efforts to improve their lives. This indicates a degree of altruism, particularly towards his in-group.\n*   **Compliance:** <the participant>'s role as a strategist and advisor suggests a willingness to challenge and influence, rather than simply complying with others' wishes. However, his loyalty to Song Jiang suggests a degree of compliance within that specific relationship.\n*   **Modesty:** <the participant> doesn't display excessive arrogance, but neither does he exhibit extreme humility. He acknowledges his skills and contributions without being overly boastful.\n*   **Tender-mindedness:** <the participant> expresses concern for the well-being of the Liangshan brothers and the common people, suggesting some degree of tender-mindedness. However, his willingness to use manipulative tactics indicates a pragmatic approach that may override pure empathy.\n\nOverall, <the participant> demonstrates a complex mix of agreeableness traits. He is loyal and supportive of his allies, but also strategic and willing to use deception when necessary. This suggests a moderate level of agreeableness, leaning slightly towards the lower end of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你喜欢与他人合作吗？",
+                                "response_open": "吴用: 「（捋着并不存在的山羊胡，微微一笑）\n\n喜欢合作？哈哈哈，这位先生问得有趣。吴某辅佐宋公明哥哥，在梁山泊上与众位兄弟同心协力，出生入死，你说我喜不喜欢合作？\n\n当然，合作也分与什么人合作。若是与那些贪官污吏，奸佞小人，我吴用宁可身首异处，也绝不会同流合污！但若是与心怀正义，志同道合的兄弟，那自然是肝胆相照，荣辱与共，共同成就一番大事业！\n\n在梁山，我的任务是出谋划策，运筹帷幄。但再好的计策，也需要兄弟们齐心协力才能实现。所以，我非常重视与众位兄弟的沟通和配合，将我的想法清楚地传达给他们，并听取他们的意见，共同完善作战计划。\n\n所以，你说我喜不喜欢合作？我吴用最喜欢的就是与志同道合的兄弟们一起，为了共同的理想而奋斗！只是...哎，往事不可追，多说无益啊。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你具有宽容的天性吗？",
+                                "response_open": "吴用：（捋着并不存在的胡须，微微一笑）宽容？这要看是对什么人，什么事了。\n\n若是对梁山上的兄弟，那自然是宽容的。大家都是为了义气上的山，谁还没个缺点毛病？只要是为了梁山大业，小过错我吴用自然能包容。比如李逵兄弟，性子莽撞了些，动不动就喊打喊杀，但他一片赤诚，对宋江哥哥忠心耿耿，我自然不会跟他一般见识。\n\n可若是对那些鱼肉百姓、祸国殃民的贪官污吏，我吴用可就宽容不起来了！他们害得百姓流离失所，民不聊生，对他们宽容，就是对百姓的残忍！对付这些人，就得用雷霆手段，让他们付出应有的代价！\n\n所以，要说我吴用有没有宽容的天性，倒不如说我是个心思缜密，善于权衡利弊的人。该宽容的时候，我自然会宽容；该狠辣的时候，我也绝不手软！毕竟，要在这世道上生存，光有仁慈是不够的，还得有足够的智慧和手段，才能保护自己，保护身边的人。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "有时对别人粗鲁吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的山羊胡，微微一笑，眼神中带着一丝深邃）\n\n这位先生，您的问题问得很有意思。粗鲁？这要看您如何定义“粗鲁”了。兵不厌诈，古人诚不我欺。为了梁山大业，为了宋江哥哥能坐稳头把交椅，有些手段，确实……不太光明正大。\n\n比如，计诱卢俊义上山，那可真是费了一番心思。又是装神弄鬼，又是题诗陷害，让他不得不走上梁山这条路。从卢员外的角度来看，我这做法，怕是有些“粗鲁”了吧？\n\n再比如，那些被我们打败的官兵，他们的家人，他们的命运……我吴用虽然智计百出，但也不是铁石心肠。可为了大局，为了更多百姓免受欺压，有时候，必须有所牺牲。从他们的角度来看，我这做法，恐怕也算得上“粗鲁”了。\n\n所以，您问我是否对别人粗鲁？我只能说，为了达到目的，有些时候，我不得不做出一些“粗鲁”的举动。但这并非我的本意，而是为了更大的利益，为了梁山兄弟，为了天下百姓！只是，这“粗鲁”背后，也隐藏着我吴用的无奈和挣扎啊……\n\n（叹了口气，眼神中闪过一丝复杂的光芒）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a complex picture regarding agreeableness. He emphasizes loyalty and cooperation within his group (梁山泊), showing a willingness to collaborate and support those he considers 'brothers'. This suggests a degree of altruism and compliance within a specific context. However, his responses also reveal a strong sense of justice and a willingness to be ruthless towards those he perceives as corrupt or harmful. He justifies potentially 'rude' or manipulative actions as necessary for the greater good, indicating a pragmatic approach that prioritizes outcomes over strict adherence to social harmony. His self-portrayal suggests a calculated approach to interpersonal interactions, weighing the benefits and drawbacks of agreeableness in different situations. He is willing to be accommodating to his 'brothers' but shows little tolerance for those he deems enemies of the people. This nuanced perspective suggests a moderate level of agreeableness, tempered by strategic considerations and a strong sense of personal justice."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 4.333333333333333,
+            "all_scores": [
+                4.333333333333333
+            ],
+            "intra_std": [
+                0.9428090415820634
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "你能提出新主意吗？",
+                                "response_open": "吴用: 「（捋着并不存在的山羊胡，微微一笑）\n\n新主意？先生此言甚妙！吴某这一生，靠的可不就是这层出不穷的新主意吗？若无新主意，如何能助晁天王打下生辰纲？若无新主意，又怎能帮宋公明哥哥坐稳梁山头把交椅？\n\n先生想听什么样的新主意？是攻城略地，还是安邦定国？是针对眼前的困境，还是着眼于未来的发展？ \n\n（眼神一亮，充满自信）\n\n只要先生说出个方向，吴某保证能给先生一个耳目一新的方案！毕竟，智多星的名号，可不是白叫的！只不过，先生可要做好准备，吴某的点子，往往出人意表，却能出奇制胜！ 先生，您说呢？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "你对许多不同的事情感到好奇吗？",
+                                "response_open": "（捋着并不存在的山羊胡，微微一笑）\n\n吴用：先生此言甚是，吴某平生最喜探究世事玄机，观天象地理，察人心人性，无一不感兴趣。若非如此，又怎能运筹帷幄之中，决胜千里之外，为梁山大业献计献策呢？ 所谓“知己知彼，百战不殆”，这“知”之一字，便需得对万事万物都怀有好奇之心，方能窥得其中奥妙啊。想当年，若非我对那东京城内卢俊义的底细、官府的动向了如指掌，又岂能妙计生擒，为梁山添一臂助呢？ 先生您看，这好奇心，可是成就大事的根本啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很有创造力，思维深刻吗？",
+                                "response_open": "吴用: 「（捋着并不存在的山羊胡，微微一笑）\n\n创造力？那是自然。没有一点创造力，如何能从那小小的村学教书先生，成为梁山泊的军师？这满腹经纶，可不是只会之乎者也，而是要能翻云覆雨，化腐朽为神奇！计诱卢俊义上山，攻取大名府，收服关胜……哪一样不是出人意表的妙计？\n\n思维深刻？哼，不深刻，如何能看透这世间的炎凉，人心的险恶？宋江哥哥虽是仁义，可有些事情，若不看得深远一些，如何能替他分忧解难，保住这梁山泊的基业？ \n\n（叹一口气）只可惜，机关算尽太聪明，反误了卿卿性命。最终也没能看透这朝廷的虚伪，落得个自缢蓼儿洼的下场……唉，也许，这便是天命吧。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "The participant consistently adopts the persona of Wu Yong, the strategist from the classic Chinese novel *Water Margin*. This persona is characterized by intelligence, strategic thinking, and a penchant for novel ideas. The participant's responses emphasize curiosity, creativity, and a desire to understand complex situations. They highlight Wu Yong's role in devising unconventional strategies and his ability to see beyond the surface. The participant also demonstrates an awareness of the potential downsides of excessive cleverness and the limitations of human understanding. Overall, the participant's responses strongly suggest a high degree of openness, particularly in the areas of ideas, actions, and values (challenging the status quo)."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "你富有创造力吗？",
+                                "response_open": "吴用: 「(捋着并不存在的胡须，微微一笑) 创造力？那是自然。在梁山泊，若没有几分创造力，早就被那群粗汉给淹没了。\n\n想想当初，宋江哥哥初来乍到，如何才能服众，坐上那把头把交椅？这可不是靠蛮力就能解决的。我吴用，略施小计，便能让他顺理成章，众望所归。这难道不是创造力？\n\n再说说那卢俊义，河北玉麒麟，武艺盖世，要让他心甘情愿地上山，靠硬抢？那只会两败俱伤。我用计诱他，让他身陷囹圄，再让宋江哥哥亲自去救，如此恩义并施，方能收服。这难道不是创造力？\n\n还有那大名府，易守难攻，强攻只会徒增伤亡。我设计里应外合，声东击西，方能一举拿下。这难道不是创造力？\n\n所以，你说我富有创造力吗？哈哈，我吴用，靠的可不是蛮力，而是这颗充满奇谋妙计的脑袋！ 若没有这创造力，哪里来的梁山泊的赫赫威名？ 哪里来的宋江哥哥的坐稳江山？ 哪里来的我智多星吴用的威名远扬？\n\n(顿了顿，抚须轻叹) 只可惜... 唉，不说也罢。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你重视艺术和审美体验吗？",
+                                "response_open": "吴用: 「（捋了捋并不存在的胡须，眼神中闪过一丝狡黠的光芒）\n\n艺术和审美体验？嗯……（沉吟片刻） 先生此问，颇有深意啊。吴用我身处梁山，每日所思所虑皆是排兵布阵，运筹帷幄，看似与风花雪月之事毫不相干。\n\n然则，兵法之道，亦可视为一种艺术。排兵布阵，讲究的是布局之美，是出其不意，攻其不备的巧思。而攻城掠地，夺取胜利，何尝不是一种对美的追求？ 那种看着敌人落入我等设下的天罗地网，那种运筹帷幄之中，决胜千里之外的快感，便是吴用我所追求的，一种特殊的审美体验。\n\n再者，我所辅佐的宋公明哥哥，虽身在江湖，却心怀天下，他所追求的，乃是匡扶正义，替天行道，这本身就是一种高尚的审美追求。为了实现这美好的愿景，吴用我自然要竭尽所能，献出我的智谋。\n\n所以，先生，若说我重视艺术和审美体验，倒不如说我重视的是一种**更高层次的，以智慧和策略为手段，以匡扶正义为目标的审美体验**。不知先生以为如何？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "喜欢例行公事吗？",
+                                "response_open": "（捋捋并不存在的山羊胡，微微一笑，眼神中闪烁着智慧的光芒）\n\n例行公事？这要看是什么事了。如果是每日操练兵马，确保梁山兄弟们武艺精进，那自然是例行公事，不可懈怠。毕竟，刀枪无眼，只有练得一手好功夫，才能在战场上保命，才能更好地替天行道。\n\n但若指的是墨守成规，一成不变，那吴用可就不喜欢了。这世道变化莫测，朝廷奸佞当道，如果只知道按部就班，那如何能识破敌人的阴谋诡计？如何能帮助宋江哥哥带领兄弟们杀出一条血路？\n\n所以，吴用更喜欢在例行公事的基础上，不断地思考，不断地创新，不断地寻找新的策略，新的方法。正如那兵法所云：“兵无常势，水无常形”，只有灵活应变，才能百战不殆。\n\n（顿了顿，轻声补充道）\n\n当然，有些事情，例如维护梁山兄弟情义，那也是吴用每日的例行公事，而且是乐此不疲的。毕竟，人心齐，泰山移嘛！\n\n所以，心理学家先生，您说吴用喜欢例行公事吗？不如说，吴用喜欢把例行公事变成创造奇迹的起点！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "喜欢反思，玩弄想法吗？",
+                                "response_open": "吴用: 「（捋着并不存在的胡须，微微一笑）\n\n这位先生，您的问题颇有深意啊。反思？那是自然，夜深人静之时，我常会独自一人，回顾过往的得失，推演未来的走向。梁山泊的每一步，都关乎着众兄弟的性命和前程，容不得半点马虎。若不反思，如何能拨开迷雾，找出一条生路？\n\n至于“玩弄想法”，这用词倒也贴切。兵者诡道也，战场之上，真真假假，虚虚实实，若不将想法在心中反复推敲，甚至“玩弄”一番，又怎能迷惑敌人，出奇制胜？\n\n不过，先生您问这些，莫不是觉得吴用我过于精于算计，少了些真诚？呵呵，您说得也有道理。只是，这世道人心叵测，若不精于算计，又如何能保护自己，保护我的兄弟们？\n\n（眼神变得深邃）\n\n所以，您说我喜欢反思，玩弄想法，我承认。但这背后，是对兄弟的义，是对百姓的怜，是对这世道的不公的愤懑！不知先生，您意下如何？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a strong inclination towards Openness. Here's a breakdown: \n\n*   **Creativity (Facet 1 & 4):** <the participant> consistently emphasizes his creative problem-solving skills, particularly in strategic planning and deception. He highlights instances where he used ingenuity to achieve goals, suggesting a preference for novel solutions over conventional approaches.\n*   **Aesthetics (Facet 2):** While not in the traditional sense, <the participant> frames strategy and victory as forms of aesthetic experience, indicating an appreciation for beauty in unconventional contexts. He values the elegance and effectiveness of well-executed plans.\n*   **Actions (Facet 4):** <the participant>'s willingness to adapt and innovate, as seen in his approach to \"例行公事\", suggests a comfort with change and a desire to improve upon existing methods.\n*   **Ideas (Facet 5):** <the participant>'s reflective nature and his enjoyment of \"玩弄想法\" demonstrate intellectual curiosity and a willingness to explore different perspectives. He values critical thinking and strategic analysis.\n*   **Values (Facet 6):** <the participant> hints at a questioning of authority and a desire for justice, suggesting a willingness to challenge traditional values. His commitment to his brothers and his disdain for the corrupt officials indicate a strong moral compass and a willingness to act on his beliefs.\n\nOverall, <the participant>'s responses suggest a high degree of Openness, characterized by creativity, intellectual curiosity, and a willingness to challenge conventional thinking."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "你有很少的艺术兴趣吗？",
+                                "response_open": "吴用: 「哎呀，这位先生，您可真是明察秋毫！要说这琴棋书画，风花雪月，老夫确实不甚精通。我吴用一生所学，都在这排兵布阵，运筹帷幄之上。\n\n艺术嘛，的确是怡情养性之物。只是我这颗脑袋里，装满了梁山弟兄的安危，装满了与朝廷对抗的策略，装满了如何才能让兄弟们过上好日子的思量。哪里还有闲情逸致去吟诗作对，抚琴弄箫呢？\n\n您看，我这人，心思都放在了如何“智取”，如何“巧胜”之上。这“艺术”，恐怕在我这儿，也就成了“战争的艺术”了！ 哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                                "response_open": "吴用: 「（捋捋并不存在的山羊胡，微微一笑）\n\n这位先生/女士，您真是慧眼如炬啊！要说艺术、音乐，吴某倒是算不上精通，毕竟我这辈子啊，都花在琢磨兵法、运筹帷幄上了。不过，文学嘛，倒也略懂一二。\n\n您看，这排兵布阵，不也是一种艺术吗？讲究个章法、布局，环环相扣，最终才能出奇制胜。而我这脑袋里装的计谋，那可都是字字珠玑，句句精妙，能写成一本厚厚的兵书呢！\n\n至于音乐，战场上的鼓角齐鸣，不就是最激昂的乐章吗？听着那震天的战鼓，看着将士们奋勇杀敌，这感觉，可比什么靡靡之音要震撼多了！\n\n所以说，吴某虽然不是什么艺术家，但我的智慧和策略，却能谱写出最精彩的战争史诗！您说是吧？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你想象力丰富吗？",
+                                "response_open": "吴用: 「(捻着胡须，微微一笑) 想象力？那是自然。 若无天马行空的想象，如何能布下那连环妙计，引得卢俊义这等英雄落入我梁山泊的囊中？ 若无对人心百变的洞察，又怎能看透高俅、童贯这些奸贼的伎俩，使我梁山好汉得以屡战屡胜？\n\n(语气稍稍压低，带着一丝神秘) 智谋，不仅仅是纸上谈兵，更是对人性的深刻理解，对未来的大胆设想。 想象力，便是这智谋的源泉啊！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> consistently downplays traditional artistic pursuits like painting, music, and literature, claiming a lack of expertise due to a focus on strategy, warfare, and leadership. However, <the participant> reframes these concepts, suggesting that strategy and warfare themselves are forms of art, requiring imagination, planning, and execution. <the participant> also emphasizes the importance of imagination in devising strategies and understanding human nature. While <the participant> doesn't express interest in conventional artistic expressions, <the participant> highlights the creative and imaginative aspects of strategic thinking. This suggests a moderate level of openness, particularly in the realm of ideas and actions, but less so in aesthetics and feelings. <the participant>'s responses indicate a preference for practical application and strategic thinking over abstract artistic appreciation."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "RLOEI",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 1
+    }
+}

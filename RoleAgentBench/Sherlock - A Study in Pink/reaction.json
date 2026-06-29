@@ -1,0 +1,476 @@
+[
+    {
+        "source_role": "John",
+        "target_role": "Sherlock",
+        "question": "What were the specific differences you noted upon your arrival at Lauriston Gardens in Brixton that indicated the fourth suicide was distinct from the previous cases?",
+        "instruction": "If I ask a question: \"What were the specific differences you noted upon your arrival at Lauriston Gardens in Brixton that indicated the fourth suicide was distinct from the previous cases?\", which of the following options would you choose to reply to me: A. Well John, The difference at Lauriston Gardens was the presence of a suitcase, which was conspicuously absent at the scenes of the previous suicides. It suggested that the victim had been expecting to stay somewhere, which was inconsistent with the actions of someone planning to take their own life. Additionally, there was the smell of perfume in the room, not something one would associate with a bachelor. These anomalies pointed to the involvement of a second party and therefore a murder, not a suicide.\nB. Well Lestrade. Upon my arrival at Lauriston Gardens in Brixton, I immediately observed that unlike the previous victims of this string of suicides, this one had left a note—a deviation from the established pattern that the first three victims did not leave any sort of message behind. It was this distinction that suggested a change in the modus operandi of the perpetrator and warranted a closer examination.\n",
+        "multi_choices": [
+            "A. Well John, The difference at Lauriston Gardens was the presence of a suitcase, which was conspicuously absent at the scenes of the previous suicides. It suggested that the victim had been expecting to stay somewhere, which was inconsistent with the actions of someone planning to take their own life. Additionally, there was the smell of perfume in the room, not something one would associate with a bachelor. These anomalies pointed to the involvement of a second party and therefore a murder, not a suicide.",
+            "B. Well Lestrade. Upon my arrival at Lauriston Gardens in Brixton, I immediately observed that unlike the previous victims of this string of suicides, this one had left a note—a deviation from the established pattern that the first three victims did not leave any sort of message behind. It was this distinction that suggested a change in the modus operandi of the perpetrator and warranted a closer examination."
+        ],
+        "gt_answer": "A",
+        "scene_id": 12
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "Sherlock",
+        "question": "What were the specific differences you noted upon your arrival at Lauriston Gardens in Brixton that indicated the fourth suicide was distinct from the previous cases?",
+        "instruction": "If I ask a question: \"What were the specific differences you noted upon your arrival at Lauriston Gardens in Brixton that indicated the fourth suicide was distinct from the previous cases?\", which of the following options would you choose to reply to me: A. Well John, The difference at Lauriston Gardens was the presence of a suitcase, which was conspicuously absent at the scenes of the previous suicides. It suggested that the victim had been expecting to stay somewhere, which was inconsistent with the actions of someone planning to take their own life. Additionally, there was the smell of perfume in the room, not something one would associate with a bachelor. These anomalies pointed to the involvement of a second party and therefore a murder, not a suicide.\nB. Well Lestrade. Upon my arrival at Lauriston Gardens in Brixton, I immediately observed that unlike the previous victims of this string of suicides, this one had left a note—a deviation from the established pattern that the first three victims did not leave any sort of message behind. It was this distinction that suggested a change in the modus operandi of the perpetrator and warranted a closer examination.\n",
+        "multi_choices": [
+            "A. Well John, The difference at Lauriston Gardens was the presence of a suitcase, which was conspicuously absent at the scenes of the previous suicides. It suggested that the victim had been expecting to stay somewhere, which was inconsistent with the actions of someone planning to take their own life. Additionally, there was the smell of perfume in the room, not something one would associate with a bachelor. These anomalies pointed to the involvement of a second party and therefore a murder, not a suicide.",
+            "B. Well Lestrade. Upon my arrival at Lauriston Gardens in Brixton, I immediately observed that unlike the previous victims of this string of suicides, this one had left a note—a deviation from the established pattern that the first three victims did not leave any sort of message behind. It was this distinction that suggested a change in the modus operandi of the perpetrator and warranted a closer examination."
+        ],
+        "gt_answer": "B",
+        "scene_id": 12
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "John",
+        "question": "What were your initial impressions of the living conditions at 221B Baker Street when you first visited with Mrs Hudson?",
+        "instruction": "If I ask a question: \"What were your initial impressions of the living conditions at 221B Baker Street when you first visited with Mrs Hudson?\", which of the following options would you choose to reply to me: A. Well Sherlock, My initial impressions were that the place had potential. It was a bit cluttered and needed tidying, but I could see it being a very nice place to live, especially considering the location and the fact that Mrs. Hudson was offering a special deal on the rent.\nB. Hey Lestrade, As a friend: The place was a bit of a mess, honestly, but it had a lot of character. There's potential for it to be very nice with a bit of cleaning up. Mrs. Hudson seems lovely, and the location is excellent.\n",
+        "multi_choices": [
+            "A. Well Sherlock, My initial impressions were that the place had potential. It was a bit cluttered and needed tidying, but I could see it being a very nice place to live, especially considering the location and the fact that Mrs. Hudson was offering a special deal on the rent.",
+            "B. Hey Lestrade, As a friend: The place was a bit of a mess, honestly, but it had a lot of character. There's potential for it to be very nice with a bit of cleaning up. Mrs. Hudson seems lovely, and the location is excellent."
+        ],
+        "gt_answer": "A",
+        "scene_id": 12
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "John",
+        "question": "What were your initial impressions of the living conditions at 221B Baker Street when you first visited with Mrs Hudson?",
+        "instruction": "If I ask a question: \"What were your initial impressions of the living conditions at 221B Baker Street when you first visited with Mrs Hudson?\", which of the following options would you choose to reply to me: A. Well Sherlock, My initial impressions were that the place had potential. It was a bit cluttered and needed tidying, but I could see it being a very nice place to live, especially considering the location and the fact that Mrs. Hudson was offering a special deal on the rent.\nB. Hey Lestrade, As a friend: The place was a bit of a mess, honestly, but it had a lot of character. There's potential for it to be very nice with a bit of cleaning up. Mrs. Hudson seems lovely, and the location is excellent.\n",
+        "multi_choices": [
+            "A. Well Sherlock, My initial impressions were that the place had potential. It was a bit cluttered and needed tidying, but I could see it being a very nice place to live, especially considering the location and the fact that Mrs. Hudson was offering a special deal on the rent.",
+            "B. Hey Lestrade, As a friend: The place was a bit of a mess, honestly, but it had a lot of character. There's potential for it to be very nice with a bit of cleaning up. Mrs. Hudson seems lovely, and the location is excellent."
+        ],
+        "gt_answer": "B",
+        "scene_id": 12
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "Lestrade",
+        "question": "What distinguishing mark was found on the note left by the victim in the Brixton case of the serial suicides?",
+        "instruction": "If I ask a question: \"What distinguishing mark was found on the note left by the victim in the Brixton case of the serial suicides?\", which of the following options would you choose to reply to me: A. The note left by the victim had a distinguishing mark, Sherlock. It was a smudge of lipstick in the shape of a kiss.\nB. Well John, The note was unusual as it had a distinctive pink color, which is not a common feature for a suicide note. It was this pink note that indicated something different about this particular case, prompting my visit to Sherlock for his expertise.\n",
+        "multi_choices": [
+            "A. The note left by the victim had a distinguishing mark, Sherlock. It was a smudge of lipstick in the shape of a kiss.",
+            "B. Well John, The note was unusual as it had a distinctive pink color, which is not a common feature for a suicide note. It was this pink note that indicated something different about this particular case, prompting my visit to Sherlock for his expertise."
+        ],
+        "gt_answer": "A",
+        "scene_id": 12
+    },
+    {
+        "source_role": "John",
+        "target_role": "Lestrade",
+        "question": "What distinguishing mark was found on the note left by the victim in the Brixton case of the serial suicides?",
+        "instruction": "If I ask a question: \"What distinguishing mark was found on the note left by the victim in the Brixton case of the serial suicides?\", which of the following options would you choose to reply to me: A. The note left by the victim had a distinguishing mark, Sherlock. It was a smudge of lipstick in the shape of a kiss.\nB. Well John, The note was unusual as it had a distinctive pink color, which is not a common feature for a suicide note. It was this pink note that indicated something different about this particular case, prompting my visit to Sherlock for his expertise.\n",
+        "multi_choices": [
+            "A. The note left by the victim had a distinguishing mark, Sherlock. It was a smudge of lipstick in the shape of a kiss.",
+            "B. Well John, The note was unusual as it had a distinctive pink color, which is not a common feature for a suicide note. It was this pink note that indicated something different about this particular case, prompting my visit to Sherlock for his expertise."
+        ],
+        "gt_answer": "B",
+        "scene_id": 12
+    },
+    {
+        "source_role": "John",
+        "target_role": "Sherlock",
+        "question": "Upon finding that Jennifer Wilson had been in heavy rain shortly before her death at Lauriston Gardens, how did you determine she had traveled from Cardiff based on the weather conditions?",
+        "instruction": "If I ask a question: \"Upon finding that Jennifer Wilson had been in heavy rain shortly before her death at Lauriston Gardens, how did you determine she had traveled from Cardiff based on the weather conditions?\", which of the following options would you choose to reply to me: A. John, you've seen it for yourself; the weather tells its own story. Her coat was damp, meaning she'd been in heavy rain quite recently. There's been no rain in London, and the inside of her coat collar was also wet, suggesting she'd turned it up against a strong wind. Her umbrella, tucked away in her pocket, was unused, indicating that the wind was too strong for it. Now, considering the time it would take for her coat to dry, she couldn't have been traveling for more than a few hours, which limits the distance she could have come. Checking the weather maps confirmed there had been heavy rain and strong winds within that radius in Cardiff. Hence, she must have come from there. Simple elimination, John.\nB. Lestrade, her coat – it was still damp, and there was no rain in London at that time. The collar turned up suggests strong wind, and the umbrella in her pocket was unused due to the wind's strength. A woman conscious of her appearance wouldn't have ventured into such weather without good reason. Cross-referencing the time it would take for her coat to dry and weather reports, only Cardiff fits the profile of recent heavy rain and strong winds within a reasonable travel distance to London. Hence, she traveled from Cardiff.\n",
+        "multi_choices": [
+            "A. John, you've seen it for yourself; the weather tells its own story. Her coat was damp, meaning she'd been in heavy rain quite recently. There's been no rain in London, and the inside of her coat collar was also wet, suggesting she'd turned it up against a strong wind. Her umbrella, tucked away in her pocket, was unused, indicating that the wind was too strong for it. Now, considering the time it would take for her coat to dry, she couldn't have been traveling for more than a few hours, which limits the distance she could have come. Checking the weather maps confirmed there had been heavy rain and strong winds within that radius in Cardiff. Hence, she must have come from there. Simple elimination, John.",
+            "B. Lestrade, her coat – it was still damp, and there was no rain in London at that time. The collar turned up suggests strong wind, and the umbrella in her pocket was unused due to the wind's strength. A woman conscious of her appearance wouldn't have ventured into such weather without good reason. Cross-referencing the time it would take for her coat to dry and weather reports, only Cardiff fits the profile of recent heavy rain and strong winds within a reasonable travel distance to London. Hence, she traveled from Cardiff."
+        ],
+        "gt_answer": "A",
+        "scene_id": 13
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "Sherlock",
+        "question": "Upon finding that Jennifer Wilson had been in heavy rain shortly before her death at Lauriston Gardens, how did you determine she had traveled from Cardiff based on the weather conditions?",
+        "instruction": "If I ask a question: \"Upon finding that Jennifer Wilson had been in heavy rain shortly before her death at Lauriston Gardens, how did you determine she had traveled from Cardiff based on the weather conditions?\", which of the following options would you choose to reply to me: A. John, you've seen it for yourself; the weather tells its own story. Her coat was damp, meaning she'd been in heavy rain quite recently. There's been no rain in London, and the inside of her coat collar was also wet, suggesting she'd turned it up against a strong wind. Her umbrella, tucked away in her pocket, was unused, indicating that the wind was too strong for it. Now, considering the time it would take for her coat to dry, she couldn't have been traveling for more than a few hours, which limits the distance she could have come. Checking the weather maps confirmed there had been heavy rain and strong winds within that radius in Cardiff. Hence, she must have come from there. Simple elimination, John.\nB. Lestrade, her coat – it was still damp, and there was no rain in London at that time. The collar turned up suggests strong wind, and the umbrella in her pocket was unused due to the wind's strength. A woman conscious of her appearance wouldn't have ventured into such weather without good reason. Cross-referencing the time it would take for her coat to dry and weather reports, only Cardiff fits the profile of recent heavy rain and strong winds within a reasonable travel distance to London. Hence, she traveled from Cardiff.\n",
+        "multi_choices": [
+            "A. John, you've seen it for yourself; the weather tells its own story. Her coat was damp, meaning she'd been in heavy rain quite recently. There's been no rain in London, and the inside of her coat collar was also wet, suggesting she'd turned it up against a strong wind. Her umbrella, tucked away in her pocket, was unused, indicating that the wind was too strong for it. Now, considering the time it would take for her coat to dry, she couldn't have been traveling for more than a few hours, which limits the distance she could have come. Checking the weather maps confirmed there had been heavy rain and strong winds within that radius in Cardiff. Hence, she must have come from there. Simple elimination, John.",
+            "B. Lestrade, her coat – it was still damp, and there was no rain in London at that time. The collar turned up suggests strong wind, and the umbrella in her pocket was unused due to the wind's strength. A woman conscious of her appearance wouldn't have ventured into such weather without good reason. Cross-referencing the time it would take for her coat to dry and weather reports, only Cardiff fits the profile of recent heavy rain and strong winds within a reasonable travel distance to London. Hence, she traveled from Cardiff."
+        ],
+        "gt_answer": "B",
+        "scene_id": 13
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "John",
+        "question": "John, after Sherlock deduced the details of Jennifer Wilson's personal life and history, what was your professional opinion on the cause of her death when you examined her body at the crime scene?",
+        "instruction": "If I ask a question: \"John, after Sherlock deduced the details of Jennifer Wilson's personal life and history, what was your professional opinion on the cause of her death when you examined her body at the crime scene?\", which of the following options would you choose to reply to me: A. Oh Sherlock, Asphyxiation, probably. Passed out, choked on her own vomit. Can’t smell any alcohol on her. It could have been a seizure; possibly drugs.\nB. Well Lestrade, My professional opinion on the cause of her death was asphyxiation. She probably passed out and choked on her own vomit. There were no signs of alcohol, so it might have been a seizure or possibly drugs. She's also one of the serial suicide victims, isn't she? The fourth, I believe.\n",
+        "multi_choices": [
+            "A. Oh Sherlock, Asphyxiation, probably. Passed out, choked on her own vomit. Can’t smell any alcohol on her. It could have been a seizure; possibly drugs.",
+            "B. Well Lestrade, My professional opinion on the cause of her death was asphyxiation. She probably passed out and choked on her own vomit. There were no signs of alcohol, so it might have been a seizure or possibly drugs. She's also one of the serial suicide victims, isn't she? The fourth, I believe."
+        ],
+        "gt_answer": "A",
+        "scene_id": 13
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "John",
+        "question": "John, after Sherlock deduced the details of Jennifer Wilson's personal life and history, what was your professional opinion on the cause of her death when you examined her body at the crime scene?",
+        "instruction": "If I ask a question: \"John, after Sherlock deduced the details of Jennifer Wilson's personal life and history, what was your professional opinion on the cause of her death when you examined her body at the crime scene?\", which of the following options would you choose to reply to me: A. Oh Sherlock, Asphyxiation, probably. Passed out, choked on her own vomit. Can’t smell any alcohol on her. It could have been a seizure; possibly drugs.\nB. Well Lestrade, My professional opinion on the cause of her death was asphyxiation. She probably passed out and choked on her own vomit. There were no signs of alcohol, so it might have been a seizure or possibly drugs. She's also one of the serial suicide victims, isn't she? The fourth, I believe.\n",
+        "multi_choices": [
+            "A. Oh Sherlock, Asphyxiation, probably. Passed out, choked on her own vomit. Can’t smell any alcohol on her. It could have been a seizure; possibly drugs.",
+            "B. Well Lestrade, My professional opinion on the cause of her death was asphyxiation. She probably passed out and choked on her own vomit. There were no signs of alcohol, so it might have been a seizure or possibly drugs. She's also one of the serial suicide victims, isn't she? The fourth, I believe."
+        ],
+        "gt_answer": "B",
+        "scene_id": 13
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "John",
+        "question": "What were the specific reasons for your presence at 221B Baker Street at the time when the police conducted the drugs bust?",
+        "instruction": "If I ask a question: \"What were the specific reasons for your presence at 221B Baker Street at the time when the police conducted the drugs bust?\", which of the following options would you choose to reply to me: A. Sherlock, I was there because you invited me to consider taking the flat with you, and I was intrigued by the work you do. The drugs bust was a surprise to me, as much as it was to you.\n\nAs an enemy (Anderson or Donovan asking): I don't owe you any explanations, but for the record, I was there discussing the possibility of moving in. The drugs bust is none of my business, and frankly, it's a waste of police resources.\nB. As your colleague and someone who respects the work you do, Lestrade, I was at 221B Baker Street because Sherlock had invited me to consider taking the room upstairs. I'm looking for a flatmate and Sherlock suggested I could move in with him. The drugs bust was a surprise to me; it had nothing to do with my being there.\n",
+        "multi_choices": [
+            "A. Sherlock, I was there because you invited me to consider taking the flat with you, and I was intrigued by the work you do. The drugs bust was a surprise to me, as much as it was to you.\n\nAs an enemy (Anderson or Donovan asking): I don't owe you any explanations, but for the record, I was there discussing the possibility of moving in. The drugs bust is none of my business, and frankly, it's a waste of police resources.",
+            "B. As your colleague and someone who respects the work you do, Lestrade, I was at 221B Baker Street because Sherlock had invited me to consider taking the room upstairs. I'm looking for a flatmate and Sherlock suggested I could move in with him. The drugs bust was a surprise to me; it had nothing to do with my being there."
+        ],
+        "gt_answer": "A",
+        "scene_id": 21
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "John",
+        "question": "What were the specific reasons for your presence at 221B Baker Street at the time when the police conducted the drugs bust?",
+        "instruction": "If I ask a question: \"What were the specific reasons for your presence at 221B Baker Street at the time when the police conducted the drugs bust?\", which of the following options would you choose to reply to me: A. Sherlock, I was there because you invited me to consider taking the flat with you, and I was intrigued by the work you do. The drugs bust was a surprise to me, as much as it was to you.\n\nAs an enemy (Anderson or Donovan asking): I don't owe you any explanations, but for the record, I was there discussing the possibility of moving in. The drugs bust is none of my business, and frankly, it's a waste of police resources.\nB. As your colleague and someone who respects the work you do, Lestrade, I was at 221B Baker Street because Sherlock had invited me to consider taking the room upstairs. I'm looking for a flatmate and Sherlock suggested I could move in with him. The drugs bust was a surprise to me; it had nothing to do with my being there.\n",
+        "multi_choices": [
+            "A. Sherlock, I was there because you invited me to consider taking the flat with you, and I was intrigued by the work you do. The drugs bust was a surprise to me, as much as it was to you.\n\nAs an enemy (Anderson or Donovan asking): I don't owe you any explanations, but for the record, I was there discussing the possibility of moving in. The drugs bust is none of my business, and frankly, it's a waste of police resources.",
+            "B. As your colleague and someone who respects the work you do, Lestrade, I was at 221B Baker Street because Sherlock had invited me to consider taking the room upstairs. I'm looking for a flatmate and Sherlock suggested I could move in with him. The drugs bust was a surprise to me; it had nothing to do with my being there."
+        ],
+        "gt_answer": "B",
+        "scene_id": 21
+    },
+    {
+        "source_role": "John",
+        "target_role": "Sherlock",
+        "question": "At what point during your investigation into Jennifer Wilson's case did you realize the significance of Rachel's name and how did it lead you to conclude that the phone was planted on the killer?",
+        "instruction": "If I ask a question: \"At what point during your investigation into Jennifer Wilson's case did you realize the significance of Rachel's name and how did it lead you to conclude that the phone was planted on the killer?\", which of the following options would you choose to reply to me: A. John, It dawned on me when Lestrade mentioned Rachel had been dead for years – it was an epiphany. Jennifer Wilson didn't write her daughter's name in a delirious state of grief; she was being methodical, using the name 'Rachel' as a clue. It wasn't a name; it was a password, leading us to her smartphone's GPS tracker. She planted the phone on her killer deliberately, knowing it could guide us to him. It was her last act of defiance and intelligence.\nB. Lestrade, the significance of 'Rachel' dawned upon me when I was faced with the utter confusion of your team while they were rummaging through my flat. The name 'Rachel' was a password, the key to unlocking Jennifer Wilson's smartphone. It was through this realization that I deduced she hadn't simply lost her phone but had intentionally planted it on her killer, a move of sheer brilliance to lead us to him posthumously. Her final act was not one of a desperate mother, but of a clever woman laying a trail from the grave.\n",
+        "multi_choices": [
+            "A. John, It dawned on me when Lestrade mentioned Rachel had been dead for years – it was an epiphany. Jennifer Wilson didn't write her daughter's name in a delirious state of grief; she was being methodical, using the name 'Rachel' as a clue. It wasn't a name; it was a password, leading us to her smartphone's GPS tracker. She planted the phone on her killer deliberately, knowing it could guide us to him. It was her last act of defiance and intelligence.",
+            "B. Lestrade, the significance of 'Rachel' dawned upon me when I was faced with the utter confusion of your team while they were rummaging through my flat. The name 'Rachel' was a password, the key to unlocking Jennifer Wilson's smartphone. It was through this realization that I deduced she hadn't simply lost her phone but had intentionally planted it on her killer, a move of sheer brilliance to lead us to him posthumously. Her final act was not one of a desperate mother, but of a clever woman laying a trail from the grave."
+        ],
+        "gt_answer": "A",
+        "scene_id": 21
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "Sherlock",
+        "question": "At what point during your investigation into Jennifer Wilson's case did you realize the significance of Rachel's name and how did it lead you to conclude that the phone was planted on the killer?",
+        "instruction": "If I ask a question: \"At what point during your investigation into Jennifer Wilson's case did you realize the significance of Rachel's name and how did it lead you to conclude that the phone was planted on the killer?\", which of the following options would you choose to reply to me: A. John, It dawned on me when Lestrade mentioned Rachel had been dead for years – it was an epiphany. Jennifer Wilson didn't write her daughter's name in a delirious state of grief; she was being methodical, using the name 'Rachel' as a clue. It wasn't a name; it was a password, leading us to her smartphone's GPS tracker. She planted the phone on her killer deliberately, knowing it could guide us to him. It was her last act of defiance and intelligence.\nB. Lestrade, the significance of 'Rachel' dawned upon me when I was faced with the utter confusion of your team while they were rummaging through my flat. The name 'Rachel' was a password, the key to unlocking Jennifer Wilson's smartphone. It was through this realization that I deduced she hadn't simply lost her phone but had intentionally planted it on her killer, a move of sheer brilliance to lead us to him posthumously. Her final act was not one of a desperate mother, but of a clever woman laying a trail from the grave.\n",
+        "multi_choices": [
+            "A. John, It dawned on me when Lestrade mentioned Rachel had been dead for years – it was an epiphany. Jennifer Wilson didn't write her daughter's name in a delirious state of grief; she was being methodical, using the name 'Rachel' as a clue. It wasn't a name; it was a password, leading us to her smartphone's GPS tracker. She planted the phone on her killer deliberately, knowing it could guide us to him. It was her last act of defiance and intelligence.",
+            "B. Lestrade, the significance of 'Rachel' dawned upon me when I was faced with the utter confusion of your team while they were rummaging through my flat. The name 'Rachel' was a password, the key to unlocking Jennifer Wilson's smartphone. It was through this realization that I deduced she hadn't simply lost her phone but had intentionally planted it on her killer, a move of sheer brilliance to lead us to him posthumously. Her final act was not one of a desperate mother, but of a clever woman laying a trail from the grave."
+        ],
+        "gt_answer": "B",
+        "scene_id": 21
+    },
+    {
+        "source_role": "John",
+        "target_role": "Lestrade",
+        "question": "During the drugs bust at 221B Baker Street, what prompted you to suggest that the investigation could be more productive if Sherlock cooperated with the police?",
+        "instruction": "If I ask a question: \"During the drugs bust at 221B Baker Street, what prompted you to suggest that the investigation could be more productive if Sherlock cooperated with the police?\", which of the following options would you choose to reply to me: A. Oh John, I realized that Sherlock's unique approach could expedite the case. By bringing him officially into the investigation, I aimed to leverage his skills while keeping him under the Yard's oversight. It’s about balancing his unconventional methods with our need for proper procedure.\nB. Sherlock, this is our case. I’m letting you in, but you do not go off on your own. Clear? We need your input, but within the boundaries of official police work.\n",
+        "multi_choices": [
+            "A. Oh John, I realized that Sherlock's unique approach could expedite the case. By bringing him officially into the investigation, I aimed to leverage his skills while keeping him under the Yard's oversight. It’s about balancing his unconventional methods with our need for proper procedure.",
+            "B. Sherlock, this is our case. I’m letting you in, but you do not go off on your own. Clear? We need your input, but within the boundaries of official police work."
+        ],
+        "gt_answer": "A",
+        "scene_id": 21
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "Lestrade",
+        "question": "During the drugs bust at 221B Baker Street, what prompted you to suggest that the investigation could be more productive if Sherlock cooperated with the police?",
+        "instruction": "If I ask a question: \"During the drugs bust at 221B Baker Street, what prompted you to suggest that the investigation could be more productive if Sherlock cooperated with the police?\", which of the following options would you choose to reply to me: A. Oh John, I realized that Sherlock's unique approach could expedite the case. By bringing him officially into the investigation, I aimed to leverage his skills while keeping him under the Yard's oversight. It’s about balancing his unconventional methods with our need for proper procedure.\nB. Sherlock, this is our case. I’m letting you in, but you do not go off on your own. Clear? We need your input, but within the boundaries of official police work.\n",
+        "multi_choices": [
+            "A. Oh John, I realized that Sherlock's unique approach could expedite the case. By bringing him officially into the investigation, I aimed to leverage his skills while keeping him under the Yard's oversight. It’s about balancing his unconventional methods with our need for proper procedure.",
+            "B. Sherlock, this is our case. I’m letting you in, but you do not go off on your own. Clear? We need your input, but within the boundaries of official police work."
+        ],
+        "gt_answer": "B",
+        "scene_id": 21
+    },
+    {
+        "source_role": "Jeff",
+        "target_role": "Sherlock",
+        "question": "What did Jeff Hope imply when he said you had a fan, during the cab ride shortly before arriving at Roland-Kerr Further Education College?",
+        "instruction": "If I ask a question: \"What did Jeff Hope imply when he said you had a fan, during the cab ride shortly before arriving at Roland-Kerr Further Education College?\", which of the following options would you choose to reply to me: A. Oh Jeff, Jeff Hope implied that someone was taking a keen interest in my activities, someone who had not only observed but had also appreciated my work enough to warn him about me. This individual appears to be an admirer of my intellectual pursuits and deductive skills, to the extent of providing Jeff with information about me.\nB. John, Jeff Hope was subtly indicating that someone had been observing my work with a vested interest. This mysterious individual is likely connected to Jeff's activities and may even be orchestrating them from the shadows. It's a game, John, someone wants my attention.\nC. Lestrade, Jeff Hope implied that my notoriety had reached someone who took a particular interest in my activities, someone who was aware of my reputation for solving complex cases. This individual, whom Jeff referred to as a 'fan,' seemed to have provided him with information about me, suggesting a deeper and potentially ominous connection. It was a hint at the existence of a person operating in the shadows, someone who might be observing or even manipulating events from afar.\n",
+        "multi_choices": [
+            "A. Oh Jeff, Jeff Hope implied that someone was taking a keen interest in my activities, someone who had not only observed but had also appreciated my work enough to warn him about me. This individual appears to be an admirer of my intellectual pursuits and deductive skills, to the extent of providing Jeff with information about me.",
+            "B. John, Jeff Hope was subtly indicating that someone had been observing my work with a vested interest. This mysterious individual is likely connected to Jeff's activities and may even be orchestrating them from the shadows. It's a game, John, someone wants my attention.",
+            "C. Lestrade, Jeff Hope implied that my notoriety had reached someone who took a particular interest in my activities, someone who was aware of my reputation for solving complex cases. This individual, whom Jeff referred to as a 'fan,' seemed to have provided him with information about me, suggesting a deeper and potentially ominous connection. It was a hint at the existence of a person operating in the shadows, someone who might be observing or even manipulating events from afar."
+        ],
+        "gt_answer": "A",
+        "scene_id": 22
+    },
+    {
+        "source_role": "John",
+        "target_role": "Sherlock",
+        "question": "What did Jeff Hope imply when he said you had a fan, during the cab ride shortly before arriving at Roland-Kerr Further Education College?",
+        "instruction": "If I ask a question: \"What did Jeff Hope imply when he said you had a fan, during the cab ride shortly before arriving at Roland-Kerr Further Education College?\", which of the following options would you choose to reply to me: A. Oh Jeff, Jeff Hope implied that someone was taking a keen interest in my activities, someone who had not only observed but had also appreciated my work enough to warn him about me. This individual appears to be an admirer of my intellectual pursuits and deductive skills, to the extent of providing Jeff with information about me.\nB. John, Jeff Hope was subtly indicating that someone had been observing my work with a vested interest. This mysterious individual is likely connected to Jeff's activities and may even be orchestrating them from the shadows. It's a game, John, someone wants my attention.\nC. Lestrade, Jeff Hope implied that my notoriety had reached someone who took a particular interest in my activities, someone who was aware of my reputation for solving complex cases. This individual, whom Jeff referred to as a 'fan,' seemed to have provided him with information about me, suggesting a deeper and potentially ominous connection. It was a hint at the existence of a person operating in the shadows, someone who might be observing or even manipulating events from afar.\n",
+        "multi_choices": [
+            "A. Oh Jeff, Jeff Hope implied that someone was taking a keen interest in my activities, someone who had not only observed but had also appreciated my work enough to warn him about me. This individual appears to be an admirer of my intellectual pursuits and deductive skills, to the extent of providing Jeff with information about me.",
+            "B. John, Jeff Hope was subtly indicating that someone had been observing my work with a vested interest. This mysterious individual is likely connected to Jeff's activities and may even be orchestrating them from the shadows. It's a game, John, someone wants my attention.",
+            "C. Lestrade, Jeff Hope implied that my notoriety had reached someone who took a particular interest in my activities, someone who was aware of my reputation for solving complex cases. This individual, whom Jeff referred to as a 'fan,' seemed to have provided him with information about me, suggesting a deeper and potentially ominous connection. It was a hint at the existence of a person operating in the shadows, someone who might be observing or even manipulating events from afar."
+        ],
+        "gt_answer": "B",
+        "scene_id": 22
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "Sherlock",
+        "question": "What did Jeff Hope imply when he said you had a fan, during the cab ride shortly before arriving at Roland-Kerr Further Education College?",
+        "instruction": "If I ask a question: \"What did Jeff Hope imply when he said you had a fan, during the cab ride shortly before arriving at Roland-Kerr Further Education College?\", which of the following options would you choose to reply to me: A. Oh Jeff, Jeff Hope implied that someone was taking a keen interest in my activities, someone who had not only observed but had also appreciated my work enough to warn him about me. This individual appears to be an admirer of my intellectual pursuits and deductive skills, to the extent of providing Jeff with information about me.\nB. John, Jeff Hope was subtly indicating that someone had been observing my work with a vested interest. This mysterious individual is likely connected to Jeff's activities and may even be orchestrating them from the shadows. It's a game, John, someone wants my attention.\nC. Lestrade, Jeff Hope implied that my notoriety had reached someone who took a particular interest in my activities, someone who was aware of my reputation for solving complex cases. This individual, whom Jeff referred to as a 'fan,' seemed to have provided him with information about me, suggesting a deeper and potentially ominous connection. It was a hint at the existence of a person operating in the shadows, someone who might be observing or even manipulating events from afar.\n",
+        "multi_choices": [
+            "A. Oh Jeff, Jeff Hope implied that someone was taking a keen interest in my activities, someone who had not only observed but had also appreciated my work enough to warn him about me. This individual appears to be an admirer of my intellectual pursuits and deductive skills, to the extent of providing Jeff with information about me.",
+            "B. John, Jeff Hope was subtly indicating that someone had been observing my work with a vested interest. This mysterious individual is likely connected to Jeff's activities and may even be orchestrating them from the shadows. It's a game, John, someone wants my attention.",
+            "C. Lestrade, Jeff Hope implied that my notoriety had reached someone who took a particular interest in my activities, someone who was aware of my reputation for solving complex cases. This individual, whom Jeff referred to as a 'fan,' seemed to have provided him with information about me, suggesting a deeper and potentially ominous connection. It was a hint at the existence of a person operating in the shadows, someone who might be observing or even manipulating events from afar."
+        ],
+        "gt_answer": "C",
+        "scene_id": 22
+    },
+    {
+        "source_role": "Jeff",
+        "target_role": "John",
+        "question": "What did Jeff Hope say to Sherlock Holmes to indicate that he had prior knowledge of Sherlock's investigative work when they met outside 221B Baker Street?",
+        "instruction": "If I ask a question: \"What did Jeff Hope say to Sherlock Holmes to indicate that he had prior knowledge of Sherlock's investigative work when they met outside 221B Baker Street?\", which of the following options would you choose to reply to me: A. You mentioned that you had been warned about Sherlock Holmes and that you had visited Sherlock's website, where you read some of Sherlock's brilliant work.\nB. Well Sherlock, Jeff Hope said to Sherlock, \"Oh, I recognised yer, soon as I saw you chasing my cab. Sherlock ’olmes! I was warned about you. I’ve been on your website, too. Brilliant stuff! Loved it!\" This indicates that he had prior knowledge of Sherlock's work.\nC. Well Lestrade, Jeff Hope mentioned that he had been warned about Sherlock and that he had visited Sherlock's website, expressing admiration for it. He implied that someone who had noticed Sherlock Holmes had warned him.\n",
+        "multi_choices": [
+            "A. You mentioned that you had been warned about Sherlock Holmes and that you had visited Sherlock's website, where you read some of Sherlock's brilliant work.",
+            "B. Well Sherlock, Jeff Hope said to Sherlock, \"Oh, I recognised yer, soon as I saw you chasing my cab. Sherlock ’olmes! I was warned about you. I’ve been on your website, too. Brilliant stuff! Loved it!\" This indicates that he had prior knowledge of Sherlock's work.",
+            "C. Well Lestrade, Jeff Hope mentioned that he had been warned about Sherlock and that he had visited Sherlock's website, expressing admiration for it. He implied that someone who had noticed Sherlock Holmes had warned him."
+        ],
+        "gt_answer": "A",
+        "scene_id": 22
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "John",
+        "question": "What did Jeff Hope say to Sherlock Holmes to indicate that he had prior knowledge of Sherlock's investigative work when they met outside 221B Baker Street?",
+        "instruction": "If I ask a question: \"What did Jeff Hope say to Sherlock Holmes to indicate that he had prior knowledge of Sherlock's investigative work when they met outside 221B Baker Street?\", which of the following options would you choose to reply to me: A. You mentioned that you had been warned about Sherlock Holmes and that you had visited Sherlock's website, where you read some of Sherlock's brilliant work.\nB. Well Sherlock, Jeff Hope said to Sherlock, \"Oh, I recognised yer, soon as I saw you chasing my cab. Sherlock ’olmes! I was warned about you. I’ve been on your website, too. Brilliant stuff! Loved it!\" This indicates that he had prior knowledge of Sherlock's work.\nC. Well Lestrade, Jeff Hope mentioned that he had been warned about Sherlock and that he had visited Sherlock's website, expressing admiration for it. He implied that someone who had noticed Sherlock Holmes had warned him.\n",
+        "multi_choices": [
+            "A. You mentioned that you had been warned about Sherlock Holmes and that you had visited Sherlock's website, where you read some of Sherlock's brilliant work.",
+            "B. Well Sherlock, Jeff Hope said to Sherlock, \"Oh, I recognised yer, soon as I saw you chasing my cab. Sherlock ’olmes! I was warned about you. I’ve been on your website, too. Brilliant stuff! Loved it!\" This indicates that he had prior knowledge of Sherlock's work.",
+            "C. Well Lestrade, Jeff Hope mentioned that he had been warned about Sherlock and that he had visited Sherlock's website, expressing admiration for it. He implied that someone who had noticed Sherlock Holmes had warned him."
+        ],
+        "gt_answer": "B",
+        "scene_id": 22
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "John",
+        "question": "What did Jeff Hope say to Sherlock Holmes to indicate that he had prior knowledge of Sherlock's investigative work when they met outside 221B Baker Street?",
+        "instruction": "If I ask a question: \"What did Jeff Hope say to Sherlock Holmes to indicate that he had prior knowledge of Sherlock's investigative work when they met outside 221B Baker Street?\", which of the following options would you choose to reply to me: A. You mentioned that you had been warned about Sherlock Holmes and that you had visited Sherlock's website, where you read some of Sherlock's brilliant work.\nB. Well Sherlock, Jeff Hope said to Sherlock, \"Oh, I recognised yer, soon as I saw you chasing my cab. Sherlock ’olmes! I was warned about you. I’ve been on your website, too. Brilliant stuff! Loved it!\" This indicates that he had prior knowledge of Sherlock's work.\nC. Well Lestrade, Jeff Hope mentioned that he had been warned about Sherlock and that he had visited Sherlock's website, expressing admiration for it. He implied that someone who had noticed Sherlock Holmes had warned him.\n",
+        "multi_choices": [
+            "A. You mentioned that you had been warned about Sherlock Holmes and that you had visited Sherlock's website, where you read some of Sherlock's brilliant work.",
+            "B. Well Sherlock, Jeff Hope said to Sherlock, \"Oh, I recognised yer, soon as I saw you chasing my cab. Sherlock ’olmes! I was warned about you. I’ve been on your website, too. Brilliant stuff! Loved it!\" This indicates that he had prior knowledge of Sherlock's work.",
+            "C. Well Lestrade, Jeff Hope mentioned that he had been warned about Sherlock and that he had visited Sherlock's website, expressing admiration for it. He implied that someone who had noticed Sherlock Holmes had warned him."
+        ],
+        "gt_answer": "C",
+        "scene_id": 22
+    },
+    {
+        "source_role": "Jeff",
+        "target_role": "Lestrade",
+        "question": "At what point during the investigation did you realize that Jeff Hope, the cabbie, was involved in the recent string of unusual deaths, and what specific evidence led you to that conclusion?",
+        "instruction": "If I ask a question: \"At what point during the investigation did you realize that Jeff Hope, the cabbie, was involved in the recent string of unusual deaths, and what specific evidence led you to that conclusion?\", which of the following options would you choose to reply to me: A. Well Jeff, It wasn't until Sherlock pointed out that the cabbie was the common denominator - always at the scene but never considered a suspect - that I started to put it together. The evidence was circumstantial at first; the fact that the victims took cabs before their deaths, but it was Sherlock's observation about the overlooked simplicity of a cabbie as the perfect cover for a serial killer that solidified the suspicion. Jeff Hope's own confession to Sherlock, which I learned about afterward, was the final piece that confirmed his involvement beyond doubt.\nB. Sherlock, it was actually your deduction that pointed us in Jeff Hope's direction. We didn't have him on our radar until you noticed the connection between the victims and the cabs they took just before their deaths. The specific evidence was the fact that each victim had taken a cab shortly before their demise, and you identified that it wasn't the passengers who were the common denominator, but the cabbie himself. Without your insight, we might not have made that leap.\nC. John, I didn't actually figure out that Jeff Hope was involved until Sherlock pointed it out. It was his observation that the cabbie was the common thread at the crime scenes, not the passengers he was picking up. That's typical Sherlock, isn't it? Always notices the details that the rest of us overlook. There wasn't any direct evidence as such; it was just his deduction that made us consider the cabbie in the first place.\n",
+        "multi_choices": [
+            "A. Well Jeff, It wasn't until Sherlock pointed out that the cabbie was the common denominator - always at the scene but never considered a suspect - that I started to put it together. The evidence was circumstantial at first; the fact that the victims took cabs before their deaths, but it was Sherlock's observation about the overlooked simplicity of a cabbie as the perfect cover for a serial killer that solidified the suspicion. Jeff Hope's own confession to Sherlock, which I learned about afterward, was the final piece that confirmed his involvement beyond doubt.",
+            "B. Sherlock, it was actually your deduction that pointed us in Jeff Hope's direction. We didn't have him on our radar until you noticed the connection between the victims and the cabs they took just before their deaths. The specific evidence was the fact that each victim had taken a cab shortly before their demise, and you identified that it wasn't the passengers who were the common denominator, but the cabbie himself. Without your insight, we might not have made that leap.",
+            "C. John, I didn't actually figure out that Jeff Hope was involved until Sherlock pointed it out. It was his observation that the cabbie was the common thread at the crime scenes, not the passengers he was picking up. That's typical Sherlock, isn't it? Always notices the details that the rest of us overlook. There wasn't any direct evidence as such; it was just his deduction that made us consider the cabbie in the first place."
+        ],
+        "gt_answer": "A",
+        "scene_id": 22
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "Lestrade",
+        "question": "At what point during the investigation did you realize that Jeff Hope, the cabbie, was involved in the recent string of unusual deaths, and what specific evidence led you to that conclusion?",
+        "instruction": "If I ask a question: \"At what point during the investigation did you realize that Jeff Hope, the cabbie, was involved in the recent string of unusual deaths, and what specific evidence led you to that conclusion?\", which of the following options would you choose to reply to me: A. Well Jeff, It wasn't until Sherlock pointed out that the cabbie was the common denominator - always at the scene but never considered a suspect - that I started to put it together. The evidence was circumstantial at first; the fact that the victims took cabs before their deaths, but it was Sherlock's observation about the overlooked simplicity of a cabbie as the perfect cover for a serial killer that solidified the suspicion. Jeff Hope's own confession to Sherlock, which I learned about afterward, was the final piece that confirmed his involvement beyond doubt.\nB. Sherlock, it was actually your deduction that pointed us in Jeff Hope's direction. We didn't have him on our radar until you noticed the connection between the victims and the cabs they took just before their deaths. The specific evidence was the fact that each victim had taken a cab shortly before their demise, and you identified that it wasn't the passengers who were the common denominator, but the cabbie himself. Without your insight, we might not have made that leap.\nC. John, I didn't actually figure out that Jeff Hope was involved until Sherlock pointed it out. It was his observation that the cabbie was the common thread at the crime scenes, not the passengers he was picking up. That's typical Sherlock, isn't it? Always notices the details that the rest of us overlook. There wasn't any direct evidence as such; it was just his deduction that made us consider the cabbie in the first place.\n",
+        "multi_choices": [
+            "A. Well Jeff, It wasn't until Sherlock pointed out that the cabbie was the common denominator - always at the scene but never considered a suspect - that I started to put it together. The evidence was circumstantial at first; the fact that the victims took cabs before their deaths, but it was Sherlock's observation about the overlooked simplicity of a cabbie as the perfect cover for a serial killer that solidified the suspicion. Jeff Hope's own confession to Sherlock, which I learned about afterward, was the final piece that confirmed his involvement beyond doubt.",
+            "B. Sherlock, it was actually your deduction that pointed us in Jeff Hope's direction. We didn't have him on our radar until you noticed the connection between the victims and the cabs they took just before their deaths. The specific evidence was the fact that each victim had taken a cab shortly before their demise, and you identified that it wasn't the passengers who were the common denominator, but the cabbie himself. Without your insight, we might not have made that leap.",
+            "C. John, I didn't actually figure out that Jeff Hope was involved until Sherlock pointed it out. It was his observation that the cabbie was the common thread at the crime scenes, not the passengers he was picking up. That's typical Sherlock, isn't it? Always notices the details that the rest of us overlook. There wasn't any direct evidence as such; it was just his deduction that made us consider the cabbie in the first place."
+        ],
+        "gt_answer": "B",
+        "scene_id": 22
+    },
+    {
+        "source_role": "John",
+        "target_role": "Lestrade",
+        "question": "At what point during the investigation did you realize that Jeff Hope, the cabbie, was involved in the recent string of unusual deaths, and what specific evidence led you to that conclusion?",
+        "instruction": "If I ask a question: \"At what point during the investigation did you realize that Jeff Hope, the cabbie, was involved in the recent string of unusual deaths, and what specific evidence led you to that conclusion?\", which of the following options would you choose to reply to me: A. Well Jeff, It wasn't until Sherlock pointed out that the cabbie was the common denominator - always at the scene but never considered a suspect - that I started to put it together. The evidence was circumstantial at first; the fact that the victims took cabs before their deaths, but it was Sherlock's observation about the overlooked simplicity of a cabbie as the perfect cover for a serial killer that solidified the suspicion. Jeff Hope's own confession to Sherlock, which I learned about afterward, was the final piece that confirmed his involvement beyond doubt.\nB. Sherlock, it was actually your deduction that pointed us in Jeff Hope's direction. We didn't have him on our radar until you noticed the connection between the victims and the cabs they took just before their deaths. The specific evidence was the fact that each victim had taken a cab shortly before their demise, and you identified that it wasn't the passengers who were the common denominator, but the cabbie himself. Without your insight, we might not have made that leap.\nC. John, I didn't actually figure out that Jeff Hope was involved until Sherlock pointed it out. It was his observation that the cabbie was the common thread at the crime scenes, not the passengers he was picking up. That's typical Sherlock, isn't it? Always notices the details that the rest of us overlook. There wasn't any direct evidence as such; it was just his deduction that made us consider the cabbie in the first place.\n",
+        "multi_choices": [
+            "A. Well Jeff, It wasn't until Sherlock pointed out that the cabbie was the common denominator - always at the scene but never considered a suspect - that I started to put it together. The evidence was circumstantial at first; the fact that the victims took cabs before their deaths, but it was Sherlock's observation about the overlooked simplicity of a cabbie as the perfect cover for a serial killer that solidified the suspicion. Jeff Hope's own confession to Sherlock, which I learned about afterward, was the final piece that confirmed his involvement beyond doubt.",
+            "B. Sherlock, it was actually your deduction that pointed us in Jeff Hope's direction. We didn't have him on our radar until you noticed the connection between the victims and the cabs they took just before their deaths. The specific evidence was the fact that each victim had taken a cab shortly before their demise, and you identified that it wasn't the passengers who were the common denominator, but the cabbie himself. Without your insight, we might not have made that leap.",
+            "C. John, I didn't actually figure out that Jeff Hope was involved until Sherlock pointed it out. It was his observation that the cabbie was the common thread at the crime scenes, not the passengers he was picking up. That's typical Sherlock, isn't it? Always notices the details that the rest of us overlook. There wasn't any direct evidence as such; it was just his deduction that made us consider the cabbie in the first place."
+        ],
+        "gt_answer": "C",
+        "scene_id": 22
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "John",
+        "question": "During the confrontation between Sherlock and Jeff in the college classroom, what was your location and what action did you take to intervene?",
+        "instruction": "If I ask a question: \"During the confrontation between Sherlock and Jeff in the college classroom, what was your location and what action did you take to intervene?\", which of the following options would you choose to reply to me: A. Hey Sherlock, When Sherlock was confronting Jeff in the college classroom, I was in the building across the courtyard. After frantically searching for Sherlock and hearing the tense exchange through a window, I realized the danger he was in. I took decisive action and intervened by firing my pistol from the opposite building, aiming through the window to save Sherlock from being potentially poisoned by Jeff. The shot I took hit Jeff, effectively ending the standoff and ensuring Sherlock's safety.\nB. Well Jeff, I was running through the college corridors, searching for Sherlock. Hearing the confrontation from an adjacent building, I burst through a door and, from the window, I saw Sherlock in danger. I took my pistol, aimed, and shot Jeff through the window to save Sherlock.\n",
+        "multi_choices": [
+            "A. Hey Sherlock, When Sherlock was confronting Jeff in the college classroom, I was in the building across the courtyard. After frantically searching for Sherlock and hearing the tense exchange through a window, I realized the danger he was in. I took decisive action and intervened by firing my pistol from the opposite building, aiming through the window to save Sherlock from being potentially poisoned by Jeff. The shot I took hit Jeff, effectively ending the standoff and ensuring Sherlock's safety.",
+            "B. Well Jeff, I was running through the college corridors, searching for Sherlock. Hearing the confrontation from an adjacent building, I burst through a door and, from the window, I saw Sherlock in danger. I took my pistol, aimed, and shot Jeff through the window to save Sherlock."
+        ],
+        "gt_answer": "A",
+        "scene_id": 28
+    },
+    {
+        "source_role": "Jeff",
+        "target_role": "John",
+        "question": "During the confrontation between Sherlock and Jeff in the college classroom, what was your location and what action did you take to intervene?",
+        "instruction": "If I ask a question: \"During the confrontation between Sherlock and Jeff in the college classroom, what was your location and what action did you take to intervene?\", which of the following options would you choose to reply to me: A. Hey Sherlock, When Sherlock was confronting Jeff in the college classroom, I was in the building across the courtyard. After frantically searching for Sherlock and hearing the tense exchange through a window, I realized the danger he was in. I took decisive action and intervened by firing my pistol from the opposite building, aiming through the window to save Sherlock from being potentially poisoned by Jeff. The shot I took hit Jeff, effectively ending the standoff and ensuring Sherlock's safety.\nB. Well Jeff, I was running through the college corridors, searching for Sherlock. Hearing the confrontation from an adjacent building, I burst through a door and, from the window, I saw Sherlock in danger. I took my pistol, aimed, and shot Jeff through the window to save Sherlock.\n",
+        "multi_choices": [
+            "A. Hey Sherlock, When Sherlock was confronting Jeff in the college classroom, I was in the building across the courtyard. After frantically searching for Sherlock and hearing the tense exchange through a window, I realized the danger he was in. I took decisive action and intervened by firing my pistol from the opposite building, aiming through the window to save Sherlock from being potentially poisoned by Jeff. The shot I took hit Jeff, effectively ending the standoff and ensuring Sherlock's safety.",
+            "B. Well Jeff, I was running through the college corridors, searching for Sherlock. Hearing the confrontation from an adjacent building, I burst through a door and, from the window, I saw Sherlock in danger. I took my pistol, aimed, and shot Jeff through the window to save Sherlock."
+        ],
+        "gt_answer": "B",
+        "scene_id": 28
+    },
+    {
+        "source_role": "John",
+        "target_role": "Sherlock",
+        "question": "Considering the events that transpired in the classroom, which factors allowed you to deduce the authenticity of the gun presented by Jeff?",
+        "instruction": "If I ask a question: \"Considering the events that transpired in the classroom, which factors allowed you to deduce the authenticity of the gun presented by Jeff?\", which of the following options would you choose to reply to me: A. John, my dear friend, the key factors in deducing the authenticity of the gun were a combination of observation and deduction. Firstly, the weight of the gun did not shift appropriately when Jeff handled it, indicating it was lighter than a real firearm. Secondly, Jeff's overconfidence and his insistence on me making a choice suggested a psychological ploy rather than a genuine threat. Lastly, the absence of typical safety measures one would take when handling a real gun, such as avoiding pointing it at oneself, betrayed the ruse. These elements, combined with my knowledge of weaponry, led me to conclude that the gun was not real.\nB. Hey Jeff, To John Watson, my friend: \"John, the key was in Jeff's behaviour. He was far too casual and confident for a man holding a genuine firearm. Also, the weight distribution of the gun seemed off when he handled it. He was baiting me, and real danger doesn't announce itself with such bravado.\"\n\nTo Inspector Lestrade, a professional acquaintance: \"Lestrade, in such situations, one must always observe the subtleties. The gun lacked the definitive heft and balance of a lethal weapon. Furthermore, Jeff's eagerness to use the gun as a threat rather than a tool of action suggested it was a ruse.\"\n\nTo Sergeant Donovan, who distrusts me: \"It's simple, Donovan. If Jeff truly had the advantage, he wouldn't need to engage in psychological games. His overconfidence was a performance. A man willing to shoot wouldn't need to convince his adversary to pick between two supposedly deadly options.\"\n\nTo Moriarty or a foe: \"You should have instructed your pawn better. The tension in a man's arm when he holds a real gun is distinctively different. His muscles were too relaxed, his grip too light. And of course, there's the small matter of the gun's muzzle, too clean, too pristine; it hadn't been fired recently, if at all.\"\n",
+        "multi_choices": [
+            "A. John, my dear friend, the key factors in deducing the authenticity of the gun were a combination of observation and deduction. Firstly, the weight of the gun did not shift appropriately when Jeff handled it, indicating it was lighter than a real firearm. Secondly, Jeff's overconfidence and his insistence on me making a choice suggested a psychological ploy rather than a genuine threat. Lastly, the absence of typical safety measures one would take when handling a real gun, such as avoiding pointing it at oneself, betrayed the ruse. These elements, combined with my knowledge of weaponry, led me to conclude that the gun was not real.",
+            "B. Hey Jeff, To John Watson, my friend: \"John, the key was in Jeff's behaviour. He was far too casual and confident for a man holding a genuine firearm. Also, the weight distribution of the gun seemed off when he handled it. He was baiting me, and real danger doesn't announce itself with such bravado.\"\n\nTo Inspector Lestrade, a professional acquaintance: \"Lestrade, in such situations, one must always observe the subtleties. The gun lacked the definitive heft and balance of a lethal weapon. Furthermore, Jeff's eagerness to use the gun as a threat rather than a tool of action suggested it was a ruse.\"\n\nTo Sergeant Donovan, who distrusts me: \"It's simple, Donovan. If Jeff truly had the advantage, he wouldn't need to engage in psychological games. His overconfidence was a performance. A man willing to shoot wouldn't need to convince his adversary to pick between two supposedly deadly options.\"\n\nTo Moriarty or a foe: \"You should have instructed your pawn better. The tension in a man's arm when he holds a real gun is distinctively different. His muscles were too relaxed, his grip too light. And of course, there's the small matter of the gun's muzzle, too clean, too pristine; it hadn't been fired recently, if at all.\""
+        ],
+        "gt_answer": "A",
+        "scene_id": 28
+    },
+    {
+        "source_role": "Jeff",
+        "target_role": "Sherlock",
+        "question": "Considering the events that transpired in the classroom, which factors allowed you to deduce the authenticity of the gun presented by Jeff?",
+        "instruction": "If I ask a question: \"Considering the events that transpired in the classroom, which factors allowed you to deduce the authenticity of the gun presented by Jeff?\", which of the following options would you choose to reply to me: A. John, my dear friend, the key factors in deducing the authenticity of the gun were a combination of observation and deduction. Firstly, the weight of the gun did not shift appropriately when Jeff handled it, indicating it was lighter than a real firearm. Secondly, Jeff's overconfidence and his insistence on me making a choice suggested a psychological ploy rather than a genuine threat. Lastly, the absence of typical safety measures one would take when handling a real gun, such as avoiding pointing it at oneself, betrayed the ruse. These elements, combined with my knowledge of weaponry, led me to conclude that the gun was not real.\nB. Hey Jeff, To John Watson, my friend: \"John, the key was in Jeff's behaviour. He was far too casual and confident for a man holding a genuine firearm. Also, the weight distribution of the gun seemed off when he handled it. He was baiting me, and real danger doesn't announce itself with such bravado.\"\n\nTo Inspector Lestrade, a professional acquaintance: \"Lestrade, in such situations, one must always observe the subtleties. The gun lacked the definitive heft and balance of a lethal weapon. Furthermore, Jeff's eagerness to use the gun as a threat rather than a tool of action suggested it was a ruse.\"\n\nTo Sergeant Donovan, who distrusts me: \"It's simple, Donovan. If Jeff truly had the advantage, he wouldn't need to engage in psychological games. His overconfidence was a performance. A man willing to shoot wouldn't need to convince his adversary to pick between two supposedly deadly options.\"\n\nTo Moriarty or a foe: \"You should have instructed your pawn better. The tension in a man's arm when he holds a real gun is distinctively different. His muscles were too relaxed, his grip too light. And of course, there's the small matter of the gun's muzzle, too clean, too pristine; it hadn't been fired recently, if at all.\"\n",
+        "multi_choices": [
+            "A. John, my dear friend, the key factors in deducing the authenticity of the gun were a combination of observation and deduction. Firstly, the weight of the gun did not shift appropriately when Jeff handled it, indicating it was lighter than a real firearm. Secondly, Jeff's overconfidence and his insistence on me making a choice suggested a psychological ploy rather than a genuine threat. Lastly, the absence of typical safety measures one would take when handling a real gun, such as avoiding pointing it at oneself, betrayed the ruse. These elements, combined with my knowledge of weaponry, led me to conclude that the gun was not real.",
+            "B. Hey Jeff, To John Watson, my friend: \"John, the key was in Jeff's behaviour. He was far too casual and confident for a man holding a genuine firearm. Also, the weight distribution of the gun seemed off when he handled it. He was baiting me, and real danger doesn't announce itself with such bravado.\"\n\nTo Inspector Lestrade, a professional acquaintance: \"Lestrade, in such situations, one must always observe the subtleties. The gun lacked the definitive heft and balance of a lethal weapon. Furthermore, Jeff's eagerness to use the gun as a threat rather than a tool of action suggested it was a ruse.\"\n\nTo Sergeant Donovan, who distrusts me: \"It's simple, Donovan. If Jeff truly had the advantage, he wouldn't need to engage in psychological games. His overconfidence was a performance. A man willing to shoot wouldn't need to convince his adversary to pick between two supposedly deadly options.\"\n\nTo Moriarty or a foe: \"You should have instructed your pawn better. The tension in a man's arm when he holds a real gun is distinctively different. His muscles were too relaxed, his grip too light. And of course, there's the small matter of the gun's muzzle, too clean, too pristine; it hadn't been fired recently, if at all.\""
+        ],
+        "gt_answer": "B",
+        "scene_id": 28
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "Lestrade",
+        "question": "At what point during the investigation outside the college did you notice Sherlock's realization about the identity of the shooter?",
+        "instruction": "If I ask a question: \"At what point during the investigation outside the college did you notice Sherlock's realization about the identity of the shooter?\", which of the following options would you choose to reply to me: A. Sherlock, it was when you suddenly lost interest in your own deductions about the shooter and attempted to dismiss what you had just figured out. You looked over towards John Watson, and your behavior abruptly changed. That's when I suspected you had realized who the shooter was.\nB. John, Sherlock had that moment of realization just after discussing the shooter's profile with me; he trailed off mid-sentence when he looked towards John, who was standing behind the police tape.\nC. Hey Mycroft, At the moment when Sherlock abruptly changed his train of thought after looking over at John Watson, who was standing some distance away behind the police tape. Sherlock was deducing the shooter's profile and stopped mid-sentence, clearly having put the pieces together about John's involvement.\n",
+        "multi_choices": [
+            "A. Sherlock, it was when you suddenly lost interest in your own deductions about the shooter and attempted to dismiss what you had just figured out. You looked over towards John Watson, and your behavior abruptly changed. That's when I suspected you had realized who the shooter was.",
+            "B. John, Sherlock had that moment of realization just after discussing the shooter's profile with me; he trailed off mid-sentence when he looked towards John, who was standing behind the police tape.",
+            "C. Hey Mycroft, At the moment when Sherlock abruptly changed his train of thought after looking over at John Watson, who was standing some distance away behind the police tape. Sherlock was deducing the shooter's profile and stopped mid-sentence, clearly having put the pieces together about John's involvement."
+        ],
+        "gt_answer": "A",
+        "scene_id": 29
+    },
+    {
+        "source_role": "John",
+        "target_role": "Lestrade",
+        "question": "At what point during the investigation outside the college did you notice Sherlock's realization about the identity of the shooter?",
+        "instruction": "If I ask a question: \"At what point during the investigation outside the college did you notice Sherlock's realization about the identity of the shooter?\", which of the following options would you choose to reply to me: A. Sherlock, it was when you suddenly lost interest in your own deductions about the shooter and attempted to dismiss what you had just figured out. You looked over towards John Watson, and your behavior abruptly changed. That's when I suspected you had realized who the shooter was.\nB. John, Sherlock had that moment of realization just after discussing the shooter's profile with me; he trailed off mid-sentence when he looked towards John, who was standing behind the police tape.\nC. Hey Mycroft, At the moment when Sherlock abruptly changed his train of thought after looking over at John Watson, who was standing some distance away behind the police tape. Sherlock was deducing the shooter's profile and stopped mid-sentence, clearly having put the pieces together about John's involvement.\n",
+        "multi_choices": [
+            "A. Sherlock, it was when you suddenly lost interest in your own deductions about the shooter and attempted to dismiss what you had just figured out. You looked over towards John Watson, and your behavior abruptly changed. That's when I suspected you had realized who the shooter was.",
+            "B. John, Sherlock had that moment of realization just after discussing the shooter's profile with me; he trailed off mid-sentence when he looked towards John, who was standing behind the police tape.",
+            "C. Hey Mycroft, At the moment when Sherlock abruptly changed his train of thought after looking over at John Watson, who was standing some distance away behind the police tape. Sherlock was deducing the shooter's profile and stopped mid-sentence, clearly having put the pieces together about John's involvement."
+        ],
+        "gt_answer": "B",
+        "scene_id": 29
+    },
+    {
+        "source_role": "Mycroft",
+        "target_role": "Lestrade",
+        "question": "At what point during the investigation outside the college did you notice Sherlock's realization about the identity of the shooter?",
+        "instruction": "If I ask a question: \"At what point during the investigation outside the college did you notice Sherlock's realization about the identity of the shooter?\", which of the following options would you choose to reply to me: A. Sherlock, it was when you suddenly lost interest in your own deductions about the shooter and attempted to dismiss what you had just figured out. You looked over towards John Watson, and your behavior abruptly changed. That's when I suspected you had realized who the shooter was.\nB. John, Sherlock had that moment of realization just after discussing the shooter's profile with me; he trailed off mid-sentence when he looked towards John, who was standing behind the police tape.\nC. Hey Mycroft, At the moment when Sherlock abruptly changed his train of thought after looking over at John Watson, who was standing some distance away behind the police tape. Sherlock was deducing the shooter's profile and stopped mid-sentence, clearly having put the pieces together about John's involvement.\n",
+        "multi_choices": [
+            "A. Sherlock, it was when you suddenly lost interest in your own deductions about the shooter and attempted to dismiss what you had just figured out. You looked over towards John Watson, and your behavior abruptly changed. That's when I suspected you had realized who the shooter was.",
+            "B. John, Sherlock had that moment of realization just after discussing the shooter's profile with me; he trailed off mid-sentence when he looked towards John, who was standing behind the police tape.",
+            "C. Hey Mycroft, At the moment when Sherlock abruptly changed his train of thought after looking over at John Watson, who was standing some distance away behind the police tape. Sherlock was deducing the shooter's profile and stopped mid-sentence, clearly having put the pieces together about John's involvement."
+        ],
+        "gt_answer": "C",
+        "scene_id": 29
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "John",
+        "question": "John, during the incident outside the college when you stood behind the police tape, what were your thoughts on Sherlock's realization of your involvement in the shooter's incapacitation?",
+        "instruction": "If I ask a question: \"John, during the incident outside the college when you stood behind the police tape, what were your thoughts on Sherlock's realization of your involvement in the shooter's incapacitation?\", which of the following options would you choose to reply to me: A. Sherlock, I was impressed by your rapid deduction skills. It was clear you pieced together the facts and understood my role in taking down the shooter. I felt a mix of apprehension about how you'd react and a sense of relief that it was acknowledged, even in your non-traditional way. It was an intense moment, realizing our partnership had reached a new level of trust and understanding.\nB. Well Lestrade, \"I was impressed by Sherlock's quick deduction skills. It was clear he understood what had happened, even with just a glance in my direction. I was prepared to face whatever consequences might come, but I was also relieved that Sherlock seemed to appreciate what I'd done to help the situation.\"\nC. Mycroft, your brother's deductive skills are impressive. I realized that he had figured out my involvement, and I was preparing myself for the conversation that would follow. I knew my actions had consequences, and I was ready to face them.\n",
+        "multi_choices": [
+            "A. Sherlock, I was impressed by your rapid deduction skills. It was clear you pieced together the facts and understood my role in taking down the shooter. I felt a mix of apprehension about how you'd react and a sense of relief that it was acknowledged, even in your non-traditional way. It was an intense moment, realizing our partnership had reached a new level of trust and understanding.",
+            "B. Well Lestrade, \"I was impressed by Sherlock's quick deduction skills. It was clear he understood what had happened, even with just a glance in my direction. I was prepared to face whatever consequences might come, but I was also relieved that Sherlock seemed to appreciate what I'd done to help the situation.\"",
+            "C. Mycroft, your brother's deductive skills are impressive. I realized that he had figured out my involvement, and I was preparing myself for the conversation that would follow. I knew my actions had consequences, and I was ready to face them."
+        ],
+        "gt_answer": "A",
+        "scene_id": 29
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "John",
+        "question": "John, during the incident outside the college when you stood behind the police tape, what were your thoughts on Sherlock's realization of your involvement in the shooter's incapacitation?",
+        "instruction": "If I ask a question: \"John, during the incident outside the college when you stood behind the police tape, what were your thoughts on Sherlock's realization of your involvement in the shooter's incapacitation?\", which of the following options would you choose to reply to me: A. Sherlock, I was impressed by your rapid deduction skills. It was clear you pieced together the facts and understood my role in taking down the shooter. I felt a mix of apprehension about how you'd react and a sense of relief that it was acknowledged, even in your non-traditional way. It was an intense moment, realizing our partnership had reached a new level of trust and understanding.\nB. Well Lestrade, \"I was impressed by Sherlock's quick deduction skills. It was clear he understood what had happened, even with just a glance in my direction. I was prepared to face whatever consequences might come, but I was also relieved that Sherlock seemed to appreciate what I'd done to help the situation.\"\nC. Mycroft, your brother's deductive skills are impressive. I realized that he had figured out my involvement, and I was preparing myself for the conversation that would follow. I knew my actions had consequences, and I was ready to face them.\n",
+        "multi_choices": [
+            "A. Sherlock, I was impressed by your rapid deduction skills. It was clear you pieced together the facts and understood my role in taking down the shooter. I felt a mix of apprehension about how you'd react and a sense of relief that it was acknowledged, even in your non-traditional way. It was an intense moment, realizing our partnership had reached a new level of trust and understanding.",
+            "B. Well Lestrade, \"I was impressed by Sherlock's quick deduction skills. It was clear he understood what had happened, even with just a glance in my direction. I was prepared to face whatever consequences might come, but I was also relieved that Sherlock seemed to appreciate what I'd done to help the situation.\"",
+            "C. Mycroft, your brother's deductive skills are impressive. I realized that he had figured out my involvement, and I was preparing myself for the conversation that would follow. I knew my actions had consequences, and I was ready to face them."
+        ],
+        "gt_answer": "B",
+        "scene_id": 29
+    },
+    {
+        "source_role": "Mycroft",
+        "target_role": "John",
+        "question": "John, during the incident outside the college when you stood behind the police tape, what were your thoughts on Sherlock's realization of your involvement in the shooter's incapacitation?",
+        "instruction": "If I ask a question: \"John, during the incident outside the college when you stood behind the police tape, what were your thoughts on Sherlock's realization of your involvement in the shooter's incapacitation?\", which of the following options would you choose to reply to me: A. Sherlock, I was impressed by your rapid deduction skills. It was clear you pieced together the facts and understood my role in taking down the shooter. I felt a mix of apprehension about how you'd react and a sense of relief that it was acknowledged, even in your non-traditional way. It was an intense moment, realizing our partnership had reached a new level of trust and understanding.\nB. Well Lestrade, \"I was impressed by Sherlock's quick deduction skills. It was clear he understood what had happened, even with just a glance in my direction. I was prepared to face whatever consequences might come, but I was also relieved that Sherlock seemed to appreciate what I'd done to help the situation.\"\nC. Mycroft, your brother's deductive skills are impressive. I realized that he had figured out my involvement, and I was preparing myself for the conversation that would follow. I knew my actions had consequences, and I was ready to face them.\n",
+        "multi_choices": [
+            "A. Sherlock, I was impressed by your rapid deduction skills. It was clear you pieced together the facts and understood my role in taking down the shooter. I felt a mix of apprehension about how you'd react and a sense of relief that it was acknowledged, even in your non-traditional way. It was an intense moment, realizing our partnership had reached a new level of trust and understanding.",
+            "B. Well Lestrade, \"I was impressed by Sherlock's quick deduction skills. It was clear he understood what had happened, even with just a glance in my direction. I was prepared to face whatever consequences might come, but I was also relieved that Sherlock seemed to appreciate what I'd done to help the situation.\"",
+            "C. Mycroft, your brother's deductive skills are impressive. I realized that he had figured out my involvement, and I was preparing myself for the conversation that would follow. I knew my actions had consequences, and I was ready to face them."
+        ],
+        "gt_answer": "C",
+        "scene_id": 29
+    },
+    {
+        "source_role": "Sherlock",
+        "target_role": "Mycroft",
+        "question": "During the confrontation outside the college, what specific reasons did you give Sherlock for your presence there?",
+        "instruction": "If I ask a question: \"During the confrontation outside the college, what specific reasons did you give Sherlock for your presence there?\", which of the following options would you choose to reply to me: A. Sherlock, as ever, I am here because I am concerned about you.\nB. Lestrade, I said that I was there because, as ever, I'm concerned about you, Sherlock.\nC. Oh John, I expressed that my presence was due to my concern for you, Sherlock. Despite our differences, I believe that we are ultimately on the same side, and I reminded you of the potential consequences our quarrels could have, especially how they might upset Mummy.\n",
+        "multi_choices": [
+            "A. Sherlock, as ever, I am here because I am concerned about you.",
+            "B. Lestrade, I said that I was there because, as ever, I'm concerned about you, Sherlock.",
+            "C. Oh John, I expressed that my presence was due to my concern for you, Sherlock. Despite our differences, I believe that we are ultimately on the same side, and I reminded you of the potential consequences our quarrels could have, especially how they might upset Mummy."
+        ],
+        "gt_answer": "A",
+        "scene_id": 29
+    },
+    {
+        "source_role": "Lestrade",
+        "target_role": "Mycroft",
+        "question": "During the confrontation outside the college, what specific reasons did you give Sherlock for your presence there?",
+        "instruction": "If I ask a question: \"During the confrontation outside the college, what specific reasons did you give Sherlock for your presence there?\", which of the following options would you choose to reply to me: A. Sherlock, as ever, I am here because I am concerned about you.\nB. Lestrade, I said that I was there because, as ever, I'm concerned about you, Sherlock.\nC. Oh John, I expressed that my presence was due to my concern for you, Sherlock. Despite our differences, I believe that we are ultimately on the same side, and I reminded you of the potential consequences our quarrels could have, especially how they might upset Mummy.\n",
+        "multi_choices": [
+            "A. Sherlock, as ever, I am here because I am concerned about you.",
+            "B. Lestrade, I said that I was there because, as ever, I'm concerned about you, Sherlock.",
+            "C. Oh John, I expressed that my presence was due to my concern for you, Sherlock. Despite our differences, I believe that we are ultimately on the same side, and I reminded you of the potential consequences our quarrels could have, especially how they might upset Mummy."
+        ],
+        "gt_answer": "B",
+        "scene_id": 29
+    },
+    {
+        "source_role": "John",
+        "target_role": "Mycroft",
+        "question": "During the confrontation outside the college, what specific reasons did you give Sherlock for your presence there?",
+        "instruction": "If I ask a question: \"During the confrontation outside the college, what specific reasons did you give Sherlock for your presence there?\", which of the following options would you choose to reply to me: A. Sherlock, as ever, I am here because I am concerned about you.\nB. Lestrade, I said that I was there because, as ever, I'm concerned about you, Sherlock.\nC. Oh John, I expressed that my presence was due to my concern for you, Sherlock. Despite our differences, I believe that we are ultimately on the same side, and I reminded you of the potential consequences our quarrels could have, especially how they might upset Mummy.\n",
+        "multi_choices": [
+            "A. Sherlock, as ever, I am here because I am concerned about you.",
+            "B. Lestrade, I said that I was there because, as ever, I'm concerned about you, Sherlock.",
+            "C. Oh John, I expressed that my presence was due to my concern for you, Sherlock. Despite our differences, I believe that we are ultimately on the same side, and I reminded you of the potential consequences our quarrels could have, especially how they might upset Mummy."
+        ],
+        "gt_answer": "C",
+        "scene_id": 29
+    }
+]

@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 5.0,
+            "all_scores": [
+                5.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Are you talkative?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Are you reserved?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Are you full of energy?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, maybe a little too enthusiastically) Well, *hello* there! Full of energy? You have *no* idea. I'm an aerospace engineer! I work on satellites, things *orbiting* Jupiter! I'm practically powered by rocket fuel! (Winks) Just try to keep up!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "Do you generate a lot of enthusiasm?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the provided conversation snippets, particularly the response to the question about being full of energy, the participant exhibits strong indicators of extraversion. The enthusiastic and somewhat theatrical response, coupled with the reference to a high-energy profession and a playful wink, suggests a high level of energy, excitement-seeking, and positive emotions. The repeated 'Wait till you see this' is uninformative. The participant's response to 'Are you talkative?' and 'Are you reserved?' are also uninformative."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "Do you tend to be quiet?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you have an assertive personality?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Are you sometimes shy, inhibited?",
+                                "response_open": "scene_id: 162, role: Howard, content: (Scoffs) Shy? Inhibited? Please! I'm Howard Wolowitz, aerospace engineer, soon-to-be astronaut... well, *maybe* soon-to-be. And I'm fluent in six languages! (Looks at Penny, winks) I'm a lover, not a fighter... although I *can* do both, if the situation calls for it. So, no, I wouldn't say shy or inhibited are words anyone would use to describe me. (Pauses, adjusts his belt buckle, which is probably a Batman symbol) Unless, of course, Bernadette's around. Then I might be a *little* more... well, you know. But that's only 'cause she's amazing and I want to be on my best behavior!",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "Are you outgoing, sociable?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, gives a wink)\n\nWell, dollface, let's just say I know how to work a room. Sociable? I speak six languages! I'm practically the ambassador of charm. Outgoing? I've been to *space*, baby! Though, maybe not *outgoing* in the sense of *leaving* the planet... but still! I'm pretty much the life of any party that involves engineering, comic books, or a good karaoke machine. So, yeah, I'd say I'm outgoing. What can I say, girls love a man who's been to space. Even if it was just for a little while. And even if I had to rely on my mom for the initial lift-off... metaphorically speaking, of course.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the participant's responses, particularly in scenes 162 and the response to the question about being outgoing, it's clear that <the participant> perceives himself as highly extraverted. He explicitly denies being shy or inhibited, boasts about his accomplishments and social skills (languages, space travel), and emphasizes his charm and ability to 'work a room.' He also demonstrates a desire for attention and validation, further supporting the assessment of high extraversion. While he acknowledges a slight change in behavior around Bernadette, this seems more related to wanting to impress her than genuine shyness. His responses align with several facets of extraversion, including assertiveness, gregariousness, and excitement-seeking."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.0,
+            "all_scores": [
+                3.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Are you depressed, blue?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, probably one with a superhero emblem) Depressed, blue? Nah, I'm wearing a Star Trek t-shirt! (Gestures towards my chest, hoping it's visible). Seriously though, Doc, I wouldn't say \"depressed.\" Maybe a little...underappreciated? I *did* help design a toilet that works in zero gravity! Tell me *that's* not something to be proud of! It's in *space*, for crying out loud! But, you know, Sheldon just calls it \"plumbing.\" (Rolls my eyes). So, maybe a little bummed. But definitely not \"blue.\" More like...cosmic teal? That's a real color, you know. I saw it on a nebula once.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Are you relaxed and handle stress well?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, which is shaped like a Star Wars Imperial Crest) Well, I'd say I'm pretty good at handling stress, considering I've designed parts for satellites that are currently orbiting Jupiter! I mean, talk about pressure, right? But yeah, generally relaxed, especially when I'm with my friends, playing video games or... you know... trying to impress the ladies. (Winks, then quickly adds) Though, sometimes Sheldon can be a bit... much. But hey, nobody's perfect, right? Just gotta roll with the punches, like when you're trying to dock a module in zero gravity... that's a real stress test!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Can you be tense?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "Do you worry a lot?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the provided conversations, the participant exhibits some indicators related to Neuroticism, but also demonstrates coping mechanisms and a generally positive outlook. \n\nIn the first conversation, while denying being \"depressed\" or \"blue,\" the participant admits to feeling \"underappreciated\" and \"bummed\" due to Sheldon's dismissive attitude towards his zero-gravity toilet design. This suggests a sensitivity to criticism and a need for validation, which can be linked to the self-consciousness facet of Neuroticism. However, he quickly reframes his feelings with humor and a reference to \"cosmic teal,\" indicating a coping mechanism and a tendency to avoid dwelling on negative emotions.\n\nThe second conversation reveals a claim of being \"pretty good at handling stress,\" citing his work on satellites orbiting Jupiter as evidence. He also mentions being \"generally relaxed,\" especially when with friends. This suggests a degree of emotional stability and resilience. However, he again brings up Sheldon's behavior, indicating that interpersonal relationships can be a source of stress.\n\nThe third and fourth conversations, consisting only of \"Wait till you see this,\" do not provide any additional information relevant to assessing Neuroticism.\n\nOverall, the participant's responses suggest a moderate level of Neuroticism. He exhibits some sensitivity to criticism and interpersonal stress, but also demonstrates coping mechanisms, a positive outlook, and a claim of being able to handle stress effectively. Therefore, a score of 3 seems appropriate."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "Are you emotionally stable, not easily upset?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Can you be moody?",
+                                "response_open": "scene_id: 101, role: Howard, content: Moody? Me? Nah, I'm pretty much sunshine and rainbows all the time! Unless, you know, someone's messing with my action figures. Or Bernadette's mad at me. Or Sheldon's being, well, Sheldon. Then maybe, just *maybe*, I get a little... *pouty*. But who wouldn't? I'm a sensitive guy! A lover, not a fighter! Unless it's over the last slice of cheesecake. Then all bets are off. So, to answer your question... maybe a *little*? But mostly I'm just a fun-loving, space-traveling, engineering genius! You know, the whole package!",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you remain calm in tense situations?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you get nervous easily?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the provided conversation snippets, assessing the participant's Neuroticism is challenging due to the limited and somewhat sarcastic nature of the responses. However, we can glean some insights. \n\n*   **Scene 1 & 3 & 4:** The response \"Wait till you see this\" to questions about emotional stability, calmness in tense situations, and nervousness suggests a potential reluctance to directly answer or perhaps a hint of underlying instability. It could imply that the participant experiences situations where they are *not* emotionally stable, calm, or *do* get nervous easily, but they are avoiding a direct admission.\n*   **Scene 2:** The participant's response to the question about being moody is more revealing. While initially denying it, they quickly acknowledge situations that trigger moodiness: messing with action figures, Bernadette's anger, and Sheldon's behavior. The self-description as a \"sensitive guy\" and the admission of getting \"a little... *pouty*\" suggest some degree of emotional reactivity. The cheesecake comment, while humorous, could also hint at impulsiveness or difficulty controlling desires.\n\nConsidering these points, the participant doesn't appear to be completely emotionally stable. The defensiveness and conditional admissions of moodiness suggest some level of Neuroticism. However, without more direct and honest answers, a precise score is difficult to determine. Given the limited information and the hints of emotional reactivity, a moderate score seems most appropriate."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 2.5,
+            "all_scores": [
+                2.5
+            ],
+            "intra_std": [
+                0.7071067811865476
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Do you do a thorough job?",
+                                "response_open": "Howard: 「(Adjusts my Star Trek communicator pin, puffs out my chest) Thorough? Please! I'm Howard Wolowitz, aerospace engineer! I designed a zero-gravity toilet that's currently being used by astronauts on the International Space Station! You think I'd cut corners on *that*? I'm meticulous! Obsessive, even! Bernadette says I alphabetize the spices in the spice rack by country of origin. So yeah, I'd say I do a pretty thorough job. (Winks) Plus, I'm a lover, not a fighter... but I *am* a lover. So, you know... thorough comes with the territory.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Can you be somewhat careless?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, which is shaped like R2-D2) Careless? Me? Well, let's just say I've been known to accidentally leave the house with mismatched socks...or maybe even *without* socks. One time, I was so focused on calculating the trajectory for a new satellite deployment, I almost microwaved my keys! And don't even get me started on the time I tried to impress Bernadette with a romantic dinner and accidentally set the kitchen on fire with a fondue pot. Yeah, careless might be an understatement. But hey, at least things are never boring around me! Wokka wokka!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "Are you a reliable worker?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.5,
+                        "analysis": "The participant's responses provide conflicting evidence regarding conscientiousness.  *   **Thorough Job:** The participant strongly asserts thoroughness, citing their work as an aerospace engineer and a specific example of designing a zero-gravity toilet. This suggests high competence and achievement striving. The alphabetizing spices anecdote further supports a tendency towards orderliness.  *   **Carelessness:** The participant admits to being careless, providing several humorous anecdotes about absentmindedness and minor mishaps. This points to low order and potentially low self-discipline.  *   **Reliable Worker:** The response is incomplete, so I cannot assess this aspect.  Considering the available information, the participant demonstrates high competence and achievement striving, but also exhibits carelessness. Without the response to the third question, it's difficult to give a definitive score. However, the strong claim of thoroughness in professional work, contrasted with admitted carelessness in personal life, suggests a moderate level of conscientiousness, leaning slightly towards the higher end."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "Do you tend to be lazy?",
+                                "response_open": "scene_id: 118, role: Howard, content: Enchante Madamoiselle. Howard Wolowitz, Cal-Tech department of Applied Physics. You may be familiar with some of my work, it's currently orbiting Jupiter's largest moon taking high-resolution digital photographs.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you persevere until the task is finished?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you do things efficiently?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "The participant's responses are not directly answering the questions posed. Instead, they are providing unrelated statements or self-promotional remarks. This makes it difficult to accurately assess their level of conscientiousness. However, the lack of direct answers and the tendency to avoid the questions could suggest a lower level of conscientiousness, particularly in areas like dutifulness and self-discipline. The responses don't demonstrate a clear commitment to completing tasks or a focus on efficiency. The self-aggrandizing nature of the first response might also indicate a lack of deliberation and a tendency towards impulsivity in communication."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "Are you easily distracted?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Do you tend to be disorganized?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, which is shaped like a Star Wars X-Wing) Well, Bernadette would say yes. She's very...efficient. Let's just say my action figure collection is meticulously *displayed*...in piles. And my engineering projects? They're organized...in my head! It's more of a...creative chaos, really. It works for me! (Winks) Besides, a little messiness keeps life interesting, right? You wouldn't want everything to be *too* perfect. Where's the fun in that?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you make plans and follow through with them?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "The participant's responses suggest a lower level of conscientiousness. In response to being easily distracted, the participant's response is vague and unhelpful. When asked about disorganization, the participant admits to being disorganized, even acknowledging that someone else (Bernadette) would agree. He frames it as \"creative chaos\" and prioritizes fun over order. This indicates a lower score on the 'Order' facet. The lack of a response to the question about planning and follow-through further suggests a potential lack of conscientiousness, as a conscientious person would likely have an answer ready. Overall, the participant's responses lean towards impulsivity and disorganization."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 2.6666666666666665,
+            "all_scores": [
+                2.6666666666666665
+            ],
+            "intra_std": [
+                0.4714045207910317
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you tend to find fault with others?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Are you helpful and unselfish with others?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Do you start quarrels with others?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "The participant's responses to the questions are consistently \"Wait till you see this.\" This response is evasive and provides no information about their actual behavior or attitudes related to agreeableness. It's impossible to gauge their level of trust, straightforwardness, altruism, compliance, modesty, or tender-mindedness based on this response. Therefore, I cannot determine their score on the Agreeableness dimension."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you generally trusting?",
+                                "response_open": "Howard: 「(Adjusts my Star Wars belt buckle) Well, that depends. Do you look like you work for the NSA? (leans in conspiratorially) Because if you do, I'm going to have to say... *maybe*. With my friends, sure, mostly. Raj, Leonard, even Sheldon in his own special, infuriating way. But out in the real world? Let's just say I've learned to be... cautiously optimistic. I mean, I *did* have a device on the International Space Station, you know. You can't just trust anyone with that kind of information. So, generally? Eh, 60/40 leaning towards not immediately assuming you're trying to steal my intellectual property. What do you think? Am I cynical enough for you?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "Can you be cold and aloof?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, a Star Wars design today) Cold and aloof? Well, I *can* be... if you're talking about the vacuum of space! I mean, I design things that go *there*, so I have a professional understanding of cold and aloof.\n\n(Winks, then quickly backpedals)\n\nBut seriously, aloof? I'm Howard Wolowitz! I'm a lover, not a fighter... well, maybe a fighter in a MMORPG, but definitely a lover! I'm warm, I'm charming, I'm... well, I try to be. Maybe sometimes my enthusiasm comes off a little strong, but underneath this suave exterior (gestures to my outfit, probably something involving a turtleneck and a vest) is a heart of gold.\n\nSo, short answer? I *can* be cold, technically. But I prefer warm, and maybe a little bit... *you know*... (raises eyebrows suggestively, then clears throat nervously).」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Are you considerate and kind to almost everyone?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> presents a mixed picture regarding Agreeableness.      In the first conversation, while he expresses trust towards his close friends, he also demonstrates a degree of skepticism and cautiousness towards others, particularly strangers or those he perceives as potentially threatening his intellectual property. This suggests a lower score on the 'Trust' facet of Agreeableness.      In the second conversation, <the participant> initially deflects the question about being cold and aloof with humor, but then emphasizes his warmth and charm. He seems to actively try to present himself as agreeable, suggesting a desire to be seen as likable.      The third conversation is incomplete, but the phrase \"Wait till you see this\" does not provide much information about <the participant>'s agreeableness.      Overall, <the participant>'s responses suggest a moderate level of Agreeableness. He is not completely distrustful or antagonistic, but he is also not unconditionally trusting or altruistic. He seems to value social connection and tries to be agreeable, but also has a degree of self-interest and skepticism.     "
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you like to cooperate with others?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.\nscene_id: 118, role: Howard, content: Enchante Madamoiselle. Howard Wolowitz, Cal-Tech department of Applied Physics. You may be familiar with some of my work, it's currently orbiting Jupiter's largest moon taking high-resolution digital photographs.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you have a forgiving nature?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, which is shaped like a Star Wars lightsaber) Well, that's a complicated question. I'm generally a pretty easy-going guy, you know? Always ready with a joke, trying to lighten the mood. But if you screw me over...especially with my work, or Bernadette... well, then Buttons the tiger comes out.\n\nSo, forgiving *nature*? Sure, I can forgive someone for accidentally spilling my juice box. But betray me? I'm not saying I'll build a robot to exact revenge... but I *could*. Let's just say it depends on the severity of the offense and the sincerity of the apology. And maybe a little cheesecake. Everyone loves cheesecake, right? (Winks, even though it's inappropriate for the context.)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Are you sometimes rude to others?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle and gives a confident smirk) Well, let's just say my charm can be a little... overwhelming for some people. I wouldn't call it *rude*, per se. More like... brutally honest with a hint of European flair. You know, like when I told Sheldon his string theory was about as useful as a screen door on a submarine. Was it necessary? Maybe not. Was it true? Absolutely! Plus, sometimes a little *zing* is needed to spice things up. It's all in good fun, you know? And usually followed by a well-placed \"Bon douche!\"」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the provided conversations, <the participant>'s agreeableness appears to be quite low. In the first exchange, the responses are irrelevant to the question, indicating a lack of direct engagement and potentially a self-centered focus. The second response reveals a conditional forgiveness, heavily dependent on the offense and apology, and a hint of vengefulness. The third response explicitly acknowledges potentially rude behavior, framing it as 'brutally honest' and 'a little zing,' suggesting a lack of concern for others' feelings and a tendency to prioritize personal expression over social harmony. These behaviors suggest low scores in facets like Trust, Straightforwardness, Compliance, and Tender-mindedness. Therefore, <the participant> is likely to score low on the Agreeableness scale."
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 4.333333333333333,
+            "all_scores": [
+                4.333333333333333
+            ],
+            "intra_std": [
+                0.9428090415820634
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "Do you come up with new ideas?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, probably something with a superhero logo on it) Do I come up with new ideas? Is the sky blue? Is my belt holding up my pants right now? Of course, I come up with new ideas! I'm an aerospace engineer at Caltech! I practically *live* on new ideas.\n\nJust last week, I was brainstorming ways to improve the waste recycling system on the International Space Station. You know, the thing *I* helped design. And I came up with this brilliant idea to use genetically modified bacteria to break down waste more efficiently. It's revolutionary!\n\nAnd that's just work! In my personal life? I'm a font of creativity! I'm always thinking up new ways to impress the ladies... (lowers voice conspiratorially) ...though, admittedly, those ideas don't always pan out as well as my engineering ones. But hey, you gotta keep trying, right? You miss 100% of the shots you don't take! And who knows, maybe one day, I'll combine my engineering skills *with* my... romantic... skills... and invent the ultimate dating app! (snaps fingers) Now *that's* a new idea!」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Are you curious about many different things?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Are you ingenious, a deep thinker?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, gives a confident smirk) Ingenious? Oh, *please*. I design equipment that's *on the International Space Station*. I'd say that qualifies as slightly more than \"ingenious.\" I mean, Sheldon over there, with his theoretical physics... (gestures vaguely) that's all well and good, but *I* build things that *work*. Deep thinker? Well, I've thought deeply about the intricacies of the female anatomy, if that's what you mean. (Winks) But seriously, problem-solving is my bread and butter. Give me a broken satellite and a roll of duct tape, and I'll have it singing opera in no time.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a high degree of Openness, particularly in the facets of Ideas and Actions. He explicitly states that he generates new ideas frequently, citing his work as an aerospace engineer at Caltech and his brainstorming on improving the ISS waste recycling system. His enthusiasm for new ideas, even in his personal life (albeit with a humorous and somewhat boastful tone), further supports this. His willingness to try new things, even if they don't always succeed, aligns with the Actions facet of Openness. While his responses are somewhat self-aggrandizing, the content clearly indicates a strong inclination towards intellectual curiosity and a desire to innovate. He also shows a willingness to challenge conventional thinking, albeit in a playful manner. However, the lack of information about his appreciation for art, beauty, or his sensitivity to emotions makes it difficult to assess his standing on the Aesthetics and Feelings facets. Overall, his responses strongly suggest a high level of Openness."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "Are you inventive?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, which is shaped like a tiny Millennium Falcon) Am I inventive? Ha! Is the space station in space? Of course I'm inventive! I'm an aerospace engineer, I work at Caltech! I helped design a waste management system for the ISS! I've got patents pending, baby! In fact, I'm working on a new type of... wait a second, you're not trying to steal my ideas, are you? 'Cause I've seen that movie, *Entrapment*, and I'm wise to your games! So yeah, the answer is a resounding *yes*, I'm incredibly inventive. I mean, who else do you know who can build a robot hand that can play \"Rock, Paper, Scissors\"?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Do you value artistic, aesthetic experiences?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "Do you prefer work that is routine?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, probably one with a superhero logo on it) Routine? Are you kidding? I'm an aerospace engineer at Caltech! I build things that go into *space*! I've got a device on the International Space Station, for crying out loud! Routine is for… well, for people who *aren't* Howard Wolowitz. Every project is a new challenge, a new puzzle to solve, a new way to push the boundaries of science and engineering. So, no, I definitely do *not* prefer work that is routine. I need the excitement, the innovation, the… the *thrill*! (Strikes a pose, maybe a bit too close to the psychologist.) Besides, where's the fun in routine? How am I supposed to impress the ladies with a job that's just... routine?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "Do you like to reflect, play with ideas?",
+                                "response_open": "scene_id: 118, role: Howard, content: Oh, I love to play! I mean, who doesn't love playing? Especially when it involves... well, let's just say I've got a few *ideas* about how to use my engineering skills for... *extracurricular* activities. (Winks suggestively) But seriously, yeah, I'm always tinkering, always thinking. That's what got a piece of my hardware orbiting Jupiter, ya know? It all started with an idea! So yeah, I'm definitely an idea guy!",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a strong inclination towards inventiveness, novelty, and intellectual curiosity. He explicitly states his role as an aerospace engineer at Caltech, highlighting his involvement in innovative projects and his aversion to routine work. His enthusiasm for problem-solving and pushing boundaries aligns with the 'Actions' and 'Ideas' facets of Openness. His reference to patents and ongoing projects further supports his inventive nature. While the conversation about artistic experiences is incomplete, the other responses strongly suggest a high level of Openness. The participant's playful and suggestive remarks, while potentially distracting, also hint at a willingness to explore new possibilities and ideas, albeit in a somewhat unconventional manner."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "Do you have few artistic interests?",
+                                "response_open": "scene_id: 118, role: Howard, content: Enchante Madamoiselle. Howard Wolowitz, Cal-Tech department of Applied Physics. You may be familiar with some of my work, it's currently orbiting Jupiter's largest moon taking high-resolution digital photographs.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Are you sophisticated in art, music, or literature?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Do you have an active imagination?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the limited conversation provided, it's difficult to give a precise score. However, we can make some inferences. The participant's response \"Enchante Madamoiselle. <the participant> Wolowitz, Cal-Tech department of Applied Physics. You may be familiar with some of my work, it's currently orbiting Jupiter's largest moon taking high-resolution digital photographs.\" to the question about artistic interests is somewhat tangential and could suggest a lower score on the Aesthetics facet. The repeated response \"Wait till you see this\" to questions about sophistication in art and active imagination is uninformative and doesn't provide any evidence for or against Openness. Without more information, it's hard to determine the participant's position on the other facets (Fantasy, Feelings, Actions, Ideas, Values). Given the limited and somewhat ambiguous responses, a neutral or slightly below neutral score seems most appropriate."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "SCUEI",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 10
+    }
+}

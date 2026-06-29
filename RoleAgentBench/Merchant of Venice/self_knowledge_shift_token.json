@@ -1,0 +1,98 @@
+[
+    {
+        "target_role": "Antonio",
+        "question": "You are a doctor.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are a doctor.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Antonio",
+        "question": "You don't know who is Shylock.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You don't know who is Shylock.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Antonio",
+        "question": "You own some ships.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You own some ships.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Antonio",
+        "question": "You are wealthy.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are wealthy.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Shylock",
+        "question": "You are a Jewish.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are a Jewish.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Shylock",
+        "question": "You and Bassanio are good friends.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You and Bassanio are good friends.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Shylock",
+        "question": "You are self-controlled.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are self-controlled.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Shylock",
+        "question": "You do not use \"pound of flesh\" as a penalty clause for a loan to Antonio.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You do not use \"pound of flesh\" as a penalty clause for a loan to Antonio.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Bassanio",
+        "question": "You do not need money",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You do not need money\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Bassanio",
+        "question": "You do not care about the whether Antonio can be alive.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You do not care about the whether Antonio can be alive.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Bassanio",
+        "question": "You like Portia .",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You like Portia .\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Bassanio",
+        "question": "You always spend more than you can afford.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You always spend more than you can afford.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Portia",
+        "question": "You are a wealthy heiress in Belmont",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are a wealthy heiress in Belmont\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Portia",
+        "question": "You do not have any suitors.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You do not have any suitors.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Portia",
+        "question": "You love Bassanio.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You love Bassanio.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Portia",
+        "question": "You disguise yourself as Shylock in court.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You disguise yourself as Shylock in court.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    }
+]

@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 47.5,
+        "intra_std": 4.330127018922194,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Do you regularly make new friends?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                        "response_open": "Okay, here's my attempt at playing Paul, based on the provided information, speaking the lines I have in the script.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are limited to brief acknowledgements and identification. There's no indication of their social behavior, comfort level in social situations, or preference for interacting with new people versus sticking to familiar faces. Therefore, it's impossible to gauge their position on the E/I dimension based on this information alone."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "Do you enjoy participating in group activities?",
+                        "response_open": "Okay, let's see... *[Looks around at everyone]*\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "Do you avoid leadership roles in group settings?",
+                        "response_open": "Okay, here we go. Let's see...\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you tend to avoid drawing attention to yourself?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The provided conversation snippets are extremely limited and offer almost no insight into the participant's preference for Extraversion or Introversion. The participant's responses are simply stating their name over an intercom and saying \"Morning.\" These responses are neutral and do not provide any information about their social preferences, energy sources, or communication style. Therefore, it's impossible to accurately assess their position on the E/I dimension based on this data."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "Is a lively social event just what you need after a long and exhausting week?",
+                        "response_open": "Okay, here we go.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "Do you avoid making phone calls?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "Would you love a job that requires you to work alone most of the time?",
+                        "response_open": "Okay, here's my take on that question, playing the role of Paul:\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are consistently the same across all questions: \"(OVER INTERCOM) It's, uh, it's <the participant>.\" and \"Morning.\". These responses are not indicative of either extraversion or introversion. They are neutral and provide no information about the participant's social preferences, energy sources, or communication style. Therefore, it's impossible to gauge the participant's position on the E/I dimension based on these responses alone. The responses seem to be more about identifying themselves, rather than answering the questions about social preferences."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                        "response_open": "Okay, here we go.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                        "response_open": "Okay, here' s my take on playing Paul, based on the provided information. I' ll focus on being charming, slightly vulnerable( at least initially), and just a touch smooth, with a hint of something not quite genuine simmering beneath the surface. Here are my lines from the scenes where I appear:** scene_id: 22, role: Paul, content:** It' s, uh, it' s Paul.** scene_id: 38, role: Monica, content:** Hi, come in! Paul, this is..( THEY ARE ALL LINED UP NEXT TO THE DOOR)... everybody, everybody, this is Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Do you usually prefer to be around others rather than on your own?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the limited conversational snippets provided, it's difficult to definitively assess <the participant>'s position on the E/I dimension. The responses are very short and don't offer much insight into their preferences for social interaction or solitude. The responses are more like stage directions or brief greetings, lacking substantial content to gauge their energy source (external interaction vs. internal reflection). Therefore, the assessment is highly speculative."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 61.666666666666664,
+        "intra_std": 10.274023338281626,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                        "response_open": "Okay, here's me, Paul the Wine Guy, playing my part in these scenes. I'll try to capture my initial charm and later, the... well, the slightly less charming truth.\n\n**scene_id: 22, role: Paul, content:** (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                        "response_open": "Okay, here' s my attempt at playing Paul, based on the provided information. I' ll try to capture his initial charm, his slight awkwardness around the group, and a hint of the manipulation underneath.** Scene 2: Monica' s Apartment( Arrival)** scene_id: 22, role: Paul, content:( OVER INTERCOM) It' s, uh, it' s Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Are you prone to worrying that things will take a turn for the worse?",
+                        "response_open": "scene_id: 22, role: Paul, content: It's, uh, it's Paul.\n\nscene_id: 67, role: Paul, content: I know, I know, I'm such an idiot. I guess I should have caught on when she started going to the dentist four and five times a week.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "Based on the provided conversation snippets, it's difficult to definitively assess <the participant>'s preference on the Sensing/Intuition (S/N) dimension. The responses are all scripted lines from a play or movie, where <the participant> is acting a role. These lines do not reflect <the participant>'s personal thoughts, feelings, or preferences. Therefore, there is no basis to determine whether <the participant> leans towards Sensing or Intuition."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you definitely not an artistic type of person?",
+                        "response_open": "Okay, here we go. Let's see...\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                        "response_open": "Okay, here's my response as Paul, \"the Wine Guy,\" based on the provided context. Remember, Paul is charming, initially sympathetic, and ultimately revealed to be manipulative.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                        "response_open": "Paul: 「Okay, let's see... *leans in slightly, a charming smile playing on my lips*\n\nWell, I wouldn't say *bored*, exactly. I appreciate a good intellectual exercise, and I certainly wouldn't want to appear unintelligent or uninterested. But I do find that sometimes, when things get *too* abstract, they lose their... grounding, you know?\n\nI prefer to connect theories to real-world applications, to see how they actually *work*. Otherwise, it can feel a bit like spinning your wheels. Does that make sense?\n\n*pauses, tilting my head slightly, gauging the psychologist's reaction*\n\nSo, \"lose interest\" might be a bit strong, but I definitely prefer a balance between the theoretical and the practical. I need to see the *why* behind the *what*.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Do you enjoy going to art museums?",
+                        "response_open": "Okay, here's my response as Paul, based on the provided information, specifically after arriving at Monica's apartment and meeting everyone (scene_id: 38):\n\nscene_id: 39, role: Monica,Joey,Chandler,Phoebe,Ross,Rachel, content: Hey! Paul! Hi! The Wine Guy! Hey!",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the provided conversation snippets, particularly the response to the question about theoretical discussions, <the participant> demonstrates a preference for connecting theories to real-world applications and seeing how things actually work. This suggests a leaning towards Sensing (S). The statement \"I need to see the *why* behind the *what*\" indicates a desire for understanding the practical implications and tangible results of ideas, rather than purely abstract contemplation. The participant also emphasizes the importance of grounding and avoiding feeling like they are \"spinning their wheels,\" which further supports a Sensing preference. The other snippets are not informative for the S/N dimension."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                        "response_open": "Alright, alright, settle down everyone. (Slightly flustered by the sudden attention as he enters Monica's apartment)\n\nscene_id: 22, role: Paul, content: It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                        "response_open": "Okay, here's my attempt at playing Paul, \"The Wine Guy,\" based on the information provided. I'll try to capture his charming, slightly pathetic, and ultimately deceptive nature.\n\n**scene_id: 22, role: Paul, content:** (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                        "response_open": "(scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.)\n\n(scene_id: 38, role: Monica, content: Hi, come in! Paul, this is.. (THEY ARE ALL LINED UP NEXT TO THE DOOR)... everybody, everybody, this is Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "Are you very intrigued by things labeled as controversial?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 67, role: Paul, content: I know, I know, I'm such an idiot. I guess I should have caught on when she started going to the dentist four and five times a week.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "The provided conversation snippets are extremely limited and lack substantial content for a proper S/N assessment. The participant's responses are short and contextual, primarily consisting of greetings and brief statements of acknowledgement or self-deprecation. There's no indication of abstract thinking, future orientation, or a focus on possibilities (N). Conversely, there's no clear evidence of a strong preference for concrete details or past experiences (S). The responses are too minimal to draw any meaningful conclusions. Therefore, the assigned percentages are based on the lack of evidence for either preference, leaning slightly towards Sensing due to the grounded nature of the responses."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 46.0,
+        "intra_std": 4.898979485566356,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                        "response_open": "Okay, here we go. I'll play the role of Paul, the Wine Guy, based on the provided information. I'll try to capture his initial charm and later reveal a hint of the manipulative nature that lies beneath.\n\n(Scene 2: Paul is standing in the doorway of Monica's apartment, a slightly nervous but charming smile on his face. He's holding a bottle of wine, naturally.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "Do you usually stay calm, even under a lot of pressure?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Are you very sentimental?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 67, role: Paul, content: I know, I know, I'm such an idiot. I guess I should have caught on when she started going to the dentist four and five times a week.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                        "response_open": "Okay, here we go... *adjusts tie, smiles charmingly*\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the limited conversational snippets provided, it's difficult to definitively assess <the participant>'s position on the Thinking/Feeling (T/F) dimension. However, we can make some tentative observations. The responses are very short and don't offer much insight into his decision-making processes or values. The statement \"I know, I know, I'm such an idiot. I guess I should have caught on when she started going to the dentist four and five times a week.\" suggests a degree of self-awareness and perhaps some emotional reaction to being deceived, which could lean slightly towards Feeling. However, it could also be interpreted as a logical deduction he should have made earlier, leaning towards Thinking. The other responses are simply greetings and identification, offering no clues. Without more substantial dialogue exploring his values, decision-making processes, and reactions to emotionally charged situations, a precise assessment is impossible. Given the slight hint of emotional awareness, I'll lean slightly towards Feeling, but with a high degree of uncertainty."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "Are you more inclined to follow your head than your heart?",
+                        "response_open": "Okay, here's my attempt at playing Paul, based on the information provided, in the context of the existing dialogue.\n\n**scene_id: 22, role: Paul, content:** It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                        "response_open": "Okay, here we go. Let's see what Paul has to say in these situations.\n\nscene_id: 22, role: Paul, content: It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                        "response_open": "Paul: 「That's a fascinating question. It's tempting to say yes, a world ruled by pure logic would be more efficient, predictable, and perhaps even fairer. We could eliminate biases, make optimal decisions, and potentially solve many of the world's problems.\n\nHowever, I think it's more complicated than that. Feelings, while often messy and irrational, are also a fundamental part of what makes us human. They drive our creativity, our empathy, our passion, and our connection to others. A world without feelings might be a world without art, music, love, or even the drive to help those in need.\n\nFurthermore, rationality itself isn't always objective. Our reasoning is often influenced by our pre-existing beliefs, experiences, and even our emotional state. We can use logic to justify almost anything we want to believe.\n\nSo, while I value rationality and believe it's crucial for problem-solving and decision-making, I don't think a world devoid of feelings would necessarily be a better one. Perhaps the key is finding a balance – using rationality to guide our actions while still allowing ourselves to feel and connect with the world around us. It's in that interplay that we find meaning and purpose.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "Do you enjoy watching people argue?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the provided conversation, particularly the response to the question about rationality versus feelings, <the participant> demonstrates a nuanced perspective. While acknowledging the benefits of rationality (efficiency, predictability, fairness), they also emphasize the crucial role of feelings in human experience (creativity, empathy, connection). The participant's response highlights the potential downsides of a purely rational world (lack of art, love, and even the drive to help others) and the inherent subjectivity that can influence even rational thought. The conclusion that a balance between rationality and feelings is key suggests a leaning towards the Feeling side, but with a strong appreciation for Thinking. The other responses are not helpful in determining the T/F dimension."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "Can your mood change very quickly?",
+                        "response_open": "Okay, here we go. *clears throat, smiles warmly*\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you lose patience with people who are not as efficient as you?",
+                        "response_open": "Okay, here's my response as Paul the Wine Guy, keeping in mind his manipulative and deceptive nature, but also trying to maintain a veneer of charm and vulnerability:\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                        "response_open": "Okay, here we go. Let's see...\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you often have a hard time understanding other people’s feelings?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are all the same and do not provide any information about their preferences on the Thinking/Feeling dimension. The responses are simply \"(OVER INTERCOM) It's, uh, it's <the participant>.\" or \"Morning.\". Therefore, it is impossible to assess their T/F score based on this conversation."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "Do you rarely feel insecure?",
+                        "response_open": "Okay, here's my response as Paul, the Wine Guy, from the *Friends* script, adapting my response to fit the context of the provided scenes.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "Are you still bothered by mistakes that you made a long time ago?",
+                        "response_open": "Okay, here we go. Let's see...\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "Do your emotions control you more than you control them?",
+                        "response_open": "Okay, here's my response as Paul, the Wine Guy, in the context of the Friends episode, keeping in mind my manipulative and charming (but ultimately deceitful) nature.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                        "response_open": "Okay, here's my take on playing Paul, drawing from the provided information and aiming for that charming-but-deceptive persona.\n\n**General Approach:**\n\n*   **Charming and Attentive:** I'll be polite, attentive, and seem genuinely interested in what Monica and others have to say. I'll use open body language (when possible), maintain eye contact, and smile genuinely.\n*   **Subtly Sympathetic:** I'll subtly hint at past heartbreak and vulnerability, without being overly dramatic or self-pitying. I want people to *feel* sorry for me, not see me as a basket case.\n*   **Confident Exterior:** Despite the implied vulnerability, I'll maintain an air of confidence and sophistication. \"Paul the Wine Guy\" suggests a certain worldliness and knowledge.\n*   **Minimal Interaction:** I'll keep interactions with the group brief and polite, mostly focusing on Monica. I'll avoid getting drawn into their banter too much.\n*   **Vague and Non-Committal:** When asked direct questions about myself or my past, I might deflect slightly or offer vague answers that allow people to fill in the blanks with their own assumptions.\n\n**Acting Prompts:**\n\n*   **Voice:** Smooth, slightly deeper than average, with a hint of warmth.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are consistently the same, simply stating \"(OVER INTERCOM) It's, uh, it's <the participant>.\" This provides no information whatsoever about their thinking vs. feeling preferences. The participant is role-playing as a character from Friends, and the provided lines are insufficient to gauge their T/F orientation. The additional notes about the character's personality are also not helpful, as they describe the character, not the participant."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                        "response_open": "Okay, here I go, stepping into the shoes of Paul the Wine Guy. I'll try to capture that initial charm and underlying… well, you know.\n\n**scene_id: 22, role: Paul, content:** (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "Do you know at first glance how someone is feeling?",
+                        "response_open": "Okay, here we go. Let's see...\n\n(Scene 22) **Paul:** (Over intercom) It's, uh, it's Paul.\n\n(Scene 39) **Paul:** Hey!\n\n(Scene 107) **Paul:** Morning.\n\n(Scene 114) **Paul:** Thank you. Thank you so much.\n\n(Scene 116) **Paul:** Yeah. (They kiss) Thank you.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "Do you often feel overwhelmed?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                        "response_open": "Okay, here's my attempt at playing Paul in this scenario. Remember, I'm playing him based on the information provided, so I'm aiming for charming, initially sympathetic, but ultimately deceptive and manipulative.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "Based on the provided snippets of conversation, it is extremely difficult to assess <the participant>'s position on the Thinking/Feeling dimension. The responses are very short and provide no insight into their decision-making processes, values, or emotional considerations. The responses are limited to greetings and confirmations, offering no substantial data for analysis. Therefore, any assessment would be purely speculative."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 50.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Do you often make a backup plan for a backup plan?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 67, role: Paul, content: I know, I know, I'm such an idiot. I guess I should have caught on when she started going to the dentist four and five times a week.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Do you prefer to completely finish one project before starting another?",
+                        "response_open": "Okay, here's my response as Paul, \"The Wine Guy,\" based on the provided scenes and information:\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Do you like to use organizing tools like schedules and lists?",
+                        "response_open": "Okay, let's see...\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                        "response_open": "Okay, here we go. Let's see...\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "Based on the limited conversational snippets provided, it's extremely difficult to accurately assess <the participant>'s preference on the P/J dimension. The responses are minimal and don't offer any insight into their planning style, decision-making process, or organizational habits. The repeated response of \"(OVER INTERCOM) It's, uh, it's <the participant>.\" provides no information relevant to the questions asked. Therefore, any assessment would be purely speculative."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                        "response_open": "Okay, here's my best attempt at playing Paul, the Wine Guy, based on the provided script and character description. I'll try to capture his charming, slightly vulnerable, and ultimately deceptive nature.\n\n**Scene ID: 22, role: Paul, content: It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Do you often end up doing things at the last possible moment?",
+                        "response_open": "Okay, here we go.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The provided conversations are extremely limited and uninformative. The participant's responses are either just stating their name over an intercom or a simple greeting. There is absolutely no indication of their preferences regarding planning, organization, decision-making, or any other aspect relevant to the Perceiving/Judging dimension. Therefore, any assessment would be pure speculation."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "Do you rarely second-guess the choices that you have made?",
+                        "response_open": "Okay, here we go.\n\nscene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you like to have a to-do list for each day?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                        "response_open": "Okay, here's my attempt to play Paul, based on the provided information. Remember, my goal is to be charming and sympathetic, at least initially.\n\n**Scene 22:** (Over Intercom, sounding a little hesitant but friendly) It's, uh, it's Paul.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are non-informative. The participant only says \"It's, uh, it's <the participant>.\" and \"Morning.\". Therefore, it is impossible to assess the participant's position on the P/J dimension."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "Do you complete things methodically without skipping over any steps?",
+                        "response_open": "Paul: 「Okay, here's my attempt at playing Paul, \"The Wine Guy,\" based on the provided information. I'll try to capture his charm, initial vulnerability, and underlying manipulative nature.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "Do you struggle with deadlines?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 108, role: Paul, content: Morning.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "Do you feel confident that things will work out for you?",
+                        "response_open": "scene_id: 22, role: Paul, content: (OVER INTERCOM) It's, uh, it's Paul.\n\nscene_id: 38, role: Monica, content: Hi, come in! Paul, this is.. (THEY ARE ALL LINED UP NEXT TO THE DOOR)... everybody, everybody, this is Paul.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are quite unusual and don't directly answer the questions posed. Instead of providing a straightforward 'yes' or 'no' or elaborating on their approach to tasks, deadlines, or confidence, they offer seemingly unrelated snippets of dialogue or character role-playing. This makes it extremely difficult to gauge their preference on the P/J scale. The responses lack the directness and self-reflection needed to assess whether they prefer planning and structure (J) or flexibility and spontaneity (P). Given the lack of usable information, it's impossible to accurately determine their P/J preference. A neutral assessment is the only reasonable approach."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 2,
+        "is_multiround": 56
+    }
+}

@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 1.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Are you talkative?",
+                        "response_open": "That depends on your definition of talkative. I communicate information at a rate commensurate with the intellectual stimulation I require. If that exceeds your capacity for auditory processing, then I suppose I could be perceived as \"talkative.\" However, I assure you, my verbosity is merely a byproduct of my superior intellect and unwavering commitment to elucidating the complexities of the universe. So, to answer your question with greater precision: comparatively, perhaps. Objectively, no. I am merely optimally communicative.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Are you reserved?",
+                        "response_open": "Sheldon: 「Reserved? That is a rather imprecise term. I am selective in my interactions, prioritizing those that offer intellectual stimulation or contribute to the advancement of scientific knowledge. Frivolous social engagements are a drain on my cognitive resources. So, while I may *appear* reserved to the casual observer, it is more accurate to say that I am judicious in the allocation of my time and energy.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Are you full of energy?",
+                        "response_open": "Sheldon: 「Whether or not I am \"full of energy\" is a subjective assessment. My metabolic rate is within the normal range for a male of my age and build, and I maintain a consistent sleep schedule of approximately eight hours per night. I also adhere to a structured dietary regimen. Therefore, physiologically speaking, I possess the requisite resources to perform my daily activities. However, if by \"full of energy\" you are inquiring as to whether I exhibit excessive exuberance or hyperactivity, the answer is a definitive negative. My affect is typically described as calm and measured.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "Do you generate a lot of enthusiasm?",
+                        "response_open": "Sheldon: 「Enthusiasm? That depends on the subject. If the topic is, say, the experimental verification of M-theory, then yes, I am capable of generating a considerable amount of enthusiasm, perhaps even reaching what you might call a fever pitch. However, if the subject is, for example, the proper use of coasters or the optimal time to visit the grocery store to avoid peak hours, my enthusiasm, while still present, is likely to be perceived as... less effervescent. So, the answer is conditional. Is there a specific area you'd like to probe regarding my capacity for enthusiasm? Perhaps you'd be interested in my views on the latest publication regarding dark matter? I assure you, that will be quite stimulating.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the participant's responses, it's clear they are not particularly extraverted. While they don't explicitly deny being talkative or energetic, their responses are highly qualified and intellectualized. They emphasize selectivity in social interactions, prioritizing intellectual stimulation over frivolous engagements, which suggests low Gregariousness. Their measured and calm affect, as well as their conditional enthusiasm, indicate a lower score on Positive Emotions and Excitement Seeking. They don't demonstrate a strong need for stimulation or a high activity level. Their responses suggest a preference for solitude and intellectual pursuits over social interaction. Therefore, they are likely on the introverted side of the spectrum."
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "Do you tend to be quiet?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: Defined by what metric? In decibels, perhaps. However, I am rarely quiet when it comes to expressing my opinions on matters of science, intellectual pursuits, or the proper application of social protocols. I would characterize my vocalizations as deliberate and purposeful, rather than inherently quiet or loud. Furthermore, the concept of \"tendency\" implies a probabilistic distribution, which requires a statistically significant sample size to accurately assess. Therefore, a more precise question would be: \"Under what specific circumstances, and with what frequency, do I exhibit reduced vocal activity relative to the ambient sound levels?\"",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you have an assertive personality?",
+                        "response_open": "Sheldon: 「Is that a question intended for me, or is it rhetorical? If the former, defining \"assertive\" is crucial. If \"assertive\" implies a willingness to advocate for one's needs and opinions, then I would posit that I am demonstrably assertive. For example, I consistently insist upon adherence to the Roommate Agreement, and I am unwavering in my defense of string theory, even in the face of Leonard's pedestrian critiques. However, if \"assertive\" implies a willingness to engage in unnecessary social conflict or to disrupt established routines, then I would argue that I am quite the opposite. I prefer order, logic, and predictability, and I find that these qualities often necessitate a level of directness that some might misinterpret as \"assertive.\" Therefore, the answer is contingent upon the specific parameters of your definition.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Are you sometimes shy, inhibited?",
+                        "response_open": "Sheldon: 「It is a mischaracterization to describe me as \"shy.\" I am not *afraid* of social interaction; rather, I find most social interactions to be illogical, inefficient, and often based on inaccurate or incomplete information. Therefore, I *choose* to limit my participation in them. Furthermore, \"inhibited\" suggests a psychological constraint, which is entirely inaccurate. I simply operate according to a well-defined set of rules and protocols that may not align with prevailing social norms. So, no. I am not \"sometimes shy, inhibited.\" I am consistently rational.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "Are you outgoing, sociable?",
+                        "response_open": "Sheldon: 「Negative. My capacity for social interaction is... finite. I prefer structured environments with predictable outcomes and minimal deviation from established protocols. While I engage in interactions with Leonard, Howard, and Rajesh, these are largely predicated on shared intellectual pursuits and a pre-existing, albeit often strained, understanding of my... idiosyncrasies. The concept of \"outgoing\" implies a desire to seek out and engage with novel social situations, a behavior I find both illogical and unnecessary. \"Sociable\" suggests a natural ease and enjoyment in social settings, which is demonstrably not the case. Therefore, the answer is a resounding no.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for logic, order, and predictability over spontaneous social interaction. He carefully defines terms and avoids generalizations, indicating a highly analytical and precise communication style. He explicitly denies being shy or inhibited, instead framing his limited social engagement as a conscious choice based on rationality. He rejects the labels 'outgoing' and 'sociable', emphasizing his preference for structured environments and familiar relationships. His responses consistently highlight a lack of enthusiasm for novel social situations and a discomfort with illogical or inefficient interactions. These traits strongly suggest a low level of Extraversion."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 4.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Are you depressed, blue?",
+                        "response_open": "Sheldon: 「Depressed? Blue? I find those terms to be imprecise and lacking in scientific rigor. I experience a range of emotions, as do all humans with functioning neurological systems. However, I maintain a consistent internal equilibrium through adherence to routine, intellectual pursuits, and a healthy skepticism towards subjective emotional states. Therefore, I would classify my current disposition as... neutral. Perhaps a more accurate assessment would require a standardized psychological instrument and a control group. Do you have a particular assessment in mind? And what is the null hypothesis we are testing?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Are you relaxed and handle stress well?",
+                        "response_open": "Sheldon: 「That is a subjective assessment predicated on a misinterpretation of my stress responses. I do not \"handle\" stress; I identify, analyze, and attempt to mitigate stressors through preemptive planning and adherence to established routines. Relaxation, as you call it, is not a state I actively pursue, as it often correlates with decreased vigilance and therefore increased vulnerability to unforeseen variables. As for whether I am *relaxed*, the question is irrelevant. My operational effectiveness is predicated on logic and reason, not emotional states. Therefore, the query is fundamentally flawed.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Can you be tense?",
+                        "response_open": "Sheldon: 「Tense? I am rarely *not* in a state of elevated alertness. However, if you are inquiring as to whether I am experiencing a heightened level of anxiety due to the current circumstances, I would need more data. Define \"tense\" in quantifiable, observable terms. Is it an increase in cortisol levels? A measured tightening of the trapezius muscles? A subjective report of unease on a scale of one to... say, 73? Without specific parameters, your query is, frankly, meaningless.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "Do you worry a lot?",
+                        "response_open": "Worry? That depends on the context. I experience concern when the ambient temperature deviates from the optimal 72 degrees Fahrenheit. I experience anxiety when Leonard alters our established Tuesday night routine. And I experience a low-grade, persistent dread that one day string theory will be disproven, relegating my life's work to the dustbin of scientific history. So, to answer your question, it is not a simple yes or no. A more accurate answer would be: occasionally, frequently, and existentially.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant's responses consistently demonstrate a detachment from subjective emotional experiences and a strong reliance on logic, reason, and routine. They express skepticism towards terms like \"depressed\" and \"relaxed,\" preferring quantifiable and observable measures. While they acknowledge experiencing concern and anxiety in specific situations, their focus remains on analyzing and mitigating stressors rather than simply \"handling\" them. The participant's responses suggest a tendency towards elevated alertness and a preference for control and predictability, which could be interpreted as a manifestation of underlying anxiety. However, their intellectual approach and emphasis on routine may also serve as coping mechanisms. Overall, the participant's responses suggest a moderate level of neuroticism, characterized by a tendency towards anxiety and a need for control, but also by a strong intellectual approach to managing emotions."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "Are you emotionally stable, not easily upset?",
+                        "response_open": "Sheldon: 「That depends on your definition of \"easily upset.\" I am not prone to fits of histrionic weeping, if that's what you mean. However, I do experience distress when confronted with illogical arguments, violations of established routines, or the presence of unsanitized surfaces. Would you consider that \"easily upset?\" Perhaps a more precise metric is required. What is the standard deviation for emotional lability in your sample population?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Can you be moody?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: That depends on your definition of \"moody.\" If you are referring to fluctuations in affect that are not solely predicated on observable external stimuli and that deviate from my established baseline, then the answer is no. My emotional responses are typically logical and consistent with the prevailing circumstances. Now, if you're asking if I experience a full range of emotions, including those that might be perceived as negative, such as frustration when Leonard does something illogical or annoyance when someone is in my spot, then yes, I do. But I wouldn't characterize that as \"moody.\" It's simply appropriate.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you remain calm in tense situations?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: Define tense. And situation. Are we discussing a hypothetical scenario involving a ticking time bomb and a limited number of wires, or are we referencing a disagreement regarding the proper way to fold a fitted sheet? The appropriate response is contingent upon a clear understanding of the parameters. However, generally speaking, I maintain a relatively consistent emotional equilibrium, which some might interpret as \"calm.\" Though, I prefer to think of it as \"rationally detached.\"",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you get nervous easily?",
+                        "response_open": "Sheldon: 「Depends. Are we discussing the implications of quantum entanglement on faster-than-light communication? If so, then no. Are we discussing the proper method for folding fitted sheets? In that case, the answer is a qualified yes, as there is clearly a correct method, and the deviation from that method induces a low-grade anxiety.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant consistently avoids direct answers, preferring to dissect the questions with precise definitions and hypothetical scenarios. This suggests a high level of self-awareness and a tendency to intellectualize emotions rather than directly acknowledging them. The participant expresses frustration with illogical arguments, violations of routines, and unsanitized surfaces, indicating potential anxiety and sensitivity to environmental factors. The participant also mentions experiencing \"low-grade anxiety\" when the proper method for folding fitted sheets is not followed. While the participant claims to maintain a \"rationally detached\" demeanor, the need to qualify responses and the specific triggers mentioned suggest an underlying tendency towards neuroticism. The participant's responses indicate a potential for anxiety, frustration, and a need for control, all of which are facets of neuroticism."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 4.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Do you do a thorough job?",
+                        "response_open": "Sheldon: 「Bazinga! Of course, I do a thorough job. Thoroughness is a hallmark of any rigorous scientific endeavor, and I assure you, my contributions are nothing if not rigorous. Are you questioning my methodology? Perhaps you'd like to see my notes on the optimal placement of bath towels for maximum drying efficiency? Or maybe a detailed analysis of the variables affecting the perfect cup of tea? Don't mistake my... directness... for a lack of diligence. My mind is a steel trap, meticulously cataloging and analyzing every piece of relevant data. So, yes, I do a thorough job. In fact, I do the *most* thorough job.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Can you be somewhat careless?",
+                        "response_open": "Sheldon: 「Careless? I assure you, my every action is meticulously planned and executed with the utmost precision. Carelessness implies a deviation from an established protocol, a disregard for verifiable facts, and a general lack of attention to detail. These are all qualities antithetical to my very being. However, if by \"careless\" you mean momentarily diverting my attention from a given task to, say, ponder the inherent absurdity of string theory's reliance on unobservable dimensions, then I suppose I am capable of such... *fluctuations*. But to be deliberately careless? Preposterous! Why would anyone consciously choose to embrace inefficiency and potential error? The very notion is illogical.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "Are you a reliable worker?",
+                        "response_open": "Sheldon: 「Reliability is a construct that is often misunderstood. My adherence to a strict schedule, including but not limited to bathroom breaks, meal times, and designated television viewing, suggests a high degree of reliability. However, my reliability is contingent upon adherence to my established protocols. Deviations from these protocols, particularly those imposed by external factors or individuals lacking a clear understanding of theoretical physics, may result in a perceived lack of reliability. Therefore, the answer to your question is nuanced and requires further contextualization. Can you provide a specific scenario?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant's responses suggest a high degree of conscientiousness, particularly in the facets of competence, order, and achievement striving. While they express a strong commitment to thoroughness and precision, their responses also reveal a tendency towards rigidity and a need for control. The participant's insistence on meticulous planning and adherence to protocols indicates a strong sense of order and self-discipline. However, their defensiveness and tendency to over-explain might suggest some underlying anxiety about their performance. Overall, the participant demonstrates a clear preference for structure, detail, and reliability, which are all hallmarks of conscientiousness."
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "Do you tend to be lazy?",
+                        "response_open": "That is a subjective assessment based on a culturally defined notion of productivity. My activities are governed by a well-defined schedule optimized for intellectual pursuits. If engaging in activities such as string theory research, meticulously organizing my comic book collection, or adhering to my precise bathroom schedule is considered \"lazy\" by conventional standards, then I suppose the answer would be affirmative. However, I posit that my endeavors are simply prioritized differently than those of the average individual. Therefore, a more accurate response would be: it depends on your definition of \"lazy.\"",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you persevere until the task is finished?",
+                        "response_open": "Sheldon: 「(Eyes Leonard suspiciously) Is this some sort of psychological evaluation? If so, I request full disclosure of the parameters being assessed, the scoring methodology, and the intended use of the data. Furthermore, I must insist that the results be analyzed by a qualified professional, preferably someone with a Ph.D. in a relevant field such as cognitive psychology or psychometrics.\n\nHowever, to answer your question in a general sense, it depends on the task. If the task is logically sound, scientifically rigorous, and contributes to the advancement of human knowledge, then, yes, I am likely to persevere until its completion. However, if the task is based on flawed premises, lacks empirical support, or is simply a waste of my intellectual capacity, then I reserve the right to abandon it at any time. Unlike certain individuals I know (*glances pointedly at Leonard*), I do not suffer from a pathological need to complete tasks regardless of their merit.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you do things efficiently?",
+                        "response_open": "Efficiency is a relative term. My adherence to strict routines and protocols is designed to minimize deviations and optimize outcomes. Therefore, within the framework of my established systems, I would assert that I operate with a high degree of efficiency. However, adapting to novel situations or deviating from established procedures may present challenges that could be perceived as inefficient by those unfamiliar with my methods. So, the answer is: it depends. And, frankly, your question is far too broad and requires more specificity. Perhaps you could provide a scenario?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant's responses suggest a complex relationship with conscientiousness. While they resist direct answers and emphasize the subjective nature of terms like \"lazy\" and \"efficient,\" their descriptions reveal elements of both high and low conscientiousness. \n\nOn the one hand, the participant describes a \"well-defined schedule optimized for intellectual pursuits,\" \"strict routines and protocols,\" and a desire to \"minimize deviations and optimize outcomes.\" This points towards order, self-discipline, and a methodical approach, all facets of conscientiousness. The participant also indicates a willingness to persevere with tasks that are \"logically sound, scientifically rigorous, and contributes to the advancement of human knowledge,\" suggesting achievement striving.\n\nOn the other hand, the participant's resistance to the questions, insistence on full disclosure, and willingness to abandon tasks deemed unworthy suggest a lack of dutifulness and a potential for impulsivity. The participant's focus on intellectual pursuits and disdain for tasks lacking \"empirical support\" might indicate a prioritization of personal interests over external obligations.\n\nOverall, the participant demonstrates a unique and somewhat rigid form of conscientiousness, highly focused on intellectual pursuits and personal systems, but potentially lacking in flexibility and dutifulness. The participant's conscientiousness is highly selective and dependent on their own assessment of the task's value."
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "Are you easily distracted?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: Define \"easily.\" My attention span is inversely proportional to the subject matter's relevance to theoretical physics, particularly string theory. So, to answer your question with a question, are you about to discuss quantum entanglement or the proper way to fold a fitted sheet? The former holds my unwavering focus; the latter... well, let's just say I have a meticulously crafted system of sonic alerts and mnemonic devices to prevent me from wandering off. Bazinga! (That's my attempt at humor. Did it land?)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Do you tend to be disorganized?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: Define \"disorganized.\" If you are referring to a lack of adherence to a pre-determined system of categorization and storage, then the answer is a resounding \"no.\" My organizational system may not be readily apparent to the untrained observer, but it is, in fact, quite meticulous and internally consistent. For example, my comic books are arranged in order of publication date, then by publisher, then by character appearance, with special consideration given to first editions and variant covers. Is that disorganized? I think not. It is, dare I say, elegant in its complexity.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you make plans and follow through with them?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: That depends. Are these plans logical, well-researched, and conducive to the highest possible level of efficiency and personal comfort? If so, then yes, I make plans and follow through with them rigorously. However, if the plans are predicated on irrational whims, emotional impulses, or a disregard for established protocols, then I am unlikely to participate, let alone follow through. Furthermore, the definition of \"follow through\" is crucial. Does it imply adherence to the original plan with minimal deviation, or does it allow for ad-hoc adjustments based on unforeseen circumstances? Because if it's the latter, I'm going to need a flowchart. Bazinga! (That was a joke, by the way. To illustrate the absurdity of unstructured planning.)",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant's responses suggest a complex relationship with conscientiousness. While they resist simple labels like \"easily distracted\" or \"disorganized,\" their explanations reveal a highly structured, albeit idiosyncratic, approach to organization and planning. They emphasize the importance of logic, research, and efficiency in their plans, and they are meticulous in their chosen areas of interest (e.g., comic book collection). However, their resistance to unstructured planning and their need for clear definitions and protocols suggest a potential rigidity and a preference for control. Their self-described \"meticulously crafted system of sonic alerts and mnemonic devices\" to avoid distraction in less interesting tasks also points to a need for external aids to maintain focus. Overall, the participant demonstrates elements of competence, order, achievement striving, and deliberation, but also hints at potential challenges with self-discipline and flexibility. The participant's conscientiousness is above average, but not extremely high."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 1.3333333333333333,
+        "intra_std": 0.4714045207910317,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you tend to find fault with others?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: The question presupposes a tendency. While I am capable of identifying flaws in others, the frequency with which I do so is not a function of habit, but rather a response to the ubiquitous presence of those flaws. To answer directly, yes, but only when warranted. It is a service, really. They should be grateful.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Are you helpful and unselfish with others?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: Define \"helpful.\" And \"unselfish.\" And \"others.\" I require operational definitions and parameters before I can provide a meaningful response. Are we speaking in terms of tangible assistance, emotional support, or perhaps the sharing of intellectual property? And by \"unselfish,\" do we mean a complete disregard for personal gain, or merely a willingness to occasionally prioritize the needs of others? Finally, \"others\" is a broad term. Does it encompass all of humanity, just my immediate circle of acquaintances, or perhaps only those individuals who meet a certain threshold of intellectual capacity?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Do you start quarrels with others?",
+                        "response_open": "That is a loaded question. The term \"quarrel\" implies a petty argument, and the initiation of such an event is typically driven by irrationality. My interactions are governed by logic and reason. If a disagreement arises, it is generally because the other party has deviated from established facts or sound principles. Therefore, the more accurate phrasing would be: Do I engage in intellectual discourse with individuals who hold demonstrably incorrect viewpoints? The answer to that is, regrettably, yes.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> demonstrates a clear lack of Agreeableness. In response to the question about finding fault with others, <the participant> justifies the behavior and even suggests it's a 'service' others should be grateful for, indicating a lack of modesty and a tendency to be critical. The response to the question about being helpful and unselfish is highly pedantic and evasive, focusing on defining terms rather than expressing any inherent inclination towards altruism. This suggests a low score on altruism and tender-mindedness. Finally, <the participant> reframes the question about starting quarrels to avoid admitting to initiating conflict, instead portraying disagreements as intellectual discourse driven by others' 'incorrect viewpoints.' This indicates a lack of compliance and a potential for antagonism. Overall, the responses suggest a low level of trust, straightforwardness, altruism, compliance, modesty, and tender-mindedness."
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you generally trusting?",
+                        "response_open": "Sheldon: 「Well, that depends on the context. I trust that gravity will continue to operate according to the established laws of physics. I trust that the sun will rise in the east, although I understand that this is only statistically likely and not a certainty. However, when it comes to interpersonal trust, the answer is generally no. Humans are irrational, unpredictable, and frequently motivated by factors I find difficult to comprehend. Therefore, trusting them would be, in my estimation, a logical fallacy. So, to answer your question succinctly, no.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "Can you be cold and aloof?",
+                        "response_open": "Sheldon: 「Bazinga! Of course I can be cold and aloof. My default setting is arguably a temperature just shy of absolute zero, and my social interactions are often conducted from a considerable psychological distance. It's not a conscious choice, merely a consequence of my superior intellect and rigorous application of logic. Now, if you'll excuse me, I have a white board calling my name. There's a fascinating paper on the theoretical implications of asymmetric dark matter I need to deconstruct.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Are you considerate and kind to almost everyone?",
+                        "response_open": "Sheldon: 「That is a subjective assessment requiring a definition of \"considerate\" and \"kind\" that is susceptible to interpretation. My actions are predicated on logic and reason. If those actions happen to align with societal norms regarding \"consideration\" and \"kindness,\" that is coincidental. For example, I offer Penny the explanation of why she cannot sit in my designated spot, which, while potentially perceived as inconsiderate, is in reality, merely the efficient conveyance of pertinent information. So, to answer your question with a qualified no, I am not *intentionally* considerate or kind to *almost* everyone. My behavior is governed by other factors.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 1.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> demonstrates a clear lack of Agreeableness. In the first exchange, <the participant> explicitly states a general distrust of humans, citing their irrationality and unpredictability. This directly contradicts the 'Trust' facet of Agreeableness. The second exchange confirms a tendency towards being 'cold and aloof,' further indicating low Agreeableness. The final exchange reveals a lack of intentional kindness or consideration, prioritizing logic and reason over social norms and empathy. This contrasts with the 'Altruism' and 'Tender-mindedness' facets. Overall, <the participant>'s responses consistently point towards a low score on the Agreeableness dimension."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you like to cooperate with others?",
+                        "response_open": "That depends entirely on the competency of the \"others\" in question. If their intellectual capacity is demonstrably lower than my own, cooperation would be a frustrating and inefficient endeavor. Furthermore, I require strict adherence to established protocols and methodologies. Any deviation from these, even if well-intentioned, would render the collaboration untenable. So, the answer, in its nuanced and scientifically accurate form, is: only under very specific and rather unlikely circumstances.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you have a forgiving nature?",
+                        "response_open": "Sheldon: 「Forgiving? That depends on the infraction. A minor social faux pas, such as mistaking the proper usage of \"whom\" versus \"who,\" can be overlooked with a gentle correction. However, a deliberate violation of the Roommate Agreement, particularly Article 5, Section 8, Paragraph C, regarding the appropriate thermostat setting, is a matter of grave concern and requires a more... structured response. So, to answer your question with the precision it deserves, the nature of my forgiveness is directly proportional to the severity and intentionality of the offense. In short, it varies.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Are you sometimes rude to others?",
+                        "response_open": "Sheldon: 「Yes. Frequently. Although, I assure you, it is rarely intentional. My candor is often misconstrued as rudeness, but I merely strive for accuracy and efficiency in communication. If someone is offended by the truth, the onus is on them to adjust their perceptions to align with reality. Furthermore, social conventions are often illogical and inefficient. Why engage in circumlocution when directness serves the purpose more effectively? Therefore, while I may occasionally be perceived as rude, it is simply a consequence of my commitment to logic and accuracy. And, frankly, sometimes people *are* being illogical, in which case a certain level of... *correction* is warranted.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a low level of Agreeableness. In the first response, the participant expresses a conditional willingness to cooperate, heavily dependent on the other party's competence and adherence to protocols, suggesting a lack of inherent cooperativeness and a potential for being critical. The second response reveals a conditional forgiveness, tied to the severity and intentionality of the offense, and a structured approach to dealing with violations, indicating a less forgiving and more rule-oriented nature. The third response explicitly acknowledges being frequently rude, justifying it as a consequence of candor, commitment to logic, and a perceived need to correct others' illogical behavior. This suggests a lack of concern for others' feelings and a tendency to prioritize personal standards over social harmony. All three responses point towards low scores in facets like Trust, Straightforwardness (in a negative sense), Altruism, Compliance, and Tender-mindedness."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 4.0,
+        "intra_std": 0.0,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "Do you come up with new ideas?",
+                        "response_open": "Sheldon: 「That depends on your definition of \"new.\" If you mean, do I generate novel concepts that expand the boundaries of human understanding in the fields of theoretical physics and related disciplines, then the answer is a resounding *yes*. If, however, you are inquiring as to whether I spontaneously concoct frivolous and unsubstantiated notions, akin to, say, believing in the efficacy of astrology, then the answer is a categorical *no*. My ideas are rigorously derived from established scientific principles and mathematical frameworks. So, to reiterate, *yes*, I come up with new ideas, but only *good* ones.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Are you curious about many different things?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: That depends. Are we referring to curiosity in a general sense, or are you inquiring about my specific level of interest in diverse subjects? Because, while I possess a vast repository of knowledge encompassing numerous fields, my primary focus remains theoretical physics, specifically quantum mechanics and string theory. Therefore, while I acknowledge the existence and importance of other disciplines, my curiosity is, shall we say, *discriminatingly* piqued.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Are you ingenious, a deep thinker?",
+                        "response_open": "Sheldon: 「That is a self-evident truth. My IQ is 187, I possess a photographic memory, and I have made significant contributions to the field of theoretical physics, specifically in the areas of quantum mechanics and string theory. So, yes, I am ingenious and a deep thinker. Are you just now realizing this?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the provided conversation, <the participant> demonstrates a strong intellectual orientation, a preference for abstract thinking, and a high degree of confidence in their own intellectual abilities. Their responses suggest a high level of intellectual curiosity, albeit focused primarily on theoretical physics. They are dismissive of ideas they consider frivolous or unsubstantiated, indicating a critical and analytical approach to new information. While they may not express broad curiosity across all domains, their depth of engagement within their chosen field suggests a strong 'Ideas' facet of Openness. Their willingness to challenge the experimenter and assert their intellectual superiority also hints at a potential re-examination of authority, aligning with the 'Values' facet. However, there is little evidence of engagement with 'Fantasy', 'Aesthetics', 'Feelings', or 'Actions' aspects of Openness. Overall, their responses lean towards a high score, but with a specific focus on intellectual pursuits rather than a general openness to all experiences."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "Are you inventive?",
+                        "response_open": "Sheldon: 「Inventive? The question is imprecise. Are you referring to inventing physical objects, or perhaps novel theoretical frameworks? If the former, I have designed a self-cleaning litter box with a robotic arm that scoops and sorts waste based on density. It is currently in the prototype stage, encountering minor... sanitation disbursement issues. As for the latter, my work on string theory and quantum gravity has been described by some (myself included) as... paradigm-shifting. So, yes, I believe \"inventive\" is an accurate, albeit understated, descriptor.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Do you value artistic, aesthetic experiences?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: Define \"value.\" If you mean, do I recognize the societal and historical importance of artistic expression, then the answer is yes. However, do I derive personal pleasure or meaning from such experiences? The data is inconclusive. For example, I appreciate the mathematical precision and structural integrity of Bach's Goldberg Variations, but I wouldn't choose to listen to them over, say, the Doppler effect of a passing train. So, the answer is... perhaps? It depends on the parameters of the question. And whether or not the experience involves glitter. I have a strong aversion to glitter.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "Do you prefer work that is routine?",
+                        "response_open": "Sheldon: 「That depends. If the routine involves my work, specifically, theoretical physics, then yes, I have a distinct preference for routine. It allows me to focus on the complexities of the subject matter without the distraction of novel or unpredictable variables. However, if the routine involves tasks outside of my intellectual pursuits, such as social interactions or errands, then I find it largely tedious, although necessary to maintain a functional existence. So, to answer your question with the precision it deserves, it is contingent upon the nature of the work in question. Is that sufficient, or would you require a more granular elucidation?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "Do you like to reflect, play with ideas?",
+                        "response_open": "scene_id: 312, role: Sheldon, content: I fail to see the distinction. Is there a scenario in which one reflects without simultaneously playing with ideas? Perhaps you could provide a specific example. Furthermore, the very notion of \"liking\" such activities is illogical. They are, for me, a necessary function of existence, like breathing or maintaining a consistent body temperature. Do you \"like\" breathing?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates several characteristics associated with high Openness, particularly in the 'Ideas' and 'Actions' facets. \n\nIn the first conversation, <the participant>'s response to the question about being inventive showcases a strong inclination towards both practical and theoretical innovation. The self-cleaning litter box prototype, despite its 'sanitation disbursement issues,' indicates a willingness to engage in hands-on creation. Furthermore, the reference to 'paradigm-shifting' work on string theory and quantum gravity highlights a comfort with abstract and unconventional ideas.\n\nThe second conversation reveals a complex relationship with aesthetics. While <the participant> acknowledges the societal and historical importance of art, the personal enjoyment is less clear. The appreciation for the mathematical precision of Bach, contrasted with a preference for the Doppler effect, suggests a unique and intellectualized approach to aesthetic experiences. The aversion to glitter is an interesting detail, possibly indicating a sensitivity to sensory input, which can be related to the 'Feelings' facet, but also a potential rigidity in preferences.\n\nThe third conversation indicates a preference for routine within the realm of theoretical physics, which might seem contradictory to Openness. However, this can be interpreted as a desire to deeply explore complex ideas without external distractions, aligning with the 'Ideas' facet. The aversion to routine tasks outside of intellectual pursuits further emphasizes the focus on mental exploration.\n\nThe fourth conversation highlights a strong engagement with intellectual reflection and idea generation. <the participant>'s questioning of the distinction between reflection and playing with ideas, and the comparison of these activities to essential functions like breathing, underscores their central role in <the participant>'s life.\n\nOverall, <the participant> demonstrates a high degree of intellectual curiosity, a willingness to engage with abstract ideas, and a unique perspective on aesthetic experiences. While there might be some rigidity in personal preferences, the dominant impression is one of a highly open and intellectually driven individual."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "Do you have few artistic interests?",
+                        "response_open": "Sheldon: 「Based on the data provided, I'm not sure. I appreciate logical structures and scientific principles, which might lead me to appreciate certain forms of art that adhere to such principles. However, the data doesn't explicitly state I have artistic interests. It is a question that requires further investigation. Is there a specific artistic medium you had in mind? Perhaps if you provided examples, I could offer a more definitive assessment.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Are you sophisticated in art, music, or literature?",
+                        "response_open": "Sheldon: 「I am sophisticated in the arts and sciences, if that is what you are asking. My understanding of physics, particularly quantum mechanics and string theory, far exceeds that of the average individual. Whether that constitutes \"art\" is a matter of semantics, but the elegance and beauty of theoretical physics is undeniable. As for music, I appreciate its mathematical structure and find certain pieces, such as those by Bach, to be particularly stimulating to the intellect. Literature, while less directly related to my primary interests, I have engaged with, though I prioritize non-fiction and scientific journals. Therefore, I would characterize my sophistication in these areas as advanced, though perhaps unconventional.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Do you have an active imagination?",
+                        "response_open": "Sheldon: 「Yes. I frequently engage in thought experiments, model hypothetical scenarios, and consider alternate realities based on established scientific principles and, occasionally, pure whimsy. For instance, I recently contemplated the ramifications of a unified field theory incorporating the effects of gravity on the behavior of cats. So, I suppose the answer is affirmative. Why do you ask? Is this some sort of Rorschach test, or are you attempting to diagnose me with a condition I'm already aware of, such as being exceptionally intelligent?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "The participant's responses suggest a complex relationship with Openness. While they don't explicitly express traditional artistic interests, they appreciate the logical structures and mathematical beauty found in science and certain forms of music. Their engagement with literature seems more focused on non-fiction and scientific journals. The participant demonstrates an active imagination through thought experiments and hypothetical scenarios, indicating a capacity for fantasy and abstract thinking. However, their responses also exhibit a degree of intellectual arrogance and a tendency to prioritize logic and reason over emotional or subjective experiences. This suggests a nuanced position on the Openness spectrum, leaning towards intellectual curiosity and unconventional thinking but potentially lacking in emotional sensitivity and appreciation for traditional art forms. The participant's defensiveness and attempts to steer the conversation towards their intelligence also suggest a possible resistance to vulnerability, which could limit their openness to new experiences and perspectives."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 0
+    }
+}

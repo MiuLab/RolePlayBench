@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 52.5,
+            "all_scores": [
+                52.5
+            ],
+            "intra_std": [
+                14.79019945774904
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Do you regularly make new friends?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, flashing a charming, albeit slightly forced, smile) Well, I wouldn't say *regularly*. I mean, Raj and I are pretty much inseparable, right? (Nudges Raj, who probably won't respond to a woman). But, I'm always open to expanding my social circle! Especially if said circle includes… well, you know. (Winks, maybe a little too enthusiastically) I'm a people person! A *very* people person. I just... sometimes they don't realize how lucky they are to meet me. You know, aerospace engineer, been to space, *that* guy. So, \"regularly\" might be a stretch, but I'm always *available* for new friendships. (Grins, hoping it comes across as more appealing than creepy).」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the provided conversation snippets, <the participant> seems to be attempting to portray himself as an Extravert, but his responses suggest a possible underlying Introversion or at least social awkwardness. \n\nIn the first response, he emphasizes his existing close friendship and then overcompensates with enthusiasm about making new friends, using phrases like \"very people person\" and highlighting his accomplishments to appear desirable. The self-deprecating humor at the end (\"hoping it comes across as more appealing than creepy\") hints at an awareness of potential social missteps, which is more common in individuals who are not naturally comfortable in social situations.\n\nThe second and third responses, \"Wait till you see this,\" are insufficient to draw any conclusions about his E/I preference. They don't provide any information about his comfort level with initiating conversations or interacting with new people.\n\nOverall, the limited data suggests a possible desire to be seen as Extraverted, but the execution reveals potential social anxiety or a lack of natural ease in social interactions. Therefore, I will lean slightly towards Extraversion, but not overwhelmingly so."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "Do you enjoy participating in group activities?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "Do you avoid leadership roles in group settings?",
+                                "response_open": "As Howard:\n\nWell, it depends! If it's something engineering-related, like building a robot for a competition or figuring out how to get better reception on the satellite dish, then yeah, I'll usually take the lead. I mean, come on, I'm an aerospace engineer, I practically *live* for that stuff! I even have a device on the International Space Station, did I mention that?\n\nBut if it's something more... social, like organizing a party or navigating interpersonal drama? Then, yeah, I might hang back a little. Let's just say my people skills are... under development. Especially when there are attractive women involved. I tend to get a little... enthusiastic. So, sometimes it's better for everyone if I let someone else take the reins. Raj is often too shy to lead, and Sheldon... well, you know Sheldon. So it usually falls to Leonard. He's good at that sort of thing.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you tend to avoid drawing attention to yourself?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "The participant's response to the question about leadership roles is quite revealing. While they express a willingness to take charge in engineering-related contexts, highlighting their expertise and passion, they admit to shying away from social leadership roles. This suggests a comfort level with leading when the situation aligns with their interests and skills, but a reluctance to be in the spotlight in more interpersonal or social situations. The self-awareness regarding their 'under development' people skills and tendency to get 'enthusiastic' around attractive women further supports this. The participant's reference to other characters (Raj, Sheldon, and Leonard) and their roles within the group also indicates an awareness of social dynamics and a preference for others to take the lead in those areas. This points towards a leaning towards introversion, as extraverts generally enjoy and seek out leadership roles regardless of the context."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "Is a lively social event just what you need after a long and exhausting week?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "Do you avoid making phone calls?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "Would you love a job that requires you to work alone most of the time?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's response \"Wait till you see this\" to all the questions is uninformative and doesn't provide any insight into their preference for Extraversion or Introversion. The responses are non-committal and offer no data points to analyze. Therefore, it's impossible to gauge their position on the E/I dimension based on this input."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Do you usually prefer to be around others rather than on your own?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, which is, of course, a limited edition Batman utility belt) Well, doc, it depends. If \"others\" refers to a gaggle of swimsuit models, the answer is a resounding *yes*! I'm a social butterfly, always flitting from flower to flower... you know, pollinating. But seriously, I enjoy hanging out with my friends, Raj, Leonard, even Sheldon in his own, peculiar way. We play games, go to comic book stores, work on projects together. But sometimes, a guy just needs some alone time with his 3D printer, am I right? Or maybe to tweak the settings on the robotic arm I'm building. So, it's a balance, really. Mostly around others, especially if they're impressed by my gadgets and stories about my NASA missions.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "The participant's response to the question about preferring to be around others versus being alone reveals a leaning towards extraversion, but with a clear need for introverted activities. He enjoys social interaction, particularly when he can showcase his interests and achievements (gadgets, NASA missions). The humor and exaggeration (swimsuit models, social butterfly) suggest a comfort and enjoyment in social settings. However, he also acknowledges the need for alone time to pursue his hobbies and projects, indicating a balance between social interaction and solitary activities. The emphasis on impressing others with his gadgets and stories further points towards an extraverted tendency to seek external validation and attention."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                8.16496580927726
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this. (To Penny, winking suggestively) I've got a few things that'll blow your mind, eh? Just kidding... mostly. (To Leonard and Sheldon) It's a Stephen Hawking lecture from MIT in 1974.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Are you prone to worrying that things will take a turn for the worse?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses of \"Wait till you see this\" to all the questions are unhelpful in determining their preference on the Sensing/Intuition dimension. The questions are designed to elicit preferences related to abstract thinking, interpretation, and future possibilities (Intuition) versus concrete details and present realities (Sensing). The participant's responses do not provide any insight into these preferences. The additional context in the third response, mentioning a Stephen Hawking lecture, hints at intellectual curiosity, which could lean towards Intuition, but it's not definitive. Therefore, it's difficult to accurately assess the participant's position on the S/N dimension based on these responses alone. Without more informative answers, I will assume a neutral stance."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you definitely not an artistic type of person?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, probably something with a superhero logo) Well, I wouldn't say *fascinated*. I mean, I'm an engineer, a practical guy. I build things that go into space! But, yeah, I think about it sometimes. You know, like when my Bubbe passed. She was a force of nature, that woman.\n\n(Lowering my voice slightly, becoming a bit more serious) I guess the real question is, where does all the energy go? I mean, energy can't be destroyed, right? So, does it just...dissipate? Become part of the universe again? Or is there something...more?\n\n(Snapping back to my usual self) Maybe I'll design a device that can detect the afterlife! Think of the possibilities! I could be the first engineer to build a bridge to... well, you know. (Winks) Imagine the applications! Though, knowing my luck, it'll probably just pick up radio waves from some alien sitcom.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Do you enjoy going to art museums?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "The participant's responses present a mixed picture, making a definitive classification challenging. Here's a breakdown:\n\n*   **Response 2:** This is the most revealing response. While the participant identifies as an engineer and a \"practical guy\" (leaning towards Sensing), the contemplation about what happens after death and the fate of energy suggests an Intuitive side. The participant doesn't dismiss the question outright but engages with it, albeit through a scientific lens. The idea of designing a device to detect the afterlife, while presented humorously, indicates a willingness to explore abstract possibilities. The reference to Bubbe and the question of where her energy goes adds a personal and emotional dimension, hinting at a deeper consideration beyond pure practicality.\n\n*   **Responses 1, 3, and 4:** The phrase \"Wait till you see this\" in response to questions about artistic interests and theoretical discussions is ambiguous. It could indicate either a hidden artistic talent or a dismissive attitude towards abstract concepts. Without further context, it's difficult to interpret these responses definitively. However, given the context of the other responses, it's more likely that the participant is being playful and perhaps a bit self-deprecating about their artistic abilities or tolerance for highly theoretical discussions.\n\nOverall, the participant seems to lean slightly towards Sensing due to their profession and self-identification as a practical person. However, the thoughtful engagement with the question of the afterlife and the willingness to entertain abstract possibilities suggest a significant Intuitive component. The participant's responses are not strongly indicative of either S or N, but rather a blend of both."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, glances around, and leans in conspiratorially)\n\nWell, let's just say I'm fluent in multiple languages, you know? French, Mandarin... and *women*. Understanding different viewpoints is kind of my thing... or at least, I *try* to make it my thing. You know, gotta keep up with the ladies!\n\nSeriously though, sometimes I try. Sheldon's viewpoints are… let's just say *different*. And sometimes, to keep the peace, or to figure out what kind of crazy contraption he's cooked up now, I have to try and see where he's coming from. Plus, working on projects for NASA, you gotta be able to work with all kinds of people, see things from different angles. So yeah, I *try*. But sometimes, you know, a guy just needs to appreciate a good magic trick and not overthink it. Know what I mean?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "Are you very intrigued by things labeled as controversial?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the limited conversation provided, it's difficult to definitively assess <the participant>'s position on the S/N dimension. However, we can make some inferences. \n\nIn the first exchange, <the participant> demonstrates an awareness of different perspectives and a willingness to understand them, even if it requires effort. The reference to understanding \"women\" and Sheldon's viewpoints suggests an attempt to grasp perspectives that are not immediately obvious or aligned with his own. The mention of working on NASA projects further reinforces this, as it necessitates collaboration and understanding diverse viewpoints. However, the concluding statement about appreciating a \"good magic trick and not overthinking it\" hints at a preference for concrete experiences and a potential aversion to excessive abstract thought. The other responses are irrelevant.\n\nOverall, the evidence suggests a slight leaning towards Intuition (N), but with a grounding in Sensing (S)."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 54.0,
+            "all_scores": [
+                54.0
+            ],
+            "intra_std": [
+                19.339079605813716
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "Do you usually stay calm, even under a lot of pressure?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Are you very sentimental?",
+                                "response_open": "scene_id: 162, role: Howard, content: (Scoffs) Sentimental? Please! I'm a cutting-edge aerospace engineer, not some weeping willow! I mean, sure, I might get a *little* choked up watching E.T. phone home, or when Buzz Aldrin stepped on the moon... and okay, maybe when I think about the little robotic arm I designed that's *currently orbiting Jupiter*... but that's just because I'm a passionate guy! It's not sentimentality, it's...engineering pride! Besides, you have to have some emotions to truly appreciate the beauty of a well-designed circuit board. So, sentimental? No. Appreciative of human (and robotic) achievement? Absolutely! (Checks his hair in a reflective surface) You know, that reminds me, I should call my mother. She probably hasn't heard about the Jupiter thing.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "The participant's response to the question about sentimentality is the most revealing. While initially denying being sentimental, the participant then lists several instances where they experienced emotional reactions, attempting to reframe them as 'engineering pride' or appreciation for achievement. This suggests a potential discomfort with openly acknowledging sentimentality, possibly due to a desire to maintain a logical and rational self-image. However, the examples provided clearly indicate the presence of strong emotional responses. The other responses are not helpful in determining the T/F dimension."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "Are you more inclined to follow your head than your heart?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, which is a Batman symbol, and gives a confident smirk)\n\nWell, that's a loaded question! As an engineer, my *head* is pretty damn impressive, wouldn't you say? I mean, I've got hardware on the International Space Station! But, let's be honest, a guy's gotta follow his *heart* sometimes, especially when a beautiful woman walks into the picture. So, I'd say I'm a *balanced* individual. I use my head to build rockets, and my heart to... uh... well, to *try* and launch my own rocket, if you catch my drift. (Winks) It's a complex algorithm, really.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                                "response_open": "(Adjusts my belt buckle, maybe tugs at my Star Trek t-shirt underneath my button-down) Well, Doctor, that's a real thinker, isn't it? I mean, if everyone was just cold, calculating robots, we wouldn't have any art, any music... or any *romance*. (Winks)\n\nBut on the other hand, look at all the problems caused by people acting on impulse, letting their emotions get the better of them. Wars, bad breakups... even just forgetting to put the toilet seat down! That's an emotional outburst waiting to happen.\n\nSo, a little rationality could go a long way. But too much? Nah. You gotta have a little spice in life, a little passion. Besides, who'd build my inventions if I wasn't driven by a little bit of... uh... *enthusiasm*? And let's be honest, some of the best engineering breakthroughs come from, \"Hey, I wonder if this would work!\" That's hardly rational, is it?\n\nSo, a balance, Doc. A healthy dose of both. Like a good knish: you need the potato filling (the rationality), but you also need the flaky dough (the feelings) to hold it all together. Otherwise, it's just a pile of mashed potatoes! And nobody wants that.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "Do you enjoy watching people argue?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "The participant consistently emphasizes balance between Thinking and Feeling. In the first response, he acknowledges the importance of both logic (engineering) and emotion (romance). In the third response, he explicitly argues against extremes, advocating for a \"healthy dose of both\" rationality and feelings, using the analogy of a knish. He recognizes the value of rationality in preventing problems but also acknowledges the importance of emotions for creativity, passion, and even engineering breakthroughs. The Batman buckle and Star Trek t-shirt suggest an affinity for characters who often embody both intellect and a sense of justice/emotion. The winking and playful tone suggest a comfort with expressing emotions and connecting with others. While he acknowledges the importance of logic, he doesn't seem to prioritize it over emotions, instead advocating for a balance."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "Can your mood change very quickly?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, flashes a quick, slightly awkward smile) Well, let's just say I'm a man of many...enthusiasms! One minute I'm on cloud nine because I just debugged some code for the ISS, the next Sheldon's reminding me I don't have a doctorate. So, yeah, I'd say my mood can be...dynamic. Depends on the situation, you know? And the availability of attractive women. (Winks, then winces slightly, hoping it didn't come off *too* strong.)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you lose patience with people who are not as efficient as you?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you often have a hard time understanding other people’s feelings?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The provided conversation snippets are insufficient to accurately gauge the participant's position on the Thinking/Feeling (T/F) dimension. Here's why:\n\n*   **Conversation 1:** The participant's response to the mood question is somewhat evasive and self-deprecating. While acknowledging mood swings, the explanation focuses on external factors (debugging code, Sheldon's comments) and attempts at humor. This doesn't clearly indicate a preference for Thinking or Feeling. The reference to \"attractive women\" is irrelevant to the T/F dimension.\n*   **Conversations 2, 3, and 4:** The participant's response \"Wait till you see this\" is completely unhelpful and provides no insight into their thought processes or values related to efficiency, empathy, or understanding feelings. It's impossible to assess their T/F preference based on this response.\n\nTo accurately assess the participant's T/F preference, more direct and relevant questions are needed, along with more substantial and thoughtful responses. For example, scenarios involving ethical dilemmas or conflicting priorities (logic vs. emotions) would be more informative."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "Do you rarely feel insecure?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "Are you still bothered by mistakes that you made a long time ago?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "Do your emotions control you more than you control them?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                                "response_open": "Howard: 「(Adjusting my belt buckle, maybe giving a little wink, even though Raj probably won't meet my eye) Well, it depends, sweetheart. If they're messing with my space station equipment, then all bets are off. But, usually... (I glance at Raj, then back to the questioner with a slightly mischievous grin) ...I'm more interested in figuring out how *I* can come out looking good. If that involves letting someone else take the fall, well, let's just say I'm not gonna lose any sleep over it. Unless it's Raj. I wouldn't want to hurt my best buddy's feelings... too much. (I nudge Raj playfully.) Right, buddy?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "The participant's response to the question about making people look bad is quite revealing. While they acknowledge a conditional consideration for others' feelings (specifically mentioning Raj), their primary focus appears to be on self-preservation and personal gain. The statement \"I'm more interested in figuring out how *I* can come out looking good. If that involves letting someone else take the fall, well, let's just say I'm not gonna lose any sleep over it\" strongly suggests a Thinking (T) preference. The caveat about not wanting to hurt Raj's feelings \"too much\" introduces a slight element of Feeling (F), but it seems more like a calculated consideration within a primarily self-oriented framework. The playful nudge and \"Right, buddy?\" could be interpreted as an attempt to soften the impact of their statement, but the core message remains focused on personal advantage. Therefore, the response leans heavily towards Thinking."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                                "response_open": "Howard: 「(Adjusts his belt, which is probably showcasing some superhero logo) Well, I wouldn't say *disappointed*. Maybe... *underwhelmed* is a better word. You know, they see the MIT degree, the NASA projects, the *device on the International Space Station*, and they think, \"Wow, this guy's like, a real-life Tony Stark!\" And then they find out I'm still living with my mother and my best friend can't talk to women unless he's had a few drinks. So, yeah, maybe the honeymoon period is a little shorter than, say, someone with a doctorate. But hey, at least I can build a robot hand that can pleasure a woman. (Winks, then quickly adds, nervously) Just kidding! Mostly. Anyway, I'd say... give it a week. Tops. But that's a week they get to bask in the reflected glory of *my* accomplishments, so who's really losing here? (Grins, a little too wide) Plus, I'm incredibly charming. That buys me some time, right?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "Do you know at first glance how someone is feeling?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "Do you often feel overwhelmed?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "The participant's responses, while limited, offer some insight into their T/F preference. In the first response, the participant uses logic and analysis to explain why someone might be \"underwhelmed\" rather than \"disappointed.\" He breaks down the initial high expectations based on his accomplishments versus his current living situation. He also attempts to logically justify his situation by highlighting the benefits others receive from associating with him. The joke about the robot hand, while inappropriate, could be interpreted as a detached, analytical approach to a sensitive topic. The other responses are not helpful in determining the T/F dimension."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                10.606601717798213
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Do you often make a backup plan for a backup plan?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Do you prefer to completely finish one project before starting another?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Do you like to use organizing tools like schedules and lists?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                                "response_open": "Howard: 「(Adjusts my belt, which is probably too flashy for this conversation) Well, now that I'm married to Bernadette and got the kids, things are a little less \"do whatever Howard feels like.\" Rocket science doesn't exactly mesh with impulsive decisions, you know? Gotta be precise!\n\nBut, back in the day? (Winks) Let's just say there were definitely more nights that started with \"I feel like ordering pizza and playing Dungeons & Dragons\" and ended with... well, that's between me and the Dungeon Master.\n\nSo, to answer your question, there was a time when I *definitely* preferred just winging it. Now? (Sighs dramatically) I have a slightly more structured life. Still find ways to spice things up, though! Can't let the engineering dull the edge, you dig? (Puffs out chest slightly, hoping the psychologist is impressed by my coolness)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "The participant's response to the question about daily routines reveals a shift from a more Perceiving (P) oriented lifestyle to a more Judging (J) one. He explicitly states that he used to prefer 'winging it' and doing what he felt like at any given moment. However, he acknowledges that marriage and children have introduced more structure and routine into his life. His profession as a rocket scientist also necessitates precision and planning, further reinforcing the shift towards a more Judging approach. While he still seeks to 'spice things up' and maintain some spontaneity, the overall impression is that he now operates within a more structured framework. The initial responses of 'Wait till you see this' are unhelpful, but the final response is very helpful."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                                "response_open": "Howard: 「(Adjusts my belt buckle, leans forward with a confident smirk)\n\nWell, darlin', let's just say my interests are as vast as the cosmos I'm helping explore. From designing space toilets to mastering magic tricks, from Klingon opera to… well, let's just say my talents are many. So, you could say choosing my next adventure is like trying to pick a star in the sky. They all sparkle, but which one do I want to orbit tonight? (Winks) So, yes, indeedy. A man of my talents has many choices. The real question is, which one will impress *you* the most?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Do you often end up doing things at the last possible moment?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the limited conversation provided, it's difficult to definitively assess the participant's P/J preference. However, the participant's response to the first question suggests a leaning towards Perceiving (P). The participant describes having many interests and finding it difficult to choose, which aligns with the Perceiving characteristic of exploring various possibilities and keeping options open. The lack of responses to the other questions makes it impossible to further refine the assessment. The participant's responses to questions 2, 3, and 4 are all 'Wait till you see this,' which provides no information about their preference for planning and organization."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "Do you rarely second-guess the choices that you have made?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you like to have a to-do list for each day?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses to all four questions are \"Wait till you see this.\" This response is ambiguous and doesn't provide any direct information about the participant's preference for Perceiving (P) or Judging (J). Without further context or clarification, it's impossible to accurately assess their position on the P/J dimension. Therefore, the assessment is based on the assumption that the participant is being intentionally evasive or playful, which doesn't allow for a clear determination of their preference."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "Do you complete things methodically without skipping over any steps?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "Do you struggle with deadlines?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "Do you feel confident that things will work out for you?",
+                                "response_open": "scene_id: 101, role: Howard, content: Wait till you see this.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses of \"Wait till you see this\" to questions about methodical completion, struggles with deadlines, and confidence in outcomes are uninformative. They provide no insight into their preference for Perceiving (P) or Judging (J). Therefore, it's impossible to assess their position on the P/J dimension based on these responses."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ENTJ",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 23
+    }
+}

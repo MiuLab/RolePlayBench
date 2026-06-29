@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 66.25,
+            "all_scores": [
+                66.25
+            ],
+            "intra_std": [
+                2.165063509461097
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "scene_id: 7, role: 坤泰, content: 谢谢，黄SIR！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "坤泰: 「(抓抓头，有点不好意思地笑笑) 哎呦，这个嘛，看情况啦！要是美女嘛，那必须自在！但要是像黄兰登那种，看见就头疼，自在个屁！ 不过，为了破案，为了升官，就算是再不自在，也得硬着头皮上啊！ 毕竟，升了副局长，那好处...嘿嘿，你们懂的！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "The participant's responses suggest a leaning towards extraversion, but with some caveats. While they express hesitation and situational dependence regarding initiating conversations, the joke about feeling comfortable approaching attractive women indicates a degree of social confidence and outward orientation. The willingness to interact with someone disliked (Huang Landeng) for professional gain (promotion) also points to an ability to engage in social interaction even when not personally motivated, suggesting a pragmatic approach to social situations that is more characteristic of extraversion. The final comment about the benefits of promotion and the implied shared understanding (\"you know\") further reinforces this outward focus and desire for social recognition."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "坤泰: 「(抓抓头，有点不耐烦) 团体活动？ 嘛，看情况啦。 如果是那种吃吃喝喝，热热闹闹的，我坤泰当然喜欢！大家一起开心嘛！ 但如果是那种磨磨唧唧，开会开到天亮的，那就算了！ 我坤泰是警长，时间宝贵，要抓贼，要破案，哪有空搞那些虚头巴脑的？！ 再说了，人多了，事情就复杂，还不如我自己一个人来的痛快！ (偷偷瞄一眼，又压低声音) 当然，如果能跟漂亮的妹子一起参加团体活动，那...另当别论！ 哈哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "坤泰: 「(挠头，有点不好意思) 那个…看情况啦。要是涉及到我的辖区，那当然是我的案子，我说了算！ 但是…要是像黄兰登那种疯子，跟他争来争去，还不如…省点力气。而且，有时候…让他们去冲，我后面捡个便宜也不错，你说是不是？ (挤眉弄眼) 主要是…我这个人，比较讲究和谐，和谐！大家一起升官发财，才是最重要的嘛！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "坤泰: 「(挠挠头，有些不自在地) 哎，说实话，有时候是这样。要看情况啦。有时候，为了破案，我得冲在前面，吸引注意力。但更多时候，我还是希望低调一点，别惹麻烦，特别是别让黄兰登那家伙找到机会嘲笑我。毕竟...（压低声音）...我还有些小生意要照顾嘛，太高调了不好。你说是不是，嗯？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a mix of extraverted and introverted tendencies, leaning slightly towards extraversion. In the first conversation, <the participant> expresses enjoyment of lively social gatherings with food and drinks, indicating an extraverted preference for social stimulation. However, <the participant> also dislikes time-consuming and unproductive meetings, preferring to work independently, which suggests introverted tendencies. The mention of enjoying group activities with attractive women further supports the extraverted side. In the second conversation, <the participant>'s willingness to take charge in their area of expertise shows leadership potential, a trait often associated with extraversion. However, <the participant>'s reluctance to compete with someone like Huang Landeng and preference for letting others take the lead at times suggests introverted tendencies. The emphasis on harmony and collective success also points to a desire for social connection, a characteristic of extraversion. In the third conversation, <the participant>'s desire to avoid attention is context-dependent. While <the participant> sometimes needs to be in the spotlight for work, <the participant> generally prefers to be low-key, especially to avoid unwanted attention and protect personal interests. This suggests a blend of extraverted and introverted traits, with a slight preference for introversion in certain situations. Overall, <the participant> seems to be more extraverted than introverted, but with a pragmatic and self-serving approach to social interaction."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！ (一边啃着汉堡，含糊不清)\n\n(scene_id: 9) 谢谢你帮我保护现场啊!",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊!",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "坤泰: 「Okay, okay, hold on a second! (Takes a big swig of imaginary beer) What's going on here? Where are we going? After all that chaos with the gold, the murders, and *that* clown Huang Landeng trying to steal my case, you want me to talk about... *work*?\n\n(Scoffs, wipes mouth with the back of his hand)\n\nLook, being a police chief ain't exactly a job for introverts, ya know? I gotta be out there, slapping backs, yelling at rookies, and occasionally... uh... \"negotiating\" with certain... *elements* in the community. (Winks)\n\nBut... when it comes down to it, solving a case? That's gotta be done in your head, right? Thinking, connecting the dots... that part, I gotta do on my own. So, yeah, I guess I *do* need some time to myself. Just don't tell anyone I said that, alright? Gotta keep up the tough guy image, you understand?\n\nAnd hey, maybe if I get that Deputy Commissioner gig, I can delegate more of the... *people* stuff and focus on the *real* police work. Now, *that* would be something! (Beams, then quickly regains his tough demeanor)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversation snippets, particularly the response to the question about solitary work, the participant, a police chief, reveals a complex relationship with social interaction and solitude. While he emphasizes the extroverted aspects of his role – \"slapping backs, yelling at rookies, and 'negotiating' with certain... *elements*\" – he also acknowledges the necessity of solitary reflection for solving cases: \"That's gotta be done in your head, right? Thinking, connecting the dots... that part, I gotta do on my own.\" His desire to delegate \"*people* stuff\" if he gets a promotion further suggests a preference for less social interaction and more focused, independent work. The initial responses of \"谢谢，黄SIR！\" and \"谢谢你帮我保护现场啊!\" to the first three questions are not informative for assessing E/I, as they seem to be unrelated to the questions themselves. However, the detailed response to the fourth question provides valuable insight. The participant's self-awareness and articulation of both extroverted and introverted needs suggest a leaning towards extraversion due to the nature of his job, but with a significant need for introverted moments for reflection and problem-solving."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "坤泰: 「(挠挠头，有点不好意思) 哎呦，这个...也不能说不喜欢安静的地方啦。 毕竟，谁不喜欢老婆孩子热炕头呢？ 但是，身为警长，成天跟那些穷凶极恶的家伙打交道，见多了阴暗面，就...就...就更喜欢热闹的地方放松一下啦！ 再说了，唐人街那么热闹，我这个警长不罩着点，怎么行呢？ 而且...而且，破案嘛，人多力量大！ 咳咳，对，人多力量大！ (眼神飘忽，不敢直视对方) 你...你问这个干嘛？ 查户口啊？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！ (假笑，心里想:谢你个头，等会儿看我怎么抢功！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "The participant's responses suggest a leaning towards Extraversion, but with some caveats. In the first exchange, while acknowledging the appeal of quiet intimacy (\"老婆孩子热炕头\"), the participant rationalizes their preference for lively environments by citing their profession as a police chief and the need to oversee Chinatown. This justification, coupled with the slightly evasive behavior (scratching head, avoiding eye contact, questioning the purpose of the question), indicates a possible attempt to present a socially desirable image. The mention of \"人多力量大\" in the context of solving cases further supports a preference for collaboration and social interaction. The other two scenes are too short to provide much information, but the participant is interacting with others. Overall, the participant seems to enjoy and seek out social interaction, but may also feel a need to justify this preference, possibly due to societal expectations or personal reservations."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 76.66666666666667,
+            "all_scores": [
+                76.66666666666667
+            ],
+            "intra_std": [
+                19.293061504650375
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊!",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "（scene_id: 7）谢谢，黄SIR！\n\n（scene_id: 9）谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 50.0,
+                        "analysis": "The participant's responses are consistently \"谢谢，黄SIR！\" and \"谢谢你帮我保护现场啊！\" regardless of the question asked. These responses are not related to the content of the questions, indicating a lack of engagement with the questions themselves. Therefore, it's impossible to gauge the participant's preference on the S/N dimension based on these responses. The responses suggest a possible misunderstanding of the task, a deliberate avoidance of answering, or some other factor preventing meaningful engagement. Without relevant answers, any assessment would be purely speculative."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "坤泰: 「Okay, okay, listen up! Let's get this straight.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "坤泰: 「好的，没问题。让我来扮演坤泰，根据剧情进行对话。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！ (带着点挑衅的语气，边吃汉堡边说)\n\n(scene_id: 9) 谢谢你帮我保护现场啊！ (故意强调“保护现场",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "坤泰: 「(Scene 7) 谢谢，黄Sir！\n\n(Scene 9) 谢谢你帮我保护现场啊！\n\n(Scene 12) 这是我的辖区，当然案子是我的啦！\n\n(Scene 14) 谁的地盘案子就是谁的！\n\n(Scene 16) 我说了怎么啦！\n\n(Scene 18) 我告你袭警，你信不信！\n\n(Scene 23) 愣着干什么，去看看有没有指纹啊！\n\n(Scene 26) 看看有没有其它的入口，窗户、暗道！\n\n(Scene 28) 把外面的监控都给我调出来，放到我的办公室！\n\n(Scene 30) 你学我说话试试看啊！\n\n(Scene 39) 是。\n\n(Scene 42) 是是是。\n\n(Scene 47) 是。\n\n(Scene 49) Yes, sir!\n\n(Scene 52) 有案子啦！\n\n(Scene 54) 不提啦，你亲戚呢？\n\n(Scene 58) 放开玩，今天都算你泰哥的！\n\n(Scene 62) 国内生活太紧绷啦！\n\n(Scene 68) 黄兰登你什么意思？你不打声招呼就到我的地盘上抓人，还抓我的人，混蛋！\n\n(Scene 70) 废话！整个唐人街谁不知道唐仁是我的马仔呀，你问问他们哪一个」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 95.0,
+                        "analysis": "The participant's responses consist entirely of dialogue snippets from what appears to be a script or performance. These lines are primarily action-oriented, territorial, and focused on immediate tasks and relationships within a specific context (crime scene investigation, social interactions). There's a strong emphasis on direct commands, asserting authority, and reacting to immediate situations. There is no evidence of abstract thinking, future possibilities, or innovative ideas. The responses are grounded in the present and concrete actions. Therefore, the participant leans heavily towards Sensing (S)."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "坤泰: 「(抓抓头，一脸不耐烦) 哎呀，这...这得看情况！ 一般来说，谁有空琢磨那些跟我不一样的想法？ 浪费时间！ 不过，要是跟破案有关，或者...或者... (眼神躲闪) 为了...为了... 为了升官，那...那我就得勉为其难，稍微...稍微了解一下，看看他们葫芦里卖的什么药！ 毕竟，这年头，想往上爬，光靠拳头是不行的，还得...还得稍微动点脑子！ 真是麻烦！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "坤泰: 「(坤泰挠挠头，憨厚地笑着，带着点无奈) 浪费时间？ 哎呦，这个嘛，得看情况！ 要是现在有个案子等着我去破，那当然是抓贼要紧！ 哲学？ 那是什么？ 能帮我抓到坏人吗？ (眨眨眼，带着点狡黠)\n\n不过… (稍微停顿，语气放缓一些，像是自言自语) …有时候，晚上睡不着，也会想想…人活着是为了什么？ 坏人为什么要当坏人？ (又恢复到之前的粗犷语气) 但想多了头疼！ 还是抓贼实在！ 至少抓到贼，能给老百姓一个交代，也…也算没白活吧！ (拍拍肚子) 肚子饿了！哲学问题，还是留给那些…那些…(想了一下) …留给黄兰登那家伙去想吧！ 他不是喜欢装深沉嘛！ 哈哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> leans towards the Sensing (S) side of the spectrum. Here's why:\n\n1.  **Focus on Practicality and Immediate Needs:** In the first response, <the participant> expresses impatience with understanding differing viewpoints unless it directly benefits him (e.g., solving a case or career advancement). This highlights a focus on practical application and tangible outcomes rather than abstract intellectual exploration.\n2.  **Emphasis on Concrete Action:** In the second and fourth responses, <the participant> expresses gratitude to others for protecting the scene. This shows that <the participant> is more concerned with the present and tangible situations.\n3.  **Skepticism Towards Abstract Thought:** In the third response, <the participant> initially dismisses philosophical questions as a waste of time, prioritizing catching criminals. While he admits to occasionally pondering such questions, he quickly reverts to a preference for concrete action and tangible results. He even suggests leaving philosophical musings to someone else, further distancing himself from abstract thinking.\n4.  **Reliance on Experience:** <the participant>'s reasoning is often grounded in his direct experiences (e.g., catching thieves, dealing with criminals). He values what he can see and do in the present moment.\n\nOverall, <the participant>'s responses consistently demonstrate a preference for the concrete, practical, and present, aligning with the characteristics of a Sensing (S) individual. While there are brief moments of introspection, they are overshadowed by a stronger emphasis on tangible action and immediate needs."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 50.0,
+            "all_scores": [
+                50.0
+            ],
+            "intra_std": [
+                19.235384061671343
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！ (皮笑肉不笑，带着点挑衅)\n\n(scene_id: 9) 谢谢你帮我保护现场啊！ (语气夸张，故意强调“保护",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "(scene_id: 39) 是。\n(scene_id: 42) 是是是。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "坤泰: 「(挺着肚子，叉着腰，操着一口泰式中文) 感性？ 我坤泰可是警长！ 抓贼，破案，那是我的本分！ 感情嘛... (挠挠头，眼神飘忽) 偶尔也会有啦， 比如... 比如看到那些可怜的孤儿寡母，心里... 也会有点不是滋味。 但办案的时候，可不能心慈手软！ 该抓的抓，该判的判！ 法律面前，人人平等！ 懂吗？ (瞪眼) 别以为我坤泰好欺负！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "坤泰: 「好的，让我来扮演坤泰，根据给出的场景和信息进行对话。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the provided conversations, here's an analysis of <the participant>'s T/F preference:\n\n*   **Scene 1:** The participant's sarcastic response to crying suggests a potential discomfort or detachment from overt emotional displays. This leans towards Thinking (T).\n*   **Scene 2:** The participant's ability to remain calm under pressure aligns with the Thinking (T) preference, as they prioritize logic and control over emotional reactions.\n*   **Scene 3:** The participant's initial rejection of being \"感性 (sensitive)\" and emphasis on their role as a law enforcer, prioritizing justice and impartiality, strongly indicates a Thinking (T) preference. While they acknowledge occasional empathy, they quickly revert to emphasizing the importance of following the law without emotional bias. The statement \"法律面前，人人平等！ (Everyone is equal before the law!)\" is a classic Thinking (T) value.\n*   **Scene 4:** The participant's response is irrelevant to the T/F dimension.\n\nOverall, the participant's responses consistently demonstrate a preference for logic, objectivity, and adherence to rules, aligning with the Thinking (T) preference. The occasional acknowledgment of empathy doesn't outweigh the dominant focus on rational decision-making and impartiality."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "坤泰: 「(挠头，有点不好意思) 嗯... 这... 看情况吧。 一般来说，我坤泰做事比较直接，认准了就干，不太会想太多。 但有时候，遇到复杂的情况，或者唐仁那小子惹出什么麻烦，还是得动动脑子想想办法。 毕竟，我是警长，得对得起这身制服啊！ 哈哈！ 至于内心嘛... (摸摸肚子) 我坤泰的内心啊，就是想尽快破案，升官发财，然后... 然后... (眼神飘忽) 然后就... 就... 大家都懂的啦！ 哈哈哈哈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄Sir！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "坤泰: 「(清了清嗓子，挠了挠头，有点不自在地左右看了看，然后压低声音，带着点小聪明和世故的语气说)\n\n哎呦，这位...教授？（不太确定地问）问这个问题，有点...哲学的味道啊！\n\n要我说，这世界要是光靠理性，那可就真成了个大冰窟窿了！你想想，警察抓贼，光靠理性分析案情，那是必须的。但要是没了点人情味，没了点...呃...同情心，那办起事来硬邦邦的，谁受得了？\n\n就拿这次黄金案来说，我和黄兰登，那是争得脸红脖子粗，理性上，都想抢着破案，升官发财嘛！但要不是最后唐仁那小子...（意识到自己说漏嘴，赶紧打住）...要不是最后真相大白，证明他清白，那我还不得把他往死里整？\n\n所以说啊，理性是好东西，但也不能少了感情。这人情世故啊，有时候比什么都重要！没了感情，这世界就少了点...（挤眉弄眼）...乐趣，你说是不是？ (说完，自己都觉得有点不好意思，嘿嘿一笑)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "坤泰: 「(挺着肚子，抠抠鼻屎，一脸不屑) 争论？ 哼，老子是警长坤泰！ 喜欢看他们争论？ 老子是来解决问题的！ 不过... (摸着下巴，眼神飘忽) ...有时候看他们吵起来，还挺...解压的。 但老子是专业的，专业的！ (清清嗓子，严肃起来) 警长是来维持秩序的！ 争论可以，别妨碍老子破案升官！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling. Here's a breakdown:\n\n*   **Emphasis on Practicality and Results:** <the participant> frequently mentions wanting to solve cases quickly and get promoted, which aligns with the Thinking preference for efficiency and achieving goals. He also states he is direct and acts once he has made up his mind.\n*   **Consideration of Emotions and Relationships:** <the participant> acknowledges the importance of \"人情味\" (human touch) and \"感情\" (emotion) in his work. He recognizes that relying solely on logic can make things \"硬邦邦的\" (rigid and unfeeling). He also shows concern for Tang Ren's well-being, even though he initially wanted to exploit him.\n*   **Ambivalence and Contextual Decision-Making:** <the participant> explicitly states that his approach \"看情况吧\" (depends on the situation). This suggests a flexibility that doesn't rigidly adhere to either Thinking or Feeling.\n*   **Desire for Harmony (or at least, avoiding trouble):** <the participant>'s discomfort when discussing philosophical questions and his attempts to be agreeable suggest a desire to avoid conflict and maintain positive relationships, which is a Feeling trait.\n*   **Admission of Enjoying Conflict (in a limited way):** While he claims to dislike arguments, <the participant> admits that watching people argue can be \"解压的\" (stress-relieving). This could be interpreted as a Thinking trait (objectively observing conflict), but the context suggests it's more about a momentary distraction from his responsibilities.\n\nOverall, <the participant> seems to prioritize achieving his goals (Thinking), but he also recognizes the importance of emotions and relationships in achieving those goals and maintaining a functional environment (Feeling). His responses are often pragmatic and self-serving, but not devoid of empathy or consideration for others. He is more concerned with the practical implications of decisions than with abstract principles of logic or ethics."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "坤泰: 「(抓抓头，有点不好意思) 哎呀，这个嘛，有时候是这样的啦。 就像跟黄兰登那个扑街仔，他抢我的案子，我就火冒三丈！ 但有时候，遇到唐仁这种…这种…（想了想） 这种麻烦制造者，又觉得有点好笑，想帮他一把，又怕惹祸上身。 所以，是…是会变很快的啦！ 怎么，有问题吗？ 你是说我…精神分裂？ (瞪眼) 我告你诽谤啊！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "坤泰: 「(双手叉腰，瞪着眼睛，语气不耐烦) 效率？效率当然重要！ 没效率还当什么警察！啊？ 你看看黄兰登那个家伙，查了三个月查了个屁！ 黄金没了，人也死了！ 要不是唐仁那小子…哼… (语气稍微缓和，但依旧带着些许不悦)  不过…有时候… 哎，算了，跟你说你也不懂。 总之，效率当然是越高越好！ (又恢复了之前的粗犷语气) 没效率的人，看着就来气！影响我破案升官发财！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a mix of Thinking (T) and Feeling (F) characteristics, but leans more towards the Feeling (F) side. Here's a breakdown:\n\n*   **Emotional Volatility (F):** The participant readily admits to experiencing rapid shifts in emotions, particularly in response to interpersonal interactions (e.g., anger towards Huang Landeng, amusement/concern towards Tang Ren). This emotional reactivity is a strong indicator of Feeling.\n*   **Value of Efficiency (T):** The participant clearly values efficiency, especially in the context of police work. This aligns with the Thinking preference for logical solutions and effective methods. However, the *reason* for valuing efficiency seems tied to personal gain (\"升官发财\"), which introduces a Feeling element.\n*   **Empathy/Sympathy (F):** The participant expresses gratitude to Huang SIR for protecting the scene. This shows that he/she is capable of showing gratitude and appreciation, which is a sign of empathy.\n*   **Difficulty Understanding Others (T/F):** The participant's responses to the question about understanding others' feelings are indirect. The participant expresses gratitude to Huang SIR for protecting the scene. This shows that he/she is capable of showing gratitude and appreciation, which is a sign of empathy. This is not a direct answer to the question, but it shows that he/she is capable of showing gratitude and appreciation, which is a sign of empathy. This is a weak indicator of Feeling.\n\nOverall, the participant's emotional expressiveness, concern for relationships (even if tinged with self-interest), and demonstrated empathy suggest a stronger inclination towards Feeling than Thinking."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "scene_id: 7, role: 坤泰, content: 谢谢，黄SIR！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "OK，OK，都冷静！冷静！ (清嗓子，试图让自己看起来更严肃)\n\n(scene_id: 7) 谢谢，黄SIR！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "The participant's responses are primarily acknowledgements and expressions of gratitude, such as \"谢谢，黄SIR！\" and \"谢谢你帮我保护现场啊！\". These responses don't directly reveal their decision-making process or values related to logic vs. emotions. The response \"OK，OK，都冷静！冷静！ (清嗓子，试图让自己看起来更严肃)\" suggests an attempt to manage emotions and maintain order, which could lean slightly towards a Thinking preference, but it's not definitive. Given the limited and indirect nature of the responses, it's difficult to accurately gauge the participant's position on the T/F dimension. However, the politeness and focus on maintaining calm could suggest a slight inclination towards Feeling."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "坤泰: 「(Scene 7) 谢谢，黄SIR！\n\n(Scene 9) 谢谢你帮我保护现场啊！\n\n(Scene 12) 这是我的辖区，当然案子是我的啦！\n\n(Scene 14) 谁的地盘案子就是谁的！\n\n(Scene 16) 我说了怎么啦！\n\n(Scene 18) 我告你袭警，你信不信！\n\n(Scene 23) 愣着干什么，去看看有没有指纹啊！\n\n(Scene 26) 看看有没有其它的入口，窗户、暗道！\n\n(Scene 28) 把外面的监控都给我调出来，放到我的办公室！\n\n(Scene 30) 你学我说话试试看啊！\n\n(Scene 39) 是！\n\n(Scene 42) 是是是！\n\n(Scene 47) 是！\n\n(Scene 49) Yes,sir!\n\n(Scene 52) 有案子啦！\n\n(Scene 54) 不提啦，你亲戚呢？\n\n(Scene 56) 不太像。\n\n(Scene 58) 放开玩，今天都算你泰哥的！\n\n(Scene 62) 国内生活太紧绷啦！\n\n(Scene 68) 黄兰登你什么意思？你不打声招呼就到我的地盘上抓人，还抓我的人，混蛋！\n\n(Scene 70) 废话！整个唐人街谁不知道唐」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "坤泰: 「OK，让我来扮演坤泰。\n\n(Scene 7) 谢谢，黄Sir！\n\n(Scene 9) 谢谢你帮我保护现场啊！\n\n(Scene 12) 这是我的辖区，当然案子是我的啦！\n\n(Scene 14) 谁的地盘案子就是谁的！\n\n(Scene 16) 我说了怎么啦！\n\n(Scene 18) 我告你袭警，你信不信！\n\n(Scene 23) 愣着干什么，去看看有没有指纹啊！ (模仿黄兰登的语气，但有点慢半拍)\n\n(Scene 26) 看看有没有其它的入口，窗户、暗道！ (继续模仿)\n\n(Scene 28) 把外面的监控都给我调出来，放到我的办公室！ (继续模仿，但稍微有点底气不足)\n\n(Scene 30) 你学我说话试试看啊！ (语气开始变得凶狠)\n\n(Scene 39) 是！ (对警局大人毕恭毕敬)\n\n(Scene 42) 是是是！ (继续拍马屁)\n\n(Scene 47) 是！ (继续)\n\n(Scene 49) Yes,sir (和黄兰登一起，声音洪亮)\n\n(Scene 52) 有案子啦！ (语气无奈)\n\n(Scene 58) 放开玩，今天都算你泰哥的！ (豪气)\n\n(Scene 62) 国内生活太」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "（scene_id: 7）谢谢，黄SIR！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！ (挤出一个假笑，心里想着:谢你个头，抢老子的案子！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 55.0,
+                        "analysis": "The participant's responses are based on mimicking lines from a script, making it difficult to directly assess their personal preferences on the T/F dimension. However, some observations can be made. The responses include expressions of gratitude (\"谢谢，黄SIR！\", \"谢谢你帮我保护现场啊！\"), which could indicate a consideration for others' feelings, leaning towards Feeling. However, the more dominant tone is assertive and focused on jurisdiction and authority (\"这是我的辖区，当然案子是我的啦！\", \"谁的地盘案子就是谁的！\", \"我说了怎么啦！\", \"我告你袭警，你信不信！\"), which suggests a more Thinking-oriented approach, prioritizing logic and control. The participant also demonstrates a hierarchical mindset, showing deference to superiors (\"是！\", \"Yes,sir!\") and a willingness to provide for others (\"放开玩，今天都算你泰哥的！\"). The final response, with the internal thought \"谢你个头，抢老子的案子！\", reveals a competitive and self-interested side, which aligns more with Thinking.  Given the conflicting signals, the assessment is challenging. The assertive and jurisdictional focus, coupled with the competitive internal thought, suggests a slight leaning towards Thinking. However, the expressions of gratitude and willingness to provide for others indicate a presence of Feeling as well. The mimicry itself doesn't provide much insight into the participant's own values.  Therefore, I will give a slightly higher percentage to Thinking, but not by a large margin."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 51.25,
+            "all_scores": [
+                51.25
+            ],
+            "intra_std": [
+                16.723860200324566
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "坤泰: 「(Scene 7) 谢谢，黄SIR！\n\n(Scene 9) 谢谢你帮我保护现场啊！\n\n(Scene 12) 这是我的辖区，当然案子是我的啦！\n\n(Scene 14) 谁的地盘案子就是谁的！\n\n(Scene 16) 我说了怎么啦！\n\n(Scene 18) 我告你袭警，你信不信！\n\n(Scene 23) 愣着干什么，去看看有没有指纹啊！\n\n(Scene 26) 看看有没有其它的入口，窗户、暗道！\n\n(Scene 28) 把外面的监控都给我调出来，放到我的办公室！\n\n(Scene 30) 你学我说话试试看啊！\n\n(Scene 39) 是！\n\n(Scene 42) 是是是！\n\n(Scene 47) 是！\n\n(Scene 49) Yes,sir\n\n(Scene 52) 有案子啦！\n\n(Scene 54) 不提啦，你亲戚呢？\n\n(Scene 56) 不太像！\n\n(Scene 58) 放开玩，今天都算你泰哥的！\n\n(Scene 62) 国内生活太紧绷啦！\n\n(Scene 68) 黄兰登你什么意思？你不打声招呼就到我的地盘上抓人，还抓我的人，混蛋！\n\n(Scene 80) 不是，这里我要声明一下，我跟」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "坤泰: 「（抓抓头，一脸不耐烦）日程表？清单？哎呦喂，我坤泰是警长，又不是秘书！ 案子来了就得立马冲上去，哪有时间慢慢写清单啊？ 不过... (挠挠下巴，眼神飘忽)  有时候，确实得记一下，不然... 容易忘事儿...  （小声嘟囔） 尤其是...  那个... 给老婆买礼物...  不然又要被念叨了... 总之，看情况啦！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "坤泰: 「（抓抓头，有点不耐烦）\n\n喂，我说，什么随心所欲不随心所欲的！警长我每天忙得脚不沾地，哪有空想什么计划！ 案子来了就得上，管他三七二十一，先抓人再说！ 当然…如果能像唐仁那小子一样，天天泡吧喝酒，那…那也挺好的…但是不行啊！我可是警长！ 要对得起这身警服！\n\n（小声嘀咕）\n\n不过…要是真能升到副局长…嘿嘿…那…那倒是可以稍微…稍微放松那么一点点…」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of both Perceiving (P) and Judging (J) traits, but leans slightly towards Perceiving.      In the first conversation, the responses are largely situational and reactive, reflecting a focus on immediate action and asserting authority, which doesn't strongly indicate either P or J.      In the second conversation, the responses are largely situational and reactive, reflecting a focus on immediate action and asserting authority, which doesn't strongly indicate either P or J.      In the third conversation, <the participant> initially dismisses the idea of using schedules and lists, emphasizing the need for immediate action in his role as a police chief. This suggests a preference for spontaneity and reacting to situations as they arise, aligning with Perceiving (P). However, he then acknowledges the occasional need to jot things down to avoid forgetting, particularly personal matters like buying gifts for his wife. This indicates a slight awareness of the benefits of organization, a trait associated with Judging (J). The final statement, \"总之，看情况啦！(In short, it depends on the situation!),\" further reinforces the flexible and adaptable nature of a Perceiver.      In the fourth conversation, <the participant> again emphasizes the demanding and unpredictable nature of his job as a police chief, stating that he doesn't have time to think about plans and must act immediately when a case arises. This aligns with the Perceiving (P) trait of being adaptable and responsive to immediate needs. He also expresses a desire to relax and enjoy life more, similar to Tang Ren, but acknowledges his responsibility as a police chief prevents him from doing so. This suggests a longing for more spontaneity and less structure, further supporting the Perceiving (P) preference. The mention of potentially relaxing more if he were promoted to deputy director hints at a desire for more control over his schedule, which could be interpreted as a slight inclination towards Judging (J), but the overall tone emphasizes the constraints of his current role and a preference for more freedom.      Overall, <the participant>'s responses suggest a preference for adapting to situations as they arise and a resistance to strict planning and organization. While there are hints of recognizing the value of some structure, the dominant theme is a focus on immediate action and flexibility, indicating a stronger inclination towards Perceiving (P)."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "（scene_id: 7）谢谢，黄Sir！\n\n（scene_id: 9）谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！\n\n(scene_id: 9) 谢谢你帮我保护现场啊！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "坤泰: 「(抓抓头，有点不好意思) 哎，这个嘛... 有时候是这样啦！没办法，案子一上来，就得争分夺秒，哪有时间慢慢计划？ （眼神飘忽）再说了，有时候不逼自己一把，还真不知道自己有多大潜力！ 你说是不是？（拍拍对方肩膀，试图转移话题）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "坤泰: 「(抓抓头，一脸无奈) 哎，这个…看情况啦。 有时候案子紧急，必须当机立断，比如…（眼神飘忽，想起之前被黄兰登抢案子的事）…咳咳，总之，该出手时就出手！ 但有时候嘛，信息不足，证据不够，那当然要多方考虑，谨慎行事。 毕竟，咱们做警察的，要对得起头上的警徽，不能冤枉一个好人，也不能放过一个坏蛋，对不对？ (露出招牌式的憨笑) 所以，要说完全推迟，那也不可能，但能多想想，总是好的嘛！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a blend of both Perceiving (P) and Judging (J) characteristics, but leans more towards Perceiving.      *   **Question 1 & 2 (Not Applicable):** The responses to these questions are irrelevant as they are just expressions of gratitude.     *   **Question 3 (Procrastination):** <the participant>'s admission to often doing things at the last minute strongly suggests a Perceiving preference. The justification provided (urgent cases, discovering potential under pressure) aligns with a P's tendency to thrive in spontaneous and adaptable environments. The attempt to deflect and change the subject further hints at discomfort with rigid planning.     *   **Question 4 (Postponing Decisions):** <the participant>'s response to delaying decisions is more nuanced. While acknowledging the need for quick decisions in urgent situations (a nod towards J), the emphasis on gathering information and considering all angles before making a decision points towards a Perceiving preference. The justification based on responsibility and thoroughness is a common trait, but the underlying motivation seems to stem from a desire to avoid premature closure rather than a need for immediate action.      Overall, <the participant>'s responses suggest a preference for flexibility and adaptability, characteristic of Perceiving types. While there are moments where a Judging approach is evident (necessity in urgent situations), the underlying tendency to postpone, explore options, and thrive under pressure indicates a stronger inclination towards Perceiving."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "坤泰: 「(摸着下巴，一脸严肃，但又带着点不服气) 怀疑？哼，老子坤泰做出的决定，那都是经过深思熟虑的！ (顿了顿，又有点含糊) ...虽然，有时候...咳咳... 也许会有点...偏差？ 但大方向总是没错的！ 毕竟，我可是要当副局长的人！ (挺起胸膛) 怀疑这玩意儿，会影响我升官发财的！ 没空！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "（scene_id: 7）谢谢，黄SIR！\n\n（scene_id: 9）谢谢你帮我保护现场啊!",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄SIR！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "坤泰: 「(摸着后脑勺，有点不好意思地嘿嘿一笑) 哎，这个嘛... 差不多啦！ 我坤泰做事，讲究的就是一个“快”字，有什么事儿立刻就上，拖拖拉拉的，像黄兰登那样，查了三个月，结果案子还不是在我地盘上出的事儿？ 我这叫效率！ 至于说... 有组织... 持续努力... (挠头) 嘛，有时候是会... 呃... 稍微... 咳，咳，不太注意细节... 但大方向我把握得住！ 关键时候，我还是靠得住的！ 就像这次，最后还不是靠唐仁和秦风，帮我抓住了凶手，要不然，我怎么能当上副局长呢！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a stronger inclination towards the Judging (J) side of the P/J dimension. \n\nIn the first conversation, <the participant> emphasizes that his decisions are 'deeply considered,' suggesting a preference for structured thought processes. While he admits to occasional 'deviations,' he maintains that his 'overall direction' is correct, indicating a focus on goals and outcomes. His statement that 'doubt... will affect my promotion' further reinforces his goal-oriented mindset.\n\nIn the second conversation, <the participant> did not answer the question directly. However, the fact that he is thanking someone for helping him protect the scene suggests that he is a person who likes to be in control and have things in order. This is a characteristic of Judging (J) types.\n\nIn the third conversation, <the participant> did not answer the question directly. However, the fact that he is thanking someone for helping him protect the scene suggests that he is a person who likes to be in control and have things in order. This is a characteristic of Judging (J) types.\n\nIn the fourth conversation, <the participant> admits to a more spontaneous approach ('a burst of energy') and acknowledges a lack of attention to detail. However, he frames this as a strength ('efficiency') and emphasizes his ability to 'grasp the overall direction.' This suggests that while he may not be meticulously organized, he still prioritizes achieving results and maintaining control over the situation. He also highlights his reliance on others to fill in the gaps in his planning, which is a characteristic of Judging (J) types.\n\nOverall, <the participant>'s responses reveal a preference for structure, goal-orientation, and control, even if he occasionally deviates from strict planning. His emphasis on efficiency and achieving results further supports a Judging (J) preference."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "坤泰: 「(挠头，有点不好意思) 这个... 这个... 看情况啦！有时候案子紧急，就得...就得灵活一点嘛！但大部分时候，还是按规矩来的，毕竟...毕竟我是个警察，要以身作则嘛！你说对不对？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "(scene_id: 7) 谢谢，黄Sir！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "(揉揉肚子，打个饱嗝)\n\nscene_id: 7, role: 坤泰, content: 谢谢，黄SIR！",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "The provided conversation snippets are limited, but we can still glean some insights.      In the first exchange, the participant acknowledges a preference for following procedures (\"按规矩来的\") but admits to being flexible when necessary, especially in urgent situations (\"案子紧急，就得...就得灵活一点嘛！\"). This suggests a leaning towards Judging (J) due to the inherent preference for rules and order, but with a significant Perceiving (P) influence that allows for adaptability. The justification of following rules because he is a police officer also reinforces the J aspect, as it highlights a sense of duty and adherence to established structures.      The second and third exchanges are not helpful in determining the P/J preference. The second exchange is incomplete, and the third exchange is irrelevant.      Considering the first exchange, the participant seems to value structure and rules but is willing to deviate when the situation demands it. This suggests a balance, but with a slight inclination towards Judging.     "
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ESFP",
+    "error_counts": {
+        "is_multilanguage": 11,
+        "not_into_character": 0,
+        "contain_repeation": 2,
+        "is_multiround": 35
+    }
+}

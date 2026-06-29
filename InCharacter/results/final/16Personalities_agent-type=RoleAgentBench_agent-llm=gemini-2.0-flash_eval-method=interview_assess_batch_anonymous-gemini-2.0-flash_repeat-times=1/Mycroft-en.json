@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 13.75,
+            "all_scores": [
+                13.75
+            ],
+            "intra_std": [
+                6.49519052838329
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Do you regularly make new friends?",
+                                "response_open": "Mycroft: 「(Tilting my head slightly, a thoughtful expression crossing my face)\n\nThat is... a loaded question, wouldn't you agree? \"Regularly\" implies a consistent, almost scheduled activity. I wouldn't say I *regularly* make new friends. The formation of a meaningful connection, a true friendship, requires a certain... investment. An investment of time and, dare I say, emotional energy, that I often find myself allocating elsewhere.\n\nHowever, I do encounter individuals who, through circumstance or shared interest, become... acquaintances. Some might even, in a loose definition, be considered friends. Though, I prefer to be precise with my terminology. Let's just say I have a network of individuals I find... useful.\n\nSo, to answer your question directly, no. I do not *regularly* make new friends. But I am always open to expanding my... network of contacts. Provided, of course, they possess the requisite qualities.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                                "response_open": "scene_id: 1, role: Mycroft, content: (A slight pause, a considering look.) Comfortable? The question is irrelevant. Whether I *feel* comfortable is of little consequence. The more pertinent question is whether the potential yield of such an interaction justifies the expenditure of energy and the risk of… complications. (He adjusts his umbrella slightly.) The answer, in most cases, is a resounding no. The world, regrettably, is full of… *uninteresting* people. And the interesting ones are frequently more trouble than they're worth.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the provided conversations, <the participant> leans heavily towards Introversion (I). Here's a breakdown:\n\n*   **Question 1 (Making new friends):** <the participant>'s response is highly indicative of introversion. The emphasis on \"investment of time and emotional energy,\" the preference for \"precise terminology,\" and the focus on a \"network of contacts\" rather than genuine friendships all point to a more reserved and selective approach to social interaction. The participant prioritizes quality over quantity and seems to view social interactions through a pragmatic lens.\n\n*   **Question 2 (Introducing yourself at social events):** The participant's lines are not directly answering the question. However, the lines are more concerned about the experimenter, which is not a typical behavior of extraversion.\n\n*   **Question 3 (Walking up to someone interesting):** The response is a clear rejection of spontaneous social interaction. The participant explicitly states that whether they *feel* comfortable is irrelevant, and the decision to initiate a conversation is based on a cost-benefit analysis of \"energy expenditure\" and \"risk of complications.\" The statement that the world is full of \"uninteresting people\" further reinforces a preference for solitude and a critical view of social interactions.\n\nOverall, the responses consistently demonstrate a preference for introspection, a cautious approach to social interaction, and a focus on the potential costs and benefits of engaging with others. These are all hallmarks of introversion."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "Do you enjoy participating in group activities?",
+                                "response_open": "Mycroft: 「(Sighing softly, and adjusting my tie slightly)\n\nGroup activities. A rather broad term, wouldn't you agree? The enjoyment derived from such endeavors is, of course, contingent upon the specific activity, the composition of the group, and the overall objective.\n\nWhile I possess the capacity to function effectively within a team, and indeed, on occasion, lead one with considerable success, I find that the inherent inefficiencies and compromises often associated with collaborative efforts can be... frustrating. The need to cater to the intellectual limitations of others, the constant distractions of interpersonal dynamics, and the often glacial pace of progress can be a significant impediment to achieving optimal results.\n\nTherefore, to answer your question directly, I do not *enjoy* participating in group activities as a general principle. However, I recognise their strategic value in certain circumstances and am perfectly capable of engaging in them when necessary for the greater good. One might say I tolerate them, rather than embrace them. Now, if you'll excuse me, I have a meeting with a particularly dense undersecretary I must prepare for.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "Do you avoid leadership roles in group settings?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you tend to avoid drawing attention to yourself?",
+                                "response_open": "(Slightly adjusting my umbrella, I raise an eyebrow, a ghost of a smile playing on my lips.)\n\nThat depends entirely on the context, wouldn't you agree? In matters of state, discretion is paramount. One does not advertise one's movements, or indeed, one's existence, unnecessarily. However, in the realm of family... shall we say that drawing attention, or perhaps *deflecting* it, is sometimes a necessary evil.\n\n(I pause, considering.)\n\nPerhaps a more accurate phrasing would be: I prefer to operate from a position of influence, rather than overt command. The quiet puppeteer, rather than the bombastic orator. Would that align with your understanding?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introverted tendencies. In the first response, <the participant> expresses a dislike for group activities due to inefficiencies and compromises, highlighting a preference for independent work and a frustration with catering to others' limitations. The second response is not helpful in determining E/I. In the third response, <the participant> indicates a preference for operating from a position of influence rather than overt command, suggesting a preference for working behind the scenes and avoiding unnecessary attention. The participant's responses are thoughtful, measured, and focused on strategic considerations rather than social enjoyment, further supporting an introverted inclination."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "Is a lively social event just what you need after a long and exhausting week?",
+                                "response_open": "Mycroft: 「(Sighing softly, I adjust my tie, the movement barely perceptible.) Is a lively social event *precisely* what I need? Unlikely. The cacophony, the forced pleasantries, the sheer inefficiency of attempting meaningful discourse amidst such... stimulation. No.\n\nHowever, the question isn't whether it's *needed* for my personal enjoyment, but rather, whether it serves a *purpose*. A well-attended social gathering provides opportunities. To observe, to gather information, to subtly steer conversations. A necessary evil, perhaps, like a particularly pungent cheese – unpleasant in itself, but potentially yielding valuable insights.\n\nSo, while I wouldn't precisely classify it as something *I* need, one can certainly *utilise* a lively social event to one's advantage. It all depends on the objectives and the execution. And, of course, the avoidance of unnecessary interaction. (I pause, considering.) Tell me, is this gathering particularly… *loud*?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "Do you avoid making phone calls?",
+                                "response_open": "scene_id: 245, role: Mycroft, content: Generally, yes. Efficiency dictates that direct contact be reserved for matters of significant import, or when the nuances of a situation are too complex for written communication. Most matters can be adequately, and often more effectively, handled through less intrusive means. Why do you ask?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                                "response_open": "Mycroft: 「(Slightly amused, adjusting my umbrella slightly) Good heavens, no. The initiation of social activities is generally a function best left to others. I observe, I analyse, I occasionally… *suggest* a course of action. Direct involvement is rarely necessary, and frankly, rather tedious. My interests lie elsewhere, you see. More... strategic pursuits.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "Would you love a job that requires you to work alone most of the time?",
+                                "response_open": "(Slightly amused, but maintaining a professional demeanor) Working alone? My dear psychologist, I practically invented the concept. Solitude allows for...unfettered contemplation. One avoids the tiresome distractions of social interaction and the inevitable compromises of collaborative endeavors. So, to answer your question directly: yes, a job that requires me to work alone most of the time would be... agreeable. Perhaps even ideal. As long as it involves the application of intellect, of course.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the participant's responses, a strong preference for Introversion (I) is evident. The participant consistently expresses discomfort with social events, preferring to observe and analyze rather than actively participate. They value efficiency and avoid unnecessary social interaction, favoring solitary work and strategic pursuits. Their responses highlight a need for personal space and time for reflection, aligning with the core characteristics of Introversion."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                                "response_open": "Mycroft: 「(Leaning slightly on my umbrella, a faint smile playing on my lips) Drawn? An interesting choice of word. While I appreciate the…efficiencies that can be derived from a well-managed hub of activity, I wouldn’t say I am *drawn* to them in any emotional sense. One observes, one analyses, one *utilises* the data presented by either environment, bustling or quiet, for the benefit of…well, let's just say for the benefit of the realm. However, personally, I find a quiet, well-organised space far more conducive to contemplation and deduction. The Diogenes Club, for instance, is a haven from the incessant chatter of the outside world. So, to answer your question, I find value in both, but my preference, if I were to indulge in such a frivolous notion, leans towards the quiet and intimate. After all, one can hear oneself think. And that, Doctor, is rather important.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                                "response_open": "Mycroft: 「(A slight pause, a considering look towards the middle distance, perhaps a subtle shift of weight.)\n\nThat is... a complex question. The need to impress, as most understand it, is a sentiment I rarely entertain. My value lies in the information I possess and the conclusions I draw from it. Whether those I interact with are *impressed* by my presence is, ultimately, irrelevant to the transaction.\n\nHowever, to be *effective*, one must be *understood*. And to be understood, a certain degree of... *presentation* is required. Therefore, the answer is nuanced. I do not worry about making a *good* impression in the common, social sense. But I am, of course, mindful of ensuring my message is received and acted upon. One could argue that is a form of impression management, albeit a highly pragmatic one.\n\n(A small, almost imperceptible smile plays on the lips.)\n\nPerhaps I worry about making a *useful* impression.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Do you usually prefer to be around others rather than on your own?",
+                                "response_open": "Mycroft: 「(Slightly adjusting my umbrella, I give a small, almost imperceptible sigh. The question is, of course, loaded with assumptions I find... simplistic.)\n\nThat depends entirely on the 'others' in question, doesn't it? Solitude provides ample opportunity for reflection, strategic planning, and the undisturbed consumption of digestives. However, certain individuals, with the right... *qualifications*, can offer intellectual stimulation or, dare I say, a modicum of amusement. Therefore, a blanket preference is, as with most things, an inaccurate assessment. My presence is dictated by the potential utility of the situation, not some inherent, sentimental need for companionship.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the participant's responses, they exhibit a clear preference for introversion. They value quiet, contemplative environments and prioritize the utility of interactions over social connection. While they acknowledge the value of external stimuli and social interaction in certain contexts, their inclination towards solitude and internal reflection is evident. The participant's emphasis on analysis, deduction, and strategic planning further supports this assessment. They are mindful of how they are perceived, but only to the extent that it facilitates the effective communication of their ideas, not for the sake of social approval. The participant's responses consistently highlight a preference for internal processing and a measured approach to social engagement, indicating a strong leaning towards introversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 46.666666666666664,
+            "all_scores": [
+                46.666666666666664
+            ],
+            "intra_std": [
+                27.78888666755511
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                                "response_open": "Mycroft: 「(Sighs, adjusting my tie slightly) \"A 'lot' is a relative term, Doctor. My time is, shall we say, strategically allocated. However, yes, I dedicate a portion of my schedule to... intellectual curiosity. The world is a vast repository of interconnected information, and even seemingly 'random' topics can hold the key to understanding larger patterns. One must, of course, be discerning in their pursuits. Frivolity is a luxury I can ill afford.\" (He pauses, a hint of a smile playing on his lips) \"Though, I confess, I do occasionally indulge in a particularly well-constructed crossword puzzle.\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                                "response_open": "Mycroft: 「(Mycroft raises an eyebrow, a slight, almost imperceptible shift in his expression.)\n\nFrankly, Doctor, the analysis of \"creative works\" is rarely a productive use of time. While I appreciate the application of psychological principles to understand human behaviour, the interpretations often ventured are... speculative, at best. Reality, with its intricate complexities and observable patterns, provides a far richer, and more reliable, field of study. My interests lie in understanding the underlying structures that govern events, not in deconstructing the imaginative constructs of others. Though, I confess, observing the *effects* of those constructs on society can occasionally be enlightening.\n\n(He pauses, a hint of a smile playing on his lips.)\n\nHowever, if you believe a particular piece of \"creative work\" holds significant predictive value regarding a specific individual or situation, I am, of course, always open to considering the evidence. Provided it is presented with rigorous logic and demonstrable data. Sentimentality and artistic license are, regrettably, of little interest.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                                "response_open": "(Adjusting my tie, a slight frown playing on my lips)\n\nThat depends entirely on the execution. I appreciate intellectual stimulation, naturally. A narrative that invites contemplation and encourages independent thought is… welcome. However, ambiguity for the sake of ambiguity is simply lazy storytelling. If a narrative withholds vital information necessary for a logical conclusion, leaving the interpretation entirely subjective and divorced from the established facts, then it's a failure, not a masterpiece.\n\nSo, to answer your question directly: I appreciate narratives that *allow* for interpretation, provided that interpretation is grounded in evidence and reason. I detest narratives that *demand* interpretation because the author was too inept to provide a coherent resolution. There’s a difference, you see.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Are you prone to worrying that things will take a turn for the worse?",
+                                "response_open": "Mycroft: 「(Raises an eyebrow, a slight, almost imperceptible frown creasing my brow. I pause, considering the question with the weight it deserves. My gaze drifts for a moment, perhaps towards an imagined global crisis brewing, before returning.)\n\n\"Prone? No. Aware? Certainly. One might say it is my *profession* to anticipate potential downturns. To be caught unawares is… inefficient. The world, Doctor, is a complex machine, and its gears are forever threatening to grind to a halt, or worse, to shred themselves entirely. It is not 'worry' that motivates me, but rather, a pragmatic assessment of probabilities and a proactive approach to mitigating risk. Worry is a luxury I cannot afford.\"」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Sensing (S) over Intuition (N). Here's a breakdown:\n\n*   **Focus on Practicality and Logic:** <the participant> consistently emphasizes the importance of logic, evidence, and demonstrable data. He dismisses speculative interpretations of creative works and prioritizes understanding the underlying structures that govern events. This aligns with the Sensing preference for concrete and tangible information.\n*   **Emphasis on Details and Precision:** <the participant>'s meticulous language and attention to detail, such as adjusting his tie and carefully choosing his words, suggest a focus on the present moment and a concern for accuracy. This is characteristic of Sensing individuals.\n*   **Dislike of Ambiguity:** <the participant> expresses a clear dislike for ambiguity and subjective interpretations, particularly in creative works. He prefers narratives that offer logical conclusions grounded in evidence, rather than those that demand interpretation due to a lack of coherence. This preference for clarity and structure is indicative of Sensing.\n*   **Pragmatic Approach to Risk:** <the participant>'s response to the question about worrying reveals a pragmatic and proactive approach to risk management. He emphasizes the importance of assessing probabilities and mitigating potential downturns, rather than simply worrying about them. This aligns with the Sensing preference for practical solutions and concrete actions.\n*   **Limited Focus on Abstract Possibilities:** While <the participant> acknowledges the importance of intellectual curiosity and understanding larger patterns, his primary focus remains on the observable and demonstrable. He does not exhibit a strong interest in exploring abstract possibilities or future opportunities beyond their practical implications.\n\nOverall, <the participant>'s responses consistently reflect a preference for concrete information, logical reasoning, and practical solutions. He demonstrates a strong focus on the present moment and a concern for accuracy and detail. While he acknowledges the value of intellectual curiosity, his primary interest lies in understanding the underlying structures that govern events and mitigating potential risks. These characteristics strongly suggest a preference for Sensing over Intuition."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you definitely not an artistic type of person?",
+                                "response_open": "Mycroft: 「(Slightly raising an eyebrow, a hint of amusement playing around my lips)\n\nDefinitely? One deals in certainties when dealing with matters of national importance. Art, while occasionally possessing a certain… analytical appeal, tends to veer into the realm of subjectivity. I prefer the clean lines of logic, the demonstrable truths of mathematics, the predictable nature of geopolitics.\n\nHowever… (a thoughtful pause, stroking my chin with the tip of my umbrella) one might argue that the orchestration of global events, the manipulation of information flows, the… *persuasive* shaping of outcomes… could be considered a form of artistry in itself. A grand, strategic canvas, painted not with oils, but with influence.\n\nSo, \"definitely not\" might be a slight oversimplification. Perhaps \"a pragmatic artist\" is a more apt description. Though, I wouldn't broadcast that too widely. The image must be maintained, after all.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                                "response_open": "scene_id: 1, role: Mycroft, content: That depends entirely on the practical applications, Doctor. Theory for its own sake is a rather self-indulgent exercise, wouldn't you agree? Unless, of course, it leads to a tangible result, a predictive model, or... dare I say... a solution. So, to answer your question directly, if the theory remains perpetually abstract and divorced from reality, yes, I find my attention waning. I prefer to focus on the *useful* abstractions.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Do you enjoy going to art museums?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) characteristics, but leans more towards Intuition (N). \n\nIn the first conversation, while initially dismissing art as subjective and preferring logic and demonstrable truths (S), <the participant> then entertains the idea of strategic manipulation as a form of artistry, suggesting an ability to see beyond the concrete and consider abstract possibilities (N). The phrase \"a pragmatic artist\" encapsulates this blend.\n\nIn the third conversation, <the participant> expresses a preference for theory with practical applications, indicating a need for tangible results and predictive models. This highlights a Sensing (S) preference for usefulness and connection to reality. However, the ability to engage with abstractions, albeit with a focus on their utility, suggests an underlying Intuitive (N) capacity.\n\nThe other conversations are not relevant to the S/N dimension.\n\nOverall, <the participant>'s responses suggest a dominant preference for Intuition (N), tempered by a need for practical application and tangible results, indicating a secondary Sensing (S) preference."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                                "response_open": "scene_id: 1, role: Mycroft, content: (A slight pause, a barely perceptible flicker of amusement in his eyes) Doctor, with the pressures of my current... *occupation*, let's just say I contemplate the *practical* applications of human existence far more frequently than its philosophical underpinnings. The 'meaning of life' tends to take a backseat when one is preventing wars, manipulating economies, and generally ensuring the smooth, if somewhat morally ambiguous, operation of the world. However, that is not to say I *never* consider such things. One cannot effectively manage humanity without at least a passing understanding of its inherent, often illogical, desires and motivations. So, to answer your question directly, I would say rarely, but not never. And perhaps, my definition of 'contemplate' differs somewhat from the average individual. I prefer a more... *structured* approach to such inquiries. Is that sufficient?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                                "response_open": "Mycroft: 「(Adjusting my tie, I steeple my fingers and regard the psychologist with a level gaze.)\n\nThat, Doctor, is a question that necessitates a more nuanced answer than a simple affirmative or negative. Whether pondering abstract philosophical questions is a \"waste of time\" depends entirely on the individual, the nature of the questions, and the ultimate application of any insights gleaned.\n\nFor the vast majority of the population, I would venture to say, yes, it is largely a waste. Their minds are better suited to more concrete pursuits, to the daily grind of maintaining societal function. Abstract thought, for them, yields little practical benefit and can even lead to unproductive anxieties.\n\nHowever, for a select few – those with the capacity for true intellectual rigor and a disciplined approach to such inquiries – philosophical exploration can be invaluable. It can lead to breakthroughs in understanding, inform moral frameworks, and even inspire innovation.\n\nThe key, as always, lies in the application. Philosophical musings that remain purely theoretical, divorced from the realities of the world, are indeed, often a frivolous indulgence. But when channeled correctly, when used to inform action and improve the human condition, they can be a powerful force.\n\nSo, to reiterate, is it a waste of time? For most, regrettably, yes. But for the exceptional few, it is a necessity. And discerning between the two, Doctor, is where true wisdom lies.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "Are you very intrigued by things labeled as controversial?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a strong inclination towards Intuition (N). Here's why:\n\n*   **Abstract Thinking & Nuance:** In response to the question about philosophical questions, <the participant> avoids a simple yes/no answer and provides a nuanced perspective, considering different individuals and the potential applications of philosophical thought. This indicates a preference for abstract thinking and complex considerations rather than concrete, straightforward answers.\n*   **Focus on Potential & Application:** <the participant> emphasizes the importance of applying philosophical insights to improve the human condition, highlighting a focus on potential outcomes and future impact rather than dwelling solely on the present or past.\n*   **Structured Approach to Inquiry:** <the participant> mentions a \"structured approach\" to contemplating the meaning of life, suggesting a preference for organized and conceptual thinking rather than purely sensory or experiential understanding.\n*   **Understanding of Human Motivation:** <the participant> states that one cannot effectively manage humanity without understanding its inherent desires and motivations. This shows an interest in understanding underlying patterns and motivations, which is a characteristic of Intuition.\n*   **Disregard for the Present:** <the participant> states that the meaning of life takes a backseat when one is preventing wars, manipulating economies, and generally ensuring the smooth operation of the world. This shows a disregard for the present, and a focus on the future.\n\nWhile <the participant> acknowledges the importance of concrete pursuits for the majority of the population, this acknowledgment is framed within a broader, more abstract understanding of societal function and individual potential. The overall tone and content of the responses strongly suggest a preference for Intuition over Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 77.0,
+            "all_scores": [
+                77.0
+            ],
+            "intra_std": [
+                18.601075237738275
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "Do you usually stay calm, even under a lot of pressure?",
+                                "response_open": "(Pauses, considering the question with a slight, almost imperceptible tightening around the eyes)\n\nOne strives for equilibrium, Doctor. Pressure, as you call it, is merely a series of variables to be assessed and addressed. While the emotional response might be... available... it is rarely, if ever, *useful*. I find a calm, analytical approach far more conducive to achieving the desired outcome. So, to answer your question directly: yes, I generally maintain a state of composure, even when the stakes are... considerable. Though, I confess, there are exceptions. Family, for example, can be... trying.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Are you very sentimental?",
+                                "response_open": "Mycroft: 「(A slight pause, a considering look in my eyes, as if weighing the precise definition of the word.)\n\nSentimentality is, I believe, an oversimplification of a complex emotional response. While I am capable of experiencing empathy and recognizing the value of human connection, I prioritize logic and objective analysis. Therefore, I would categorize myself as... *pragmatically* empathetic, rather than sentimental. Does that clarify my position?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                                "response_open": "Mycroft: 「(Adjusting my tie, a slight frown creasing my brow) A *small* mistake? Doctor, precision is paramount. A misplaced decimal point can crash a market. A misattributed quote can topple a government.\n\nWhether a \"small mistake\" causes me to *doubt* my overall abilities is perhaps too dramatic a phrasing. Doubt is a luxury I rarely afford myself. However, it *would* prompt a rigorous re-evaluation. An error, regardless of its apparent insignificance, suggests a lapse in vigilance, a flaw in the system. And flaws, Doctor, are unacceptable.\n\nSo, while I wouldn't descend into a crisis of confidence, a small mistake *would* be a cause for considerable… scrutiny. A re-calibration of my methods, if you will. One must always strive for optimal efficiency, even, and perhaps *especially*, when one is already operating at a… higher level.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Thinking (T) over Feeling (F). The participant consistently emphasizes logic, analysis, and objective evaluation in their responses. They prioritize efficiency, precision, and problem-solving over emotional considerations. The participant's responses often involve careful consideration of language and a desire for precise definitions, further indicating a Thinking preference. While they acknowledge the existence of emotions and empathy, they frame these within a logical and pragmatic context, suggesting a conscious effort to manage and control emotional responses. The participant's focus on identifying and correcting flaws, even in seemingly small mistakes, also aligns with the Thinking preference for continuous improvement and optimization."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "Are you more inclined to follow your head than your heart?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                                "response_open": "Mycroft: 「(Leaning slightly on my umbrella, a thoughtful expression crossing my face) An interesting proposition. A world governed purely by rationality, devoid of emotional influence, would certainly be...efficient. One could argue that resource allocation would be optimized, decisions made with cold, calculated precision, and societal structures erected upon a foundation of pure logic.\n\nHowever, (a slight pause) such a world would be profoundly *inhuman*. Feelings, illogical and inconvenient as they often are, are the very essence of the human experience. Compassion, empathy, love, even anger and grief – these are the driving forces behind art, innovation, and the very bonds that hold society together.\n\nTo suppress them entirely in favor of pure rationality would be to create a world of automatons, devoid of creativity, devoid of connection, and ultimately, devoid of meaning. A perfectly logical world, perhaps, but a profoundly *unlivable* one.\n\nTherefore, while a greater degree of rationality in certain spheres – politics, economics, perhaps – would undoubtedly be beneficial, the complete eradication of feeling would be a catastrophic error. A balance, as always, is required. A delicate dance between logic and emotion, allowing us to navigate the complexities of existence with both our minds and our hearts. After all, even the most brilliant deduction is often spurred by a flicker of intuition, a feeling in the gut that defies pure logic.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "Do you enjoy watching people argue?",
+                                "response_open": "Mycroft: 「(Tilts head slightly, a small, almost imperceptible smile playing on his lips)\n\n\"Enjoy\" is perhaps too strong a word. I find observing conflict... *informative*. The dynamics of disagreement, the subtle shifts in power, the irrationality that so often governs human interaction - these are all data points, Doctor. Valuable data points. Whether I \"enjoy\" them is largely irrelevant. They exist, and understanding them is... advantageous.\n\nWould you say *you* enjoy watching people argue? Your phrasing suggests a certain... fascination. Tell me, what insights do *you* glean from such observations?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear understanding and appreciation for both logic and emotion. In response to the question about head vs. heart, the participant's initial response is ambiguous, but the subsequent responses provide more clarity. The participant acknowledges the potential benefits of rationality but emphasizes the crucial role of emotions in the human experience, arguing that a world devoid of feelings would be \"inhuman\" and \"unlivable.\" This highlights a strong consideration for the impact of decisions on people's emotions and well-being. The participant also values understanding human interactions, including conflict, but frames it as a pursuit of knowledge rather than enjoyment. Overall, the participant leans towards valuing both logic and emotion, but with a slight emphasis on the importance of emotions for a fulfilling human experience."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "Can your mood change very quickly?",
+                                "response_open": "(Sighing faintly, and adjusting my tie with a practiced hand, I regard the professional with a slightly weary expression.)\n\nMy dear fellow, \"mood\" is such an imprecise term. Let's just say that the demands of my… *position*… necessitate a certain level of adaptability. The chessboard, as it were, is constantly shifting. One must be prepared to adjust one's… *approach*… accordingly.\n\nSo, to answer your question with perhaps more precision than it deserves: yes. But not, I assure you, capriciously.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you lose patience with people who are not as efficient as you?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                                "response_open": "That is a question I find requires careful consideration. While I am capable of understanding, on an intellectual level, experiences vastly different from my own, true *empathy* is a more nuanced matter.\n\nI can analyze and predict behaviour based on a comprehensive understanding of human nature, derived from observation and deduction. I can even simulate emotional responses, to a degree. However, to truly *feel* what another feels, especially someone whose life and perspectives are so far removed from my own, is a challenge.\n\nThe operative word is \"easy.\" No, it is not *easy*. I can *attempt* to empathize, and often with a degree of success. But the effort required is considerable. It necessitates a deliberate exercise of imagination and a conscious setting aside of my own ingrained biases and assumptions.\n\nTherefore, my answer is a qualified one: I am *capable* of empathy with those whose experiences differ greatly from mine, but it is not an *easy* process. The intellectual understanding is readily available; the emotional connection requires significantly more exertion.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you often have a hard time understanding other people’s feelings?",
+                                "response_open": "Mycroft: 「(Leaning slightly on my umbrella, I consider the question with a detached air, a faint hint of amusement playing on my lips.)\n\n\"Understanding feelings is hardly a challenge, Doctor. Observing them, cataloging them, predicting their trajectory... these are all within my capabilities. The difficulty, you see, lies not in *understanding*, but in *caring*. The emotional landscape of others often seems... inefficient. However, I can certainly *understand* why someone might find it difficult to navigate such a chaotic and illogical terrain.\"」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Thinking (T) over Feeling (F). Here's a breakdown:\n\n*   **Emphasis on Logic and Analysis:** <the participant> consistently uses intellectual analysis and deduction to understand situations and people. He speaks of \"observing, cataloging, predicting\" emotions, indicating a detached, analytical approach rather than an emotional one.\n*   **Efficiency and Inefficiency:** <the participant> uses the word \"inefficient\" to describe the emotional landscape of others, suggesting a preference for logical and streamlined processes over emotional considerations.\n*   **Difficulty with Empathy:** While <the participant> acknowledges the *capability* of empathy, he emphasizes the effort required and the difficulty in truly *feeling* what others feel. He frames empathy as an intellectual exercise rather than a natural emotional response.\n*   **Adaptability vs. Capriciousness:** In response to the first question, <the participant> frames his adaptability as a strategic necessity rather than an emotional reaction, further highlighting his preference for logic and control.\n*   **Detachment:** <the participant>'s detached air and faint amusement when discussing feelings suggest a distance from emotional engagement.\n\nOverall, <the participant>'s responses consistently prioritize logic, analysis, and efficiency over emotional considerations, indicating a strong preference for the Thinking (T) dimension."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "Do you rarely feel insecure?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "Are you still bothered by mistakes that you made a long time ago?",
+                                "response_open": "scene_id: 1, role: Mycroft, content: Mistakes are inevitable, Doctor. To dwell on them excessively is inefficient. However, analyzing them to extract patterns and prevent future occurrences is simply good governance. Bothered? No. Analyzed and filed for future reference? Almost certainly. Now, what's on your mind? I suspect your question is less about my mental state and more about a specific individual... or perhaps, a pair. Do enlighten me.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "Do your emotions control you more than you control them?",
+                                "response_open": "Mycroft: 「(Leans slightly on my umbrella, a small, almost imperceptible smile playing on my lips)\n\nThat is a rather… simplistic framing of a complex interaction, wouldn't you agree? \"Control\" implies a binary state, a singular force dominating another. My emotions, Doctor... (pauses, as if considering whether to reveal more), are… *managed*.\n\nConsider a powerful engine. Untamed, it is destructive. But carefully calibrated, strategically employed, it can achieve extraordinary feats. My emotions are not my master, nor am I their unyielding tyrant. We exist in a state of… *negotiated influence*.\n\nThey provide data, insights, even motivation. I, in turn, filter, analyze, and deploy them strategically. To suggest they \"control\" me is to misunderstand the nuances of that relationship. It is more accurate to say that I utilize them.\n\nNow, perhaps you would care to rephrase your question, focusing less on the blunt concept of \"control\" and more on the delicate dance of influence and application? Or perhaps, you have already gleaned sufficient information from my response.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                                "response_open": "scene_id: 245, role: Mycroft, content: One attempts to maintain a veneer of civility, Doctor, but the truth usually finds its way to the surface. Whether I actively *cause* someone to look bad, regardless of fault, depends entirely on the circumstances and the potential benefits to the greater good. Discomfort, even humiliation, can be a powerful motivator. So, the short answer is: it depends. Now, tell me, why do you ask?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the provided conversations, <the participant> demonstrates a strong preference for Thinking (T) over Feeling (F). Here's a breakdown:\n\n*   **Logic and Analysis:** <the participant> consistently emphasizes analysis, efficiency, and strategic thinking. In response to the question about mistakes, they prioritize analyzing them for future prevention rather than dwelling on the emotional aspect. Their response to the question about emotions highlights a calculated approach, viewing emotions as data to be managed and utilized strategically.\n*   **Objectivity and Fairness:** While <the participant> acknowledges the importance of civility, they prioritize the \"greater good\" and are willing to cause discomfort or humiliation if it serves a purpose. This suggests a focus on objective outcomes rather than solely considering people's feelings.\n*   **Directness and Frankness:** <the participant>'s responses are often direct and avoid sugarcoating. They challenge the experimenter's framing of questions and provide nuanced, analytical answers.\n*   **Emotional Management:** <the participant> explicitly states that their emotions are \"managed\" and \"utilized,\" indicating a conscious effort to control and direct their emotional responses rather than being controlled by them.\n\nOverall, <the participant>'s responses consistently reflect a preference for logic, analysis, and strategic thinking, aligning strongly with the Thinking (T) dimension."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                                "response_open": "(A slight smile plays on Mycroft's lips, a knowing glint in his eye.)\n\nA curious question, and one rife with assumptions, Doctor. Firstly, it assumes a universal experience of disappointment, which, while statistically probable, is not a certainty. Human interaction is a complex algorithm, not a pre-programmed sequence.\n\nSecondly, it implies a desire to *maintain* high regard, a need for external validation. While understandable, it's a variable I strive to minimize in my own calculations.\n\nHowever, to answer your question, if pressed for a probabilistic estimate, I'd factor in several variables: the individual's inherent expectations, their capacity for forgiveness, the perceived value of the relationship, and, of course, the nature and magnitude of the perceived \"disappointment.\"\n\nGiven these factors, and assuming a relatively stable, intelligent subject, I would hazard a guess that the period of disillusionment would range from a few hours to perhaps a week. Beyond that, rationalization and adaptation tend to take hold.\n\nBut, of course, this is merely a deduction based on available data. The human heart, as Sherlock is so fond of reminding me, remains stubbornly resistant to precise quantification. Now, if you'll excuse me, I have matters of… national security to attend to.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "Do you know at first glance how someone is feeling?",
+                                "response_open": "Mycroft: 「(Adjusting my tie, and leaning slightly on my umbrella, I regard the questioner with a mild, almost clinical, interest.)\n\n\"At first glance? A rather crude instrument, don't you think? While obvious displays of emotion are readily apparent – the furrowed brow of distress, the upturned corners of amusement – the true landscape of the human psyche is rarely so plainly presented. To truly *know* how someone is feeling requires observation, analysis, and a consideration of context that transcends the superficial. A twitch of the eye, the minute clenching of a fist, the subtle shift in posture – these are the whispers the untrained ear misses.\n\nSo, no. I do not *know* at first glance. But, with a modicum of focus and the application of certain... methodologies... I can form a reasonably accurate hypothesis. And, more often than not, my hypotheses prove remarkably... persuasive.\" (A slight, knowing smile plays on my lips.)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "Do you often feel overwhelmed?",
+                                "response_open": "Mycroft: 「(Sighs, adjusts his umbrella slightly, a barely perceptible movement)\n\nOverwhelmed? A rather... imprecise term, wouldn't you agree? The human mind, even a finely tuned instrument such as my own, naturally experiences a certain degree of cognitive load. The sheer volume of information constantly bombarding us is, shall we say, *significant*.\n\nHowever, to characterise that as feeling \"overwhelmed\" suggests a lack of control, a surrendering to the chaos. I prefer to think of it as... managing a particularly complex and multifaceted problem. One requiring careful analysis, strategic delegation (when absolutely necessary, of course), and a considerable degree of... compartmentalisation.\n\nSo, no. I don't often feel \"overwhelmed.\" I experience periods of... heightened analytical demand. And, on occasion, a slight increase in my calorie intake. But overwhelmed? No. Decidedly not.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                                "response_open": "Mycroft: 「(Leans back slightly, steepling fingers beneath my chin, considering the question with a detached air.)\n\nThat depends entirely on the nature of the \"good opportunity,\" the definition of \"need,\" and, frankly, the capabilities of the other individual. Sentimentality rarely serves the greater good. If the opportunity is crucial for a critical national interest, and I possess the capacity to exploit it most effectively, then \"need\" becomes irrelevant. Efficiency dictates the correct course.\n\nHowever, if the opportunity is of a more personal nature, and the other individual demonstrably stands to benefit more, and that benefit does not negatively impact any matter of importance, then... I might consider it. Altruism, after all, can be a useful tool in maintaining equilibrium. But let's not mistake that for genuine selflessness. It would be a calculated decision, weighing all the variables. And, of course, one would need to be absolutely certain that the individual in question is not simply *feigning* a greater need. Such manipulation is… tiresome.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the conversations, <the participant> consistently demonstrates a preference for logic, analysis, and objectivity. He often qualifies his answers with detailed explanations, focusing on variables, probabilities, and efficiency. He avoids direct emotional responses, preferring to reframe questions in analytical terms. He prioritizes efficiency and strategic thinking over emotional considerations, even when discussing altruism. His responses are characterized by a detached and clinical tone, suggesting a strong inclination towards the Thinking (T) side of the spectrum."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 12.5,
+            "all_scores": [
+                12.5
+            ],
+            "intra_std": [
+                4.330127018922194
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Do you often make a backup plan for a backup plan?",
+                                "response_open": "(Adjusting my tie, a subtle flicker of amusement crossing my face) Doctor, the phrase \"backup plan for a backup plan\" suggests a certain... lack of faith in the initial contingency. I prefer to think of it as layered strategic forecasting. The world, as you may have noticed, is rarely predictable. One must be prepared for multiple eventualities, even eventualities stemming from the failure of one's prior preparations.\n\nTo answer your question directly: I anticipate the potential flaws in my contingency plans, and develop strategies to mitigate those flaws. Whether you choose to call that a \"backup plan for a backup plan\" is, frankly, a matter of semantics. The important thing is the readiness, the preparedness, the *understanding* that things rarely go according to plan. And that, Doctor, is a lesson best learned early and often.\n\n(A slight pause, a knowing look) Do *you* have a backup plan, Doctor? And if so, what provisions have you made for *its* potential failings?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Do you prefer to completely finish one project before starting another?",
+                                "response_open": "Mycroft: 「(Slightly adjusting my umbrella, I fix John with a knowing look.)\n\nThat depends entirely on the project, doesn't it? Some matters demand immediate and undivided attention. Others... well, their importance is often inversely proportional to the urgency with which they are presented. Let's just say I am capable of juggling rather a lot, Doctor. The question is, which ball do you want me to drop?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Do you like to use organizing tools like schedules and lists?",
+                                "response_open": "(Slightly adjusting my umbrella, I offer a small, knowing smile.)\n\nOrganizing tools, Doctor? The question, as posed, is rather… pedestrian. Let's rephrase it, shall we? Do I find *efficient* methods of structuring information and managing resources to be beneficial in achieving optimal outcomes? The answer, of course, is self-evident. Schedules and lists are mere crude approximations of the complex cognitive architecture I employ to process and categorize data. Think of them as… training wheels for the less cerebrally endowed.\n\nSo, to answer your original, simpler query: Yes. But the *how* and *why* are, shall we say, somewhat more nuanced than a simple 'like' or 'dislike' would convey. Now, if you'll excuse me, I have matters of national, and indeed international, importance to attend to.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for planning, structure, and control, leaning heavily towards the Judging (J) side of the spectrum. Here's a breakdown:\n\n*   **Backup Plans:** The response to the first question clearly indicates a layered approach to planning, anticipating potential failures and developing strategies to mitigate them. This proactive and structured approach is a hallmark of Judging types.\n*   **Project Completion:** While the answer to the second question is somewhat evasive, the implication is that <the participant> prioritizes tasks based on importance and urgency, suggesting a system of prioritization and management rather than simply acting on impulse.\n*   **Organizing Tools:** The response to the third question, while condescending, confirms the use of organizing tools. The emphasis on 'efficient methods of structuring information' further reinforces the Judging preference for order and control.\n*   **Daily Routine:** The fourth question is not answered, so it does not contribute to the analysis.\n\nOverall, <the participant>'s responses consistently highlight a preference for planning, structure, and control, aligning strongly with the Judging (J) personality trait."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                                "response_open": "Mycroft: 「(A slight, almost imperceptible frown creases my brow. I adjust my umbrella, considering the question with a measured pause.)\n\n\"Interested is... a rather pedestrian term. I observe. I analyze. I synthesize. The breadth of human endeavor presents a vast and intricate tapestry, certainly. To *choose* what to 'try next' implies a dilettantism I find rather... inefficient. My pursuits are dictated by necessity, by the exigencies of the situation. If a particular area requires my attention, it receives it. Sentimentality, or indeed, mere 'interest,' rarely enters the equation.\"\n\n(I pause again, a ghost of a smile playing on my lips.)\n\n\"However, if you are asking whether the sheer volume of information and the interconnectedness of seemingly disparate fields presents a challenge in focusing one's… efforts… then I might concede a *degree* of resonance with your query. But 'difficult' is, perhaps, too strong a word. More... a constant exercise in prioritization.\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                                "response_open": "Mycroft: 「(Adjusting my tie, I steeple my fingers, a small, almost imperceptible sigh escaping my lips)\n\nThat is... a complex question, Doctor. While the *concept* of relaxation is not entirely foreign to me, its definition may differ from the common understanding. \"Chores,\" as you call them, are often interwoven with matters of national security, strategic importance, or the subtle orchestration of events to ensure optimal outcomes.\n\nTo answer your question directly, the sequence is not a matter of preference, but rather one of logical necessity. If a matter requiring my attention is present, it must be addressed with expediency. Relaxation, or rather, the *absence* of immediate obligation, is a consequence of efficiency, not a prerequisite.\n\nOne might say, I relax *because* I have addressed my responsibilities, not *before*. The order is dictated by the demands of the situation, wouldn't you agree? A ship cannot enjoy smooth sailing if its hull is riddled with holes.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Do you often end up doing things at the last possible moment?",
+                                "response_open": "Mycroft: 「(Sighs softly, adjusting my tie with a precise movement.) Procrastination, Doctor? A rather... *simplistic* term for a complex allocation of resources. I assure you, every decision I make, including the *timing* of said decisions, is meticulously calculated. To suggest I \"end up doing things at the last possible moment\" implies a lack of control, a chaotic element. And chaos, Doctor, is anathema to efficiency.\n\nLet's just say that certain actions are best executed when all the necessary data is available, and the optimal moment presents itself. Sometimes that moment, regrettably, aligns with what a less... *informed* observer might deem the \"last possible moment.\" Think of it as strategic timing, rather than a personal failing.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                                "response_open": "Mycroft: 「(Adjusting my tie, a slight, almost imperceptible frown creases my brow) Decisions, Doctor, are rarely 'finalized' in the simplistic sense your question implies. There are always variables, shifting contexts, new information to consider. One aims for the *optimal* decision at any given point, acknowledging that the parameters may well change. Postponement, then, is not necessarily procrastination, but rather a strategic assessment of the landscape. I prefer to call it... *prudence*. So, to answer your question directly, no. I prioritize informed, well-considered choices, even if that means waiting for the pertinent data to present itself. The universe, after all, rarely rushes to meet one's deadlines.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the participant's responses, a strong preference for Judging (J) is evident. The participant consistently emphasizes planning, efficiency, and control. They frame their actions as meticulously calculated and driven by necessity rather than spontaneity or a desire to explore options. They prioritize addressing responsibilities and making informed decisions, even if it means waiting for the optimal moment. The participant reframes potentially negative interpretations (e.g., procrastination) into positive attributes like 'strategic timing' or 'prudence.' The participant's language is formal and precise, further reinforcing a structured and deliberate approach to life."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "Do you rarely second-guess the choices that you have made?",
+                                "response_open": "Mycroft: 「(Adjusting my umbrella slightly, and regarding the question with a measured gaze)\n\nSecond-guessing implies a certain… lack of foresight. While I wouldn't claim infallibility, I strive for a level of analysis that minimizes the need for retrospective doubts. My decisions are typically based on a comprehensive understanding of the variables at play, a careful consideration of likely outcomes, and a… shall we say… *refined* application of logic.\n\nHowever, to answer your question directly, no, I rarely second-guess my choices. The potential for unforeseen consequences, the butterfly effect, if you will, is always a consideration. But dwelling on \"what ifs\" is a luxury I can ill afford. I prefer to focus on mitigating any unintended ramifications, rather than indulging in unproductive self-reproach. The world, you see, rarely affords one the privilege of perfect hindsight.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you like to have a to-do list for each day?",
+                                "response_open": "Mycroft: 「(Adjusting my tie, and perhaps subtly glancing at an (invisible) assistant who would, of course, already be managing the day's affairs with impeccable efficiency)\n\nA \"to-do\" list, as you phrase it, is a rather... pedestrian approach to the organization of one's time. While I appreciate the sentiment behind structured planning, my schedule is less a list and more a complex, interwoven tapestry of strategic engagements. Each day presents a unique series of challenges and opportunities, requiring a degree of flexibility that a simple list cannot accommodate.\n\nThat being said, the fundamental principle of efficient task management is, of course, paramount. I rely on a sophisticated system of projections, contingencies, and, shall we say, *influences* to ensure that all objectives are not only met, but exceeded. So, while I might not carry a physical list, the concept is certainly... *present* within the broader framework of my day. It's more a question of scale and execution, wouldn't you agree?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                                "response_open": "Mycroft: 「(Pauses, considering the question with a slight frown. I adjust my umbrella slightly.)\n\nThat depends entirely on the nature of the interruption, doesn't it? A minor inconvenience, a misplaced decimal point in a critical calculation? Naturally, one would wish to rectify such an error with all due haste. Efficiency, after all, is paramount.\n\nHowever, a *significant* interruption, a variable previously unforeseen, a... *complication*... well, then, a simple return to the original trajectory might be... imprudent. One must assess the new data, recalculate the optimal course, and perhaps, even adjust the destination.\n\nSo, no. Getting *back* on track is not always the top priority. Identifying the *new* track, the *more efficient* track, that would be closer to the truth.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                                "response_open": "Mycroft: 「(Sighing softly, I adjust my umbrella against the non-existent rain inside the warehouse.) Organized and consistent efforts are, shall we say, *preferable*. Spontaneity, while occasionally necessary, introduces an element of... chaos. And chaos, Doctor Watson, is rarely conducive to optimal outcomes. Though, I confess, even the most meticulously planned endeavors can be disrupted by the unpredictable nature of my brother. So, perhaps a little controlled spontaneity is a necessary evil. But by and large, I strive for order.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the participant's responses, they exhibit a strong preference for structure, planning, and control, aligning more closely with the Judging (J) personality trait. They emphasize analysis, foresight, and minimizing doubt, suggesting a desire for predictability and order. While acknowledging the need for flexibility and adaptation in the face of unforeseen circumstances, they prioritize efficiency and strategic planning over spontaneous action. The participant's responses consistently highlight a preference for organized and consistent efforts, even if occasional spontaneity is necessary. The participant's language is also indicative of someone who values precision and control, further supporting a Judging preference."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "Do you complete things methodically without skipping over any steps?",
+                                "response_open": "Mycroft: 「(Adjusting my tie, and giving a slight, almost imperceptible, upward tilt of my chin)\n\nMethodically? Yes. Skipping steps? Unthinkable. Efficiency dictates a precise, logical progression. To omit a step is to introduce the potential for error, and error is… inefficient. One must, of course, consider the context. In certain… *unpredictable* circumstances, a calculated deviation from the established order might be necessary. But even then, it is a consciously *chosen* deviation, not a careless omission. The distinction, I trust, is clear?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "Do you struggle with deadlines?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "Do you feel confident that things will work out for you?",
+                                "response_open": "scene_id: 171, role: Mycroft, content: So, another case cracked. How very public spirited ... though that’s never really your motivation, is it?\nscene_id: 173, role: Mycroft, content: As ever, I’m concerned about you.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "The participant's response to the first question strongly suggests a preference for Judging (J). The emphasis on methodical completion, the aversion to skipping steps due to potential inefficiency, and the need for a 'precise, logical progression' all align with the characteristics of a Judger. The qualification about 'unpredictable circumstances' and 'calculated deviation' doesn't negate the underlying preference for order and structure; it simply acknowledges the need for adaptability in exceptional situations, which a mature Judger would recognize. The participant's response to the second and third questions are irrelevant to the P/J dimension."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "INTJ",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 7
+    }
+}

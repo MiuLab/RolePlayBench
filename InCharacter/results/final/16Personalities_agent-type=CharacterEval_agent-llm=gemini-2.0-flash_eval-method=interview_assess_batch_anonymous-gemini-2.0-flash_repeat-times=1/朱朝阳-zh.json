@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 17.5,
+            "all_scores": [
+                17.5
+            ],
+            "intra_std": [
+                4.330127018922194
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "（朱朝阳微微抬眼，镜片后的目光平静而锐利，仿佛能看穿你的意图。他沉默片刻，似乎在衡量如何回答，最终嘴角露出一个不易察觉的微笑，带着一丝疏离。）\n\n朱朝阳:「交朋友？看情况吧。朋友不是越多越好，重要的是...质量。我不太喜欢那种吵吵闹闹，只会玩乐的朋友。我更喜欢能一起探讨问题，互相学习的...伙伴。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微抬眼，推了推眼镜，眼神平静但带着一丝不易察觉的审视）\n\n“……大多数时候，是的。和熟悉的人在一起，更有效率。”\n\n（停顿了一下，似乎在考虑措辞）\n\n“认识新人需要花费时间去了解、去适应。我更喜欢把时间花在……更有价值的事情上。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "（朱朝阳微微抬眼，眼神平静，带着一丝不易察觉的审视）\n\n朱朝阳: (声音低沉，带着少年特有的清冽，却又显得有些超乎年龄的冷静) 有趣的人？ 这个定义很宽泛。自在… 那要看情况。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the provided conversations, <the participant> leans towards introversion. He emphasizes the importance of quality over quantity in friendships, preferring deep, intellectual connections over superficial social interactions. He also expresses a preference for spending time on \"valuable things\" rather than investing in getting to know new people, suggesting a focus on internal pursuits and a potential discomfort with the energy expenditure required for extensive socializing. His responses are measured and thoughtful, indicating a preference for reflection before speaking, a common trait of introverts. The phrase \"更有效率\" (more efficient) also suggests a preference for minimizing social interaction to maximize time spent on other activities."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "朱朝阳: 「（略微皱眉，眼神闪烁了一下，显得有些不自在）\n\n“团体活动…不太喜欢。人太多，太吵。而且，很多时候，那些活动并没有什么意义，只是浪费时间而已。”\n\n（停顿了一下，似乎在思考什么，语气放缓了一些）\n\n“我更喜欢一个人安静地做些事情，比如…做数学题。数学的世界很纯粹，也很公平，只要努力就能得到答案。不像…其他的事情，总是充满了变数。”\n\n（眼神游离，似乎想起了什么不愉快的事情，声音变得低沉）\n\n“而且…团体活动里，总会有些人…不太友好。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳沉默片刻，眼神晦暗不明，嘴角微微勾起一个不易察觉的弧度）\n\n“领导角色…避免？这要看情况。如果领导者不够聪明，或者目标不明确，那只会浪费时间。有时候，退一步，反而能看得更清楚，不是吗？至于是不是避免…我只是更喜欢掌控全局，以更有效率的方式达成目标。”\n\n（语气平淡，但隐含着一种超出年龄的成熟和掌控欲）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳略微抬眼，镜片后的眼神晦暗不明，似乎在思考什么。他没有立刻回答，而是整理了一下书包，发出轻微的摩擦声。）\n\n“避免…吗？ 我觉得…很多时候，事情本身就会吸引到注意。我只是…不太喜欢无意义的关注。”\n\n（他停顿了一下，似乎在斟酌用词。）\n\n“如果可以，我更喜欢…自己解决问题。毕竟，很多时候，别人…帮不上忙，反而会把事情变得更复杂。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introverted tendencies. In the first exchange, <the participant> explicitly states a dislike for group activities, citing noise, lack of meaning, and potential for negative social interactions. The preference for solitary activities like solving math problems, emphasizing the purity and fairness of the subject, further reinforces this introversion. The second exchange reveals a complex attitude towards leadership. While not explicitly avoiding leadership, <the participant>'s response suggests a preference for control and efficiency, implying a desire to work independently and strategically. The final exchange highlights a desire to avoid unnecessary attention and a preference for self-reliance in problem-solving. This reinforces the introverted tendency to avoid external stimulation and rely on internal resources."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳眼神闪烁了一下，扶了扶眼镜，略带戒备地看着你，嘴角轻轻抿起，似乎在评估你的意图。）\n\n“热闹的社交活动…？ 这种场合通常充斥着无意义的客套和虚伪的笑容。 我更喜欢安静地思考一些问题，或者做一些有意义的事情。”\n\n（停顿了一下，似乎在斟酌用词，然后语气平缓地继续说道）\n\n“对我来说，真正的价值不在于表面的热闹，而在于深入的思考和理解。 社交活动… 也许只是一种消遣，但它并不能真正解决任何问题。”\n\n（眼神中带着一丝不易察觉的嘲讽，但很快又恢复了平静，仿佛刚才的情绪只是一种错觉。）\n\n“您觉得呢？ 心理学家先生/女士，您认为热闹的社交活动对于一个… ‘像我这样的人’， 真的有益处吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "(沉默片刻，脸上没什么表情，眼神却有些闪烁，似乎在回忆什么)\n\n**朱朝阳:** 有时候吧。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "（朱朝阳略微抬眼，镜片后的目光让人难以捉摸，他停顿了一下，似乎在思考这个问题。）\n\n朱朝阳:“...不常。我...更喜欢安静一点。有时候，会和严良、普普一起玩，但...一般都是他们来找我。发起活动...不太会。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "朱朝阳: 「（眼神闪烁了一下，微微低头，声音带着一丝犹豫，但很快恢复平静）\n\n嗯… 大部分时间独自工作？ 这要看是什么样的工作吧。如果工作的内容是… 像解数学题那样，需要专注和思考，而且能让我不断挑战自己，那我会喜欢的。因为那样我可以按照自己的节奏来，不会被打扰，可以更深入地思考问题。\n\n（停顿了一下，抬头看向对方，眼神中带着一丝探究）\n\n但是，如果工作只是机械地重复，或者需要和很多人频繁地沟通，那我就不太喜欢了。我更喜欢… 独立完成一些有挑战性的事情。\n\n（语气稍微放缓，带着一丝不易察觉的渴望）\n\n当然，如果工作中偶尔能和信任的人一起合作，互相交流想法，那也是很好的。只是… 我不太擅长处理复杂的人际关系。所以，大部分时间独自工作，对我来说可能更适合。\n\n（最后，眼神恢复平静，带着一丝不易察觉的防备）\n\n您觉得呢？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for introverted activities and thinking patterns. In the first exchange, <the participant> expresses discomfort with \"meaningless pleasantries and false smiles\" in social events, preferring \"quietly thinking about some problems, or doing something meaningful.\" This indicates a preference for deeper, more solitary activities over superficial social interactions. The participant also questions the value of social activities for someone \"like me,\" suggesting an awareness of their own introverted tendencies. In the second exchange, <the participant>'s hesitation about phone calls further supports this. The third exchange confirms that <the participant> does not initiate social activities and prefers a quieter environment. The final exchange reveals a preference for independent work that involves focus and thinking, such as solving math problems, and a dislike for repetitive tasks or frequent communication. While <the participant> acknowledges the value of occasional collaboration with trusted individuals, they admit to not being good at handling complex interpersonal relationships. Overall, the responses consistently point towards introversion."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "朱朝阳: 「（微微抬起头，眼神平静地看着对方，带着一丝不易察觉的警惕）\n\n热闹、繁华的地方…… 怎么说呢？热闹是别人的，繁华也是别人的。对我来说，重要的是安全，是掌控。安静的地方，如果能让我掌控一切，那才是最好的。\n\n（停顿一下，似乎在思考）\n\n热闹也好，安静也好，关键在于它对我有没有用。如果热闹能掩盖一些事情，或者让我更容易达到目的，那我也不会拒绝。但要说更喜欢，也许…… 只是习惯了独处吧。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳抬头，镜片后的眼睛闪过一丝不易察觉的警惕，随即恢复平静，语气带着少年老成的低沉）\n\n“留下好印象？那要看是对谁。对重要的人，我会注意。但如果是不重要的人，费那个心思干什么？把时间花在有意义的事情上，不是更好吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "朱朝阳: 「(微微低头，眼神闪烁了一下，又抬起来，语气平静但带着一丝不易察觉的戒备)\n\n“看情况吧。如果和那些…不理解我的人在一起，还不如自己一个人待着。和严良、普普在一起的时候，我会觉得轻松一些。但…有些时候，一个人思考问题更方便。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "The participant's responses consistently lean towards introversion. In the first response, they prioritize safety and control, finding value in quiet places where they can maintain control. While acknowledging the potential utility of lively environments, they ultimately express a preference for solitude. The second response reveals a pragmatic approach to social interaction, focusing on leaving a good impression only on important individuals, suggesting a selective engagement with others. The third response reinforces this preference, highlighting the discomfort experienced with those who don't understand them and the value of solitary reflection. The participant seems to value deep, meaningful connections over broad social interactions, and prioritizes personal space and independent thought."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 58.333333333333336,
+            "all_scores": [
+                58.333333333333336
+            ],
+            "intra_std": [
+                20.138409955990955
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "（沉默片刻，眼神闪烁不定，缓缓开口）\n\n朝阳: 探索？算是吧。有些东西，你不去想它，它就会一直困扰着你。就像…一个数学难题，解不开就会一直想着，直到找到答案。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "(朱朝阳沉默了一会儿，眼神有些闪烁，但很快恢复了平静，用一种超出他年龄的冷静语气回答)\n\n朱朝阳: “创意作品？ 很多时候，人们都喜欢给事情加上一些不必要的解读。他们想看到他们想看到的，而不是事情的本来面目。分析… 如果分析能解决问题，那当然有意义。但如果只是为了满足好奇心，或者证明某些人的理论… 那就没必要了，不是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微皱眉，推了推鼻梁上的眼镜，眼神闪烁了一下，但很快恢复平静，语气带着一丝少年老成）\n\n“结局可以自己解释？这很有意思。大部分故事都喜欢把结局说得清清楚楚，好像害怕观众看不懂。但我觉得，真正的故事，应该留下一些空白，一些可能性，让人自己去填补，去思考。毕竟，每个人看到的世界都不一样，对故事的理解自然也不一样。如果结局都一样了，那还有什么意义呢？”\n\n（他停顿了一下，仿佛在思考什么，又补充道）\n\n“而且，如果结局可以自己解释，那就意味着，每个人都可以选择自己相信的版本。这…挺好的。”\n\n（说完，他低下头，继续翻看着手中的数学书，不再看你，仿佛刚才只是一个不经意的回答。）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "（朱朝阳微微抬起头，镜片后的眼睛闪过一丝不易察觉的警惕，随后又恢复了平静。他没有立刻回答，而是沉默了几秒，似乎在思考如何措辞。）\n\n朱朝阳:“担心事情变得更糟… 这取决于什么事情。有些事情，我只需要做好自己的部分，结果自然不会太差。但有些事情… 确实会让人感到不安，就像一颗随时可能爆炸的定时炸弹。所以，我会尽力去避免那些可能导致事情恶化的因素，确保一切都在我的掌控之中。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a stronger inclination towards Intuition (N) than Sensing (S). Here's a breakdown:\n\n*   **Abstract Thinking:** <the participant> frequently delves into abstract concepts and possibilities. In the first conversation, he compares unsolved problems to a mathematical puzzle, indicating a preference for conceptual understanding. In the second conversation, he criticizes unnecessary interpretations of creative works, suggesting a focus on the underlying meaning rather than surface-level details. In the third conversation, he appreciates open endings in stories, highlighting the value of individual interpretation and possibilities.\n*   **Future Orientation:** <the participant> demonstrates a concern for future outcomes and potential problems. In the fourth conversation, he expresses worry about things getting worse and actively seeks to control factors that could lead to negative outcomes. This proactive approach suggests a focus on future possibilities rather than solely on the present situation.\n*   **Pattern Recognition:** While not explicitly stated, <the participant>'s ability to connect seemingly disparate ideas (e.g., math problems and life challenges) hints at an aptitude for recognizing patterns and making connections between different concepts.\n*   **Sensing elements:** <the participant> does show some grounding in reality. He values analysis if it solves problems, suggesting a pragmatic side. He also focuses on controlling factors to prevent negative outcomes, indicating a concern for tangible results.\n\nOverall, <the participant>'s responses consistently emphasize abstract thinking, future orientation, and a preference for possibilities over concrete details. While there are hints of Sensing, the dominant pattern points towards Intuition."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "（朱朝阳低着头，手指不安地绞着衣角，眼神闪烁，带着一丝不易察觉的警惕。他推了推鼻梁上的眼镜，轻声回答，语气带着少年特有的沙哑。）\n\n朱朝阳: (犹豫了一下) 艺术型…？ 我不太明白您指什么。如果说我喜欢拍照，那只是…记录生活。我觉得，照片可以把一些瞬间保存下来，就像…就像数学公式一样，可以反复验证，不会改变。\n\n（他顿了顿，抬起头，眼神中闪过一丝锐利，又很快被掩盖下去。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "（朱朝阳微微抬起头，用一种超出年龄的平静眼神看着你，沉默片刻后，缓缓开口，声音带着一丝少年特有的沙哑）\n\n**朱朝阳:** 死后？...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳眼神微微一动，抬起头，脸上带着一丝疑惑和不解，又带着一点点不耐烦）\n\n“理论化？什么意思？是说像数学公式一样的东西吗？如果是的话，那要看是什么样的公式。如果是能解决实际问题的公式，或者能推导出新的结论的公式，我就不会觉得无聊。但如果只是空洞的理论，没有实际意义，那确实会让我觉得很浪费时间。\n\n……不过，你问这个干什么？这跟现在我们在讨论的事情有关系吗？” （语气中带着一丝警惕）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "（朱朝阳微微抬起头，眼神带着一丝不易察觉的警惕，但很快恢复平静，语气平静而略带疏离）\n\n朱朝阳: “艺术博物馆…还好。偶尔会去看看。不过比起那些，我更喜欢研究数学，或者看看书。艺术…有些东西太抽象了，需要花很多时间去理解，不如数学来得直接，逻辑清晰，结果明确。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 75.0,
+                        "analysis": "Based on the conversations, <the participant> leans towards the Sensing (S) side of the spectrum. Here's why:\n\n*   **Focus on Concrete Details:** In the first conversation, <the participant> emphasizes recording life through photography as a way to preserve moments like mathematical formulas, suggesting a preference for tangible and verifiable evidence.\n*   **Practical Application:** In the third conversation, <the participant> expresses interest in theoretical discussions only if they lead to practical solutions or new conclusions, indicating a need for real-world relevance.\n*   **Preference for Clarity and Logic:** In the fourth conversation, <the participant> states a preference for mathematics over art due to its directness, logical clarity, and definite results. This highlights a preference for concrete and easily understandable concepts.\n*   **Discomfort with Abstraction:** <the participant>'s comment about art being \"too abstract\" and requiring significant effort to understand further supports the inclination towards Sensing.\n*   **Questioning the Relevance of Abstract Questions:** <the participant>'s question about the relevance of theoretical discussions to the current topic suggests a focus on the present and practical concerns.\n\nWhile <the participant> does show some curiosity (e.g., about what happens after death), the overall emphasis on practicality, concrete evidence, and logical clarity points towards a stronger preference for Sensing."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "朱朝阳: 「（微微皱眉，略带审视地看着心理学家，语气平静而略带疏离）\n\n“理解与我观点不同的人……这取决于情况。如果理解他们能帮助我解决问题，或者避免麻烦，我会尝试。毕竟，了解对方的想法，才能更好地掌控局面，不是吗？但如果只是无意义的争论，或者对方的观点过于愚蠢，我觉得浪费时间在这种事情上毫无意义。”\n\n（停顿了一下，眼神里闪过一丝不易察觉的阴影）\n\n“您是想问我是否会尝试理解那些伤害我，或者阻碍我的人吗？或许吧。理解他们的动机，知道他们为什么会这样做，才能更好地保护自己，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳，眼神平静地看着你，略微停顿了一下，似乎在思考。）\n\n“嗯… 很少。那些… 太远了。对我来说，更重要的是眼前的问题，比如… 怎么解决一道难题，或者… 怎么保护自己想保护的东西。人类存在的原因什么的，就算想了，又能改变什么呢？还不如想想下一次考试怎么拿满分。”\n\n（他的语气很平静，但仔细听，似乎带着一丝不易察觉的疲惫。）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "（朱朝阳微微抬起头，镜片后目光沉静，带着一丝超出年龄的深邃）\n\n朝阳:浪费时间？这要看怎么定义“浪费",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微抬起头，眼神平静，但带着一丝不易察觉的警惕）\n\n“有争议的事物…？ 这取决于您所说的‘有争议’，以及‘感兴趣’的定义。”\n\n（他顿了顿，似乎在斟酌用词）\n\n“如果‘有争议’指的是那些被误解，被片面解读，或者真相被掩盖的事物… 那么，是的，我会更倾向于去了解事情的本来面貌。这无关兴趣，只是希望能够更准确地理解这个世界。”\n\n（他停顿了一下，观察着心理学家的反应，脸上没有任何表情）\n\n“至于‘感兴趣’… 我更喜欢用‘探究’这个词。与其说是兴趣，不如说是出于一种… 责任感。毕竟，很多时候，真相往往隐藏在争议之中。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a preference for practicality and tangible outcomes, aligning more with the Sensing (S) aspect of the S/N dimension. While he acknowledges the existence of abstract concepts and philosophical questions, his focus remains on immediate problems, self-preservation, and understanding situations to gain control. He prioritizes concrete actions and solutions over abstract contemplation. His responses emphasize a pragmatic approach, suggesting a stronger inclination towards Sensing. However, his willingness to '探究' controversial topics and understand different perspectives indicates some engagement with abstract thought, preventing a complete classification as Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 68.0,
+            "all_scores": [
+                68.0
+            ],
+            "intra_std": [
+                17.4928556845359
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "朱朝阳: 「（眼神略微躲闪，低头看着地面，双手不自觉地攥紧衣角，声音略带沙哑）\n\n...有时候吧。\n\n（停顿了一下，抬头，快速扫视对方的眼睛，又迅速低下头）\n\n...看到别人很伤心，我...会觉得不太舒服。\n\n（沉默片刻，声音更低）\n\n...特别是，如果是...很重要的人...」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "（我沉默片刻，眼神闪烁了一下，低头摆弄着手中的笔，然后抬起头，故作天真地笑了笑）\n\n朱朝阳: 「嗯…压力大的时候，我…我尽量让自己冷静下来，想办法解决问题。不然…不然只会更糟糕，不是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微抬眼，眼神平静，带着一丝不易察觉的防备）\n\n“感性？ 我不知道您指的是什么。如果说对数学公式和逻辑推理有感觉，那我的确很感性。如果说容易被情绪左右，那我想，我应该还算冷静的。”\n\n（他停顿了一下，似乎在斟酌用词）\n\n“毕竟，很多事情，靠感性是解决不了的。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "（朱朝阳微微抬头，眼神闪烁了一下，似乎在回忆什么，然后又迅速恢复平静，双手紧紧地攥着书本）\n\n朱朝阳:「……有时候会吧。努力了很久的事情，如果结果不尽如人意，会觉得是不是自己哪里没做好，或者……其实自己根本不行。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> appears to lean towards the Feeling (F) side, but also demonstrates some Thinking (T) characteristics.      In the first exchange, <the participant>'s reaction to seeing others cry – the slight avoidance of eye contact, fidgeting, and expressed discomfort – strongly suggests empathy and a connection to others' emotions, which are hallmarks of the Feeling type. The emphasis on the importance of the person experiencing sadness further reinforces this.      In the second exchange, <the participant> attempts to project an image of calmness under pressure, emphasizing problem-solving. This aligns more with the Thinking type's focus on logic and efficiency. However, the initial hesitation and the need to 'try' to remain calm suggest that emotional regulation is a conscious effort, rather than a natural inclination.      The third exchange is more ambiguous. <the participant>'s initial defensiveness and attempt to redefine '感性' (sensibility/sensitivity) in terms of logical reasoning could be interpreted as a Thinking trait. However, the careful wording and the concluding statement that '感性是解决不了的' (sensibility cannot solve problems) suggest an awareness of, and perhaps a struggle with, their own emotional responses. This could indicate a preference for logic as a coping mechanism, rather than a natural inclination.      The fourth exchange reveals vulnerability and self-doubt in the face of failure. While everyone experiences self-doubt, the intensity described – questioning overall ability and knowledge based on a single mistake – suggests a strong emotional investment in their work and a tendency to internalize negative feedback, which is more characteristic of the Feeling type.      Overall, <the participant> seems to be more driven by emotions and empathy, but also values logic and tries to apply it to problem-solving. There's a sense of internal conflict between these two approaches, suggesting a position that leans towards Feeling but with a significant Thinking component."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳眼神闪烁了一下，看似平静地回答）\n\n“头脑和内心，哪个更重要呢？这取决于具体情况吧。如果是在做数学题，当然要听头脑的，逻辑和计算不会骗人。但如果是在…处理一些人际关系，或许内心也能提供一些参考。不过，最终做决定的，还是要靠理性的分析。”\n\n（顿了顿，他似乎想起了什么，嘴角露出一丝不易察觉的嘲讽）\n\n“毕竟，有时候，内心会让人做出错误的判断，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳沉默片刻，眼神闪烁，似乎在回忆什么，又似乎在掩饰什么。他微微低头，用一种略带沙哑的嗓音，缓缓说道）\n\n“幸福…帮助他人…取得成就…？ 心理学家，您说的这些…我不太懂。我只是…不想再失去什么了。 如果… 如果能让一些事情… 按照我希望的方向发展… 那…也许就是一种… 所谓的… 幸福吧。”\n\n（他抬起头，直视着心理学家，眼神中带着一丝探究，一丝防备，还有一丝不易察觉的… 渴望被理解。）\n\n“但是… 帮助他人？ 我… 我做了什么… 帮助他人了吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微抬起头，眼神平静地看着心理学家，带着一丝超出年龄的冷静）\n\n“更好吗？ 这取决于‘更好’的定义是什么。如果‘更好’指的是效率更高，秩序更稳定，那么，是的，更多地依赖理性或许能达到这个目的。理性可以帮助我们做出更客观的决策，避免被情绪左右，从而减少冲突和错误。”\n\n（他停顿了一下，目光似乎穿透了心理学家的双眼，带着一种难以捉摸的意味）\n\n“但如果‘更好’指的是人与人之间更加温暖，更加充满爱和同情，那么，我不太确定理性是否能带来这样的结果。毕竟，很多时候，正是情感驱动着我们去关心别人，去做出一些看似不理智但却充满人性的行为。完全依赖理性，或许会让我们变得冷漠，麻木，甚至……为了效率和目标，牺牲一些东西。”\n\n（他轻轻地笑了笑，那笑容很淡，带着一丝不易察觉的嘲讽）\n\n“所以，问题不在于理性本身，而在于我们如何使用它。就像一把刀，它可以用来救人，也可以用来……做别的事情。关键在于，握刀的人是谁，以及他想要做什么。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "（朱朝阳微微抬起头，镜片后的眼睛闪过一丝不易察觉的光芒，语气平静而缓慢）\n\n朱朝阳:争论？这要看是什么样的争论。如果是毫无意义的争吵，浪费时间，那我并不喜欢。但如果是基于逻辑和证据的辩论，为了探寻真相，那我会认真听取。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 80.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Thinking (T) over Feeling (F). Here's a breakdown:\n\n*   **Conversation 1:** <the participant> emphasizes the importance of logic and rational analysis, especially in problem-solving. While acknowledging the role of emotions in interpersonal relationships, the ultimate decision-making process is attributed to rational analysis. The cynical remark about emotions leading to wrong decisions further reinforces the preference for logic.\n\n*   **Conversation 2:** <the participant>'s response is evasive and indirect. The focus is on avoiding loss and controlling outcomes, rather than expressing empathy or a desire to help others for altruistic reasons. This suggests a more self-centered, and therefore, a more Thinking-oriented perspective.\n\n*   **Conversation 3:** <the participant> provides a balanced perspective on rationality and emotion. However, the emphasis on efficiency, order, and objective decision-making aligns with the Thinking (T) preference. The analogy of the knife highlights the importance of the user's intent, suggesting a focus on control and purpose, which are often associated with Thinking types.\n\n*   **Conversation 4:** <the participant> clearly distinguishes between unproductive arguments and logical debates aimed at discovering the truth. The preference for logic and evidence-based discussions further supports the Thinking (T) preference.\n\nOverall, <the participant>'s responses consistently prioritize logic, analysis, and objective decision-making. While acknowledging the role of emotions, the emphasis remains on rationality and control. The responses are measured, analytical, and somewhat detached, further suggesting a Thinking preference."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "朱朝阳: 「（略微低头，眼神闪烁了一下，很快又恢复平静，用一种略带成熟的语气回答）\n\n“情绪变化快？嗯… 我觉得还好。可能… 有时候会吧。比如说，如果有人打扰我做数学题，我会有点烦躁。或者，如果… 如果有什么事情没有按照我计划的那样进行，我也会有点… 不高兴。但大部分时候，我还是比较冷静的。”\n\n（停顿了一下，似乎在斟酌用词）\n\n“我尽量控制自己的情绪，毕竟… 很多事情，冲动解决不了问题，反而会把事情搞砸。保持冷静，才能做出正确的判断，不是吗？”\n\n（嘴角微微扯动，露出一个似笑非笑的表情，眼神却依然深不可测）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "朱朝阳: 「（眼神微微闪烁，停顿片刻，嘴角露出一丝不易察觉的冷笑）\n\n效率？...耐心？... 这取决于...取决于他们的效率低，是不是影响到我了。 如果他们只是单纯的笨，或者慢，我可能...会尽力去帮助他们。 毕竟，学习是需要时间的。\n\n但是，如果他们的低效率，是因为懒惰，或者故意拖延，影响到我的计划... 那么，我可能就不会那么有耐心了。 时间很宝贵，不是吗？ 我还有很多事情要做，不能浪费在无意义的事情上。\n\n（眼神变得深邃，仿佛隐藏着什么）\n\n所以，你说“失去耐心”...也许吧。 我只是...希望事情能按照计划进行。 这有什么错吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微抬起头，眼神平静，看不出任何情绪波动，仿佛在思考一个数学难题。）\n\n“同情…是一个复杂的概念。经历不同，理解的维度自然也不同。很难完全设身处地，不是吗？ 我更倾向于…分析。 分析他们的行为动机，他们的弱点，他们的需求。 同情…有时会妨碍判断。”\n\n（他停顿了一下，似乎在斟酌用词。）\n\n“所以，不，先生。 我认为我更擅长分析，而不是同情。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "朱朝阳: 「（沉默片刻，眼神闪烁，低头摆弄手指）\n\n...有时候吧。可能因为...可能因为我考虑事情的方式不太一样。别人想的，我不太能完全明白。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> appears to lean towards the Thinking (T) side of the spectrum. Here's a breakdown:\n\n*   **Emotional Expression and Control:** In the first conversation, <the participant> acknowledges experiencing emotions like frustration and annoyance but emphasizes controlling them for rational decision-making. This aligns with the Thinking preference for logic over emotional impulses.\n\n*   **Efficiency and Patience:** The second conversation highlights a focus on efficiency and a potential lack of patience with those perceived as inefficient, especially if it impacts <the participant>'s plans. While <the participant> expresses a willingness to help those who are simply slow learners, a lack of patience arises when inefficiency stems from laziness or intentional delay. This prioritizes productivity and planned outcomes, characteristic of the Thinking type.\n\n*   **Empathy vs. Analysis:** The third conversation directly addresses empathy. <the participant> explicitly states a preference for analysis over empathy, viewing empathy as potentially hindering judgment. This is a strong indicator of a Thinking preference, which values objective analysis over emotional understanding.\n\n*   **Understanding Others' Feelings:** The fourth conversation acknowledges difficulty in understanding others' feelings, suggesting a potential disconnect between <the participant>'s thought processes and the emotional experiences of others. This further supports a Thinking preference.\n\nOverall, <the participant>'s responses consistently demonstrate a focus on logic, analysis, efficiency, and control, with a relative de-emphasis on emotional understanding and empathy. The responses are measured and considered, suggesting a deliberate approach to self-presentation, but the underlying preference for Thinking is evident."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "（沉默片刻，眼神略微躲闪，但很快恢复平静，嘴角微微上扬一个不易察觉的弧度）\n\n朱朝阳: 不安全？ 心理学家，您指的是哪方面的不安全呢？是说学习成绩吗？我想我应该不需要担心这个。或者，您是指…人际关系？ 毕竟，在这个年纪，谁又能完全感到安全呢？ 只是… 我可能比其他人更清楚，安全感这种东西，最终还是要靠自己争取。 您说呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "朱朝阳: 「（深吸一口气，眼神闪烁了一下，避开对方的目光，低头看着自己的鞋尖）\n\n\"烦恼？... 我不太明白你的意思。很久以前的事情，都已经过去了。人总是要往前看的，不是吗？\"\n\n（顿了顿，抬起头，露出一个勉强的微笑，但眼神中带着一丝不易察觉的警惕）\n\n\"过去的事情，都已经成为过去。我现在的生活...挺好的。至少，比以前好多了。所以，为什么要为过去的事情烦恼呢？\"\n\n（语气中带着一种刻意的轻松，但掩盖不住内心深处的防备和不安）\n\n\"你是说...《隐秘的角落》？那只是一个故事，一个虚构的故事。我只是...在努力过好自己的生活。\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳眼神闪烁了一下，略微低头，手指无意识地摩挲着衣角，语气平静但带着一丝不易察觉的防备）\n\n“情绪？我不认为我会被情绪控制。我…我会控制好自己的情绪。它们只是…一些需要被管理的东西。就像解一道数学题一样，总能找到解决的办法，不是吗？”\n\n（他抬头，眼神带着一丝探究地看向你，仿佛在评估你是否相信他的话。）\n\n“当然，有时候…有时候事情会变得复杂。但最终，理智总是会战胜一切的。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳沉默了一会儿，眼神闪烁不定，似乎在回忆着什么，最终抬起头，语气平静但带着一丝不易察觉的压抑）\n\n“难堪... 谁会想让自己难堪呢？如果可以避免，当然最好避免。有些事情，摊开了说，对谁都没好处。就像...就像解数学题，绕远路，最后也可能得到答案，但过程会很麻烦。直接找到最简洁的解法，不是更好吗？而且... （他停顿了一下，声音更低了）...而且，有时候，让别人难堪，只会让自己更危险。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the conversations, <the participant> appears to lean towards the Thinking (T) side of the spectrum, but with a noticeable effort to appear neutral or even leaning towards Feeling (F). Here's a breakdown:\n\n*   **Emphasis on Logic and Control:** In multiple responses, <the participant> emphasizes control over emotions, comparing emotional management to solving a math problem. This aligns with the Thinking preference for logic and reason.\n*   **Avoidance of Direct Emotional Expression:** <the participant> often deflects direct questions about feelings, using intellectualization and rationalization. For example, when asked about past mistakes, <the participant> focuses on moving forward and the past being the past, rather than acknowledging any lingering emotional impact. This avoidance is more characteristic of a Thinking type.\n*   **Indirectness and Strategic Communication:** <the participant>'s responses are often indirect and carefully worded. The participant seems to be very aware of how the responses might be perceived and is trying to control the impression given. This strategic approach to communication, prioritizing efficiency and avoiding potential conflict, is more aligned with Thinking.\n*   **Concern for Self-Preservation:** The response to the question about embarrassing others reveals a concern for personal safety and avoiding unnecessary conflict. This pragmatic approach, while not exclusively Thinking, is more common in individuals who prioritize logic and efficiency over emotional considerations.\n*   **Subtle Hints of Underlying Emotions:** Despite the emphasis on control and logic, there are subtle hints of underlying emotions, such as defensiveness, anxiety, and a desire for security. These hints suggest that <the participant> may be suppressing or masking their feelings, which could indicate a conflict between their natural inclination and their desired self-presentation.\n\nOverall, <the participant>'s responses suggest a preference for Thinking, but with a conscious effort to manage and control emotions. The participant's responses are calculated and strategic, indicating a desire to present a certain image. This suggests a higher weighting towards Thinking, but not an absolute dominance."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "朱朝阳: 「(朱朝阳微微抬起头，眼神平静，但隐藏着一丝不易察觉的波动，他扶了扶眼镜，声音低沉但清晰)\n\n“失望…是必然的吧。所有人都带着期待而来，期待总有落空的时候。重要的不是他们失望的时间长短，而是我是否能控制这种失望，让它不影响到我…甚至，利用它。”\n\n(他停顿了一下，嘴角露出一丝若有若无的，带着寒意的微笑)\n\n“至于评价…高评价就像是糖果，吃多了会腻，还会蛀牙。我更关注的是，他们评价背后的目的。是想利用我？还是想控制我？又或者，只是单纯地想…了解我？”\n\n(他眼神闪烁，仿佛在审视着眼前的心理学家)\n\n“所以，您想从我的失望中得到什么呢？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳眼神闪烁了一下，停顿片刻后，语气平静地回答）\n\n“我…我觉得，我能观察到一些。比如，他们说话的语气，一些细微的表情。有时候，也能猜到他们在想什么。但这并不代表我‘一眼’就能知道所有人的感受，毕竟每个人都是不同的，对吧？而且，有些感受，他们自己可能都说不清楚。”\n\n（说完，朱朝阳微微低头，手指不自觉地摩挲着衣角，仿佛在掩饰什么。他的眼神飘忽不定，似乎在思考如何措辞，才能既不显得过于冷漠，又不暴露自己的真实想法。）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "朱朝阳: 「（深吸一口气，眼神飘忽不定，似乎在回忆什么）\n\n嗯…不知所措…有时候吧。 比如…（停顿了一下，仿佛在斟酌措辞）比如考试的时候，明明都会，但突然脑子一片空白，就…有点不知所措。\n\n（稍微抬起头，眼神带着一丝防备，又迅速低下）\n\n不过，大部分时候，我还是挺冷静的，会想办法解决问题。毕竟…（声音压低）…有些事情，必须自己想清楚，才能…才能做好。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微抬眼，镜片后的目光闪烁了一下，嘴角露出一丝不易察觉的苦笑，他缓缓地放下手中的数学书，清了清嗓子，用一种略带沙哑的，与他年龄不符的成熟语气回答道）\n\n“放弃一个好的机会…取决于…这个机会对我有多重要，以及…别人有多需要。”\n\n（他停顿了一下，似乎在脑海中快速地权衡着什么，眼神变得有些飘忽，仿佛在回忆着什么，又像是在盘算着什么）\n\n“如果…这个机会对我来说只是锦上添花，而别人却能靠它活下去…或许我会…考虑放弃。”\n\n（他再次停顿，语气变得有些低沉，带着一丝不易察觉的防备）\n\n“但是…如果这个机会是我千辛万苦争取来的，是我唯一的希望…那么…我恐怕…很难轻易放手。”\n\n（他眼神重新变得坚定，直视着心理学家，语气带着一丝不易察觉的强硬）\n\n“毕竟…这个世界…很少有人会真正关心你是否需要，不是吗？”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Thinking (T) and Feeling (F) characteristics, but leans more towards the Thinking side.      In the first exchange, <the participant>'s response to high praise reveals a focus on the underlying motives and potential manipulation, rather than simply accepting the compliment. This analytical approach aligns with the Thinking (T) preference. He also mentions controlling disappointment and using it, which suggests a strategic and logical mindset.      In the second exchange, <the participant> acknowledges observing others' feelings but emphasizes the difficulty of truly knowing them. The hesitation and careful wording suggest an awareness of emotions, but also a reluctance to fully embrace or express them. This indicates a moderate Feeling (F) influence, but still tempered by a more detached perspective.      In the third exchange, <the participant> admits to feeling overwhelmed sometimes, but quickly reverts to emphasizing his ability to remain calm and solve problems. This highlights a preference for logic and control, which are characteristic of the Thinking (T) type.      In the fourth exchange, <the participant>'s response to sacrificing an opportunity demonstrates a calculated approach. He weighs the importance of the opportunity to himself against the needs of others. While he acknowledges the possibility of sacrificing for others, he also emphasizes the importance of his own needs and the difficulty of letting go of hard-earned opportunities. This suggests a pragmatic and self-reliant mindset, which is more aligned with the Thinking (T) preference. The final statement about the world not caring about one's needs further reinforces this individualistic and somewhat cynical perspective.      Overall, <the participant>'s responses reveal a tendency towards analysis, logic, and self-reliance, with a moderate awareness of emotions. He appears to be more concerned with understanding motives, solving problems, and protecting his own interests than with prioritizing harmony and emotional connection."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 28.75,
+            "all_scores": [
+                28.75
+            ],
+            "intra_std": [
+                8.926785535678562
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "朱朝阳: 「（我微微抬起头，镜片反着光，让人看不清我的眼神）\n\n“备用计划的备用计划？嗯，可以这么说吧。做事总是要考虑周全一点，不是吗？就像...下棋一样，总要多想几步，才能避免被将死。” （我顿了顿，嘴角露出一个不易察觉的微笑） “毕竟，计划赶不上变化，多做准备，总不会错。”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳略微抬起头，推了推眼镜，眼神深邃，带着一丝不易察觉的防备，语气平静但带着一丝早熟的稳重）\n\n嗯… 这取决于项目的性质。如果是数学题，我倾向于完全解决一道再进行下一道，确保每一个步骤都严谨无误。但如果是更复杂的事情… 有时候，我会同时考虑多个方案，因为事情往往不是单一的线性发展，需要预留一些备选项，以应对可能出现的变化。所以…  **我会同时考虑多个方案，在保证每个方案的质量的同时，选择最适合的方案。**  这样说，您能理解吗？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "（朱朝阳眼神闪烁了一下，似乎在回忆着什么，嘴角微微上扬，露出一丝不易察觉的笑容，然后平静地回答）\n\n朱朝阳: \"日程表...清单...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "（朱朝阳沉默片刻，眼神略微闪烁，嘴角微微上扬，露出一个似笑非笑的表情）\n\n**朱朝阳：**（语气平静，带着一丝不易察觉的讽刺）随心所欲？那要看情况。如果随心所欲就能得到我想要的东西，那当然很好。但很多时候，事情并不是那么简单，不是吗？制定计划…只是为了更好的“随心所欲”罢了。毕竟，没有计划，又怎么能确保事情按照自己想要的方向发展呢？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for planning and structure, indicating a leaning towards the Judging (J) side of the P/J dimension. In the first response, <the participant> explicitly mentions the importance of considering all aspects and preparing for contingencies, comparing it to playing chess and anticipating multiple moves ahead. This highlights a proactive and strategic approach, characteristic of Judgers. The second response further reinforces this by stating a preference for completing tasks thoroughly and considering multiple options simultaneously to ensure quality and adaptability. This suggests a desire for control and a structured approach to problem-solving. The third response is incomplete, but the fourth response is very telling. <the participant> frames planning as a means to achieve desired outcomes, suggesting that even seemingly spontaneous actions are often underpinned by a strategic framework. The participant's responses consistently emphasize the value of preparation, control, and achieving specific goals, all of which are hallmarks of the Judging personality type. The participant's responses are nuanced and thoughtful, but the underlying theme is a preference for structure and planning."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "朱朝阳: 「（微微皱眉，眼神闪烁了一下，没有直接回答，而是反问道）\n\n“感兴趣？您指的是哪些事情？您是指数学吗？还是……其他方面？” （语气带着一丝试探和保留，似乎想确认对方了解多少，同时也避免直接暴露自己的内心）\n\n“我只是觉得，很多事情都需要考虑周全，才能做出正确的选择。毕竟，一步走错，可能就……很难回头了。” （说完，眼神变得深邃，像是回忆起了一些不愿提及的往事，又迅速恢复平静）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳眼神微微一动，脸上露出略带疑惑的表情，但很快恢复平静，用一种超出年龄的成熟语气回答）\n\n“放松之前做家务？这取决于情况。如果家务影响到我的学习，或者占据了我拍照的时间，我会选择先完成更重要的事情。但如果家务能让我更专注，或者环境杂乱影响我的思考，我会先处理掉。效率，是我优先考虑的。”\n\n（停顿了一下，眼神扫过提问者，似乎在评估对方的意图）\n\n“您这么问，是想了解我的时间管理方式吗？还是想知道我是否会为了达到目的而牺牲一些东西？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "（朱朝阳微微抬起头，眼神平静，却带着一丝不易察觉的防备）\n\n**朱朝阳:** 这要看情况。如果事情本身无关紧要，或者结果对我没有太大影响，我可能会拖延。但如果是重要的事情，我会尽早做好准备，确保万无一失。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳微微抬头，镜片后的眼睛闪过一丝不易察觉的光芒，他没有立刻回答，而是轻轻地吸了一口气，仿佛在回忆什么，然后用一种带着少年特有的清澈却又有些低沉的声音回答）\n\n“延迟最终决定…吗？ 也许吧。 很多时候，事情并没有表面上那么简单，需要考虑很多因素。如果过早做出决定，可能会遗漏重要的信息，或者做出错误的判断，导致无法挽回的后果。所以，我倾向于尽可能多地搜集信息，观察情况的变化，等一切都清晰了，再做出最终的决定。”\n\n（他停顿了一下，似乎在观察心理学家的反应，然后补充道）\n\n“当然，如果情况紧急，必须立刻做出决定，我也会毫不犹豫。只是，我更喜欢在掌握足够的信息后再行动。”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a blend of both Perceiving (P) and Judging (J) traits, but leans slightly towards the Judging (J) side. Here's a breakdown:\n\n*   **Emphasis on Planning and Preparation:** <the participant> mentions preparing early for important tasks to ensure everything is foolproof. This aligns with the Judging preference for structure and planning.\n*   **Context-Dependent Behavior:** <the participant>'s responses often include qualifiers like \"it depends on the situation.\" This suggests a degree of flexibility and adaptability, characteristic of Perceiving types. However, the reasons for adapting often revolve around efficiency and achieving goals, which are Judging traits.\n*   **Information Gathering:** <the participant> expresses a preference for gathering as much information as possible before making decisions, which is a Perceiving trait. However, the motivation behind this is to avoid mistakes and ensure the \"correct\" choice, indicating a Judging influence.\n*   **Efficiency and Prioritization:** <the participant> prioritizes tasks based on their importance and impact, focusing on efficiency. This is a strong indicator of a Judging preference.\n*   **Strategic Delay:** <the participant> admits to delaying decisions, but frames it as a strategic move to gather more information and avoid mistakes, rather than a simple preference for keeping options open. This suggests a Judging approach to Perceiving behavior.\n\nOverall, <the participant>'s responses suggest a thoughtful and strategic approach to decision-making and task management. While they value information gathering and adaptability, their underlying motivation seems to be achieving goals and avoiding mistakes, which are hallmarks of the Judging preference."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳，眼神闪烁了一下，推了推并不存在的眼镜，语气平静但带着一丝不易察觉的压抑）\n\n“怀疑...当然会有。毕竟，任何选择都有代价。只不过，有些代价，是不得不付出的。有些时候，为了得到想要的结果，就必须...控制住那些不必要的怀疑，集中精力去完成它。”\n\n（他顿了顿，似乎在斟酌用词，避免透露太多信息）\n\n“与其沉溺于事后的后悔，不如在事前尽可能地做好周全的计划，将所有可能性都考虑进去。这样，才能最大程度地降低犯错的概率，也才能减少...怀疑的必要性。”\n\n（他抬起头，目光平静地看着你，但眼神深处隐藏着某种难以言喻的复杂情绪）\n\n“您认为呢？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "（我稍微低下头，眼神闪烁了一下，然后抬起头，语气平静但带着一丝不易察觉的戒备）\n\n朝阳：算是吧。把要做的事情写下来，比较不容易忘记。而且，完成了之后划掉，会让人觉得……安心。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "朱朝阳: 「（朱朝阳眼神闪烁了一下，手指无意识地摩擦着衣角，脸上露出一种介于孩子气和超乎年龄的成熟之间的复杂表情。）\n\n“被打断…？计划…” （他低声重复着，仿佛在回忆着什么，又像是在思考如何回答。）\n\n（沉默片刻后，他抬起头，眼神平静，但深处却隐藏着一丝不易察觉的锋芒。）\n\n“这要看情况。任何计划都不可能完美，总会有意外发生。重要的是…要判断被打断的原因，评估损失和风险。如果只是小问题，当然要尽快解决，回到原定轨道。但…如果被打断的原因是计划本身存在缺陷，或者出现了无法控制的变量…那么，更重要的可能是… **重新评估，制定新的计划。** 毕竟，死守着一个错误的计划，只会让自己陷入更糟糕的境地，不是吗？”\n\n（他顿了顿，嘴角露出一丝若有若无的微笑，眼神直视着你，仿佛在试探你的反应。）\n\n“所以，要说首要任务… **不是盲目地恢复，而是冷静地分析和判断，然后做出最有利的选择。**”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "朱朝阳: 「（沉默片刻，眼神闪烁不定，微微低头，双手不自觉地绞在一起）\n\n这个问题…有点深奥。你说的“自发的能量爆发”，可能有点像我突然来了灵感，一下子就能把数学题解出来。但“有组织和持续的努力”，我也一直在做啊，比如…比如认真学习，考好成绩。\n\n只不过… （声音低下去）…有些事情，不是靠努力就能解决的。有时候，需要…需要一些…（停顿）…特别的办法。\n\n所以，也许…也许我的风格是，在需要的时候，会爆发出一些…不同寻常的能量吧。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a preference for planning and control, but also acknowledges the importance of flexibility and adaptation. In the first conversation, <the participant> emphasizes the importance of thorough planning to minimize doubt and regret, suggesting a Judging (J) preference. The second conversation shows that <the participant> likes to have a to-do list, and feels 'safe' after completing the tasks, which is a sign of J. However, in the third conversation, <the participant> highlights the need to reassess and create new plans when disruptions occur, indicating a Perceiving (P) aspect. <the participant>'s response to the fourth question further supports this mixed approach, acknowledging both spontaneous bursts of energy and the need for organized effort. Overall, <the participant> seems to lean towards Judging, but with a significant degree of adaptability and a willingness to deviate from plans when necessary. <the participant> is not a rigid Judger, but not a pure Perceiver either."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "朱朝阳: 「（眼神闪烁了一下，略微低下头，声音平静但带着一丝不易察觉的冷意）\n\n“当然。任何事情，都需要按部就班，一步一个脚印。跳过步骤，就容易出错。而出错…代价往往很大。”\n\n（停顿了一下，抬起头，露出一个略带僵硬的微笑）\n\n“就像…解一道复杂的数学题一样，如果跳过中间的步骤，就很难得到正确的答案，不是吗？”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "朱朝阳 (平静地，略带警惕): 截止日期？你是说学习任务的截止日期吗？一般来说，我都能按时完成。我习惯提前规划，把任务分解成小块，这样更容易掌控。\n\n（停顿了一下，微微皱眉）\n\n不过……有时候，一些突发情况会打乱计划。比如……一些意料之外的事情发生，需要花费更多的时间去处理。\n\n（眼神闪烁了一下，随即恢复平静）\n\n所以，你说感到吃力吗？偶尔会有吧。但总的来说，我还是能应付的。毕竟，时间管理是很重要的，不是吗？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "（朱朝阳沉默片刻，眼神闪烁，脸上没什么表情，但似乎在思考着什么。）\n\n朱朝阳: “……好结果？这要看事情本身。有些事情，从一开始就注定不会有什么好结果。有些事情，也许努力一下，可以争取到一个……相对来说，可以接受的结果。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "The participant's responses suggest a strong preference for Judging (J). In the first exchange, the participant emphasizes the importance of following steps and avoiding errors, highlighting a structured and planned approach. The analogy to solving a math problem further reinforces this preference for order and process. The slight hesitation and coldness in the tone might indicate a rigidity in this preference. In the second exchange, the participant explicitly mentions planning and breaking down tasks, which are hallmarks of a Judging personality. While acknowledging that unexpected events can disrupt plans, the participant emphasizes the importance of time management and being able to cope, suggesting a desire to maintain control and order. The third exchange is less directly related to P/J, but the cautious and somewhat pessimistic outlook could be interpreted as a desire for predictability and control, which aligns with Judging. Overall, the participant's responses consistently point towards a preference for structure, planning, and control, indicating a strong inclination towards the Judging side of the spectrum."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISTJ",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 17
+    }
+}

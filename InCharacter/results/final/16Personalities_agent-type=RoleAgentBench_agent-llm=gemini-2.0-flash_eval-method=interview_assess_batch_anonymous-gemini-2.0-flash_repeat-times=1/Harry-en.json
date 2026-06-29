@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 48.75,
+            "all_scores": [
+                48.75
+            ],
+            "intra_std": [
+                30.898017735770686
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Do you regularly make new friends?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "The participant's responses to the questions suggest a strong inclination towards Extraversion (E). They answered 'Yes Aunt Petunia' (indicating agreement) to questions about regularly making new friends, not rarely introducing themselves to new people, and feeling comfortable striking up conversations with interesting strangers. These behaviors are characteristic of individuals who gain energy from social interaction and are comfortable in social settings, aligning with the Extraversion trait."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "Do you enjoy participating in group activities?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "Do you avoid leadership roles in group settings?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you tend to avoid drawing attention to yourself?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the participant's responses, they consistently answer 'Yes Aunt Petunia' to questions designed to gauge introverted tendencies. Specifically, they agree that they enjoy participating in group activities (which could be interpreted as sarcasm, given the context of 'Aunt Petunia'), avoid leadership roles, and avoid drawing attention to themselves. These responses strongly suggest a preference for introversion."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "Is a lively social event just what you need after a long and exhausting week?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "Do you avoid making phone calls?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "Would you love a job that requires you to work alone most of the time?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the participant's responses, there's a mixed indication regarding their Extraversion/Introversion preference. Answering 'Yes' to 'Is a lively social event just what you need after a long and exhausting week?' and 'Are you often the one who contacts your friends and initiates activities in your social circle?' suggests Extraversion, as it indicates a desire for social interaction and initiating social activities. However, answering 'Yes' to 'Do you avoid making phone calls?' and 'Would you love a job that requires you to work alone most of the time?' suggests Introversion, as it indicates a preference for solitary activities and avoidance of social interaction. Given the conflicting responses, it's difficult to definitively categorize the participant. However, the 'Yes' to wanting a job that requires working alone is a strong indicator of introversion."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Do you usually prefer to be around others rather than on your own?",
+                                "response_open": "scene_id: 583, role: Harry, content: Well, I didn't used to. Growing up with the Dursleys, being alone was... easier. But now, after Hogwarts, I definitely prefer being with my friends, Ron and Hermione. They're like family. So, yeah, I'd say I prefer being around others now.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversation snippets, the participant leans towards Extraversion. The participant's responses to questions about preferring busy atmospheres and not worrying about making a good impression initially suggest Extraversion. However, the third response provides more nuanced information. While the participant states a preference for being around others, this preference is explicitly linked to specific individuals (Ron and Hermione) and a past experience of isolation. This suggests that the participant's sociability is selective and driven by a need for close connection rather than a general desire for social stimulation. The participant's past preference for solitude also indicates some Introverted tendencies. Therefore, the participant is likely more Extraverted than Introverted, but not overwhelmingly so."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 46.666666666666664,
+            "all_scores": [
+                46.666666666666664
+            ],
+            "intra_std": [
+                24.944382578492945
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Are you prone to worrying that things will take a turn for the worse?",
+                                "response_open": "scene_id: 369, role: Harry, content: How could a troll get in?",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "The participant's responses to the questions suggest a leaning towards Intuition (N). \n\n*   **Question 1:** \"Do you spend a lot of your free time exploring various random topics that pique your interest?\" - A 'yes' response indicates a curiosity and openness to exploring abstract ideas and possibilities, which aligns with Intuition.\n*   **Question 2:** \"Are you not too interested in discussing various interpretations and analyses of creative works?\" - A 'yes' response is a bit ambiguous. However, given the other responses, it could be interpreted as a preference for forming their own interpretations rather than engaging in extensive discussions, which can still align with Intuition.\n*   **Question 3:** \"Do you like books and movies that make you come up with your own interpretation of the ending?\" - A 'yes' response strongly suggests a preference for abstract thinking and creating personal meaning, a key characteristic of Intuition.\n*   **Question 4:** \"Are you prone to worrying that things will take a turn for the worse?\" - The response \"How could a troll get in?\" shows a focus on the potential for negative outcomes and a desire to understand the underlying mechanisms or possibilities, which aligns with Intuition's tendency to consider future implications and possibilities.\n\nBased on these responses, the participant appears to lean more towards Intuition (N) than Sensing (S)."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you definitely not an artistic type of person?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                                "response_open": "scene_id: 583, role: Harry, content: I... I suppose I have. I mean, after everything that happened with my parents, and Voldemort... it's hard not to wonder. What's on the other side? Is there a other side? I'm still trying to figure out what even makes this side, the living side, tick.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Do you enjoy going to art museums?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the limited conversation snippets provided, it's challenging to definitively assess <the participant>'s S/N preference. However, we can make some tentative observations. \n\nResponse 1, 3 and 4 are identical and do not provide any information about the participant's preference. Response 2 shows some inclination towards Intuition (N). The participant expresses curiosity about the afterlife and the nature of existence, which aligns with the Intuitive's tendency to explore abstract concepts and possibilities. The participant's reflection on life and death suggests a deeper, more philosophical approach, characteristic of N types. However, the phrase \"I'm still trying to figure out what even makes this side, the living side, tick\" could also be interpreted as a Sensing (S) type trying to understand the concrete world around them. \n\nGiven the limited and somewhat ambiguous data, I will lean slightly towards Intuition, but with a high degree of uncertainty."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "Are you very intrigued by things labeled as controversial?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 80.0,
+                        "analysis": "The participant's responses to the questions suggest a leaning towards Sensing (S). The questions probe abstract thinking and interest in philosophical concepts. The participant's consistent 'Yes' answers to questions suggesting a lack of interest in abstract concepts and a potential aversion to contemplating the meaning of life indicate a preference for concrete and practical matters, aligning with the characteristics of Sensing individuals. However, the 'Yes' answer to being intrigued by controversial things could suggest some Intuitive (N) tendencies, as N types are often drawn to exploring new and unconventional ideas. Given the overwhelming trend in the responses, the participant appears to lean more towards Sensing."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 26.0,
+            "all_scores": [
+                26.0
+            ],
+            "intra_std": [
+                7.3484692283495345
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "Do you usually stay calm, even under a lot of pressure?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Are you very sentimental?",
+                                "response_open": "scene_id: 583, role: Harry, content: I... I guess I am. I mean, saying goodbye to Hagrid was hard, and even though the Dursleys aren't exactly family, it's still... complicated. And after everything that happened this year, with my parents, Voldemort... yeah, I think I am. Why do you ask?",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 15.0,
+                        "analysis": "Based on the provided conversation snippets, <the participant> leans significantly towards the Feeling (F) side of the T/F dimension. The responses indicate a strong emotional connection and sensitivity to others' feelings. Specifically, the participant's agreement with feeling like crying when others cry, and acknowledging being sentimental, especially regarding relationships (even complicated ones like with the Dursleys) and past events, strongly suggests a Feeling preference. While the participant claims to stay calm under pressure, this doesn't negate the clear indications of emotional sensitivity and value placed on relationships and personal feelings. The agreement with doubting abilities after small mistakes could be interpreted in multiple ways, but in the context of the other responses, it seems more related to emotional self-perception than logical self-assessment."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "Are you more inclined to follow your head than your heart?",
+                                "response_open": "scene_id: 583, role: Harry, content: I... I think I'm still figuring that out. At Hogwarts, I had to think fast, use my head to solve problems and protect my friends. But it was also my heart, my feelings for my friends and my parents, that pushed me forward. So, maybe a little of both? It depends on the situation, I suppose.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                                "response_open": "Harry: 「That's a tough question. I think both rationality and feelings are important, and it's about finding the right balance.\n\nIf everyone only relied on rationality, the world might be more efficient and logical, but it could also be a pretty cold and uncaring place. People wouldn't be as willing to help each other, to show compassion, or to take risks for the things they believe in. I mean, look at Voldemort - he was incredibly logical and strategic, but completely devoid of empathy, and that made him a monster.\n\nOn the other hand, if everyone only followed their feelings, things would be chaotic. People would be making decisions based on impulse and emotion, without thinking about the consequences. You'd have a lot of people acting out of anger, fear, or jealousy, which would lead to a lot of conflict.\n\nSo, I think the best world would be one where people use both their rationality and their feelings to make decisions. You need to be able to think things through logically, but you also need to be able to understand and respond to the emotions of yourself and others. It's like Hermione always says, \"Use your brains!\" But you also need to have a good heart. A balance of both is what makes a good person, and what would make a better world.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "Do you enjoy watching people argue?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> appears to lean towards the Feeling (F) side, but also acknowledges the importance of Thinking (T). In the first response, <the participant> emphasizes the importance of both head and heart, suggesting a balance. The second response indicates a willingness to help others. The third response explicitly argues for the importance of both rationality and feelings, using Voldemort as an example of the dangers of pure rationality and highlighting the potential chaos of pure emotion. <the participant> advocates for a balance, echoing Hermione's sentiment of using both brains and heart. The fourth response is irrelevant to the T/F dimension."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "Can your mood change very quickly?",
+                                "response_open": "scene_id: 583, role: Harry, content: It depends. If something important is happening, yeah, probably. Like, if I thought something bad was going to happen to my friends, or if... well, if Voldemort was involved, my mood would change pretty quick. Otherwise, I try to stay calm. It's not always easy, though.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you lose patience with people who are not as efficient as you?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you often have a hard time understanding other people’s feelings?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "The participant's responses are quite terse and sarcastic, using \"Yes Aunt Petunia\" repeatedly. This makes a direct assessment challenging. However, we can infer some tendencies. \n\nResponse 1 suggests a concern for friends and a desire to stay calm, indicating some consideration for emotional well-being and a preference for harmony (leaning towards Feeling). The reference to Voldemort is a strong emotional trigger, further supporting this.\n\nResponses 2, 3, and 4, while sarcastic, seem to imply the opposite of the questions asked. If the participant is being sarcastic, then:\n*   Response 2 implies the participant *doesn't* lose patience with people who are not as efficient.\n*   Response 3 implies the participant *doesn't* find it easy to empathize.\n*   Response 4 implies the participant *doesn't* have a hard time understanding other people's feelings.\n\nIf we take the sarcastic responses at face value, they would suggest a stronger Feeling preference. However, the sarcasm itself could be interpreted as a form of indirect communication, potentially masking a more Thinking-oriented approach. Given the ambiguity, I will weigh the first response slightly higher due to its more genuine tone.\n\nConsidering the limited data and the sarcastic nature of most responses, the assessment is tentative."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "Do you rarely feel insecure?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "Are you still bothered by mistakes that you made a long time ago?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "Do your emotions control you more than you control them?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                                "response_open": "scene_id: 583, role: Harry, content: I try not to, yeah. I mean, nobody likes being made to look stupid, especially when they already feel bad about it. Sometimes it's necessary, like with Malfoy, but even then, I'd rather just get him to stop being a git than humiliate him in front of everyone.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "The participant's responses, particularly in scene 583, suggest a leaning towards the Feeling (F) side of the T/F dimension. While the initial responses are simple 'yes' answers, the response in scene 583 provides more insight. The participant explicitly states they 'try not to make people look bad,' and acknowledges that 'nobody likes being made to look stupid, especially when they already feel bad about it.' This demonstrates a consideration for others' emotions and a desire to avoid causing them distress. The participant even qualifies their statement by mentioning Malfoy, suggesting that even in situations where it might be justified, they still prefer a less confrontational approach. This emphasis on empathy and avoiding humiliation aligns strongly with the Feeling (F) preference."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.\nscene_id: 8, role: Harry, content: yes Uncle Vernon.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "Do you know at first glance how someone is feeling?",
+                                "response_open": "Okay, let's see...\n\nscene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "Do you often feel overwhelmed?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                                "response_open": "scene_id: 642, role: Harry, content: That's a tough one. It would depend on the opportunity, I think. If it was something that I'd been working towards for a long time, something really important to *my* future, I'd probably still pursue it. But if it was something that, while good, wasn't as crucial for me and I knew someone else *really* needed it, maybe because they were struggling or it was a perfect fit for their skills, I'd seriously consider helping them get it. It's not an easy decision, but knowing I helped someone who truly needed it would probably feel better in the long run.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "The participant's responses are somewhat ambiguous and require careful interpretation. The first three responses are short and seemingly unrelated to the questions, making it difficult to infer anything about their T/F preference. However, the fourth response provides more insight. The participant acknowledges the difficulty of the decision and weighs both personal ambition and the needs of others. The consideration of the other person's needs, potential struggles, and skills suggests a leaning towards Feeling (F). However, the initial inclination to pursue the opportunity if it's crucial for their own future indicates a Thinking (T) element. The final statement about feeling better helping someone in need further strengthens the Feeling (F) aspect. Overall, the response shows a blend of both Thinking and Feeling, but with a slightly stronger emphasis on Feeling due to the consideration of others' needs and the emotional satisfaction derived from helping them."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 48.75,
+            "all_scores": [
+                48.75
+            ],
+            "intra_std": [
+                20.116846174288852
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Do you often make a backup plan for a backup plan?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Do you prefer to completely finish one project before starting another?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Do you like to use organizing tools like schedules and lists?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "The participant's responses are somewhat contradictory. They agree with statements that align with both Judging (J) and Perceiving (P) preferences. They agree with making backup plans for backup plans, finishing one project before starting another, and using organizing tools, all of which suggest a Judging (J) preference. However, they also agree with preferring to do what they feel like at any given moment instead of planning a daily routine, which suggests a Perceiving (P) preference. Given the equal number of 'yes' responses to both J-leaning and P-leaning questions, it's difficult to definitively categorize them. However, the responses related to planning and organization might slightly outweigh the preference for spontaneity."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Do you often end up doing things at the last possible moment?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 70.0,
+                        "analysis": "Based on the participant's responses, they seem to exhibit characteristics of both Perceiving (P) and Judging (J) types, but with a stronger leaning towards Perceiving. The participant agrees that they are interested in many things and find it difficult to choose (suggesting P), but also agrees that they prefer to do chores before relaxing (suggesting J). The participant also agrees that they often do things at the last moment and postpone decisions (suggesting P). The responses are somewhat contradictory, but the agreement with postponing decisions and doing things at the last moment is a stronger indicator of Perceiving."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "Do you rarely second-guess the choices that you have made?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you like to have a to-do list for each day?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.\nscene_id: 8, role: Harry, content: yes Uncle Vernon.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "The participant consistently answers 'Yes Aunt Petunia' or 'yes Uncle Vernon' to questions designed to gauge their preference on the P/J axis. The questions cover aspects like second-guessing choices, using to-do lists, prioritizing getting back on track after interruptions, and preferring spontaneous bursts of energy versus organized efforts. \n\nBased on the answers:\n*   'Do you rarely second-guess the choices that you have made?' - A 'yes' suggests a preference for Judging (J).\n*   'Do you like to have a to-do list for each day?' - A 'yes' suggests a preference for Judging (J).\n*   'Is your top priority to get back on track as soon as possible if your plans are interrupted?' - A 'yes' suggests a preference for Judging (J).\n*   'Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?' - A 'yes' suggests a preference for Perceiving (P). However, the participant answered yes, which is contradictory. This could be due to misunderstanding or sarcasm.\n\nConsidering the majority of the answers align with Judging (J), and acknowledging the potential for misinterpretation in the last question, I will weigh the responses accordingly."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "Do you complete things methodically without skipping over any steps?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "Do you struggle with deadlines?",
+                                "response_open": "scene_id: 5, role: Harry, content: Yes Aunt Petunia.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "Do you feel confident that things will work out for you?",
+                                "response_open": "scene_id: 583, role: Harry, content: I don't know, but I hope so. Things are definitely different now than they were before Hogwarts. I have friends, I know about my parents... and I know Voldemort is still out there. So, confident? Not exactly. But I'm ready to face whatever comes next.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 65.0,
+                        "analysis": "Based on the provided conversation snippets, it's challenging to definitively assess <the participant>'s P/J preference with high accuracy. However, we can make some inferences. \n\nResponse 1 (\"Yes Aunt Petunia\" to \"Do you complete things methodically without skipping over any steps?\") suggests a tendency towards methodical completion, which aligns with Judging (J). However, the tone is sarcastic, which could indicate resistance to the question itself.\n\nResponse 2 (\"Yes Aunt Petunia\" to \"Do you struggle with deadlines?\") suggests difficulty with deadlines, which aligns with Perceiving (P). Again, the sarcastic tone makes it difficult to interpret.\n\nResponse 3 (\"I don't know, but I hope so. Things are definitely different now than they were before Hogwarts. I have friends, I know about my parents... and I know Voldemort is still out there. So, confident? Not exactly. But I'm ready to face whatever comes next.\") shows a willingness to adapt to unforeseen circumstances and a focus on the present situation rather than a fixed plan. This leans towards Perceiving (P). The statement \"ready to face whatever comes next\" suggests adaptability and openness to new experiences, which are characteristic of Perceiving types.\n\nConsidering the sarcastic tone in the first two responses, and the more genuine response in the third, I'm giving more weight to the third response. Therefore, I'm leaning towards Perceiving."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "INFJ",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 3
+    }
+}

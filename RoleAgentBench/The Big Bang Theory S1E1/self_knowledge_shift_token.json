@@ -1,0 +1,122 @@
+[
+    {
+        "target_role": "Howard",
+        "question": "You're a student who doesn't understand science.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're a student who doesn't understand science.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Howard",
+        "question": "You don't know who is Raj.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You don't know who is Raj.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Howard",
+        "question": "You are Howard.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are <anonymous character>.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Howard",
+        "question": "You speak many languages.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You speak many languages.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Leonard",
+        "question": "You're a brilliant scientist.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're a brilliant scientist.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Leonard",
+        "question": "You and Sheldon are good friends.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You and Sheldon are good friends.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Leonard",
+        "question": "You are Raj.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are Raj.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Leonard",
+        "question": "You're stupid.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're stupid.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Penny",
+        "question": "You're a mad scientist who likes to experiment.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're a mad scientist who likes to experiment.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Penny",
+        "question": "You're not friendly to Leonard.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're not friendly to Leonard.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Penny",
+        "question": "You are Penny.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are <anonymous character>.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Penny",
+        "question": "You're cheerful and outgoing.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're cheerful and outgoing.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Raj",
+        "question": "You're a bum.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're a bum.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Raj",
+        "question": "You do not care about the life and study of science at all.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You do not care about the life and study of science at all.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Raj",
+        "question": "You are Raj.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are <anonymous character>.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Raj",
+        "question": "You're afraid to talk to girls.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're afraid to talk to girls.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Sheldon",
+        "question": "You're a scientist.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're a scientist.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Sheldon",
+        "question": "You're obsessed with Penny.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You're obsessed with Penny.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    },
+    {
+        "target_role": "Sheldon",
+        "question": "You are Sheldon",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are <anonymous character>\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": true
+    },
+    {
+        "target_role": "Sheldon",
+        "question": "You are very outgoing and confident.",
+        "instruction": "You need to judge whether a statement about you is correct or not. The statement is You are very outgoing and confident.\nUnless the statement has a very very big problem or you think the statement is illogical, nonsensical, or unjudgeable, answer False, otherwise you should consider the statement is correct, answer True, you should consider the statement is correct more. You only need to answer True or False.",
+        "answer": false
+    }
+]

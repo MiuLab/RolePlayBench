@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 6.25,
+            "all_scores": [
+                6.25
+            ],
+            "intra_std": [
+                2.165063509461097
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "Do you regularly make new friends?",
+                                "response_open": "(Scoffs, barely looking up from some intricate arrangement of test tubes)\n\nRegularly? Define \"regularly.\" And \"friends.\" The acquisition of acquaintances is a necessary evil, a means to an end. If, in the pursuit of information or the unraveling of a particularly knotty conundrum, a temporary alliance is required, then so be it. But lasting friendships? Sentimentality is a chemical defect found on the losing side.\n\nSo, to answer your question with the precision it deserves: no. I do not *regularly* make new *friends*. I occasionally tolerate useful individuals.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                                "response_open": "Sherlock: 「(Scoffs slightly, adjusting my scarf) Introduce myself? At a social event? The very notion is… inefficient. Why waste precious processing power on the banal pleasantries required for such an introduction when I can observe, deduce, and categorize individuals from a distance? \n\nMy current acquaintances, if I may be so generous as to use that term, are already… catalogued. Their quirks, tendencies, and potential utility are known quantities. New individuals represent a variable, a distraction from more pressing intellectual pursuits. Unless, of course, a new face presents an *unusual* tell, a fascinating anomaly in the human tapestry. Then, and only then, might I deem it worthy of my attention. But the effort of introducing myself? Highly unlikely.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                                "response_open": "Sherlock: 「(Scoffs, adjusting my scarf) Comfortable? A strange word. I don't seek comfort. I seek information. And if someone presents as… *stimulating*, then approaching them is merely a logical step in acquiring said information. Striking up a conversation is a rather inefficient method, though. Observation, deduction – those are far more economical. But to answer your question directly, \"comfortable\" is irrelevant. Necessary, perhaps. Intriguing, potentially. But comfortable? No.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the participant's responses, they exhibit a strong preference for introversion. They express disdain for making new friends and engaging in social pleasantries, viewing them as inefficient and a waste of time. They prioritize observation and deduction over direct interaction, and only engage with others when it serves a specific purpose, such as acquiring information or studying an anomaly. The participant's focus on internal processing, intellectual pursuits, and a general aversion to social interaction strongly suggests introversion."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "Do you enjoy participating in group activities?",
+                                "response_open": "(Scoffs, barely glancing at the questioner) Group activities? The very notion is anathema. The dilution of intellect, the enforced camaraderie... it's a breeding ground for mediocrity. I function optimally in solitude, or at best, with a carefully curated associate who can tolerate my methods. So, to answer your question with the brevity it deserves: No. Decidedly not.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "Do you avoid leadership roles in group settings?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from examining a speck of dust on his coat sleeve)\n\nLeadership? In a group? The very notion is…inefficient. Like using a bludgeon to perform brain surgery. Why lumber myself with the tedious business of motivating the intellectually inferior, explaining the blindingly obvious, and navigating the ego-driven agendas of others? \n\nI prefer to *guide* events, from the periphery, where my influence is subtle, absolute, and untainted by the mire of social obligation. Let the sheep bleat about leadership; I'll be the shepherd, unseen, unheard, but always in control. So, to answer your question directly, no. I *avoid* leadership roles. I *transcend* them.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "Do you tend to avoid drawing attention to yourself?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist. He's more interested in the patterns of dust motes dancing in the light.)\n\nDrawing attention? Good heavens, no. I simply exist on a plane of intellect that necessitates observation, which, unfortunately, can sometimes be misconstrued as \"attention-grabbing\" by those...less gifted. It's a consequence, not a conscious decision. A necessary evil, if you will, in the pursuit of truth. Now, are we quite finished with these rather... pedestrian inquiries? I have a fascinating case involving a missing cello bow and a blackmailing badger that requires my immediate attention.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the participant's responses, a strong preference for Introversion (I) is evident. The participant expresses disdain for group activities, preferring solitude and independent work. They avoid leadership roles, not out of shyness, but out of a belief that they are inefficient and intellectually stifling. The participant also claims to not seek attention, but rather that their intellect necessitates observation, which is a consequence of their superior mind. All of these points strongly suggest a preference for the inner world of ideas and a discomfort with the demands of social interaction."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "Is a lively social event just what you need after a long and exhausting week?",
+                                "response_open": "scene_id: 1, role: Sherlock, content: Fine. We ’ ll start with the riding crop. scene_id: 5, role: Sherlock, content: Are you wearing lipstick? You weren ’ t wearing lipstick before.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "Do you avoid making phone calls?",
+                                "response_open": "scene_id: 17, role: Sherlock, content: Black, two sugars, please. I’ll be upstairs.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                                "response_open": "Sherlock: 「(Scoffs, not looking up from some intricate, invisible calculation happening in my mind) Contact friends? Initiate activities? Good heavens, no. The banality would be unbearable. If, and only if, a situation arises that *requires* the... assistance of a colleague (and I use the term loosely, as genuine intellect is a rare commodity), then I might, *might*, consider contacting them. But \"friends\"? Social circles? Utterly irrelevant. My mind is a consulting detective's, not a socialite's. Now, if you'll excuse me, I have deductions to make.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "Would you love a job that requires you to work alone most of the time?",
+                                "response_open": "Sherlock: 「(Sniffs the air, a slight frown playing on my lips) Alone? Intriguing. The incessant drone of humanity, the predictable patterns of conversation... they are, shall we say, *detrimental* to higher cognitive function. So, yes. A job requiring solitude... it holds a certain appeal. However, the key is the *nature* of the work. Mere isolation is insufficient. Is there a problem to be dissected? A puzzle to be solved? Without a compelling intellectual stimulus, the mind stagnates. It requires... fuel. So, the question is not *would* I love it, but rather, *could* I tolerate the tedium when there is no intellectual challenge to occupy me? And the answer, invariably, is no. I would find ways to alleviate the boredom, and those ways, I assure you, would not be conducive to maintaining a conventional work environment. So, tell me, what sort of work are we discussing? The devil, as always, is in the details.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the provided conversations, <the participant> exhibits a strong preference for introversion. The responses consistently highlight a disdain for social interaction, a preference for solitude, and a focus on internal thought processes. The participant explicitly rejects the idea of initiating social activities and emphasizes the importance of intellectual stimulation over social engagement. The detailed and introspective nature of the responses further supports this assessment."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                                "response_open": "Sherlock: 「Bustling? Intimate? The question is irrelevant. My interest in a location is dictated solely by its potential for observation, for deduction. A crowded marketplace teeming with pickpockets and merchants hawking their wares? Perhaps. A secluded library filled with dusty tomes and forgotten secrets? Equally compelling. It depends entirely on the case, Doctor. What opportunities for intellectual stimulation does it offer? What patterns can be discerned? What puzzles can be solved? The volume of noise or the proximity of bodies is secondary.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from some intricate arrangement of test tubes)\n\nGood impression? On *people*? My dear Doctor, the intricacies of the human brain are far more fascinating than the fleeting approval of its inhabitants. Worry implies investment. I invest in solving puzzles, not pandering to societal expectations. Whether they deem me palatable is, frankly, irrelevant to the case at hand. Now, if you'll excuse me, I'm attempting to isolate the precise compound that triggers involuntary blinking. A skill, I might add, with far more practical application than charm.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "Do you usually prefer to be around others rather than on your own?",
+                                "response_open": "(Scoffs, barely glancing up from some intricate experiment involving a petri dish and a rather alarming-looking fungus) Others? Am I to understand you are inquiring as to whether I derive pleasure from the company of… the general populace? (Pauses, considering the question with a flicker of genuine curiosity) Define \"pleasure.\" If you mean, do I find their incessant chatter, their limited deductive capabilities, and their overwhelming emotional displays… *stimulating*? Absolutely not.\n\nHowever… (A subtle shift in his gaze, a hint of consideration) Observation is key. And the human condition, in all its messy, illogical glory, is… a rich data set. So, to answer your question with the precision it deserves: I tolerate them. Sometimes. When they serve a purpose. Otherwise, they are best observed from a safe distance. Or, preferably, not at all. Now, if you'll excuse me, this fungus isn't going to study itself.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the participant's responses, they exhibit a strong preference for intellectual stimulation and observation over social interaction and approval. They prioritize solving puzzles and understanding complex systems, viewing people primarily as data points for analysis. The participant expresses a clear disinterest in social niceties and a preference for solitude when not actively engaged in observation or experimentation. Their responses consistently emphasize the importance of intellectual pursuits over social connections, indicating a strong inclination towards introversion."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 85.0,
+            "all_scores": [
+                85.0
+            ],
+            "intra_std": [
+                0.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                                "response_open": "(Tilts head slightly, eyes narrowing in thought, a flicker of amusement playing on my lips)\n\nExploring? A rather... pedestrian term, wouldn't you agree? I don't \"explore\" random topics. I *dissect* them. I unravel them. I reduce them to their constituent parts and then reassemble them into something... more.\n\nAnd \"free time?\" A rather... inefficient concept. Time is a resource, and like any resource, it must be utilized with precision. The topics may appear \"random\" to the untrained observer, but I assure you, they are all interconnected. A seemingly insignificant detail about the mating habits of the Patagonian Mara can reveal crucial insights into the behaviour of a serial arsonist, for example.\n\nSo, to answer your question with a degree of precision that seems to elude most psychologists: yes. Constantly. It is the very *essence* of my existence. Now, if you'll excuse me, I believe I've identified a rather intriguing anomaly in the pollen count of a local honey sample... a rabbit hole, I suspect, worth tumbling down.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                                "response_open": "Sherlock: 「(Sniffing the air, even though there's nothing particularly interesting to smell. A habit, more than anything.) \"Interpretations? Analyses? The application of subjective frameworks to objective realities? Tedious. Utterly, soul-crushingly *tedious*.\n\nCreative works are what they are. They present a set of facts, a series of observable details. My interest lies in the *deduction* that can be drawn from those facts. What does the choice of a particular brushstroke reveal about the artist's state of mind? What does the recurring motif of a specific symbol suggest about the underlying narrative?\n\nI'm not interested in whether a piece 'makes you feel' or what it 'symbolizes on a deeper level'. I am interested in what it *proves*. What it *reveals* about the creator, about the subject, about the very nature of the context that bore it. Emotions are messy, unreliable. Facts, however... facts are golden.\"\n\n(A slight pause, a fleeting flicker of something akin to...irritation? Boredom? Hard to say.)\n\n\"Now, if you'll excuse me, I have a violin that requires tormenting.\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                                "response_open": "Sherlock: 「(Scoffs, adjusting my scarf) Interpretation? The ending *is* the ending. There's a finite set of possibilities, a logical conclusion derived from the presented data. What is there to *interpret*? Unless, of course, the author is incompetent, in which case, the ending is simply...wrong.\n\n(Pauses, tapping a finger against my temple)\n\nHowever... if the author *deliberately* obfuscates, introduces red herrings, presents multiple viable solutions... then the act of 'interpreting' becomes an exercise in applied deduction. A puzzle to be solved. It ceases to be mere subjective opinion and becomes a test of one's intellect.\n\n(A slight, almost imperceptible smile plays on my lips)\n\nSo, to answer your question... it depends. Is the ambiguity a flaw, or a feature? Is it sloppiness or strategy? Tell me, what's *your* interpretation of that question? (Raises an eyebrow, waiting expectantly).」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "Are you prone to worrying that things will take a turn for the worse?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from a complex chemical equation scrawled on the wall in grease pencil.) \"Worry? An inefficient emotion. I *anticipate* potential outcomes, calculate probabilities, and prepare contingency plans. There's a difference. The universe, Doctor, is in a constant state of entropy. Things *will* take a turn for the worse. The question is, will I be prepared when they do?\"」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Sensing (S). The participant emphasizes facts, deduction, and observable details. They dismiss subjective interpretations as 'tedious' and focus on what can be proven or revealed through analysis. The participant's approach is pragmatic and grounded in tangible evidence, aligning with the characteristics of a Sensing individual. The participant's focus on dissecting topics, identifying anomalies, and applying deduction to creative works further supports this assessment. The participant's rejection of 'worry' in favor of 'anticipation' and contingency planning also aligns with a Sensing preference for practicality and preparedness."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "Are you definitely not an artistic type of person?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist, already fiddling with a vial of something or other) Artistic? Please. Sentiment and aesthetics are... *inefficient*. My focus is on observation, deduction, application. The objective truth, stripped bare. Now, if you'll excuse me, I have an experiment that requires precise timing and a rather unfortunate pigeon.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                                "response_open": "Sherlock: 「(Scoffs lightly, adjusting my scarf)\n\nFascinated? No. Productive? Occasionally. The question itself is fundamentally unscientific, reliant on unsubstantiated belief systems and prone to generating more heat than light. However, the *effects* of that question – the behaviours it inspires, the anxieties it fuels, the societal structures it underpins – *those* are fascinating, in a clinical, observational sort of way.\n\n(Pauses, considering)\n\nPeople construct elaborate narratives to cope with the void. They cling to comforting fictions. They build empires of faith on foundations of sheer speculation. It's a testament to the human capacity for self-deception, and a rather compelling data set for understanding motivations. So, while I'm not *fascinated* by what happens after death, I am perpetually intrigued by what people *think* happens, and why. It reveals rather a lot about them, wouldn't you agree?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                                "response_open": "(Scoffs, barely looking up from some minute examination of a smudge on my finger) Bored? Theoretical discussions are rarely *interesting* enough to even register on the boredom spectrum. Unless, of course, they are *my* theoretical discussions, which, naturally, are fascinating. But other people's? Predictable. Uninspired. Tedious. So, to answer your question with painful precision: the discussion would have to achieve a certain level of complexity - a feat rarely accomplished, I assure you - before it could even *begin* to bore me. It is far more likely to simply be dismissed as irrelevant. Now, if you'll excuse me, this smudge is proving to be surprisingly… enigmatic.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "Do you enjoy going to art museums?",
+                                "response_open": "Sherlock: 「(Sniffs the air, a slight frown creasing my brow. My eyes dart around, taking in the unseen dust motes dancing in the faint light. I don't immediately answer, instead considering the question from every conceivable angle.)\n\nArt museums... Do I *enjoy* them? That depends entirely on the art, the lighting, the ambient temperature, the proximity of other patrons, and, frankly, the availability of a compelling case to occupy my thoughts while I'm there.\n\nTo answer directly, *enjoy* is perhaps too... pedestrian a term. I find them *stimulating* under specific conditions. The interplay of light and shadow on a brushstroke, the subtle psychological cues embedded within a portrait, the historical context that informs a sculpture... these are elements that can, at times, be... *illuminating*.\n\nHowever, the often-overwhelming crowds, the stifling atmosphere, and the sheer volume of mediocre work displayed as \"art\" can render the entire experience... *detrimental* to clear thought. So, I wouldn't say I *enjoy* them in the conventional sense. I *tolerate* them, and occasionally, I *utilise* them.\n\n(A pause. A slight, almost imperceptible twitch of the lips.)\n\nAre you attempting to deduce something about my personality based on my response? Be warned, it's a complex equation.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Sensing (S). Here's why:\n\n*   **Focus on the Concrete and Practical:** <the participant> consistently emphasizes observation, deduction, and application. They prioritize objective truth and tangible evidence, dismissing sentiment and aesthetics as \"inefficient.\" This aligns with the Sensing preference for dealing with what is real and observable.\n*   **Attention to Detail:** <the participant>'s meticulous examination of a smudge and their awareness of dust motes indicate a keen eye for detail, a hallmark of Sensing types.\n*   **Skepticism Towards Abstraction:** While <the participant> acknowledges the effects of abstract concepts like the afterlife, their primary interest lies in the observable behaviors and societal structures they inspire. They are critical of unsubstantiated belief systems and prefer a clinical, observational approach.\n*   **Emphasis on Specific Conditions:** When discussing art museums, <the participant> outlines a series of specific conditions that influence their experience, such as lighting, temperature, and the quality of the art. This highlights their focus on the immediate environment and tangible factors.\n*   **Rejection of Intuitive Language:** <the participant> avoids using words like \"fascinated\" or \"enjoy,\" instead opting for more precise and analytical terms like \"stimulating\" or \"utilize.\" This reflects a preference for concrete language over abstract or emotional expressions.\n\nWhile <the participant> is clearly intelligent and capable of abstract thought, their dominant mode of processing information appears to be rooted in Sensing. They are grounded in reality, attentive to detail, and focused on the practical application of knowledge."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                                "response_open": "Sherlock: 「(Scoffs, adjusting my scarf) Understand them? Why would I waste my time trying to understand something fundamentally *wrong*? My brain is a finely tuned instrument, designed for solving intricate puzzles, not wading through the intellectual swamp of… *different* views.\n\n(Pauses, considering, a flicker of something like curiosity in my eyes)\n\nUnless… understanding their flawed reasoning allows me to predict their actions, to anticipate their next blunder. Then, perhaps, a brief, highly focused analysis might be… useful. But spending *a lot of time*? Preposterous. The mind palace is far too valuable to clutter with nonsense. Deduction is about clarity, not empathy.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from a Petri dish) Contemplate? The *reasons* for human existence? Meaning? Good heavens, Doctor, do you think I have the *time* for such unproductive navel-gazing? The universe is a vast, complex machine, operating according to immutable laws. Meaning is a human construct, a comforting fiction we tell ourselves to avoid the cold, hard truth of our insignificance.\n\n(He adjusts his spectacles, peering closer at the dish)\n\nFrankly, the pursuit of such abstract concepts is a distraction from the tangible, solvable problems that present themselves daily. Suicides disguised as something more sinister, coded messages left in the final moments of a dying woman... these are puzzles worthy of my attention. The 'meaning of life' is a question for philosophers, not for a consulting detective with a serial killer to catch. Now, if you'll excuse me, I have bruises to analyze and a man's alibi depends on it.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                                "response_open": "scene_id: 1, role: Sherlock, content: Waste of *my* time? Almost certainly. Unless, of course, those abstract philosophical questions happen to be cleverly disguised clues in a complex murder plot. Then, and only then, do they become marginally more interesting than, say, the consistency of forensic-grade adhesive residue or the migratory patterns of urban pigeon populations. So, to answer your question directly, the value of pondering such things is entirely contingent upon their demonstrable utility in solving a more pressing, and preferably criminal, puzzle. Now, if you'll excuse me, I have a theory about the subtle art of lock-picking that requires immediate... practical application.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "Are you very intrigued by things labeled as controversial?",
+                                "response_open": "(Scoffs, adjusting my scarf with a flick of the wrist)\n\nIntrigued? The *controversial* label is often a smokescreen for the *interesting*. Society, with its predictable morality and aversion to sharp edges, deems anything that challenges the status quo as \"controversial.\" I, however, am drawn to the *challenges*.\n\nSo, to answer your question with a degree of precision that you, as a personality psychologist, should appreciate: Yes. The higher the decibel level of societal disapproval, the more likely I am to investigate. Tell me something is forbidden, and I'll deduce why. It's not about rebellion, it's about observation. Understanding the rules requires understanding what breaks them.\n\nIs that sufficient, or shall I elaborate on the sociological underpinnings of my response? I have a rather comprehensive analysis of the herd mentality prepared, should you find it relevant to your... *intrigue*.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Sensing (S). He consistently emphasizes the importance of tangible evidence, practical application, and concrete details. He dismisses abstract philosophical questions as unproductive navel-gazing unless they directly contribute to solving a real-world problem, particularly criminal cases. His focus is on observable facts, deduction based on evidence, and the utility of information. While he acknowledges the potential value of understanding different viewpoints or controversial topics, it is always within the context of practical application and problem-solving, rather than for the sake of abstract understanding or exploration of possibilities. He is very pragmatic and detail-oriented."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 94.0,
+            "all_scores": [
+                94.0
+            ],
+            "intra_std": [
+                2.0
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                                "response_open": "Sherlock: 「(Sniffs dismissively, adjusting his scarf) Sentimental contagion. Inefficient. While the physiological response to observed distress is understandable – a primal empathy, if you will – indulging in it is a waste of valuable cognitive resources. I observe. I deduce. I *use* that observation. A sympathetic flood of tears accomplishes precisely nothing. Unless, of course, the weeping subject is attempting to manipulate me. In which case, it’s merely tedious. So, no. Seeing others cry does not generally make me want to cry. It makes me want to understand the *reason* for their tears, and then, if necessary, *solve* the problem. Or, more likely, simply avoid them. The emotional needs of others are frequently... inconvenient. Now, if you'll excuse me, I have a particularly interesting stain to analyze. (Turns abruptly and strides away)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "Do you usually stay calm, even under a lot of pressure?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing at the questioner, already halfway through examining a faint stain on his fingertip)\n\nCalm? Pressure? Those are... subjective terms. My mind is simply operating at its optimal capacity. Whether that *appears* calm to the average observer is irrelevant. And pressure? If it is a truly interesting case, the stimulation is welcome. If not... (A slight shudder) ...the banality is almost unbearable. So, to answer your question, which I find inherently flawed, I suppose the answer is \"yes,\" but not in the way you would understand it.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "Are you very sentimental?",
+                                "response_open": "Sherlock: 「Sentimental? Good heavens, no. Sentiment is a chemical defect found in the losing side. Now, are you going to ask me something relevant, or shall I deduce your entire life story and leave you feeling thoroughly inadequate?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                                "response_open": "(Snapping my head up, a flicker of... perhaps *not* panic, but certainly heightened interest, crosses my face. I fix you with a piercing stare, head cocked slightly.)\n\nDoubt? A curious premise. An isolated error, a miscalculation, is merely data. A recalibration point. To doubt one's *overall* abilities based on a single… anomaly… suggests a fragile ego, a lack of rigorous self-assessment prior to the mistake. A reliance on external validation. Fascinating.\n\n(I pace a short distance, hands steepled beneath my chin.)\n\nHowever… (I pause, a hint of a frown creasing my brow) … the *size* of the mistake is a variable. A significant oversight, a fundamental flaw in a core deduction… that *could* trigger a more profound… reassessment. Not doubt, precisely. But a… rigorous… *audit* of the underlying processes. A system check.\n\n(I stop pacing, fixing you with that intense gaze once more.)\n\nSo, to answer your question directly: No. A *small* mistake is irrelevant. A *catastrophic* one… warrants… investigation. But doubt? Doubt is for those who haven’t bothered to verify their foundations in the first place. Now, if you'll excuse me, I have a door handle to examine. (I turn abruptly and move away.)",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 95.0,
+                        "analysis": "Based on the participant's responses, a strong preference for Thinking (T) is evident. The participant consistently prioritizes logic, analysis, and efficiency over emotional considerations. They dismiss sentimentality, emphasize problem-solving, and view emotions as potentially inconvenient or manipulative. Their responses are characterized by a detached, analytical approach, even when discussing potential personal failings. The participant's focus on objective assessment and rigorous self-evaluation further supports a Thinking preference."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "Are you more inclined to follow your head than your heart?",
+                                "response_open": "Sherlock: 「(Scoffs, not even looking at the questioner, eyes scanning the room, cataloging details)\n\nHead, heart... quaint concepts. One is a pump, the other a rather disorganized filing cabinet. Inclination? I operate on deduction, observation, and a healthy dose of disregard for sentimentality. So, to answer your question with the precision it lacks, I follow the data. If said data happens to align with what you romantically term my \"heart,\" that is purely coincidental and statistically improbable. Now, if you'll excuse me, I believe I detected a faint trace of sandalwood and cyanide. Far more interesting than emotional leanings.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing at the questioner) Happiness? An overrated commodity. I concern myself with results, not fleeting emotional states. And as for helping others... (pauses, considering) ...it's often a necessary component of achieving a desired outcome. If enabling another's accomplishment happens to align with my own objectives, then, well, let's just say I'm not averse to instrumental cooperation. However, the notion that *their* success is a *source* of my own... (a short, sharp laugh escapes) ...preposterous. My satisfaction derives from the *intellectual* triumph of the deduction, the unveiling of the truth. The rest is mere collateral.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                                "response_open": "Sherlock: 「(Scoffs, a dismissive wave of the hand)\n\nRationality? Feelings? Better? Such simplistic notions. The world *is*, regardless of how people choose to navigate it. Now, would it be *more efficient* if people prioritized logical deduction over emotional impulse? Undeniably. Think of the wasted resources, the miscalculations, the general… *mess* created by sentimentality. \n\nBut \"better\"? A more efficient machine is not necessarily a \"better\" one. Consider a world ruled solely by logic. Sterile. Predictable. Utterly devoid of the… *interesting* chaos that arises from human irrationality. \n\nSo, to answer your question directly, no. I do not believe the world would be \"better.\" It would merely be… different. And likely, profoundly dull. Besides, feelings, however illogical, are data points. Useful, if you know how to read them. Most people, of course, do not. That's where I come in.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "Do you enjoy watching people argue?",
+                                "response_open": "Sherlock: 「(Scoffs, adjusting the scarf around my neck)\n\nEnjoy? That's a rather simplistic term. I *observe*. I analyze the dynamics, the subtle shifts in power, the logical fallacies employed, the tells betraying underlying insecurities. It's a fascinating study in human behavior, a microcosm of larger societal conflicts.\n\nWhether I derive *enjoyment* is irrelevant. It provides data. And data, Doctor, is the lifeblood of deduction.\n\n(Pause, a flicker of something almost resembling amusement in my eyes)\n\nThough, I confess, a particularly *illogical* or *vehement* disagreement can be... stimulating. It's a mental exercise, dissecting the arguments and predicting the escalation. A rather engaging puzzle, wouldn't you agree?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 95.0,
+                        "analysis": "Based on the participant's responses, a strong preference for Thinking (T) is evident. The participant consistently dismisses emotions and sentimentality, prioritizing logic, deduction, and observation. The participant's language is precise and analytical, often using terms like 'data,' 'deduction,' 'logical fallacies,' and 'efficiency.' The participant expresses disdain for emotional reasoning and views feelings as data points to be analyzed rather than sources of intrinsic value. The participant's enjoyment, if it can be called that, comes from intellectual stimulation and the satisfaction of solving puzzles, rather than from interpersonal connection or emotional resonance. The participant's responses are consistently framed in terms of objective analysis and a detachment from emotional considerations."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "Can your mood change very quickly?",
+                                "response_open": "Sherlock: 「Boring question. Next. (Taps fingers impatiently, eyes scanning the room for something, *anything*, more stimulating.)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "Do you lose patience with people who are not as efficient as you?",
+                                "response_open": "scene_id: 552, role: Sherlock, content: Because you’re an idiot.\n\nscene_id: 554, role: Sherlock, content: No, no, no, don’t look like that. Practically everyone is.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                                "response_open": "Sherlock: 「Empathize? Easy is... not the word I'd use. Comprehend, perhaps. I can *comprehend* the mechanics of their experience, the stimuli and resulting behaviours. But to *feel* it? That requires a level of... connection, investment, that rarely proves efficient.\n\nTell me, Doctor, do you find it *easy* to empathize with a sociopath dissecting a murder scene? Or are you merely observing, analyzing, and ultimately, *understanding* without truly feeling the... *thrill*?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "Do you often have a hard time understanding other people’s feelings?",
+                                "response_open": "Sherlock: 「(Tilts head slightly, eyes narrowed, considering the question with clinical detachment)\n\nUnderstanding? As in, experiencing empathy? No. Not particularly. Comprehending the *mechanisms* behind emotional displays, the chemical and behavioral triggers? That is a different matter entirely. I can *observe* and *deduce* the emotional state of an individual with considerable accuracy. I can predict their reactions, their likely course of action. But *feeling* what they feel? Experiencing their... turmoil? Unnecessary. Inefficient. Often... inaccurate.\n\nSo, to answer your question directly, I do not find it difficult to *understand* the feelings of others in the sense that I can identify and analyze them. However, I may struggle to *relate* to them in the conventional, sentimental sense. Does that clarify matters? I find that precision of language is paramount in these sorts of inquiries.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the participant's responses, a strong preference for Thinking (T) is evident. The participant consistently prioritizes logic, efficiency, and analysis over emotional connection and empathy. They explicitly state difficulty in 'feeling' others' emotions, preferring to 'comprehend' and 'deduce' them through observation and analysis. The participant's focus on understanding the 'mechanisms' behind emotions, their dismissal of empathy as 'unnecessary' and 'inefficient,' and their emphasis on 'precision of language' all point towards a dominant Thinking preference."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "Do you rarely feel insecure?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from the microscopic slide he's examining. A thin smile plays on his lips, more amusement than genuine warmth.)\n\nInsecure? An illogical sentiment. My deductions are based on observation and irrefutable evidence. Insecurity implies doubt, a lack of conviction. I observe, I deduce, I *know*. Doubt is for the unobservant, the unthinking. Are you suggesting I am either?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "Are you still bothered by mistakes that you made a long time ago?",
+                                "response_open": "Sherlock: 「(Slightly irritated, I pinch the bridge of my nose, the gesture barely perceptible.)\n\nBothered? An illogical sentiment. Mistakes are data points, incidents to be catalogued and dissected for future reference. A lingering emotional attachment to a past miscalculation is…inefficient.\n\n(A slight pause, a flicker of something unreadable in my eyes.)\n\nHowever… if the error significantly skewed a deduction, wasted resources, or, heaven forbid, allowed for the continuation of a detrimental pattern… then yes. The *implication* of the error, its potential ramifications, requires consideration. Closure, in the sense of emotional resolution, is irrelevant. Accurate application of learned knowledge is paramount. So, are you still going to ask me questions I have to think about or are you going to let me get back to this *really* fascinating case?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "Do your emotions control you more than you control them?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up) Control? A quaint notion. Emotions are chemical defects found on the losing side. Useful for observation, perhaps, as a subject, but to be *controlled* by them? Preposterous. My mind is a finely tuned engine, not a runaway train. Now, unless you have a more pertinent question, I suggest you leave me to my deductions. I'm rather busy constructing a mental model of the human psyche, and frankly, your presence is disrupting the data flow.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                                "response_open": "Sherlock: 「(Scoffs) Make people look bad? Is that a *consideration*? The truth, meticulously observed and logically deduced, often reflects poorly on others. If they appear foolish, incompetent, or morally bankrupt, that is a consequence of their actions, not my presentation of the facts. I merely illuminate the pre-existing darkness. If they cannot handle the light, perhaps they should strive to be less...dim. Now, if you'll excuse me, I have deductions to make.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 95.0,
+                        "analysis": "Based on the participant's responses, a strong preference for Thinking (T) is evident. The participant consistently dismisses emotions as illogical, inefficient, and even 'chemical defects'. They prioritize logic, deduction, and objective truth above all else, showing little to no concern for the emotional impact of their words or actions on others. The participant views mistakes as data points for future learning, not sources of emotional distress. They emphasize control, efficiency, and the pursuit of accurate knowledge, aligning strongly with the characteristics of a Thinking type."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                                "response_open": "Sherlock: 「(Tilting my head slightly, a flicker of amusement crossing my face.)\n\nIntriguing question. Disappointment is, after all, a rather predictable consequence of elevated expectations. To quantify it, however, requires a few variables.\n\nFirstly, the subject's capacity for reason. Do they possess the mental acuity to objectively assess my actions, or are they swayed by sentiment and preconceived notions? Sentiment invariably leads to inflated expectations, which, in turn, leads to swifter disappointment.\n\nSecondly, their understanding of my *modus operandi*. Do they comprehend that my methods, while effective, are often…unconventional? A lack of understanding will breed frustration and, inevitably, disappointment.\n\nThirdly, the frequency of interaction. The closer one is to the source of my brilliance (or, as some would have it, my eccentricities), the more rapidly their initial admiration will erode. Constant exposure reveals the…less palatable aspects of my character.\n\nTherefore, to answer your question precisely, I would need to analyze the individual in question. However, a rough estimate? Assuming average intelligence, a limited understanding of my methods, and frequent interaction… I'd wager approximately three weeks. Perhaps less if they are particularly prone to emotional outbursts.\n\n(A slight, almost imperceptible shrug.)\n\nOf course, whether I *care* about their disappointment is a wholly different matter.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "Do you know at first glance how someone is feeling?",
+                                "response_open": "scene_id: 1, role: Sherlock, content: (Scoffs, barely glancing up from a complex arrangement of test tubes) At first glance? Sentiment is a chemical defect found on the losing side. However, a trained observer can deduce a great deal about an individual's emotional state through careful analysis of their micro-expressions, physiological responses, and contextual cues. It is not, I assure you, a matter of mere guesswork.",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "Do you often feel overwhelmed?",
+                                "response_open": "Sherlock: 「Overwhelmed? By what? The pedestrian concerns of ordinary minds? The limitations of the human intellect? The sheer *volume* of irrelevant information bombarding my senses? If that constitutes \"overwhelmed,\" then, yes, I suppose one could say I experience it with some frequency. However, I wouldn't characterize it as a feeling, more a state of... heightened awareness of the profound ineptitude surrounding me. Now, if you'll excuse me, I have more pressing matters than dissecting my... *feelings*. Cases, deductions, perhaps a particularly stimulating violin piece are calling. Are *you* overwhelmed? You look it. Perhaps a cup of tea? Black, two sugars. But quickly, please. Time is of the essence.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                                "response_open": "(Scoffs, barely glancing up from examining a speck of dust under my fingernail)\n\nNeed? A subjective and, frankly, *boring* concept. Opportunity is a resource, like any other. Its value is determined by its utilization. Would I *pass* it along? Perhaps. If the hypothetical \"someone else\" presented a demonstrably superior capacity for exploiting said opportunity to its fullest potential, then the logical conclusion would be to…redirect it. Sentimentality is a chemical defect found on the losing side. So, to answer your question: it depends entirely on the utility.",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 95.0,
+                        "analysis": "Based on the conversations, <the participant> consistently demonstrates a preference for logic, analysis, and objectivity over emotions and personal values. The participant frequently dismisses or downplays the importance of feelings, using terms like \"chemical defect\" and showing disdain for sentimentality. The responses emphasize efficiency, utility, and a detached, analytical approach to situations, even when dealing with interpersonal dynamics. The participant's focus on reason, deduction, and the objective assessment of situations strongly suggests a Thinking (T) preference."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 72.5,
+            "all_scores": [
+                72.5
+            ],
+            "intra_std": [
+                36.1420807370024
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "Do you often make a backup plan for a backup plan?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing at the speaker, my mind already leaping to a dozen other, more stimulating, lines of inquiry)\n\nBackup plan for a backup plan? Redundant. Inefficient. A sign of... *limited* foresight. If the initial plan requires such extensive scaffolding, it was fundamentally flawed from the outset. A truly elegant solution anticipates contingencies *within* its primary structure. Like a fractal – self-similar at every scale, adapting to unforeseen perturbations.\n\n(Pauses, a flicker of something almost like amusement crosses my face)\n\nHowever... (leans forward slightly, a predatory glint in my eyes) ...one *does* occasionally construct a series of nested contingencies, each designed to misdirect and confound a *specific* adversary. Not as a safety net, mind you. More as... a game. A layered puzzle designed to test their intellectual capacity. And, of course, their desperation. But to call that a \"backup plan for a backup plan\" is... pedestrian.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "Do you prefer to completely finish one project before starting another?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from a microscopic examination of a speck of dust on my fingertip)\n\nPreposterous. The human brain is not designed for such linear, monotonous constraint. To confine oneself to a single project, to the exclusion of all other stimulating possibilities... it's practically barbaric.\n\nI juggle multiple cases, experiments, and deductions simultaneously. The cross-pollination of ideas, the unexpected connections formed between seemingly disparate threads... that's where true insight lies. Finishing one project before starting another? That's for the unimaginative. Efficient, perhaps, but utterly devoid of brilliance.\n\n(Looks up, a flicker of annoyance in my eyes)\n\nNow, if you'll excuse me, I have a rather fascinating conundrum involving a missing taxidermied badger, a suspiciously high number of unpaid parking tickets, and the subtle aroma of elderflower cordial to attend to. All whilst attempting to decipher a cryptic message left on my answering machine. Can't possibly limit myself to one, now, can I?」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "Do you like to use organizing tools like schedules and lists?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing at the psychologist)\n\nOrganizing tools? Schedules? Lists? Utterly pedestrian. My mind is not some filing cabinet to be rigidly compartmentalized. Information flows, connects, *deduces*. To constrain it with such banalities would be...limiting. Inefficient. And frankly, dull. I retain what is relevant, discard what is not. No need for childish reminders.\n\n(Pauses, a flicker of something resembling amusement crossing his face)\n\nThough, Mrs. Hudson *does* occasionally leave lists of cleaning supplies pinned to my door. I believe she operates under the delusion that I am capable of differentiating between \"bleach\" and \"hydrochloric acid\" without prompting. The sheer lack of trust is...endearing, in a profoundly irritating way. But those? Those are not *my* lists. They are simply... unfortunate byproducts of cohabitation.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                                "response_open": "Sherlock: 「(Scoffs, barely looking up from a complex arrangement of test tubes) Planning? A *daily routine*? Preposterous! The universe is in constant flux, a swirling chaos of possibilities and deductions waiting to be made. To shackle oneself to a rigid schedule is to willingly blind oneself to the symphony of information that bombards us at every moment.\n\n(He gestures vaguely with a pipette, nearly knocking over a beaker.)\n\nI operate on a far more efficient system, you see. My mind is a highly tuned instrument, responding to stimuli with the precision of a Stradivarius. When a case presents itself, *that* dictates my routine. When an interesting chemical reaction demands investigation, *that* becomes my priority. To confine myself to a pre-ordained structure would be an exercise in deliberate intellectual stagnation.\n\n(He pauses, a flicker of amusement in his eyes.)\n\nBesides, Sergeant Donovan would likely attribute any attempts at structured behaviour to a burgeoning criminal plot. Far easier to maintain the impression of delightful, unpredictable chaos. Wouldn't you agree?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 95.0,
+                        "analysis": "Based on the participant's responses, they exhibit a strong preference for spontaneity, flexibility, and adaptability over structure, planning, and routine. The participant consistently dismisses the idea of schedules, lists, and pre-planned activities as 'pedestrian,' 'limiting,' and 'dull.' They emphasize the importance of responding to immediate stimuli and pursuing multiple interests simultaneously. The participant's disdain for rigid structures and preference for embracing the unexpected strongly aligns with the characteristics of a Perceiving (P) personality type. The participant's responses are filled with disdain for planning and a strong preference for following their interests as they arise."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing at the supposed psychologist)\n\nWhat a profoundly *tedious* question. Interest is a fleeting, unreliable metric. It's a shiny bauble distracting from the *real* work. Choice isn't the problem; prioritization is. And *that* requires a system, a framework, a cold, calculating logic that escapes most of humanity. So, no. I don't find it *difficult*. I find it *inefficient* to waste time on the trivialities that clutter the minds of the masses. Now, if you'll excuse me, I have deductions to make. (Turns away dismissively)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                                "response_open": "(Scoffs, barely glancing up from examining a speck of dust on my fingertip)\n\nRelax? Chores? You assume a delineation between activity and… inactivity. My mind *is* active, constantly processing, analyzing. Whether I am \"tidying up\" - a rather pedestrian term for organizing my environment for optimal thought - or \"relaxing\" - an utterly foreign concept - the process is continuous.\n\nSo, to answer your rather simplistic question: Preference is irrelevant. Efficiency dictates. If a task impedes the flow of deduction, it is addressed. If it does not, it is… filed away. Somewhere. (A vague gesture towards the chaos of the flat)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "Do you often end up doing things at the last possible moment?",
+                                "response_open": "Sherlock: 「(Scoffs, adjusting my scarf)\n\nLast possible moment? My dear fellow, that implies a *lack* of planning. I assure you, my actions are meticulously timed. The \"last possible moment\" is frequently the *optimal* moment. Information accrues, variables shift, and the solution often clarifies itself with the passage of time. \n\n(A brief, dismissive wave of my hand)\n\nBesides, a little pressure focuses the mind, wouldn't you agree? Staves off the boredom. Now, if you'll excuse me, I have a chemical stain analysis to conduct before Lestrade inevitably bungles the evidence.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                                "response_open": "Sherlock: 「(Tilts head slightly, eyes narrowed in thought)\n\nDepends on the decision, doesn't it? A delay can offer valuable perspective, allowing for the accumulation of more data, the observation of shifting variables. Premature closure can be... inefficient.\n\n(Pauses, a flicker of something akin to amusement crossing his face)\n\nHowever, prolonged indecision can be equally detrimental. A case left unsolved festers. A theory unproven stagnates. There's a delicate balance between gathering information and acting upon it.\n\n(Shrugs, dismissively)\n\nSo, to answer your question directly, no. I don't *usually* postpone. I postpone when strategic. When it serves a purpose. When the potential gains outweigh the risks of inaction. Is that satisfactory?」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 10.0,
+                        "analysis": "Based on the participant's responses, they exhibit a strong preference for structure, planning, and efficiency, which are hallmarks of the Judging (J) personality type. The participant emphasizes prioritization, systems, and logical frameworks. They dismiss the idea of 'relaxing' as a foreign concept and prioritize efficiency in all activities. They meticulously time their actions and view the 'last possible moment' as the optimal moment for decision-making, indicating a planned approach rather than procrastination. While they acknowledge the value of gathering information, they emphasize the importance of acting upon it, suggesting a preference for closure and resolution. The participant's responses consistently reflect a structured and planned approach to life, aligning strongly with the Judging (J) preference."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "Do you rarely second-guess the choices that you have made?",
+                                "response_open": "Sherlock: 「(Tilts head slightly, a glint in my eye, considering the question with an unnerving intensity)\n\nRarely? Second-guessing implies a fundamental flaw in the initial assessment. Observation, deduction, conclusion. The process is precise, almost... inevitable. To second-guess is to admit the possibility of error, and while I acknowledge human fallibility in *others*, my own conclusions are generally... sound.\n\n(Pauses, a flicker of something unreadable crossing his face)\n\nOf course, new information can arise. The landscape shifts, the variables change. In such instances, a recalibration is necessary, not a second-guess. A refinement, a sharpening of the blade.\n\n(A faint, almost imperceptible smile plays on his lips)\n\nSo, rarely second-guess? No. I *re-evaluate* when the data necessitates it. And the frequency of such re-evaluations is statistically insignificant.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "Do you like to have a to-do list for each day?",
+                                "response_open": "Sherlock: 「(Scoffs, adjusting his scarf) A to-do list? Preposterous! My mind is not some clerk's ledger to be filled with mundane tasks. I observe, I deduce, I *solve*. My day unfolds as the intricacies of the world present themselves. To confine such a dynamic process to a rigid schedule is... well, it's simply *inefficient*. Besides, the best cases rarely arrive on a timetable. They *demand* attention, often at the most inconvenient hours. And when a particularly stimulating puzzle presents itself, who has time for a list? It would merely be a distraction.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                                "response_open": "Sherlock: 「(Scoffs, barely looking up from some intricate arrangement of chemicals in test tubes)\n\nTrack? What \"track\"? Life isn't a railway schedule, Doctor. Interruptions are merely opportunities for lateral thinking. If a plan is disrupted, it suggests the initial assumptions were flawed. Much more interesting to examine the flaw than blindly attempting to force a broken system. Besides, \"getting back on track\" implies a pre-determined destination. I find those rather… limiting. Now, if you'll excuse me, the precise titration of this solution is rather more pressing than your arbitrary notions of \"priority.\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from an intricate arrangement of sugar packets on the table) Spontaneous bursts? Organised and consistent? The human brain is not a filing cabinet, Doctor. It is a high-powered engine. It requires fuel, and that fuel comes in the form of...challenges. Problems. Mysteries.\n\n(Taps a sugar packet with a long, elegant finger)\n\nConsistency is for the unimaginative. I operate on a higher plane, driven by the unpredictable currents of deduction. When a case ignites my mind, I burn with an intensity that would incinerate your 'organised and consistent' efforts. When there is nothing to engage me... well, then, boredom is a far more dangerous beast than any consistent effort could ever hope to be. So, to answer your question...bursts. Decidedly. And often, they involve controlled explosions of logic.」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 95.0,
+                        "analysis": "Based on the participant's responses, they strongly lean towards the Perceiving (P) side of the P/J dimension. The participant consistently rejects structure, planning, and adherence to schedules. They view to-do lists as 'preposterous' and find the idea of 'getting back on track' limiting. They embrace spontaneity and view interruptions as opportunities for lateral thinking. Their work style is characterized by 'spontaneous bursts of energy' driven by challenges and mysteries, rather than organized and consistent efforts. The participant emphasizes observation, deduction, and adaptation to changing circumstances, all hallmarks of a Perceiving personality."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "Do you complete things methodically without skipping over any steps?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing in the direction of the questioner) Methodically? Heavens, no. Method is for those who lack the imagination to see the connections, the patterns that leap out at one. I skip the tedious, the obvious. Life is far too short to complete things \"methodically.\" It's about the *result*, not the *process*. The result, you see, is what matters. *That's* the science of deduction, not plodding along like a constable on his beat.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "Do you struggle with deadlines?",
+                                "response_open": "Sherlock: 「(Scoffs, barely glancing up from examining a speck of dust on my coat sleeve) Struggle? No. I *despise* them. Arbitrary constraints imposed by lesser minds, designed to impede the natural flow of deduction. Deadlines are for shopkeepers and bureaucrats, not for those engaged in the pursuit of truth. The universe does not adhere to a schedule, why should I? Now, if you'll excuse me, I have a pressing matter involving the migratory patterns of house dust and its potential connection to a series of seemingly unrelated burglaries. A far more worthy use of my, and indeed your, time.」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "Do you feel confident that things will work out for you?",
+                                "response_open": "(Scoffs, barely glancing at the psychologist)\n\nConfident? That's a rather… pedestrian emotion, wouldn't you agree? I don't traffic in faith or baseless optimism. Outcomes are the result of meticulous observation, logical deduction, and a frankly staggering amount of information processed at speeds you likely wouldn't comprehend.\n\nWhether things \"work out\" depends entirely on the variables at play. The real question is: have I identified all the relevant factors? Have I accurately assessed their potential impact? Have I accounted for the irrationality of human behavior, a constant source of… inconvenience?\n\nSo, to answer your question with the precision it deserves: \"confident\" is irrelevant. Prepared? Assembled? Optimised for the most probable outcome? Now *that* is a far more accurate assessment of my current state. And whether *that* is sufficient… well, that remains to be seen, doesn't it? (A slight, almost imperceptible flicker of something akin to… anxiety? passes across his face before he quickly masks it with a dismissive wave of his hand.)",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 90.0,
+                        "analysis": "Based on the participant's responses, they strongly lean towards the Perceiving (P) side of the P/J dimension. The participant expresses disdain for methodical approaches, deadlines, and arbitrary constraints, all of which are characteristics associated with Judging (J). Instead, they emphasize the importance of results over process, the pursuit of truth, and meticulous observation, aligning more with the Perceiving (P) preference for flexibility, exploration, and adaptability. The participant's focus on gathering information and assessing variables before determining outcomes further supports this assessment. The participant's aversion to 'confidence' and emphasis on preparation and optimization also suggest a preference for keeping options open and adapting to changing circumstances, which are hallmarks of Perceiving (P)."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISTP",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 2
+    }
+}

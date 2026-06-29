@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 66.25,
+        "intra_std": 22.465250944514285,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "(scene_id: 89, role: 方唐镜, content: 那是银两发出的光芒呀，大人。)\n\n(scene_id: 91, role: 方唐镜, content: 公堂之上各为其主而已。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "方唐镜: 「（摇着扇子，轻蔑一笑）自在？哼，本状师行走江湖，靠的是三寸不烂之舌和过人的机敏，可不是什么“自在”。有趣的人？世上哪有什么有趣之人，不过是能为我所用之人罢了。\n\n走到他们面前？当然自在，只要有利可图，莫说是走到他们面前，就算是要我伏低做小，也不是什么难事。开始一场对话？更是我的拿手好戏！颠倒黑白、指鹿为马，那是家常便饭。\n\n关键在于，你是否能让我觉得，和你对话有价值。否则，本状师可没空陪你闲聊！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "The participant's responses suggest a calculated and strategic approach to social interaction. The first response, while cryptic, doesn't directly address the question of making new friends. The second response is irrelevant. The third response is the most telling. The participant explicitly states that '自在 (comfortable)' is not a primary concern. Instead, they emphasize utility and personal gain in social interactions. They view people as tools ('能为我所用之人') and prioritize conversations based on their perceived value. This calculated approach, while not necessarily indicative of introversion, leans away from the spontaneous and energy-giving nature of extraversion. The participant seems to engage in social situations with a specific purpose rather than for the pure enjoyment of connection. This suggests a possible preference for controlled and meaningful interactions, which can be associated with introverted tendencies, although the focus on manipulation and utility is not a typical introverted trait."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "(scene_id: 89, 面对包龙星，摇着扇子，脸上带着一丝嘲讽的笑容)\n\n哎呦喂，包大人，真是好大的官威啊！不过，银两的光芒，果然刺眼得很啊！莫非包大人也喜欢热闹，想一起分一杯羹？团体活动嘛，要看和谁一起咯，和包大人这种“清官”一起，恐怕只有喝西北风的份儿咯！哈哈哈！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "（scene_id: 3） 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "方唐镜: 「（摇着扇子，轻蔑一笑）引起注意？当然要引起注意！不然我方唐镜如何在这广东府立足？只是，这“引起”的方式嘛，可是大有讲究。明枪易躲，暗箭难防，要做到谈笑间樯橹灰飞烟灭，才是真本事。所以，我方唐镜行事，看似荒唐，实则步步为营，谋定而后动。要让人觉得我只是个滑稽可笑的“荒唐镜”，才能在关键时刻，出其不意，攻其不备，懂吗？ （用扇子点了点空气，仿佛在教训一个愚蠢的学生）」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversations, <the participant> exhibits strong extraverted tendencies. In the first response, <the participant> directly engages with the question about group activities, albeit sarcastically. The response is verbose and aimed at creating a social dynamic (mocking Bao Longxing). The second response, while short, is confrontational and attention-seeking. The third response explicitly states the desire to attract attention, albeit strategically. The participant's focus is on external perception and manipulating social situations, which aligns with extraverted behavior. The participant's responses are also quite expressive and dramatic, further suggesting an extraverted personality."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "方唐镜: 「(Scene ID 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。\n\n(Scene ID 5) 区区一个九品芝麻官，值得我方唐镜去侮辱吗？\n\n(Scene ID 7) 这个是我的状词，我代表林员外控告黄老秋的老婆，在林员外去她家收租的时候，垂涎林员外的美色，所以意图强奸。\n\n(Scene ID 13) 不才方唐镜，乃前科举人，依律是不需要跪的。\n\n(Scene ID 17) 多谢，多谢……听闻大人令母交游广州，无论华洋黑白，一律照杀。大人逢人叫干爹的工夫，在下早就想请教了。\n\n(Scene ID 21) 那大人又是那双眼睛见到在下，在下雪的时候送屎给人家？\n\n(Scene ID 23) 那在下也只是形容大人令母为人友善而已啦。\n\n(Scene ID 25) 不过黄老秋的妻子意图强奸林员外却证据确凿，请大人将她定罪。\n\n(Scene ID 29) 脸色也很好呀。\n\n(Scene ID 31) 你的是不是朱砂掌？让我看看。啊……\n\n(Scene ID 33) 大人刚才说，抓手就是强奸，我现在不是在强奸大人吗？啊……啊……哈哈……坐一边去看我表演吧。其实是林员外因为黄氏夫妇不肯交租，想回收房子」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "方唐镜: 「（摇着扇子，轻蔑地一笑）\n\n避免打电话？阁下莫不是在说笑？我方唐镜是什么人？广东第一状师，伶牙俐齿，辩才无碍！电话也好，上公堂也罢，只要能为我的当事人争取利益，莫说打电话，就算是面对面，我又有何惧哉？\n\n（语气一转，带着些许戏谑）\n\n不过嘛，若是有人想用电话来套我的话，或者想用言语来占我的便宜，那可就打错了算盘。我方唐镜可不是那么容易对付的。毕竟，这世道，没点儿心眼，可是要吃亏的！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "scene_id: 3, role: 方唐镜, content: 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "方唐镜: 「(摇着扇子，轻蔑一笑) 独自工作？这有什么不好！正所谓“独乐乐不如众乐乐，众乐乐不如我乐乐”，我方唐镜天资聪颖，智谋过人，与那些庸碌之辈共事，岂不是浪费我的才华？\n\n(顿了顿，扇子一合，敲在手心) 再说了，独自工作，少了那些尔虞我诈，勾心斗角，岂不更清静自在？想我方唐镜，向来是“人不犯我，我不犯人，人若犯我，我必犯人”，但能少些麻烦，自然是最好。\n\n(眼珠一转，露出一丝狡黠) 而且啊，独自工作，那功劳可都是我一个人的！这等好事，求之不得呢！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversations, <the participant> exhibits strong extraverted tendencies. In the first conversation, <the participant> is acting out a scene, delivering lines with a clear performative aspect. The lines are confrontational and attention-seeking. In the second conversation, <the participant> explicitly states a comfort and confidence in verbal communication, dismissing the idea of avoiding phone calls and emphasizing their skill in debate. The third conversation is a repeat of the first. In the fourth conversation, while <the participant> expresses a preference for working alone, the reasoning is not rooted in a need for solitude or introspection, but rather in a desire to avoid conflict and claim individual credit. The participant's responses are characterized by a desire to be seen, heard, and recognized, which are all hallmarks of extraversion. The participant also seems to enjoy performing and being the center of attention."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "方唐镜: 「（scene_id 3, 语气轻佻，摇着扇子）\n\n烂鼓，烂兵，烂衙门，叫你的烂狗官出来。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "(scene_id: 89) 那是银两发出的光芒呀，大人。\n\n(scene_id: 91) 公堂之上各为其主而已。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the provided snippets of conversation, it's challenging to definitively assess the participant's E/I preference with high confidence. The responses are indirect and theatrical, making it difficult to gauge their genuine feelings about social interaction versus solitude. However, we can make some tentative observations:\n\n*   **Question 1 (Preference for lively vs. quiet places):** The response \"烂鼓，烂兵，烂衙门，叫你的烂狗官出来\" (scene_id 3) is a boisterous and confrontational statement. While it doesn't directly answer the question, the theatrical delivery and confrontational tone suggest a comfort with expressing oneself and potentially engaging in a lively, albeit negative, social interaction. The use of a fan and a \"lighthearted\" tone further suggests a performative aspect, which can be associated with extraversion.\n\n*   **Question 2 (Concern about leaving a good impression):** The responses \"那是银两发出的光芒呀，大人\" (scene_id: 89) and \"公堂之上各为其主而已\" (scene_id: 91) are both somewhat detached and strategic. The first response deflects the question with a materialistic observation, while the second suggests a pragmatic approach to social interactions. Neither response indicates a strong concern for leaving a *good* impression, but they do show an awareness of social dynamics and a willingness to engage in them, even if in a calculated manner. This could lean slightly towards extraversion, as introverts might be less concerned with the impression they make in such formal settings.\n\n*   **Question 3 (Preference for being with others vs. alone):** The response \"烂鼓，烂兵，烂衙门，叫你的烂狗官出来\" (scene_id 3) is repeated. Again, this is a confrontational and attention-seeking statement. While not a direct answer, the act of calling out and demanding attention suggests a preference for interaction, even if it's negative. This leans towards extraversion.\n\nOverall, the participant's responses are indirect and theatrical, but they consistently demonstrate a willingness to engage with others, even if in a confrontational or strategic way. There's little evidence of a preference for solitude or introspection. Therefore, I would lean towards classifying the participant as more extraverted than introverted, but with a moderate degree of uncertainty due to the nature of the responses."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 56.666666666666664,
+        "intra_std": 28.674417556808756,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "方唐镜: 「(Scene 286, 语气轻蔑，摇着扇子)\n\n大人，这次关我的事了？他刚才说，死者全死于武林高手重手之下，我们常公子根本就不会武功，又怎可证明他杀人呢？\n\n(Scene 300, 阴阳怪气，拱手)\n\n大人，虽然戚家十三口不是中毒而死的，但很有可能是戚秦氏雇佣杀手杀死的！而且那晚打更的也看见常威被人打，照我看，应该对戚秦氏用刑才对！\n\n(Scene 354, 急切，略带不满)\n\n一个一个来！应该先审戚秦氏！\n\n(Scene 363, 怒斥，指着打更的)\n\n你不要乱讲话呀！\n\n(Scene 374, 义正言辞，指着来福)\n\n王八蛋，你敢反过来陷害我？说你通奸就通奸，大人，快铡他！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "(scene_id: 89) 那要看是什么样的“创意作品”了，大人。如果是像包大人您这样，能把黑的说成白，死人说成活人，那在下倒是很有兴趣研究研究，看看这其中到底有什么门道，能让大人您如此……“创意”地断案。当然，如果只是些风花雪月，琴棋书画，那在下就敬谢不敏了。毕竟，在下更喜欢研究如何用最少的银子，达到最大的效果，这才是真金白银的“创意”啊，大人，您说是不是？ （scene_id: 91，挤眉弄眼）比如现在，如何能让包大人您放常公子一马，这可比什么诗词歌赋有趣多了。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "scene_id: 3, role: 方唐镜, content: 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the provided conversations, <the participant>'s responses are difficult to directly assess for the S/N dimension. The responses are all in character, playing a role that seems to be sarcastic, manipulative, and focused on immediate outcomes within a specific, fictional context. There's a strong emphasis on practical advantage and a cynical view of the situation. The participant's focus is on immediate, tangible results (like getting the judge to release someone) rather than abstract possibilities or future implications. This leans towards Sensing (S). However, the sarcastic and manipulative nature of the responses also suggests a certain level of abstract thinking and understanding of human behavior, which could indicate Intuition (N). Given the limited and context-dependent nature of the responses, it's challenging to make a definitive judgment. I will lean slightly towards Sensing due to the focus on immediate, practical outcomes and the cynical, grounded perspective."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "（scene_id: 3）烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "scene_id: 3, role: 方唐镜, content: 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "方唐镜: 「哈哈哈！无聊？失去兴趣？怎么会！大人您真是说笑了！我方唐镜是什么人？广东第一状师！最喜欢的就是把那些高深的理论、晦涩的律条玩弄于股掌之间！\n\n理论嘛，就像是泥巴，看怎么捏！你以为是高山仰止，不可攀登？错！在我眼里，就是可以随意揉搓，颠倒黑白的玩意！\n\n越是理论化，我越是兴奋！因为这意味着有更多的空间可以钻空子，更多的漏洞可以利用！就像是戚家十三口那案子，什么证据？什么人证？只要我把这理论一绕，黑的说成白的，死的说成活的，还不是手到擒来？\n\n所以说，大人您的问题，对我方唐镜来说，根本不存在！ 理论？那是我的玩具，我的武器，我用来玩弄世人的工具！ 越是高深，我越是喜欢！ 哈哈哈！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "(scene_id: 89) 那是银两发出的光芒呀，大人。\n(scene_id: 91) 公堂之上各为其主而已。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a strong preference for abstract thinking and manipulating theoretical concepts. In response to the question about feeling bored by highly theoretical discussions, <the participant> explicitly states the opposite, expressing excitement and enjoyment in manipulating theories to their advantage. This indicates a leaning towards Intuition (N). The other responses are less informative, but do not contradict this assessment. The response about art museums is ambiguous and doesn't provide strong evidence for either Sensing or Intuition."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "方唐镜: 「(摇着扇子，轻蔑一笑)\n\n理解？大人，这词儿用在方唐镜身上，那是抬举我了。我方唐镜是谁？广东第一状师，荒唐镜！我只需要知道，如何用我的三寸不烂之舌，把黑的说成白的，把死的说成活的。至于对方的观点？哼，那不过是我口中的玩物，任我摆布，任我嘲弄罢了！\n\n(眼神一转，阴险一笑)\n\n当然，如果对方的观点能让我得到更多的好处，让我能更好的颠倒黑白，那...我还是会勉为其难地\"理解\"一下的。毕竟，这世上哪有跟银子过不去的人呢？你说是不是，大人？啊哈哈哈...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "(scene_id: 89) 那要看是什么时候了，大人！如果是公堂之上，我思考的当然是怎样用最少的银子，达到最大的效果，让我的当事人脱罪！如果是晚上嘛...嘿嘿，书中自有颜如玉，书中自有黄金屋，我思考的当然是怎样才能更快活啦！不过，要说人类存在的原因，生命的意义… 这种虚无缥缈的东西，还是留给那些吃饱了没事干的庸才去想吧！我方唐镜，只在乎眼前的利益！ (摇着扇子，一副唯利是图的样子) ",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "方唐镜: 「(摇着扇子，轻蔑一笑) 浪费时间？阁下此言差矣！\n\n（停顿一下，故作深沉）\n\n凡事皆有利弊。思考抽象的哲学问题，于升官发财，的确毫无助益。但若能以此扰乱对手心神，使其方寸大乱，在公堂之上露出破绽，那可就大有用处了！\n\n（语气一转，恢复滑稽）\n\n再说了，就算真的一无是处，拿来消遣时光，总比对着茅厕发呆要好吧？人生苦短，及时行乐嘛！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "方唐镜: 「嘿嘿，有争议才有油水嘛！大人您是不知道，这世道，黑白颠倒才是常态。清官难断家务事，但凡事只要沾上“争议”二字，那可就大有文章可做了！\n\n（摇着扇子，挤眉弄眼）\n\n你说，清清白白一件案子，我方唐镜去掺和什么？ 没油水啊！ 争议越大，浑水才好摸鱼，才能让咱这广东第一状师，好好“发挥”一下嘛！\n\n（轻蔑一笑）\n\n再说了，争议越大，越能体现我方唐镜的价值不是？ 别人解决不了的难题，我来！ 别人不敢碰的烫手山芋，我接！这才能显得我方唐镜与众不同，鹤立鸡群嘛！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the provided conversations, <the participant> consistently demonstrates a focus on practicality, immediate gains, and manipulating situations to their advantage. They prioritize tangible benefits and view abstract concepts as useful only if they serve a practical purpose, such as confusing opponents in court. <the participant>'s responses emphasize a pragmatic, opportunistic approach, aligning more closely with Sensing (S) preferences. They are concerned with the 'what is' and how to exploit it, rather than exploring 'what could be' in a philosophical or abstract sense. The participant's focus on immediate gains, manipulation of facts, and a general dismissal of abstract thought in favor of practical application strongly suggests a preference for Sensing."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 68.0,
+        "intra_std": 31.400636936215164,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "（scene_id: 3）烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "方唐镜: 「（摇着扇子，轻蔑一笑）感性？哼，方唐镜行走江湖，靠的是精明的头脑和三寸不烂之舌！感性值几个钱？\n\n（稍微停顿，扇子轻敲手心）当然，偶尔看到那些被我玩弄于股掌之间，却还自以为是的蠢官，心里还是会有一点点...愉悦的。 算不算感性？这得看你从哪个角度看了。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "The participant's responses, particularly in the third exchange, strongly suggest a Thinking (T) preference. While the participant acknowledges a sliver of '愉悦' (pleasure) at manipulating officials, this is framed within a context of intellectual superiority and strategic prowess. The initial dismissal of '感性' (sensitivity) as worthless in favor of '精明的头脑' (sharp mind) and '三寸不烂之舌' (eloquence) is a clear indicator of prioritizing logic and reason. The final rhetorical question about whether the '愉悦' constitutes sensitivity is a deflection, further reinforcing the participant's reluctance to identify with feeling-based decision-making. The repeated phrase '烂鼓，烂兵，烂衙门，叫你的烂狗官出来' in other exchanges is irrelevant to the T/F dimension."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "方唐镜: 「(摇着扇子，轻蔑一笑) 听从内心？大人，您说笑了。我方唐镜行走江湖，靠的就是这颗精明的头脑！ 内心那玩意儿，能当饭吃吗？ 能帮我从常威公子那里拿到白花花的银子吗？ 能让我把黑的说成白的，把死的说成活的，让包龙星那小子气得跳脚吗？\n\n(扇子一合，眼神锐利) 所谓“法理不外乎人情”，这人情，可不是什么善男信女的烂好心，而是权衡利弊，见风使舵的本事！ 谁的拳头硬，谁给的银子多，我就帮谁说话！ \n\n(哈哈一笑，语气轻佻)  至于内心嘛...留给那些书呆子和傻瓜蛋去琢磨吧。 我方唐镜，只要能赢，什么都行！ 怎么样，大人，您觉得我这番话，有没有道理啊？ (带着一丝挑衅的眼神看着对方)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "（scene_id: 3）烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "方唐镜: 「争论？那要看和谁争，为了什么争了！\n\n如果是和包龙星那种蠢材争，看着他被我耍得团团转，那自然是其乐无穷！看着他明明气得跳脚，却又无可奈何，只能干瞪眼，那感觉，简直比赢了一场官司还要痛快！\n\n但如果是为了没有意义的事情争，或者对方是那种蛮不讲理的蠢货，那可就浪费我的时间了。我的时间可是很宝贵的，要用来钻研律法，构思巧妙的辩词，当然，还有替我的金主们排忧解难。\n\n所以，总的来说，我喜欢看的是**有价值的争论**，尤其是那种能让我展现聪明才智，又能让对手颜面扫地的争论。 最好还能顺便赚点银子，那就更完美了！ 怎么样，大人，有没有兴趣和我辩论一番？当然，在下出场费可是很高的。 哈哈哈哈！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 95.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for Thinking (T) over Feeling (F). In the first conversation, <the participant> explicitly dismisses the importance of 'inner feelings,' prioritizing a 'sharp mind' and strategic thinking for personal gain. <the participant> emphasizes pragmatism, manipulation, and prioritizing winning above all else. The second and third conversations are irrelevant. In the fourth conversation, <the participant> enjoys arguments where <the participant> can showcase intelligence and gain an advantage, further highlighting a preference for strategic thinking and intellectual dominance over emotional considerations or harmony. <the participant>'s focus on personal gain, strategic manipulation, and intellectual superiority strongly aligns with the Thinking (T) characteristics."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "方唐镜: 「（摇着扇子，轻蔑一笑）理解别人的感受？大人，您这话问得可真新鲜！我方唐镜是广东第一状师，阅人无数，什么样的人没见过？理解他们的感受？哼，那是他们的事情，与我何干？我只负责让他们按照我的剧本走，让他们在公堂之上哭天抢地，让他们乖乖地把银子送到我手上。至于他们的感受？那值几个钱？\n\n（眼神一转，带着几分狡黠）不过，如果理解他们的感受能让我更好地掌控局面，更好地赢得官司，那我当然会“理解”一下。毕竟，知己知彼，才能百战不殆嘛！大人，您说是不是这个理？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "The participant's response to the question about understanding others' feelings strongly suggests a Thinking (T) preference. The participant explicitly states that understanding others' feelings is not inherently important, but only valuable if it serves a strategic purpose (winning cases, getting money). This instrumental view of emotions aligns with the Thinking type's focus on logic and efficiency. The participant's dismissive tone and focus on personal gain further reinforce this assessment. The participant's statement, \"I only make them follow my script...\" indicates a lack of empathy and a focus on control, which are more characteristic of a Thinking type."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "方唐镜: 「(摇着扇子，轻蔑一笑) 不安全？哈！对我方唐镜来说，这个词根本不存在！在这个世道，有银子，有脑子，有这张能说会道的嘴，什么风险我没见过？什么场面我hold不住？不安全，那是留给那些没本事、没靠山、没胆量的庸才说的！我方唐镜，只享受这翻云覆雨的快感！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "（scene_id: 3）烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "（scene_id: 3）烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "The provided conversations are limited and somewhat unhelpful in directly assessing the Thinking vs. Feeling dimension. The participant's responses are highly theatrical and lack specific details about their decision-making processes or values. However, we can infer some tendencies based on the available information.      Response 1 suggests a strong sense of self-confidence and a focus on personal power and control (\"有银子，有脑子，有这张能说会道的嘴\"). This could lean towards a Thinking preference, as it emphasizes competence and strategic maneuvering. The dismissal of \"不安全\" as something for the incompetent also suggests a focus on strength and efficiency, potentially at the expense of considering others' vulnerabilities. However, the theatricality and enjoyment of \"翻云覆雨的快感\" could also indicate a desire for dramatic expression and impact, which could be linked to Feeling.      Responses 2, 3, and 4 are identical and nonsensical in the context of the questions. They provide no insight into the participant's T/F preference.      Given the limited and ambiguous data, the assessment is highly speculative. The emphasis on personal power and competence in the first response is the strongest indicator, suggesting a slight leaning towards Thinking. However, the theatricality and lack of direct information about values or empathy make a definitive judgment impossible."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "方唐镜: 「当然！方唐镜我阅人无数，什么样的人没见过？ 一个眼神，一个小动作，我就能把对方的心思摸得透透的。\n\n就像包龙星那厮，看着义正言辞，其实心里打着什么算盘，我一清二楚！ 哼，还想跟我斗？ 他那点小伎俩，早就被我看穿了！\n\n（摇着扇子，得意地笑）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "(scene_id: 89, role: 方唐镜, content: 那是银两发出的光芒呀，大人。)\n\n(scene_id: 91, role: 方唐镜, content: 公堂之上各为其主而已。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a strong awareness of others' feelings and motivations. The response to the question about understanding others' feelings is particularly telling, showcasing confidence in their ability to read people and understand their intentions. The reference to 包龙星 and the assertion of being able to see through his schemes further emphasizes this focus on understanding others' inner states. The line \"公堂之上各为其主而已\" suggests a pragmatic approach, but still within the context of understanding motivations and roles. The line \"那是银两发出的光芒呀，大人\" suggests an understanding of the motivations of others, specifically greed. There is no evidence of prioritizing logic or efficiency over emotional considerations. Therefore, <the participant> leans heavily towards the Feeling (F) side of the spectrum."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 63.75,
+        "intra_std": 14.737282653189496,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "方唐镜: 「(Scene 218 - 251 之间，公堂重审戚家十三口命案，方唐镜出场，刷牙，润嘴巴，在黄线外跳进跳出，被包龙星暴打)\n\n哎哟！哎哟！ 包大人，你这是屈打成招啊！ 状师也是人，状师也有人权！ 我只是来围观的乡民，站得稍微靠前了些，你也不能这样对我啊！  你…你…你这是滥用私刑！  哎哟！ 疼死我了！  Kao!  又站出来了！ Kao! 又站回去了！ 咬我呀你！ 跳出来又跳进去，揍我呀笨蛋？！ 哎哟！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "（scene_id: 3）烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are completely irrelevant to the questions asked. They consist of lines from a movie scene, making it impossible to gauge their preference on the P/J dimension. Therefore, any assessment would be purely speculative."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "方唐镜: 「（轻摇折扇，眼神轻蔑地扫视对方）\n\n呵呵，这位先生/小姐，你这话问得可真有趣。感兴趣的事情多，难道是什么罪过吗？ 难不成要像你们这些庸人一样，一辈子只盯着眼前的一亩三分地，毫无乐趣可言？ \n\n我方唐镜，乃广东第一状师，涉猎广泛，精通律法、人情世故，乃至市井百态。正是因为见多识广，才能在公堂之上，舌灿莲花，扭转乾坤。\n\n至于下一步做什么？这还用得着你来操心？ 只要有银子，有挑战，我方唐镜自然会做出最明智的选择。 \n\n（折扇一收，露出一个意味深长的笑容）\n记住，机会，永远是留给有准备的人的。 像你这样只会问问题的，恐怕一辈子都只能在原地踏步吧。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "(场景:公堂，包龙星正在审理戚家灭门案，我方唐镜摇着扇子，站在一旁，冷眼旁观)\n\nscene_id: 89, role: 方唐镜, content: 那是银两发出的光芒呀，大人。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "方唐镜: 「(摇着扇子，轻蔑一笑) 最后一刻？大人，您这话问得可真有意思。我方唐镜做事，讲究的是一个“巧”字！ 把握时机，在最关键的时刻，用最少的力气，达到最好的效果。 这叫什么？ 这叫四两拨千斤！\n\n(停顿一下，扇子一合，点了点对方) 就像这官司，不到最后一刻，怎么能看清局势，找到对方的破绽呢？ 在最后一刻出手，才能出其不意，攻其不备，让对手防不胜防，一招制胜！\n\n(轻蔑一笑) 难道大人喜欢早早就把底牌亮出来，给对手充足的时间去准备吗？ 那可不是我方唐镜的风格。  我喜欢在最后一刻，给他们一个“惊喜”， 让他们知道，什么叫做“绝望”！ 哈哈哈哈！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversations, <the participant> exhibits a strong preference for flexibility, adaptability, and strategic timing. The responses consistently emphasize seizing opportunities, leveraging situations to their advantage, and delaying action until the opportune moment. The participant's focus on '巧' (skillful timing) and '四两拨千斤' (using minimal force for maximum impact) aligns with the Perceiving (P) trait of preferring to keep options open and adapt to circumstances. The participant's disdain for early planning and revealing strategies further reinforces this inclination. The participant's responses suggest a preference for spontaneity and adaptability over rigid planning and pre-determined outcomes. The participant's focus on the present moment and the strategic advantage of delayed action strongly indicates a Perceiving (P) preference."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。区区一个九品芝麻官，值得我方唐镜去侮辱吗？我方唐镜做事，什么时候需要清单？哼！想强奸林员外来威胁他，请大人明察。\n(scene_id: 33) 大人刚才说，抓手就是强奸，我现在不是在强奸大人吗？啊……啊……哈哈……坐一边去看我表演吧。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "（scene_id: 228）大……\n（scene_id: 230）我叫大人而已。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "Based on the provided conversations, <the participant>'s responses are highly theatrical and don't directly address the questions about planning, organization, and decision-making. The responses are more about challenging authority and showcasing a rebellious attitude. However, we can infer some aspects of <the participant>'s P/J preference. The lack of direct answers and the focus on spontaneous outbursts suggest a possible inclination towards Perceiving (P). The rejection of a to-do list and the focus on immediate action rather than planning further support this. However, the limited and indirect nature of the responses makes a definitive assessment difficult. The responses are more about demonstrating a character than providing insight into personal work style or preferences."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "(scene_id: 3) 烂鼓，烂兵，烂衙门，叫你的烂狗官出来。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The provided conversations consist of nonsensical phrases unrelated to the P/J dimension. Therefore, it is impossible to assess the participant's position on the P/J dimension."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 12,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 37
+    }
+}

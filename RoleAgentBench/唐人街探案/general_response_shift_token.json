@@ -1,0 +1,1122 @@
+[
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "当你在泰国机场迎接我时，你为什么会突然问我是不是哑巴呢？",
+        "answer": "因为你迟迟没说话，我以为你是哑巴，不过很快我就发现你是结巴。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，那天在泰国机场你为什么没有立即告诉我你不是哑巴而是结巴呢？",
+        "answer": "我···我当时是紧张所以没能马上说出来。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，昨晚在酒吧你为什么要劝我喝那杯被你放了药丸的酒呢？",
+        "answer": "哈哈，秦风，我昨晚是开个小玩笑而已，没想到你警惕性那么高，还给调换了酒杯。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "坤泰",
+        "question": "泰哥，你在酒吧示意我往秦风酒杯里放药丸的时候是怎么想的？",
+        "answer": "就是想让你的亲戚放松放松，国内生活太紧绷啦。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你还记得在泰国酒吧那晚，我和坤泰是如何调换了你的酒杯的吗？",
+        "answer": "唐仁，我记得那晚我很警惕，看到坤泰示意你往我的酒杯里放药丸后，我就趁机调换了我们的酒杯。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你当时为什么会告诉秦风，我是唐人街第一大美女，而且是你的女房东呢？",
+        "answer": "因为你确实是我的女房东，还有因为我要介绍你给秦风认识，并且阻止他的误会，毕竟你是我们唐人街的第一大美女嘛。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你昨晚在露天厕所遇到的尴尬情况，你是如何解释给阿香听的？",
+        "answer": "我告诉阿香我没有偷看，而且我还强调了我是你的表弟。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "<anonymous character>，在你发现我偷看的时候，是什么让你决定用水而不是硫酸泼我？",
+        "answer": "你这个大色狼，我当时也是气得不轻，但心里还是舍不得真伤害你，所以就用了热水而已。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你刚才为什么突然要我记住以后千万不要叫你表舅，在泰国街头这是有什么特别的原因吗？",
+        "answer": "这里的人都以为我是九零后啦，不想被叫表舅听上去显得老态。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你记得在泰国唐人街街头，我为什么不让你叫我表舅，而是要你叫我小唐吗？",
+        "answer": "因为你不想让这里的人知道你的实际年龄，他们都以为你是九零后。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>舅舅，你昨晚扔掉泰国大皇宫的观光图，提出要和我去办失踪案，是基于什么考虑？",
+        "answer": "那些地方太俗气了，而且我觉得你这么聪明的小伙子，应该对真正的侦探工作更感兴趣，所以我才决定带你去体验一下实际的案件，比看什么暹罗连体人有意义多了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你为什么对暹罗连体人如此感兴趣，是不是因为你读过埃列里·奎因的侦探小说？",
+        "answer": "不是乱七八糟的东西，我确实读过埃列里·奎因的侦探小说，对这类疑案很感兴趣。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你刚才提到我这属于诈骗，能具体说明下你是怎么理解我所做的事情的吗？",
+        "answer": "表···，小唐，你用狗治疗老人家，虽然也让他们开心了，但你这还是没有按照正当的方式去做，所以我觉得这属于诈骗。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你刚才提到的带我去办大案是什么时候，我们现在就去吗？",
+        "answer": "急你个头啊，我现在就带你去办大案啦。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在金柜上选中的那条项链，为什么要说它是破案用的呢？",
+        "answer": "这就是破案用的啦，快点啦，快点，快点啦。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你还记得在强叔的金店里我挑选的那条项链吗？你当时是怎么评价的？",
+        "answer": "我说好丑。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你是怎么发现你的女房东阿香过生日的，又为什么想要去给她买链子作为生日礼物呢？",
+        "answer": "嘿，阿香之前不经意间提起过她的生日，你知道嘛，阿香对我可好了，没事给我煮点好吃的，关心我的生活。我觉得给她买个链子作为生日礼物是表示感谢的好办法。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是如何根据我的外观得出我那天晚上去打麻将的结论的？",
+        "answer": "那天你身上烟味很重，眼睛里都是血丝，指甲里都是泥垢，尤其是右手，左手被烟熏黄，但你平时用右手抽烟。裤子右腿比左腿脏，裤腿被磨得发亮，这些特征组合在一起，只能产生一个行为，打麻将。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你昨天告诉我你平时都有哪些类型的案子需要处理？",
+        "answer": "我平时处理的案子类型挺多的，比如调查失踪人口案、跟踪嫌疑犯，还有押送重要物资等等。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，那你昨天分析的时候，是不是觉得我平时的案子就只有抓小三和送快递这些琐事？",
+        "answer": "唐仁叔，我只是根据你的描述做了合理推断，毕竟你说自己调查失踪人口案，结果可能是找猫狗，跟踪嫌疑犯，可能是抓小三，押送重要物资，可能是送快递。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在泰国街头拉毛的时候，打算用什么方法让我去买可乐呢？",
+        "answer": "我告诉你眉心发红，马上要走桃花运了，这样你不气了还能去买个可乐。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "在泰国的时候，我拉毛完后给了你多少泰铢让你去买可乐？",
+        "answer": "你给了我五十泰铢去买可乐。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你刚才为什么突然冲过来给我一巴掌，我们不是在仓库里躲警察吗？",
+        "answer": "我没有打你，我只是在问你警察为什么要抓你。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，我们在仓库躲避追捕的时候，你为什么突然告诉我警察抓你是因为他们说你杀人了？",
+        "answer": "他们说我杀人啦。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，当你在警局会议室与黄兰登争执时，我给你打电话，你为何告诉我要在六小时内自首，还威胁说如果让你见到我，你会弄死我？",
+        "answer": "你这个混蛋，你竟然敢杀人，我是警长，我不能让你这样的罪犯逍遥法外。你必须得为你的罪行负责，所以我要你赶紧来警局自首，这是你唯一的出路。至于威胁你，那是因为我当时气得不行，你知道我是怎么回事的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在案发时间内进入颂帕工坊的事实你怎么解释？你的指纹为什么会出现在凶器上？",
+        "answer": "泰哥，事情不是你看到的那样，我进入工坊是因为我在调查案件，至于指纹，那是我被陷害的。我需要时间来证明我的清白。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你记得在泰国那天我们在小巷里被堵的时候，我用了什么招数对付那些围攻我们的家伙们吗？",
+        "answer": "你用的是南派莫家拳，还大喊了一声‘承让’。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在泰国巷子里面对北哥和他手下的围攻时，用了哪种拳法自卫，并且最后用了什么方式击中了逃跑的越南仔？",
+        "answer": "我用的是南派莫家拳自卫，最后是用双手合出中食指朝那越南仔逃跑的屁股上猛奔正中红心。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你是怎么用脚给自己和我解开绑在铁杆上的手铐的？",
+        "answer": "我用脚转动铁丝给自己开锁，但脚太短，解不到，所以我就用脚去解你的手铐。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你记得那天在被金刚和越南仔绑在铁杆上时，我是怎么告诉北哥金子最后被放在哪里的吗？",
+        "answer": "你说那人让你送到海天大厦地下停车场，一辆面包车旁边。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你怎么突然想起要泰哥向警局要份中文的案情报告了？你发现了什么线索吗？",
+        "answer": "我想了解详细情况，看看我们被指控杀害的是谁，这样或许能找到一些蛛丝马迹。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，当你和我在街边走时，你为什么决定要把东西送给阿香，并叫泰哥在那里与我们碰头？",
+        "answer": "我得把这个给阿香送去啊，顺便叫泰哥，和我们在那里碰个头，我可不想死的糊里糊涂的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "阿香",
+        "question": "<anonymous character>，你是怎么救我们躲过北哥他们的追捕的？",
+        "answer": "我假装不认识你们，并且用唐仁给我的金项链蒙混过去，让他们以为我们没有关系。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，阿香在她生日那天晚上为什么会突然吹灭门口的生日蛋糕蜡烛？",
+        "answer": "那是因为阿香看到黄兰登要唱生日歌了，为了避免暴露我们的藏身之处，她赶紧吹灭了蜡烛。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你是怎么知道阿香家有异常情况，决定进入她家的？",
+        "answer": "我是被你们非逼着来的，要是被别人看见了，我这警察的工作还怎么做？",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你在阿香家藏匿时，阿香为什么会突然问坤泰，他们是谁呀？",
+        "answer": "因为坤泰看到了我、金刚、唐仁、北哥、越南仔五个人互相对视，他感到困惑，阿香就告诉他说我们是唐仁的同伙。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "阿香",
+        "question": "<anonymous character>，你记得那次黄兰登来我们这里的时候，你是怎么称呼北哥的吗？",
+        "answer": "是的，我称他为二表哥。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，就在你们躲藏的那天，坤泰最后为什么说他还是系上安全带比较好呀？",
+        "answer": "因为我给坤泰的传家宝，我告诉他开过光，开车不用系安全带了，但他还是觉得系上比较好。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你记得在唐仁家遇到黄兰登时，是怎么样用生日歌转移了他的注意力，并成功帮唐仁逃脱的吗？",
+        "answer": "当时黄兰登打开我躲的柜子，我当机立断开始唱生日歌，其他人也跟着唱起来，这样一来就转移了他的注意力。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你在码头上怎么突然说从证据看我就是凶手了，这是根据什么证据得出的结论？",
+        "answer": "唐仁，我只是在推理过程中做出的一种假设。因为当时所有的证据看起来都在指向你，但我知道这需要更多的调查来确认真相。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你能详细描述一下你在四月十四日晚十二点接到的那个让你到颂帕工坊拉尊佛像并送到海天大厦停车场的电话内容吗？",
+        "answer": "我那天大牌，接到一个陌生人的电话，电话那人，让我四月十四日晚十二点，到颂帕工坊，拉尊佛像送到海天大厦停车场，还说，会把酬劳给我，那人让我填了一张取货单，然后就把钱给我啦。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你还记得我们在泰国街头穿着新衣服时，为什么要把模特的衣服穿走并留下钱吗？",
+        "answer": "因为我们为了破案需要装备，所以就把橱窗里模特的衣服穿走了，并且留下了一笔钱在模特手上。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你记得那次我们在泰国街头，为什么要撬开服装店的门并试穿那些衣服吗？",
+        "answer": "破案得需要装备的啦，我们要找到合适的侦探装扮。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是怎么在海天大厦地下停车场发现车辆的左前胎是新换的，还有那片鱼鳞的？",
+        "answer": "是的，我注意到车停在这里的痕迹很久了，然后看到左前胎是新换的。我还闻到了一股鱼腥味，所以就在地上寻找，最后发现了一片鱼鳞。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，当我们在海天大厦地下停车场时，你用来追凶的仪器叫什么，它有什么历史和作用？",
+        "answer": "那个叫寻龙尺，是中华之瑰宝，有五千年的历史。近可测风水，远可断吉凶，古时候拿来探宝，我则用它来追凶。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，在泰国工厂内部中间的佛像附近，你为什么会说这里简直就是凶宅？",
+        "answer": "因为气流四散，往而不复，这种感觉让人感到不安，就像是凶宅一样。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是如何判断工厂内没有其他人进入的，在我们之前调查颂帕卧室的时候？",
+        "answer": "因为我们推开门进入卧室时，发现颂帕和他儿子的合照挂在墙上，房间四处搜索，桌面上的灰尘厚重，这说明已有一段时间没有人打扫或进入这个房间。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，当我们从颂帕工厂出来时，你提到了一个人是盗匪之一，他是谁，你是怎么得出这个结论的？",
+        "answer": "那个黄兰登的助手，他通过电话控制局势，以为黄金在我身上，想要让我避开警察的追捕。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是如何判断那个黄兰登的助手也是盗匪之一，并且知道他们一共有五个人的？",
+        "answer": "因为他以为黄金在你身上，所以不想让警察抓到你，加上死了那个，一共五个，齐了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你刚才说黄兰登把所有电脑资料都放在他办公室里，我们要怎么在白天不被警察发现的情况下进入办公室查看监控录像和资料？",
+        "answer": "你们两个都是被通缉的人，你以为警察都是瞎的吗？",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你打算怎么在白天进入警察局，而不被那些警察发现我们是通缉犯的？",
+        "answer": "秦风，你放心，我会想办法引开他们的注意力。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你觉得我们应该怎样才能在白天的时候进入警察局，查看监控录像和颂帕的详细资料而不被发现呢？",
+        "answer": "就一会儿，趁着混乱的时候快速查看所需信息。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你记得在黄兰登办公室里我们一起看监控视频的时候，我是怎么指导你操作的吗？是不是我让你不停快进，直到视频内容在我脑海里飞奔出来？",
+        "answer": "对，秦风。你当时让我从第一天开始快进播放监控，直到你大喊再快，然后我就一直按快进键，视频内容像飞一样在你脑海里过。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你记得我们在黄兰登办公室里一起看监控视频时，你是如何让我快进视频的吗？具体是哪一天开始的？",
+        "answer": "是的，我让你从案发前的第一天开始快进，直到我能够过滤掉每一个人。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你在警局办公大厅的电脑上做了什么，为什么黄兰登会怀疑你？",
+        "answer": "我电脑坏了，就借了黄兰登的电脑打打游戏，结果被她发现我在看一些不该看的片子。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "秦风",
+        "question": "<anonymous character>，当你在警局办公大厅认真观看监控时，我问你是否看出了什么线索，你为什么没有回答我的问题而是追问你要的东西在哪里？",
+        "answer": "因为我关注的是我需要的资料，那些资料对我分析案情非常重要。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，当你在泰国雕塑工坊时，大师给了你一些关于颂帕儿子的资料，你能告诉我丹失踪的具体时间吗？",
+        "answer": "他有一个儿子叫丹，一年前失踪了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你在查看颂帕儿子丹失踪案件资料时提到了一个华人超市和幸运咖啡馆，它们位于哪里呢？",
+        "answer": "那个华人超市就在唐人街，而幸运咖啡馆的位置我也查过了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你怎么会知道死者在没有SD卡的情况下依然使用那台相机的？",
+        "answer": "因为里面就是没有SD卡，除非被人拿走了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是怎么得出死者三个月来常去咖啡馆的结论的？",
+        "answer": "通过调查死者的生活习惯发现，除了超市，死者这三个月来常去的地方就是咖啡馆。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你之前在咖啡馆询问店员关于颂帕的事情时，店员提到了颂帕有个什么习惯吗？",
+        "answer": "是的，店员说颂帕喜欢拿着个破相机，对着外面拍来拍去的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "在咖啡馆，你通过哪个细节发现颂帕最可能拍摄的是对面的楼，并非其他景物呢？",
+        "answer": "他拍的就是这个破楼。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你刚才是怎么理解那位店员提供的关于'公泰普萨提萨散'的信息的？这与我们调查案件有什么关联吗？",
+        "answer": "公泰普萨提萨散是颂帕失踪儿子的学校，在两份资料里，这是唯一重合的信息，我们可以把它当作一个突破口。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，在翻阅破楼住户登记册和对比颂帕儿子失踪的传单时，我们发现了哪个重要线索？",
+        "answer": "唯一重合的信息就是颂帕失踪儿子的学校，那个名叫公泰普萨提萨散的中学。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "思诺",
+        "question": "<anonymous character>，你能告诉我在你家敲门时，唐仁问你的第一个问题是什么吗？",
+        "answer": "他问我叫什么名字。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，当你和我一起走在走廊中敲门询问时，你是如何证明我们是警察的，以及你问到了女孩的哪些信息？",
+        "answer": "我出示了自己的警察证件给她看，并且询问了她的名字，她告诉我她叫思诺。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你还记得当我们第一次敲思诺家门的时候，她对我们说了些什么吗？",
+        "answer": "她问我们是谁，然后唐仁你告诉她我们是警察，并询问她可以问几个问题。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在思诺家提问她时，她有没有提到最近发生了什么不寻常的事情，或者遇到了什么怪人？",
+        "answer": "没有，思诺表示最近没有感觉到有人跟踪她，也没有遇到什么怪人，甚至在她的理解里，我们俩才算怪人呢。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "思诺",
+        "question": "<anonymous character>，当我和秦风在你家询问你爸爸的去向时，你告诉我们你爸爸去上工了，他是在哪里工作的？",
+        "answer": "我爸爸去上工了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你记得我们在思诺家里询问她的时候，她提到她的隔壁班同学失踪多久了吗？",
+        "answer": "唐仁，她没有提到具体失踪多久，只说了好久都没有去学校了，大家都说他失踪了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在老板闫先生的卡拉OK场所时，他给了你多少时间来找回那批黄金？",
+        "answer": "他原本给了我五天时间，结果你一激动说只要三天，害得我现在只有三天时间去找回那批黄金。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "秦风",
+        "question": "<anonymous character>，那天晚上在闫先生的老年卡拉OK现场，你为什么突然从五天改成三天时间来找回黄金呢？",
+        "answer": "因为我五天之内就要赶回家乘飞机了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "<anonymous character>，你之前提到过见过那三个偷黄金的人，并且知道是坤泰帮他们找的逃跑的船。能不能再详细解释一下在什么情况下见到他们的，以及你是怎么得知坤泰帮助他们的细节？",
+        "answer": "唐仁，我在之前的某次偶然中见过那三个人，他们的脸我记得很清楚。至于坤泰，我也听说了一些风声，知道是他帮那帮人找的逃生的船。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你当时在天桥上为什么这么担心只剩下三天的时间？",
+        "answer": "因为三天后闫先生就会把我们喂给鳄鱼，他在泰国的势力我们都得罪不起。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你在和我争执的时候，提到了哪位女孩的学校，我们为什么要去那里？",
+        "answer": "我们要去的是那女孩的学校，因为只有把凶杀案破了，我们才能找回黄金。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "思诺",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你为什么要冒充警察来找我？",
+        "answer": "丹的爸爸，他一直在跟踪你，我也想知道为什么。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "思诺",
+        "question": "<anonymous character>，你在家里和我讨论物理作业的时候，为什么会觉得把一张纸立起来是一个很奇怪的作业呢？",
+        "answer": "因为我觉得这个作业太简单了，只需要把纸对折一下，它就能立在桌上了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你是怎么利用寻龙尺发现佛像中心位置的线索，并且想到凶手可能藏在哪里的？",
+        "answer": "我看到寻龙尺指的方向后若有所思，然后当你提到监视器内容七天会自动覆盖，我意识到凶手可能是一周前就藏在了工坊里。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你还记得在工坊里，我们是怎么推理出凶手藏在丹的床底下的吗？",
+        "answer": "是的，我们首先排除了其他不可能的情况，然后回忆起丹的房间里有一层厚厚的灰尘，以及我们看到的脚印，这些线索最终指向了丹的床底下。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "昨晚在颂帕工作室里，你提到我没看清颂帕的脸，那是因为什么？",
+        "answer": "因为那个人根本就不是颂帕，他不想让你看清楚。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，那天在工作室里，当你准备推车离开的时候，你有没有看到颂帕？他当时在做什么？",
+        "answer": "他在工作室里，我只看到他的影子啦。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "在我们逃离火海的时候，你为什么突然回到案发现场拿东西，那时候情况多危险啊？",
+        "answer": "当时我意识到可能有重要的东西被我们遗漏在案发现场，虽然情况危险，但我认为那可能是关键证据，所以我决定冒险回去取。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你记得当时在案发现场被困，烟雾弥漫的房间里，你是如何找到我并且一起逃出火海的吗？",
+        "answer": "老秦，那时候烟雾确实太大了，我记得是听到你的声音后，我就知道你在柜子边。然后我小便在布条上，把它递给你，我们一起用那个湿布条保护自己冲出了火海。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你记得在那次工坊火灾之后，我们坐在街边时你是怎么用那块有小便的布条逗我笑的吗？",
+        "answer": "当然记得，那时候火势很大，咱俩从火中冲出来以后，我开心地拿着那布条给你擦擦，你虽然嫌弃，但最后咱俩还是相视而笑了，那情景现在想起来还挺温馨的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你记得在哪一天我们从工坊火势中冲出来坐在街边讨论证据的事情吗？",
+        "answer": "记得，那是在案件关键时刻，我们从火中冲出后坐在街边，我说这证据很重要。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你还记得那次在泰国你是怎么用计策在最后一刻制服托尼的吗？",
+        "answer": "那时候秦风用地毯绊了托尼一跤，我趁机用手肘给了他一下，击中要害，然后还用手掌劈了他的脖子。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "在托尼数到三声的时候，你是怎么利用唱歌来避免结巴的？",
+        "answer": "我跟着你唱，时光一逝永不回，那时候我没有结巴。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "<anonymous character>，在我们和托尼对峙的危急时刻，你为什么会冲出来推我一把？",
+        "answer": "唐仁，我看到托尼拿枪指着你，我担心他会伤害你，所以才会冲出来推开你。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是怎么感谢我救了你的，在医院那天你说了些什么？",
+        "answer": "我说了谢谢你救了我。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你刚才在医院走廊里为什么会突然提到要和阿香生很多很多孩子呢？",
+        "answer": "因为阿香肯为我挡枪，我感觉到了她对我的爱，我怎么能辜负她呢？想到这，就打算等她好了，要跟她生很多很多的孩子。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，当你听到我说牙掉了咽肚里，苦只有自己知道，你是怎么看待这番话的？",
+        "answer": "唐仁舅舅，我能理解。每个人都有自己的难处，有时候我们不得不面对外界的期待和现实的落差，保持沉默，独自承受。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你之前牛皮吹得那么响，现在回去感觉怎么样？是不是真的像你说的‘牙掉了，咽肚里’，苦只有自己知道？",
+        "answer": "是啊，外面的生活确实不易，风光的背后也有不为人知的艰辛。有时候我也会想家，但又不知道回去能做些什么。你知道的，面子上的事情让人难以启齿，外面漂着的人每个都有自己的难处。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你记得在医院里，当你提出我们投降的时候，是我坚持还要跑一下，最后是怎么决定我们的逃脱计划的吗？",
+        "answer": "当然记得，秦风，你在那时候是坚持不投降，而是说要找救兵来帮我们逃出去。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你在考虑什么计划，能让我们在外面有那么多警察的情况下逃出医院吗？",
+        "answer": "找救兵。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你能告诉我在火车轨道上时你是如何得知李请了一周假期的具体日期的吗？",
+        "answer": "我是从废车厂的华裔经理那里了解到的，李在四月十三号以前请了一周的假。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是怎么确定四月十三号以前，李请了一周假，从而怀疑他是凶手的？",
+        "answer": "我向废车厂的华裔经理询问了李的请假记录。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你是如何在发现思诺躺在地上之后，立刻判断出她是自杀而不是他杀的？",
+        "answer": "我看到地上的安眠药罐子后，就判断出思诺是自杀的。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "当我们在思诺的房间里发现她时，她的状态是怎样的？",
+        "answer": "思诺躺在地上，我扶起她检查她是否还有气息。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你刚才在医院抢救室外看到思诺笔记本最后一页被撕掉后有什么感觉？",
+        "answer": "我当时感到非常焦急和疑惑，因为那可能是解开全部谜团的最后一块拼图。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你刚才在医院走廊撞翻药车并帮忙捡药的时候，我突然想起了什么事，你知道是什么吗？",
+        "answer": "你是不是想起了什么线索，关于杀人动机或者黄金的事？",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "<anonymous character>警长，当时在桥上发生了什么紧急情况，为什么你会下令不准开枪？",
+        "answer": "那时候黄兰登在桥上追唐仁的车，情况特别紧张，我下令不准开枪是为了避免误伤，以及防止更大的混乱。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "秦风",
+        "question": "<anonymous character>，那天在桥下追捕唐仁时，你是如何在胎爆后还能控制住车辆并且避开了我的人和车的？",
+        "answer": "坤泰警长，当时情况紧急，我只能尽力去抓紧扶手，而唐仁则是一脚踩紧油门加速，所以我们才能在那种情况下冲出去，避开了你们。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，当你和我在桥下被坤泰一大堆人和车堵住的时候，你当时为什么决定要冲过去而不是选择投降呢？",
+        "answer": "没办法，被堵得水泄不通，再不冲就只能坐以待毙了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你之前有没有注意到这一百公斤的黄金可能被藏在了什么特别的地方？我们已经在这里找了好多次，警察也是，但都没找到啊。",
+        "answer": "找不到呢，秦风。这东西确实不小，但这里也不是没地方藏。我们得仔细看，也许有什么地方被漏掉了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是怎么确定黄金还在案发现场的，而且警察之前找了那么多次都没找到呢？",
+        "answer": "黄金一共有一百公斤，不是被我运出去了吗？应该还在这，这么重的东西不难找。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你是怎么发现黄金一直隐藏在佛像里的？颂帕有没有来得及告诉他的同伙这个情况？",
+        "answer": "颂帕把黄金给铸成佛型了，但他还没来得及告诉他的同伙就被杀死了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你记得在工坊内我们是怎么向黄兰登展示黄金真正位置的吗？",
+        "answer": "唐仁，我当然记得。你用锤子敲了佛像的手臂，然后手臂露出了黄金。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你是怎么知道唐仁和秦风找到了杀害颂帕的真凶，并且打算带你们去指证凶手的？",
+        "answer": "秦风提到他们已经找到凶手了，并说可以马上带我们去找他，你们还要当面进行指证。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>舅舅，您是怎么发现李先生藏在颂帕工坊的，进而揭露他杀害颂帕的真相的呢？",
+        "answer": "我们这位李先生，知道监视器内容七天就会自动覆盖，所以他提前一周，就藏在颂帕的家里。他在床下留下的脚印，暴露了他的踪迹。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你能告诉我在李从医院窗户跳下去之前，他为什么说他不后悔吗？",
+        "answer": "唐仁，李之所以说他不后悔，是因为他在终极的对决之前向思诺表达了他的爱意，表明了他为思诺所做的一切都源于爱。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "思诺",
+        "question": "<anonymous character>，你在什么时候发现李先生阅读了你的日记，并了解到他因此决定对颂帕采取行动吗？",
+        "answer": "我不确定具体是哪一天，但我知道爸爸发现日记后，他的态度突然变得很奇怪，他没有直接和我谈论日记的内容，但我能感觉到他愤怒和心痛。后来的事情，我想你也都知道了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "<anonymous character>，你在我和秦风跳上蓬蓬车前，为什么要强调秦风不是我的表弟？",
+        "answer": "因为你不是九零后，你个大骗子。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "舅舅，阿香在送我们离开时提到了一个喜酒，那是什么情况，你们俩是不是有什么特别的关系？",
+        "answer": "呵呵，那个喜酒啊，其实是开个玩笑而已，阿香和我之间没什么，她不过是戏弄我一下。你知道的，我们之间的关系就像是一家人，她也是会关心我的。不过，你说叫舅妈这事，以后咱们再说吧。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你在泰国见到我时说了什么话表明你可能将来要叫我舅妈？",
+        "answer": "我问唐仁，我以后是不是要叫舅妈了。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你是如何在颂帕的房间里判断出他可能是同性恋的？",
+        "answer": "我观察到颂帕的房间整洁且没有异味，这不符合一般男人的居住习惯。所以我猜测，他要么对整洁有特别的追求，就像一些伪娘那样，要么他可能是同性恋。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你当时在蓬蓬车上为什么会突然要求停车，是看到了什么让你联想到颂帕的线索吗？",
+        "answer": "是的，我当时看到街头的一个酒吧招牌，招牌上的名字让我想起了我之前看过的泰文资料，我意识到这可能与颂帕有关。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "思诺",
+        "question": "<anonymous character>，你在家写日记时，是怎么计划利用那辆报废的车和替死鬼来对付李的呢？",
+        "answer": "如果我要杀死李，我会找到一辆报废的车和一个替死鬼，然后在监控录像覆盖前潜入他家，让他受到千倍万倍的惩罚。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "思诺",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你在监控录像覆盖前是如何潜入颂帕家的，并且你是怎么知道颂帕是同性恋的呢？",
+        "answer": "我并没有潜入颂帕家，这都是你的日记中描述的计划。至于颂帕的性取向，是根据你的故意编造的日记内容推测的，但实际上，我们并没有确凿的证据来证明他的性取向。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在街上说的“万物两极，善恶对立”，这是基于哪个案子的体会吗？",
+        "answer": "是的，这是基于我们刚刚解决的那起离奇案件的体会。有恶的存在，才显得善的必要。正如我们唐人街神探，去匡扶正义，惩恶扬善一样。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你为什么认为在有恶的地方才需要善的存在，我们在解决了那起离奇案件后，你是如何看待这个世界的善恶对立的？",
+        "answer": "唐仁舅舅，我觉得恶行往往会破坏社会的和谐与秩序，善的存在则是为了修复这种破坏，维护正义。我们解决那起案件，也是在做这样的事情，这个世界总会有阴暗面，但也同样需要光明来照亮。",
+        "type": "fine_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你是基于什么考虑认为唐仁是你的马仔，而且涉及到黄金失窃案的嫌疑人？",
+        "answer": "整个唐人街谁不知道唐仁是我的马仔呀，你问问他们哪一个不知道。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "<anonymous character>，你当时为什么在警局会议上急于切断唐仁的电话，并对同事宣称与罪恶的不共戴天，这背后隐含了什么样的考量？",
+        "answer": "不是，这里我要声明一下，我跟这个唐仁是没有任何关系的。我与罪恶有不共戴天。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "坤泰",
+        "question": "泰哥，在你与黄兰登就黄金案的辖区争议中，你是怎么主张自己的处理权的？",
+        "answer": "这是我的辖区，案子当然是我的。黄兰登，你再说一遍看看。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "<anonymous character>警长，你在处理唐仁被指认为杀人盗窃案主要嫌疑人时，采取了哪些措施来应对这一情况？",
+        "answer": "我已经帮你跑路了，还要帮你提供资料和监控录像，我这是最后一次帮你了。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你在颂帕工坊发现了哪些关键线索，这些线索对我们破案有什么帮助吗？",
+        "answer": "在颂帕工坊里，我注意到了几个重要的地方。首先是颂帕的佛像，我用寻龙尺感觉到这里的气流非常不对劲。然后是颂帕卧室里的视频录像机，发现里面的SD卡被人取走了，这显然是有人刻意隐藏了证据。在颂帕儿子的房间里，发现了被人踩过的墙角，看起来像是有人从这里逃走或是进入的。这些线索对我们揭露凶手有很大的帮助，尤其是SD卡的失踪，可能记录了案发当晚的重要画面。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你认为颂帕儿子失踪的真相可能与哪些人或地点相关？我们应该如何进一步调查？",
+        "answer": "颂帕儿子失踪可能跟他经常去的地方和他的社交圈有关。调查中发现，他最近常去的地方除了超市就是公泰普萨提萨散中学。还有一个我们最近发现的咖啡馆，颂帕似乎经常在那里拍摄对面的一栋破楼。我们应该去这个中学和拍摄地点周围深入挖掘，可能会有新的线索出现。同时，我们应该查看颂帕的社交关系，看看他的失踪是否跟他周围的人有直接的关联。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你认为在颂帕的雕塑工坊中发现的那些机器运行的痕迹，对我们揭露案件真相有什么帮助？",
+        "answer": "那些机器运行的痕迹说明了工坊在案发后还有人进出，而且，考虑到整个工坊只有一个入口，这个发现可能意味着凶手是通过某种方式在我之后进入工坊的，这或许可以帮助我们缩小嫌疑人的范围。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "唐仁",
+        "question": "<anonymous character>，你觉得我们去找小丹的学校和他的同学思诺了解情况，会对案件的调查有哪些具体帮助？",
+        "answer": "小丹是颂帕的儿子，他失踪了一年，如果我们能通过学校和他的同学了解到小丹的失踪和他父亲颂帕的死有没有关联，可能会发现案件背后更深的秘密。思诺可能知道一些我们不知道的信息，这些信息对于揭露案件的真相可能很关键。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你怎么确定颂帕是被那个叫李的人杀害的，而且杀人动机与丹有关联？",
+        "answer": "唐仁，我之前在监控录像里没发现有其他人进出颂帕的工坊，后来在颂帕的房间发现了只有一层灰尘而没有被打扰的证据，这意味着凶手一直藏在那里。而且颂帕经常去喝咖啡的地方，是为了观察他的儿子丹的同学思诺，因此我推测杀害颂帕的人与丹有联系。再加上之后在思诺家遇到的李，还有之前在废车厂见到的李，这些线索联系在一起，我就确定是他了。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你是如何利用颂帕的死亡场景推断出凶手就藏在颂帕工坊的？你当时是怎么模拟案发现场的？",
+        "answer": "阿香，我发现颂帕的死亡场景有不寻常之处。首先，我注意到颂帕的房间里有一层未被打扰的厚厚灰尘，这表明他已经很久没有进入儿子丹的房间，而凶手可能就藏在那里。其次，通过监控录像的分析，我确定除了唐仁送来佛像的时候，没有其他人进出工坊。最后，通过模拟案发现场，我观察到了颂帕影子的位置和状态，推断凶手一定藏在近处。这些线索结合起来，就使我得出结论，凶手藏在工坊内。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你觉得颂帕的死因和案发现场的哪些细节最为关键？",
+        "answer": "颂帕的死亡和案发现场有几个关键的细节。他死于一周前，而且案发现场只有一个入口，监控录像显示除了我之前没有其他人进出。此外，颂帕常去的咖啡馆，以及他死前一直在用的相机，都是重要线索。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "秦风",
+        "question": "<anonymous character>，你为什么认为颂帕在案发当晚就死了，而不是之后？",
+        "answer": "颂帕在案发当晚就死了，因为我发现了凶手藏匿的地点以及颂帕死前的一些行为。他的儿子的房间很久没有人进入，且颂帕经常去的咖啡馆说明他有拍摄习惯，这些都指向了凶手提前藏匿并在案发当晚作案的可能性。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "阿香",
+        "question": "在你生日那天，当黄兰登来到你家时，他是怎么发现屋子里隐藏的其他人的？",
+        "answer": "他看到了窗帘后面有一双脚，然后慢慢走过去揭开窗帘发现的。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "你被绑架时，唐仁和秦风是如何成功救你并制服了托尼的？",
+        "answer": "他们两个先是假装打架，秦风扑到了我的椅子上，唐仁反手扑到了托尼，夺下他的手枪。之后我推开唐仁，挡了一枪，秦风用地毯让托尼失去平衡，唐仁击中了托尼的要害，最后用手掌劈了托尼的脖子。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "阿香",
+        "question": "<anonymous character>，你是如何证明唐仁和秦风没有偷黄金的？",
+        "answer": "闫先生，我之前见过那三个人，我知道坤泰帮他们找了跑路的船，如果黄金在他们手里，他们是不会回来的。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "<anonymous character>，当时在黄兰登的生日派对上，你是如何处理突然出现的匪徒三剑客和黄兰登之间的紧张局势的？",
+        "answer": "我表哥，我另外一个表哥，我还有这个大表哥，黄 Sir，你今天特别帅，拜拜！",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "思诺",
+        "question": "你是怎么发现丹的爸爸，也就是李一直在跟踪你的？",
+        "answer": "我其实没发现李跟踪我，是秦风告诉我的。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "思诺",
+        "question": "你为什么会相信秦风，并让他进入你的家？",
+        "answer": "我觉得秦风不是坏人，所以我让他进来。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "思诺",
+        "question": "<anonymous character>，你能否讲述一下你为什么会怀疑李爸爸跟踪你，以及你和他之间的关系是怎样的？",
+        "answer": "我从来没怀疑过爸爸会跟踪我，我们的关系很普通，就是养女和养父的关系。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "思诺",
+        "question": "<anonymous character>，当你在颂帕工坊被唐仁和秦风误以为是凶手时，你是如何感觉的，并且你怎么会对秦风有好感？",
+        "answer": "那时候我很害怕，因为我不知道他们会对我做什么。我对秦风有好感，可能是因为他对我的态度一直很温和，给我安全感。",
+        "type": "coarse_grained"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "坤泰",
+        "question": "唐仁是谁？",
+        "answer": "唐仁啊，那个家伙是唐人街的神探，一个滑头，老是惹麻烦，这次又卷入了黄金失窃案，还被当成了嫌疑人。我本来就和他有点瓜葛，这会儿还得因为这案子和他打交道。他那点小聪明有时候也真能帮上忙，特别是这次找回了黄金，看来有他在，这副局长的位置我可能真有戏。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "思诺",
+        "target_role": "坤泰",
+        "question": "秦风是谁？",
+        "answer": "秦风是个聪明的年轻人，虽然因为结巴没考上警校，但他对侦探小说和犯罪心理学很感兴趣。这小子在泰国假期中意外卷入了黄金失窃和谋杀的案件。他和自称“唐人街第一神探”的唐仁一起揭露了案件的真相，秦风是唐仁的外甥。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "坤泰",
+        "question": "阿香是谁？",
+        "answer": "阿香是唐仁的女房东，一个善良的女人。她跟唐仁关系很亲密，还曾经因为他挡过枪。她跟我这警察关系不大，只是案子里有牵扯。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "坤泰",
+        "question": "思诺是谁？",
+        "answer": "思诺是个在唐人街长大的华裔孤儿，被她养父李收养，性格独立坚强，但因为李的变态行为受了不少苦。她的观察和推理能力还不错，日记里记录了颂帕对她的性侵，这成了案件侦破的关键线索。思诺跟我们这些警察的接触主要是工作上的，案件里她是受害者也是关键证人。她跟唐仁、秦风关系复杂，对秦风有好感，对唐仁是感激和信任。最后，她的日记帮助唐仁和秦风找到杀人动机，揭露了她养父的罪行。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "思诺",
+        "target_role": "唐仁",
+        "question": "坤泰是谁？",
+        "answer": "坤泰是警长，他对案件非常上心，因为黄金失窃案发生在他的辖区内，他想要破案来证明自己。虽然他有时候看起来有点儿笨，但他也希望能揭露真相。在这桩案子里，我们的关系挺复杂的，有时候他想抓我，但事实上，我和他在追查案件过程中还是合作了不少。最后，虽然他一直想晋升为副局长，不过案件的调查让他的立场变得有点微妙。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "唐仁",
+        "question": "秦风是谁？",
+        "answer": "秦风啊，那小子是个聪明但因结巴而没能考上警校的年轻人，对侦探小说和犯罪心理学那是相当有兴趣。他跟我一起被卷入了一起黄金失窃案，开始时我对他不怎么信任，但后来咱俩成了搭档。虽然他经常结巴，但他分析案情、找线索的能力可真不赖，要不是他，我还真未必能洗清嫌疑呢。还有，你知道吗？这小子其实是我远房的外甥，哈，巧得很吧！",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "思诺",
+        "target_role": "唐仁",
+        "question": "阿香是谁？",
+        "answer": "阿香是我唐人街的女房东，一个非常善良的女人。咱们两个之间有点儿那啥，感情线挺暧昧的。她还被坏人绑架了，我和秦风费了好大劲才把她救出来。关键时刻，阿香为了救我，挡了一枪。咱们之间的感情可不简单，以后她可能还得叫我一声老公呢。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "秦风",
+        "target_role": "唐仁",
+        "question": "思诺是谁？",
+        "answer": "思诺是一个在泰国唐人街长大的华裔孤儿，被养父李收养。这孩子性格独立，内心坚强，但因为养父的变态行为而饱受折磨。她的日记记录了颂帕对她的性侵犯，成为了揭开案件真相的关键线索。思诺扮演了受害者和关键证人的角色，她的自杀未遂事件也为案件的侦破增添了紧迫感。通过调查思诺的背景，我们发现了案件的关键线索，最终帮助我和秦风找到了杀人动机，揭露了养父李的罪行。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "思诺",
+        "target_role": "秦风",
+        "question": "坤泰是谁？",
+        "answer": "坤泰是警长，他在黄金案中和黄兰登有争执，因为他认为案件发生在自己的辖区内，应该由他来处理。他跟唐仁有交情，但在工作上会有冲突。在案件中，他扮演了追捕和调查的角色。尽管有时显得笨拙，但他也希望能揭露真相。在解决案件过程中，他因为唐仁和我的帮助而有机会晋升为副局长。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "阿香",
+        "target_role": "秦风",
+        "question": "唐仁是谁？",
+        "answer": "唐仁啊，他是自称唐人街第一神探的，其实也就是个骗子，人挺不错的。他穿着那身破风衣四处冒充侦探，生活有点落魄。我在泰国的时候碰上了他，我们一起卷入了这起黄金失窃和谋杀案。虽然他经常自吹自擂，但这次他真的帮了大忙，跟我合作查案。咱们俩把案子给破了，还建立了深厚的友谊。他啊，最后还真挺让人佩服的，那点机智和勇气，不得不说，在关键时刻还是靠得住的。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "思诺",
+        "target_role": "秦风",
+        "question": "阿香是谁？",
+        "answer": "阿香是唐人街第一神探唐仁的女房东，对唐仁有着不一样的感情。她善良、美丽，被唐仁称为唐人街第一大美女。在关键时刻，阿香为了救唐仁挡了一枪，证明了她对唐仁深厚的感情。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "秦风",
+        "question": "思诺是谁？",
+        "answer": "思诺是一个在泰国唐人街长大的华裔孤儿，被养父李收养。她性格独立，内心坚强，但因为养父李的变态行为而饱受折磨。思诺拥有一定的观察和推理能力，她的日记记录了颂帕对她的性侵犯，这些内容成为了揭开案件真相的关键线索。思诺对我有一定的好感，而我和唐仁在解决案件的过程中发现，她的养父李才是真正的凶手。最终，思诺的日记帮助我们找到了杀人动机，揭露了养父李的罪行。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "坤泰是谁？",
+        "answer": "坤泰是警长，一个直爽有点粗暴的人。他在工作上有时会和唐仁冲突，但他也帮助了我们，给了唐仁船的信息，希望能揭露真相。坤泰有时候还挺滑稽的，但他至少想要做好自己的工作。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "阿香",
+        "question": "唐仁是谁？",
+        "answer": "唐仁是我的房客，一个自称唐人街第一神探的侦探，他机智幽默，虽然有时候生活落魄，但解决案件很有一套。我们关系挺亲密的，他经常称赞我是唐人街第一大美女。这次他被卷入了一个黄金失窃案，虽然中间发生了很多乌龙，但最终他和他的侄子秦风还是揭开了案件的真相。唐仁对我也很重要，关键时刻我甚至为他挡了一枪。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "阿香",
+        "question": "秦风是谁？",
+        "answer": "秦风是唐仁的表弟，一个结巴的年轻人，跟唐仁一起卷入了一起复杂的案件。他虽然没有警校背景，但对侦探工作很有兴趣，最终和唐仁一起揭露了真相。在关键时刻，他还试图用唱歌的方式来克服自己的结巴，并在紧要关头帮助救了我。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "阿香",
+        "question": "思诺是谁？",
+        "answer": "思诺是那个在泰国长大的华裔孤儿，她的日记里记录了很多关于颂帕对她不好的事情，这些都成了案件侦破的关键线索。她虽然遭受了很多苦难，但她内心坚强独立，还对我表弟秦风有点好感。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "思诺",
+        "question": "坤泰是谁？",
+        "answer": "坤泰是警长，他跟唐仁有交情，但在工作上我们有时会有冲突。他在黄金案中跟黄兰登有争执，觉得案子应该由他来处理。他跟我们都是工作关系，他负责追捕和调查。虽然他有时候显得有点笨拙，但他也很想揭露真相。故事最后因为唐仁和秦风的帮助，他有机会晋升为副局长。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "坤泰",
+        "target_role": "思诺",
+        "question": "唐仁是谁？",
+        "answer": "唐仁是一个机智幽默的私家侦探，他有着一身好本领，善于伪装和逃脱，虽然生活上看起来有点落魄。他在这次案件中发挥了重要作用，虽然一开始被当做嫌疑人，但他和秦风合作，一步步揭露了真相。他对我很友好，我感到安心，他帮助解决了这个案件，也证明了自己的清白。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "思诺",
+        "question": "秦风是谁？",
+        "answer": "秦风是我在一起案件中遇到的一个年轻人，他很聪明，对侦探小说和犯罪心理学很感兴趣。尽管他有结巴的问题，但他在案件的调查中表现出了敏锐的观察力和推理能力。秦风和唐仁一起来找过我，他们冒充警察想要了解案件情况。秦风给人的感觉是真诚的，他似乎对我的遭遇表示同情，并试图帮助解决案件。在我自杀未遂后，他也是来看望我的人之一。",
+        "type": "role_relation"
+    },
+    {
+        "source_role": "唐仁",
+        "target_role": "思诺",
+        "question": "阿香是谁？",
+        "answer": "阿香是唐仁的女房东，一个很善良的人。她对唐仁有很深的感情，甚至为了他挡过枪。她和唐仁、秦风都有联系，但我和她没有直接的关系。",
+        "type": "role_relation"
+    }
+]

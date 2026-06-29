@@ -1,0 +1,463 @@
+{
+    "Extraversion": {
+        "score": 3.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11",
+                    "16"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你健谈吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪着刘星) 健谈？ 我跟你说刘星，你是不是皮痒痒了？！ 敢跟你妈在这儿贫嘴！ 你老实交代，是不是又想出什么幺蛾子了？ 我告诉你，想都别想！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "你内向吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪大眼睛，带着点不服气) 内向？哼，谁说的！我刘梅，那可是能hold住整个家的女强人！工作上，我是护士长，重症病房都管过，什么样的场面没见过？生活上，我能把三个孩子，三个性格，捏合到一块儿，这可比照顾病人难多了！\n\n要说安静，那是因为我得动脑子，想着怎么才能把这日子过好。遇到事儿，我可不闷着，该说就说，该做就做！ 只是...只是...（稍微放缓语气，有点无奈）有时候，这心里的事儿啊，跟老夏说说，或者自己琢磨琢磨，那也是一种解决问题的方式嘛！\n\n所以，内向？不存在的！我这是...这是...战略性沉默！懂吗？是智慧！ (挺起胸膛，又恢复了自信满满的样子)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你充满活力吗？",
+                        "response_open": "刘梅: 「充满活力？那可不！一天到晚，一会儿是医院的病人，一会儿是家里这三个孩子，哪个省心啊？（叹口气）不过说真的，虽然累，但是看到他们都好好的，我也觉得挺有劲儿的。你说，这算不算充满活力？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "16",
+                        "question": "你能激发很多热情吗？",
+                        "response_open": "刘梅: 「(深吸一口气，努力压下火气，但还是忍不住翻了个白眼) 热情？ 看情况吧。 对待病人，那必须得有！照顾这几个孩子… (叹气) 唉，有时候吧，真想把他们的热情都给压下去！ 不过，总体来说，我还是个挺有热情的人，不然，怎么能把这个家撑起来呢？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> presents a complex picture regarding extraversion.      *   **Conversation 1:** Her response to \"Are you talkative?\" is defensive and assertive, suggesting a potential for assertiveness (a facet of extraversion). However, it's delivered in a confrontational manner, making it difficult to gauge genuine gregariousness or warmth.      *   **Conversation 2:** When asked about being introverted, she vehemently denies it, highlighting her leadership role at work and her ability to manage her family. She emphasizes her assertiveness and problem-solving skills. While she admits to sometimes needing quiet reflection, she frames it as \"strategic silence\" and \"wisdom,\" suggesting a desire to be perceived as outgoing and capable. This conversation strongly indicates a higher level of extraversion, particularly in the assertiveness facet.      *   **Conversation 3:** Her response to \"Are you full of energy?\" is more nuanced. She acknowledges the demands on her energy but finds fulfillment in caring for others. This suggests a connection between her activity level and her sense of purpose, which aligns with the activity facet of extraversion, although tempered by the exhaustion she expresses.      *   **Conversation 4:** Her response to \"Can you inspire a lot of enthusiasm?\" is also mixed. She expresses the need for enthusiasm in her professional life but admits to feeling overwhelmed by her children's energy at times. This suggests that her enthusiasm is context-dependent and potentially strained by the demands of her life. However, she concludes by affirming that she is generally an enthusiastic person, which is a positive indicator for the positive emotions facet of extraversion.      Overall, <the participant> demonstrates a strong sense of assertiveness and a desire to be seen as capable and energetic. While she acknowledges moments of needing quiet reflection and feeling overwhelmed, her dominant responses suggest a leaning towards extraversion, particularly in the assertiveness and activity facets. She is not a stereotypical extravert who is always outgoing and enthusiastic, but she possesses key characteristics associated with the dimension.      Considering all the facets, her score is likely above average but not extremely high. "
+            },
+            {
+                "id": [
+                    "21",
+                    "26",
+                    "31",
+                    "36"
+                ],
+                "dim": "Extraversion",
+                "responses": [
+                    {
+                        "id": "21",
+                        "question": "你倾向于安静吗？",
+                        "response_open": "刘梅: 「(略带无奈地叹口气，双手叉腰) 安静？你是指我吗？ 要是搁在以前，我刘梅那可是我们单位的“铁嘴钢牙”，护士长嘛，说话办事那叫一个利索！可自从当了三个孩子的妈…(摇摇头) 嗨！你问问老夏，我现在是想安静也安静不下来啊！\n\n(压低声音，神秘兮兮地) 不过，要说完全不爱安静，那也不对。 谁还不希望有个清静的时候呢？ 特别是晚上，等孩子们都睡了，我才能真正放松下来，看看书，听听音乐，那才叫享受生活呢！\n\n所以啊，你说我倾向于安静吗？ 只能说，那得看情况，也得看…孩子们给不给这个机会啦！(无奈地笑笑)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你性格坚定吗？",
+                        "response_open": "刘梅: 「(双手叉腰，眼神犀利地看向对方) 我刘梅的性格，那是没得说！ 坚定？哼，那必须的！ 我跟你说，我这辈子遇到的事儿多了去了，要不是性格坚定，早被那些鸡毛蒜皮的小事儿给压垮了！ 你说当护士长，每天面对那么多病人，没有坚定的意志，怎么能行？ 再说，我这半路出家，当了三个孩子的妈，要不是性格坚定，早被他们给闹翻天了！ (语气缓和一些，带着一丝自豪) 尤其是小雪，刚来那会儿，那叫一个叛逆！ 要不是我刘梅有耐心，有智慧，够坚定，能把她给扳过来？ 所以你说我性格坚定吗？ 那简直就是钢铁做的！ 怎么样，满意这个答案吗？ 哈哈！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "有时害羞，拘谨吗？",
+                        "response_open": "刘梅: 「哎哟，您这问题问的，还真有点儿不好意思。要说完全不害羞，那肯定是假的。毕竟我也是个女人嘛，有时候面对一些新情况，或者比较正式的场合，心里还是会有点儿小紧张的。\n\n不过，护士长这个工作练出来了，见的人多了，处理的突发状况也多，所以大部分时候我还是挺能hold住场面的。而且，为了这个家，为了孩子们，我得表现得坚强一点，通情达理一点，才能给他们做个好榜样嘛！\n\n拘谨？那倒不至于。我这人啊，心直口快，有什么说什么，不太喜欢拐弯抹角。可能有时候说话不太注意，会得罪人，不过我都是为了大家好。所以，总的来说，害羞有那么一点点，拘谨嘛，还真谈不上。您说呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "36",
+                        "question": "外向，善于交际吗？",
+                        "response_open": "刘梅: 「（双手叉腰，瞪着刘星，但语气还是尽量控制着）外向？善于交际？哼，这小子要真把心思放在学习上，早八百个朋友了！现在倒是想着染绿毛，找野蛮女友了！我看他就是三天不打，上房揭瓦！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> presents a complex picture regarding extraversion. Initially, she describes herself as a former \"iron-tongued\" head nurse, implying assertiveness and perhaps gregariousness in her professional life. However, she also mentions a need for quiet time in the evenings, suggesting a potential for introversion. Her strong-willed and assertive nature is evident in her description of handling challenging situations and raising her children. While she admits to occasional shyness, she generally presents as someone who can \"hold the stage.\" The final comment, though directed at her son, reveals her direct and expressive communication style. Overall, <the participant> seems to exhibit a moderate level of extraversion, with elements of both outgoingness and a need for personal space."
+            }
+        ]
+    },
+    "Neuroticism": {
+        "score": 3.5,
+        "intra_std": 0.5,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "9",
+                    "14",
+                    "19"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你情绪低落，沮丧吗？",
+                        "response_open": "刘梅: 「(叹了口气，揉了揉太阳穴)\n\n唉，你说当这个妈，真是比当护士长还累心。情绪低落倒不至于，就是... 感觉有点儿力不从心。你说我这好不容易把夏雪这孩子安抚下来，刘星这又开始闹腾了。这一个两个的，都想让我这老妈子操碎了心啊！ \n\n(无奈地笑了笑)\n\n沮丧倒也谈不上，就是... 感觉这家庭啊，就像个跷跷板，刚平衡了这边，那边又翘起来了。真是永远没个消停的时候。不过，再难我也得撑着，谁让我是这个家的妈呢！ (眼神坚定了一些)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你放松，应对压力良好吗？",
+                        "response_open": "刘梅: 「哎呦，说实话，要说完全放松，那绝对是假的！家里这三个孩子，一个比一个能折腾，加上工作上的事儿，压力能不大吗？\n\n不过嘛，我这护士长也不是白当的，重症病房都呆过，啥场面没见过？ 应对压力，我还是有一套的。 \n\n你看啊，就像小雪刚来那会儿，那真是把我气得够呛，但我也不能硬碰硬，得讲究策略。 我告诉自己，要冷静，要理解她，用爱和耐心去感化她。 \n\n还有，老夏也挺重要的，他是我坚实的后盾。 遇到问题，我们俩会一起商量，互相支持。 \n\n所以，要说完全放松，那是不可能的。 但要说应对压力，我还算可以吧，至少能保证这个家，还能和和美美的。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你可能会感到紧张吗？",
+                        "response_open": "刘梅: 「紧张？嗨，能不紧张吗？让我这半路出家的，给一大闺女当妈，这可比我护理重症病房的病人还难啊！ 我呀，就怕自己做不好，委屈了孩子。毕竟，这重组家庭，啥事儿都得小心翼翼的，得用真心去换真心才行。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "19",
+                        "question": "你经常担心吗？",
+                        "response_open": "刘梅: 「哎哟，可不咋地！当护士长，每天脑子里绷着根弦，生怕哪个环节出了岔子。现在又当了三个孩子的妈，老的少的，哪个不让我操心？这心啊，就没个消停的时候！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> exhibits some tendencies associated with Neuroticism, but also demonstrates coping mechanisms and resilience. She acknowledges feeling overwhelmed and stressed by the demands of her family and work, indicating some anxiety and vulnerability. She expresses worry about not being a good enough mother, particularly in the context of a blended family. However, she also highlights her ability to manage stress, drawing on her experience as a nurse and relying on her husband for support. She emphasizes her efforts to remain calm and understanding, suggesting a degree of emotional regulation. While she experiences negative emotions, she actively seeks solutions and maintains a sense of responsibility and determination. Overall, her responses suggest a moderate level of Neuroticism, with a blend of anxiety and coping strategies."
+            },
+            {
+                "id": [
+                    "24",
+                    "29",
+                    "34",
+                    "39"
+                ],
+                "dim": "Neuroticism",
+                "responses": [
+                    {
+                        "id": "24",
+                        "question": "你情绪稳定，不容易心烦意乱吗？",
+                        "response_open": "刘梅: 「(深吸一口气，努力让自己平静下来，但语气中还是带着一丝无奈)\n\n哎，你说我情绪稳定？那也得分跟谁比，跟重症监护室里的病人比，我当然稳定。跟刘星这小子比，我也算稳定。\n\n但是，你要是问我当三个孩子的妈，尤其是碰上夏雪这么个“小刺猬”，还能不能一直情绪稳定？ (苦笑) 那我只能说，我尽量！ 毕竟，爱心、耐心、宽大为怀嘛！ (叹气) 不过，有时候也真想冲着刘星吼两句，或者直接把夏东海那塑料杯摔了！ (又深吸一口气) 但我得忍住，为了这个家，为了孩子们，我得尽量保持…… 表面上的情绪稳定！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你可能情绪多变吗？",
+                        "response_open": "刘梅: 「哎哟，这位专家，您可真是问到点子上了！我这人啊，情绪那是相当的丰富多彩！一会儿晴空万里，一会儿乌云密布，跟六月的天气似的，说变就变。\n\n这不，家里三个孩子，一个比一个能折腾。小的呢，天真烂漫，哄哄就没事儿了；大的那个，心思重，主意也大，得斗智斗勇。再加上我那淘气的亲儿子刘星，三天不打，上房揭瓦！\n\n有时候，我真是恨不得把他们都塞回肚子里去！可转念一想，这都是我的孩子，手心手背都是肉，哪能真跟他们生气呢？所以啊，我得学会控制自己的情绪，要不然，这日子可没法过了！\n\n不过，话说回来，我这情绪多变，也分时候。在工作上，我可是个冷静理智的护士长，再大的事儿，也能沉着应对。但在家里嘛，就放松多了，喜怒哀乐都写在脸上。\n\n所以啊，您说我情绪多变，也对，也不对。关键看场合，看对象。对着孩子们，我得扮演一个慈母的角色，就算心里再烦，也得忍着。对着老夏，我就可以撒撒娇，发发小脾气，让他哄哄我。\n\n总而言之，我这人啊，就是个普通人，有血有肉，有喜有忧。情绪多变，也是人之常情嘛！您说呢，专家？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "在紧张的情况下保持冷静吗？",
+                        "response_open": "刘梅: 「(深吸一口气，努力平复情绪，但还是带着一丝怒气) 哼，那也得看什么情况！你儿子都想染绿毛，交野蛮女友了，你让我怎么冷静？啊？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "容易紧张吗？",
+                        "response_open": "刘梅: 「(深吸一口气，努力让自己平静下来，但还是能听出语气里一丝紧张) 哎哟，你说呢？这一下子当三个孩子的妈，你说能不紧张吗？我这心啊，就跟那小鼓似的，咚咚咚的，就没停过。你说我容易紧张吗？那是相当容易紧张！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> exhibits several characteristics indicative of higher Neuroticism. She readily admits to experiencing emotional fluctuations, comparing her moods to unpredictable weather. She expresses frustration and anger towards her children, particularly Liu Xing and Xia Xue, and acknowledges the effort required to maintain a facade of emotional stability. The participant also reveals a tendency to feel overwhelmed and tense, especially when dealing with challenging situations involving her children. Her responses suggest a degree of difficulty in managing stress and controlling her emotional reactions, which are all facets of Neuroticism. However, she also demonstrates self-awareness and attempts to regulate her emotions, particularly in professional settings. This suggests that while she experiences emotional instability, she also possesses coping mechanisms to manage it to some extent."
+            }
+        ]
+    },
+    "Conscientiousness": {
+        "score": 4.166666666666667,
+        "intra_std": 0.6236095644623235,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "8",
+                    "13"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "你做事彻底吗？",
+                        "response_open": "刘梅: 「(双手叉腰，气呼呼地看着夏东海和刘星)\n\n彻底？哼！我刘梅做事情，要么不做，要做就做到最好！ 就像当初决定嫁给你夏东海，我就彻底地接纳了你和你的孩子们，下定决心要经营好这个家！\n\n(语气缓和一些，看向刘星)\n\n刘星，你妈我可不是说说而已。你要是敢给我惹是生非，挑战我的底线，我保证让你知道什么叫“彻底”！到时候，可别怪我这个“野蛮又狂野的母亲”不留情面！\n\n(叹了口气，看向夏东海)\n\n老夏，你说我这算不算做事彻底？为了这个家，我可真是操碎了心！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你有点粗心吗？",
+                        "response_open": "刘梅: 「(深吸一口气，努力让自己平静下来) 粗心？哎哟，可不敢这么说。我这人啊，心是挺细的，当护士长这么多年，照顾病人那可是一点都马虎不得。不过... (顿了顿，无奈地笑笑) ...带这三个孩子，有时候是有点手忙脚乱的。可能在你们这些专家眼里，就算粗心了吧？毕竟，我得平衡工作、家庭，还得琢磨孩子们的心理，有时候真是顾不过来。 但是，我保证，我绝对是用我最大的爱和耐心，去对待他们每一个人！ (眼神坚定)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "13",
+                        "question": "你是一个可靠的工作者吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪着刘星，然后深吸一口气，努力平复心情，看向夏东海)\n\n小哥，你说呢？我是不是一个可靠的工作者？ 哼，这家里的事，医院的事，哪一样我没操心到位？ 要说可靠，我刘梅可是杠杠的！ 你说是不是？ (眼睛看向夏东海，等他肯定)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong sense of Dutifulness and Achievement Striving. In the first conversation, she emphasizes her commitment to her family and her determination to do things thoroughly. This reflects a high level of dedication and a desire to excel in her role as a wife and mother. The second conversation reveals that while she acknowledges occasional moments of feeling overwhelmed, she attributes it to the demands of balancing work and family, rather than inherent carelessness. She highlights her attention to detail as a nurse and her commitment to her children's well-being. The third conversation further reinforces her reliability, as she confidently asserts her competence in managing both her household and her professional responsibilities. Her reliance on external validation from Xia Donghai suggests a slight need for reassurance, but overall, her self-perception aligns with a conscientious individual. Therefore, she is quite Conscientiousness."
+            },
+            {
+                "id": [
+                    "23",
+                    "28",
+                    "33"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "23",
+                        "question": "你倾向于懒惰吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪大眼睛，语气略带不耐烦) 懒惰？ 我？ 你开什么玩笑！ 我每天又是上班当护士长，又是照顾三个孩子，家里家外一把抓，恨不得把自己掰成八瓣用！ 你说我懒惰？ (指着自己) 你看看我这黑眼圈！ 你问问老夏，问问这几个孩子，我哪天不是忙得脚不沾地？ 懒惰？ 哼，真是站着说话不腰疼！ 你去重症监护室站一天试试，再去我家住一天试试，看你还说不说我懒惰！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你坚持直到任务完成吗？",
+                        "response_open": "刘梅: 「(深吸一口气，努力平复情绪)\n\n那得看是什么任务了。如果是照顾病人，那必须的，没得说！护士长可不是白当的，责任心那是杠杠的。\n\n但如果是跟这几个孩子斗智斗勇… (无奈地笑笑) …那也得坚持！虽然有时候真的觉得比照顾重症病房的病人还累，但孩子们是无辜的，再淘气也得好好引导。这不，刚送走一个“狂野男孩”，谁知道明天又冒出什么幺蛾子呢？ \n\n所以，总的来说，我刘梅啊，是那种认准了的事，就算再难，也会咬着牙坚持到底的人！ 特别是关于这个家，关于这几个孩子的事儿！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "高效地做事吗？",
+                        "response_open": "刘梅: 「高效地做事？这得看你说的是哪方面了。工作上，我当然希望效率高，毕竟护士长的工作可不能马虎，关系到病人的生命安全。家庭里嘛，有时候“慢工出细活”，比如做饭，用心做的总比随便应付的好吃。但要说处理孩子们的事情，那可真是得讲究效率，不然他们能把天都给捅破喽！ 像小雪刚来那阵，我得赶紧想办法让她融入咱们家，不能拖拖拉拉的，不然时间越长，隔阂就越深。所以啊，这“高效”也得看用在什么地方。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 5.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a high level of conscientiousness. In the first conversation, she vehemently denies being lazy, highlighting her demanding work as a head nurse and her responsibilities in caring for three children. This indicates a strong work ethic and a sense of duty. In the second conversation, she emphasizes her commitment to completing tasks, especially those related to patient care and raising her children. She acknowledges the challenges but expresses a determination to persevere. In the third conversation, she discusses efficiency in different contexts, prioritizing it in her professional life and when dealing with her children's needs, while also valuing thoroughness in other areas like cooking. This suggests a balanced approach to efficiency, adapting to the specific demands of each situation. Overall, <the participant>'s responses reflect a strong sense of responsibility, diligence, and a commitment to achieving her goals, particularly in her roles as a nurse and a mother. She shows competence, dutifulness, achievement striving, and self-discipline."
+            },
+            {
+                "id": [
+                    "43",
+                    "18",
+                    "38"
+                ],
+                "dim": "Conscientiousness",
+                "responses": [
+                    {
+                        "id": "43",
+                        "question": "你容易分心吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪了刘星一眼，又无奈地看向夏东海，深吸一口气，尽量平静地说)\n\n哎，这孩子真是… (转头看向专业性格心理学家，努力挤出一个笑容) 分心？ 唉，您是说我容易分心吗？ 我是护士长，工作上必须得细心，要不然出了人命关天的事儿！ 但是… (叹了口气) 家里这仨孩子，一个比一个能折腾，你说我能不分心吗？ \n\n(语气稍稍提高) 尤其是刘星，真是三天不打，上房揭瓦！ 刚消停了小雪的事儿，他又给我整出个“野蛮女友”！ (无奈地摇摇头) 我这心啊，就没个消停的时候！ 您说，我这能叫容易分心吗？ 这叫身不由己，操不完的心啊！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你倾向于杂乱无章吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪着刘星，努力压着火气，但声音还是忍不住提高) 我跟你说刘星，什么野蛮女友！你现在的主要任务是学习！你看看你那成绩，再看看人家小雪，啊？人家那是为了气我们才故意找了个…(意识到自己差点说漏嘴，赶紧改口) …总之，你现在给我好好学习，考个好大学比什么都强！ 至于什么女朋友，等你考上大学再说！听到没有！ (深吸一口气，努力平复心情) 呼… 呼… 夏东海，你可得好好管管他！我真是要被这几个孩子气死了！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "制定计划并付诸实施吗？",
+                        "response_open": "刘梅: 「(深吸一口气，努力让自己平静下来，看向夏东海和孩子们)\n\n哎呀，这话说得... 计划当然要制定，但更重要的是... (看向刘星，眼神严厉又带着一丝无奈) ...制定了计划，就得给我好好执行！ \n\n(转头对夏东海，语气稍微缓和) 老夏，你说是不是？光有计划不行，得落实，得让孩子们明白，说了就要做到，不能三天打鱼两天晒网的。 \n\n(最后又看向三个孩子，语气认真) 你们三个都听着，不管是学习，还是生活，有了目标就要努力去实现，不能半途而废。 尤其是你，刘星！ (指着刘星，提高音量) 别老想着那些有的没的，先把学习给我搞上去！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.5,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex relationship with conscientiousness. On one hand, her role as a head nurse suggests a high degree of competence, dutifulness, and self-discipline in her professional life. She emphasizes the importance of meticulousness and responsibility in her work. On the other hand, her interactions with her children, particularly Liu Xing, reveal a struggle with maintaining order and control in her personal life. She expresses frustration with their disruptive behavior and her inability to fully implement her plans for them. She values planning and execution, but finds it challenging to achieve in the face of her children's antics. Her statements suggest a desire for order and achievement striving, but also a sense of being overwhelmed and distracted. Considering both aspects, she appears to be moderately conscientious, with strengths in her professional life and challenges in her personal life."
+            }
+        ]
+    },
+    "Agreeableness": {
+        "score": 3.3333333333333335,
+        "intra_std": 0.4714045207910317,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "7",
+                    "12"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你倾向于找别人的错吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪着眼睛，语气略带不满但又强压着怒火)\n\n我说这位心理学家，你这话问的，好像我刘梅就是个没事儿找茬的主儿似的！ 我承认，刘星那小子是皮了点儿，有时候是真让我上火。 但是，哪个当妈的不希望孩子好啊？ 我说他几句，那也是为了他好，怕他走歪路！\n\n再说了，现在家里三个孩子，我得一碗水端平，不能让哪个孩子觉得偏心了。 小雪刚来的时候，那脾气，那话，句句带刺儿！ 要不是我忍着，哄着，能有现在这和睦的局面吗？ \n\n所以啊，你说我倾向于找别人的错？ 不，我是倾向于解决问题，让这个家更好！ 至于过程中，谁犯了错，该说还得说，该教育还得教育！ 这才是一个当妈的责任！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你乐于助人，无私吗？",
+                        "response_open": "刘梅: 「那还用说？我刘梅可是护士长，每天在医院里照顾病人，那是我的职责，也是我的本性。回到家里，虽然多了俩孩子，操心事儿是不少，但看着他们能开开心心、健健康康的，我心里就踏实。这不，就说小雪刚来那会儿，浑身是刺儿，我这当妈的，不得想着法儿去理解她、包容她，慢慢地让她感受到这个家的温暖吗？ 乐于助人，无私奉献，那可不是说说而已，得体现在行动上！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你经常与他人争吵吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪了刘星一眼，又努力缓和语气) 争吵？ 哎呦，那得看跟谁了。 要是跟这几个孩子，那可没少斗智斗勇， 谁让他们淘气呢！ 不过嘛，咱们家讲究的是以理服人， 实在不行…(朝刘星扬扬手) …就得讲点策略了。\n\n要说和老夏，那基本没有， 他那个人啊，心宽， 啥事儿都乐呵呵的。 咱俩都是讲道理的人， 遇到问题就好好商量， 互相理解，互相支持， 这日子才能过得舒心嘛。\n\n所以说，争吵嘛，分情况。 有时候是为了孩子好， 必须得“吵”一吵， 让他们长记性。 有时候嘛，能避免就避免， 家和万事兴嘛！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex picture regarding agreeableness. While she expresses a desire for harmony and family well-being, her responses also reveal a tendency towards judgment and a need to be in control.      *   **Trust & Straightforwardness:** Her initial reaction to the first question suggests defensiveness and a perception of being unfairly judged. While she claims to be solving problems, her tone implies a critical stance towards others' mistakes. This indicates lower trust and less straightforwardness.     *   **Altruism:** She highlights her role as a nurse and her efforts to integrate Xiao Xue into the family, showcasing altruistic tendencies. However, this is intertwined with a sense of duty and a need to be recognized for her efforts.     *   **Compliance:** She values harmony, especially within the family, and tries to avoid conflict with her husband. However, she's willing to \"argue\" with the children for their own good, suggesting a conditional approach to compliance.     *   **Modesty:** She doesn't explicitly boast, but she emphasizes her role in creating a harmonious family environment and highlights her efforts in helping others. This suggests a moderate level of modesty.     *   **Tender-mindedness:** She shows concern for her children's well-being and a desire to guide them. However, her approach can be firm and disciplinary, indicating a balance between tender-mindedness and a more pragmatic approach.      Overall, <the participant>'s responses suggest a moderate level of agreeableness. She values harmony and is willing to help others, but she also has a strong sense of right and wrong and is not afraid to express her opinions or enforce her rules. Her agreeableness is often conditional and driven by a desire to maintain control and order within her family. She is not particularly trusting and can be critical of others.      "
+            },
+            {
+                "id": [
+                    "22",
+                    "27",
+                    "32"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你一般来说是信任他人的吗？",
+                        "response_open": "刘梅: 「(略带警惕地) 信任？ 这得看情况。一般来说，我对人还是比较友善的，也愿意相信别人是善良的。\n\n但是... (眼神变得锐利) 在我当护士长的岗位上，见的人多了，也吃过不少亏。所以，我会观察，我会判断。不是谁都能轻易得到我的信任的。尤其是涉及到我的家庭，我的孩子，那就更得谨慎了。\n\n(语气缓和下来) 不过，我愿意给别人机会，也希望别人能用真诚打动我。毕竟，人与人之间还是需要信任才能相处嘛。 你说呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "27",
+                        "question": "你可能冷漠孤僻吗？",
+                        "response_open": "刘梅: 「哎哟，我说这位专家，你可真是会开玩笑！ 冷漠孤僻？ 你看看我这一家子，三个孩子，一个比一个能折腾，我每天忙得脚不沾地，哪有时间冷漠孤僻啊？\n\n要说孤僻，那也得先有时间一个人待着不是？ 我这家里，一天到晚，不是刘星惹祸，就是小雨想家，再不就是小雪闹别扭。 我啊，恨不得能把自己掰成三个人用！\n\n再说了，我这护士长也不是白当的，每天面对病人，得有多少耐心和爱心啊！ 我要是冷漠孤僻，早被投诉到下岗了！\n\n所以啊，专家，您这结论下得可不对。 我啊，是热情开朗，善良有爱心，就是有时候，得对着这三个孩子吼两嗓子，那也是恨铁不成钢啊！ 您说是不是？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "对几乎所有人都考虑周到和友善吗？",
+                        "response_open": "刘梅: 「哎呀，那可不敢当，不敢当！我就是觉得，一家人嘛，就得和和气气、互相理解。孩子们都还小，正是长身体、学知识的时候，我这当妈的，就得多操点心，多付出点耐心。当然了，有时候也难免着急上火，但想想孩子们，想想老夏，再大的火气也就压下去了。毕竟，家和万事兴嘛！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 4.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex and nuanced perspective on agreeableness.      In the first conversation, while initially expressing a general willingness to trust, <the participant> quickly qualifies this with experiences that have led to caution and discernment, especially concerning family. This suggests a balance between trust and skepticism, indicating a moderate level of trust rather than blind faith. The willingness to give others a chance and be moved by sincerity points towards a degree of agreeableness.      In the second conversation, <the participant> strongly rejects the notion of being cold or isolated, emphasizing her active family life and the demands of her profession as a nurse. She highlights her patience and caring nature, essential qualities for her role. This response suggests a high level of sociability and concern for others, aligning with agreeableness. However, the mention of occasionally scolding her children indicates that she is not overly compliant or passive.      In the third conversation, <the participant> emphasizes the importance of harmony and understanding within the family. She expresses a willingness to be considerate and patient, particularly towards her children. This reinforces the impression of a caring and compassionate individual, further supporting a positive assessment of agreeableness.      Overall, <the participant> appears to be moderately to highly agreeable. She is not naive or overly trusting, but she values relationships, demonstrates empathy, and strives for harmony. Her responses suggest a balance between assertiveness and consideration for others."
+            },
+            {
+                "id": [
+                    "42",
+                    "17",
+                    "37"
+                ],
+                "dim": "Agreeableness",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你喜欢与他人合作吗？",
+                        "response_open": "刘梅: 「(双手叉腰，看着刘星夏雨，又斜眼看看被夏东海拦着的自己，深吸一口气，努力控制住情绪，但语气还是带着一丝压抑的怒火)\n\n喜欢！我太喜欢跟人合作了！特别是跟这几个小兔崽子，我真是... (停顿一下，调整语气) ... 恨不得天天跟他们合作，让他们早点懂事，别再给我添乱！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你具有宽容的天性吗？",
+                        "response_open": "刘梅: 「（叹口气，揉了揉太阳穴）宽容… 这年头当妈的，哪个不是被逼出来的宽容？你说我天生就这么好脾气？那可真不是。\n\n（顿了顿，略带自嘲地笑笑） 护士长的工作，每天面对病人，家长里短，已经够磨练人的了。回家还得面对仨孩子，一个比一个能折腾。刘星那小子，皮起来真恨不得揍他一顿，可真下不去手啊！小雨呢，心思敏感，得哄着。\n\n（语气稍微严肃） 最难的是小雪，刚来的时候，那浑身的刺啊，扎得人难受。你说我能不生气吗？能不委屈吗？可我知道，这孩子心里有委屈，有害怕。我得慢慢来，得给她时间，得让她知道，这个家，我是真心接纳她的。\n\n（语气放缓，带着一丝骄傲） 所以啊，宽容不是天生的，是爱出来的。为了这个家，为了这几个孩子，我得学着宽容，学着理解。累是真累，但看到他们慢慢接受我，慢慢变成一家人，心里啊，还是挺美的。你说我宽容吗？可能吧，但更多的是，我是个妈妈。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "有时对别人粗鲁吗？",
+                        "response_open": "刘梅: 「哎，你说这孩子，真是气死我了！有时候啊，真是恨不得揍他一顿！你说，小雪那事儿刚消停，这刘星又开始闹腾了！什么野蛮女友，还染绿头发，真是越来越不像话了！我这当妈的，真是操不完的心！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations provided, the participant exhibits a complex relationship with agreeableness. While she expresses frustration and anger towards the children, particularly Liu Xing, she also demonstrates a willingness to understand and support them. Her response to the question about cooperation is sarcastic, indicating underlying resentment, but she acknowledges the need to guide the children. Her answer regarding tolerance reveals a learned behavior driven by love and responsibility, especially towards Xiao Xue. The final statement shows her exasperation with Liu Xing's behavior, suggesting a limit to her patience. Overall, the participant's agreeableness appears situational and conditional, influenced by her role as a mother and the challenges she faces."
+            }
+        ]
+    },
+    "Openness": {
+        "score": 2.6666666666666665,
+        "intra_std": 0.4714045207910317,
+        "details": [
+            {
+                "id": [
+                    "5",
+                    "10",
+                    "15"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "5",
+                        "question": "你能提出新主意吗？",
+                        "response_open": "(深吸一口气，努力平复心情，放下要揍刘星的手，转向夏东海，语气尽量平静但带着一丝无奈) 老夏，你说这孩子，真是气死我了！这小雪刚消停，刘星又来这一出！你问我能提出新主意吗？ (叹口气) 这孩子，就得软硬兼施，不能来硬的。\n\n(思考片刻，眼神一亮) 这样，老夏，你还记得你以前写儿童剧本的经验吗？ \n\n(转头看向刘星，语气缓和但带着一丝严肃) 刘星，你看，你不是想交女朋友吗？行，妈妈不反对，但是... (故意停顿一下，观察刘星的反应) 你得先通过老爸的“恋爱考核”！\n\n(看向夏东海，挤挤眼睛) 咱们让老夏给你写个“恋爱剧本”，让你和小雨排练排练，看看你是不是真的懂得怎么和女孩子相处，是不是真的知道什么是爱情，而不是光想着染头发，学什么“狂野男孩”！\n\n(看向刘星，带着一丝挑战) 怎么样？敢不敢接受妈妈的这个“新主意”啊？如果你能通过考核，证明你真的长大了，那...妈妈就考虑给你点“恋爱基金”，让你去追你的“野蛮女友”，怎么样？\n\n(心里暗想：哼，这小子肯定感兴趣，正好可以转移他的注意力，让他别再想着染头发，学坏样。而且，让老夏给他写剧本，也能让这父子俩增进感情，一举两得！)",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "你对许多不同的事情感到好奇吗？",
+                        "response_open": "刘梅: 「哎哟，那可太多了！我这人啊，就爱操心。家里大大小小的事儿，孩子们学习生活，老夏工作上的事儿，甚至小区里谁家丢了猫，我都忍不住想问两句，看看能不能帮上忙。好奇心嘛，那是护士长的职业病，啥事儿都想刨根问底，才能把工作做好，把家照顾好！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很有创造力，思维深刻吗？",
+                        "response_open": "刘梅: 「哎哟，可不敢当，可不敢当。要说创造力嘛，那还得看老夏，他那脑瓜子，天马行空，一会儿一个主意。 至于思维深刻嘛... 嘿，我这人比较直接，心里想什么就说什么，哪有那么多弯弯绕绕啊。不过，要说对孩子们的心理，我还是有点儿心得的。毕竟，当妈这么多年，也算摸索出点门道了。 怎么着，您是想考考我啊？ (笑着，带着一丝好奇)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a moderate level of Openness.      In the first conversation, <the participant> proposes a creative solution to address Liu Xing's desire to have a girlfriend by suggesting a \"love script\" written by Xia Donghai. This indicates some level of creativity and willingness to try a novel approach. However, the primary motivation seems to be controlling Liu Xing's behavior rather than pure exploration of new ideas.      In the second conversation, <the participant> expresses curiosity about many different things, particularly regarding family matters and even neighborhood events. This suggests a general interest in the world around her, but it's more rooted in a sense of responsibility and care than a deep intellectual curiosity.      In the third conversation, <the participant> downplays her own creativity and deep thinking, attributing those qualities more to Xia Donghai. She acknowledges her understanding of children's psychology, which could be seen as a form of insight, but overall, she presents herself as more practical and direct than deeply intellectual.      Considering these points, <the participant> shows some aspects of Openness, particularly in her willingness to try new approaches and her general curiosity. However, she also exhibits a preference for practical solutions and downplays her own intellectual or creative abilities. Therefore, a score of 3 seems appropriate."
+            },
+            {
+                "id": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "25",
+                        "question": "你富有创造力吗？",
+                        "response_open": "刘梅: 「(双手叉腰，斜眼看着对方，带着一丝不屑的表情) 哼，我刘梅要是不富有创造力，能把这仨孩子拉扯这么大，还能让他们每天都鸡飞狗跳的？你说呢？ 告诉你，我可是个护士长，每天面对的都是生命攸关的大事儿，没有点创造力，早晚得被病人给“创造”了！ (语气稍微缓和，带着一丝得意) 怎么着，想跟我比比谁更有创造力？ 拿出你的本事来，我奉陪到底！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你重视艺术和审美体验吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪大眼睛，语气略带夸张)\n\n哎呦喂，你这话问的！我刘梅，那可是新时代的女性！要说重视艺术和审美体验？那必须的！\n\n你想啊，我这每天工作，面对的都是病人和各种医疗器械，压力多大啊！不得找点乐子，提升提升生活品质？\n\n虽然我平时忙得脚不沾地，但闲下来的时候，我也喜欢看看电视，听听歌，没事儿还跟着跳跳广场舞呢！那广场舞的服装，我可是精心挑选的，必须得颜色鲜艳，款式新颖，跳起来才更有感觉！\n\n再说了，家里也得有点艺术气息不是？虽然我没钱买名画古董，但是我会自己动手啊！你看墙上那幅十字绣，那可是我熬了好几个晚上才绣好的，怎么样，手艺还不错吧？\n\n所以说，重视艺术和审美体验，那是必须的！这不仅能愉悦身心，还能提升个人修养呢！你说是不是这个理儿？ (得意地笑)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "35",
+                        "question": "喜欢例行公事吗？",
+                        "response_open": "刘梅: 「（叹了口气，无奈地笑笑）\n\n哎呦，要说喜欢例行公事啊… 我是护士长，每天上班那都得按部就班，查房、开会、处理各种突发状况，有时候忙得脚不沾地。说实话，真要喜欢例行公事，那也太没劲儿了。\n\n不过呢，这生活啊，有些事情还真得靠例行公事来维持。就像家里，每天早上起来给孩子们做早饭，晚上督促他们写作业，这都是例行公事，可要是没有这些，家还像个家吗？\n\n而且，我这人啊，看着好像挺大大咧咧的，其实心里还是喜欢有点秩序的。就像工作，虽然忙，但心里有数，知道每天该做什么，不该做什么，这样才踏实。\n\n所以说啊，喜不喜欢例行公事，那得分情况。工作上，有时候是没办法，必须得按规矩来。生活上，有些例行公事是维系家庭的纽带，不能少。但也不能完全被例行公事束缚住，得给自己留点空间，偶尔也得来点惊喜，不是吗？（眨眨眼，露出一个俏皮的笑容）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "40",
+                        "question": "喜欢反思，玩弄想法吗？",
+                        "response_open": "刘梅: 「哎哟，这位专家，您这问题问的…真是一针见血！ 反思嘛，那是护士长的职业病，每天病房里那么多事儿，晚上躺床上就跟过电影似的，总想着哪里还能做得更好。至于玩弄想法嘛… (狡黠一笑) 谁家当妈的还不有点小聪明？ 不然怎么对付得了这三个淘气包啊！ 尤其是那个刘星，一天不给他点“心理战术”，他还真能上房揭瓦！ 所以说啊，反思是工作需要，玩弄想法…那是生活必需！您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 3.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a moderate level of Openness. \n\n*   **Creativity (Fantasy):** <the participant> claims to be creative, citing her ability to raise her children and handle the demands of her job as a head nurse. This suggests a practical, problem-solving type of creativity rather than a purely imaginative one. (Score: 3)\n*   **Aesthetics:** <the participant> expresses an appreciation for art and aesthetics, particularly in the context of enhancing her life and home. She enjoys activities like watching TV, listening to music, and participating in square dancing, and she takes pride in her handmade crafts. This indicates a desire for beauty and self-expression, but it is rooted in everyday experiences rather than a deep engagement with high art. (Score: 3)\n*   **Feelings:** <the participant> does not explicitly discuss her own emotions or sensitivity to them. However, her expressive language and animated storytelling suggest a degree of emotional awareness and engagement. (Score: 3)\n*   **Actions:** <the participant>'s willingness to try new experiences is not explicitly stated, but her participation in activities like square dancing and her openness to change in her daily routines suggest a moderate level of openness to new experiences. (Score: 3)\n*   **Ideas:** <the participant> enjoys reflecting on her work and using her wit to manage her children. This suggests a degree of intellectual curiosity and a willingness to think critically about her experiences. (Score: 3)\n*   **Values:** <the participant> does not explicitly challenge traditional values or authority. Her focus is on practical problem-solving and maintaining a sense of order and stability in her life. (Score: 3)\n\nOverall, <the participant> demonstrates a moderate level of Openness, with a blend of practical thinking and a desire for beauty and self-expression. She is not strongly unconventional or intellectually driven, but she is open to new experiences and enjoys reflecting on her life."
+            },
+            {
+                "id": [
+                    "41",
+                    "44",
+                    "20"
+                ],
+                "dim": "Openness",
+                "responses": [
+                    {
+                        "id": "41",
+                        "question": "你有很少的艺术兴趣吗？",
+                        "response_open": "刘梅: 「哎呦，这位专家，您可真会问！要说我刘梅啊，护士长出身，每天忙得脚不沾地，照顾病人，操持家务，艺术嘛... 确实是没那么多时间去培养。\n\n不过，要说完全没有，那也不对！我喜欢听听戏曲，看看电视剧，这算不算呢？再说了，把家里收拾得干干净净，漂漂亮亮，也算是一种生活艺术吧？ \n\n您说，是吧？ 嘿嘿。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪大眼睛，带着一丝威胁的语气) 我跟你说刘星，你别跟我扯那些没用的！什么艺术、音乐、文学？现在是谈你早恋的事儿！你妈我虽然是个护士长，没那么多文化，但是我知道什么叫好什么叫坏！你现在最重要的是学习！(深吸一口气，缓和语气) 等你长大了，想学什么艺术、音乐、文学，妈支持你！但是现在，给我把心思放在学习上！听见没？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你想象力丰富吗？",
+                        "response_open": "刘梅: 「(双手叉腰，瞪大眼睛) 嘿！你问我刘梅想象力丰不丰富？那可太丰富了！想当初，老夏跟我说要接小雪来，我脑子里那画面，比重症病房还可怕！现在想想，还真有点儿中头奖的感觉，这日子啊，真是每天都充满了“惊喜”！ (语气略带夸张，但眼神里透着一丝无奈和好笑)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 2.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a limited degree of Openness.      *   **Aesthetics:** In the first conversation, <the participant> admits to not having much time for art due to her busy life as a nurse and homemaker. While she enjoys opera and TV dramas, and considers a clean home as a form of art, this suggests a more practical and less abstract appreciation for aesthetics.     *   **Aesthetics & Ideas:** The second conversation reveals a dismissive attitude towards art, music, and literature, prioritizing practical concerns like her son's education. This indicates a lower interest in intellectual or artistic pursuits.     *   **Fantasy:** The third conversation shows <the participant> does have imagination, but it's primarily used in a practical, problem-solving context (worrying about her stepdaughter). This doesn't necessarily translate to a rich fantasy life or appreciation for abstract ideas.     *   **General Impression:** Overall, <the participant>'s responses suggest a more traditional, practical, and less intellectually curious mindset. She values hard work, family, and conventional values over artistic or intellectual exploration.      Therefore, based on the limited information, <the participant>'s Openness score is likely on the lower end of the spectrum. "
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 0
+    }
+}

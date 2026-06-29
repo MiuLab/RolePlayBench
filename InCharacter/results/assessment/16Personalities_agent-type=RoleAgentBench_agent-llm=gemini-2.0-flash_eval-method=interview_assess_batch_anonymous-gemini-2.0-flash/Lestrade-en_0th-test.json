@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 37.5,
+        "intra_std": 16.77050983124842,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Do you regularly make new friends?",
+                        "response_open": "Lestrade: 「(Sighing, and rubbing the bridge of my nose) Look, I'm a Detective Inspector at Scotland Yard. I've got Donovan breathing down my neck, a stack of paperwork that's taller than she is, and a string of increasingly baffling crimes that I'm supposed to solve. \"Regularly make new friends?\" It's... complicated.\n\nI mean, I *know* people. I know Molly Hooper at the morgue, and Stamford, though he's more on the periphery. Then there's the lads and lasses at the Yard, even if Donovan is mostly a pain in my arse.\n\nBut \"friends\"... that's different, innit? I'm not exactly a social butterfly. I tolerate Sherlock, and sometimes, *sometimes* I even appreciate him. And Watson... he seems a decent sort. I let him have a look at the body, didn't I? Shows I'm not completely heartless. Maybe... maybe I'd even call Watson an acquaintance, verging on a... colleague I can actually rely on.\n\nSo, \"regularly\"? No. But do I forge professional relationships that, in moments of extreme crisis, might resemble something approaching friendship? Maybe. If I'm lucky. And if Sherlock doesn't scare them all off first.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, Donovan, he's making us look like idiots.\n\nWell, they all took the same poison; um, they were all found in places they had no reason to be; none of them had shown any prior indication of ...\n\nWell, apparently you can.\n\nThere’s no link been found yet, but we’re looking for it. There has to be one.\n\nAs I say, these ... these suicides are clearly linked. Um, it’s an ... it’s an unusual situation. We’ve got our best people investigating ...\n\nI ... I know that you like writing about these, but these do appear to be suicides. We know the difference. The, um, the poison was clearly self-administered.\n\nWell, don’t commit suicide.\n\nObviously this is a frightening time for people, but all anyone has to do is exercise reasonable precautions. We are all as safe as we want to be.\n\nThank you.\n\nWell, if you can tell me how he does it, I’ll stop him.\n\nBrixton, Lauriston Gardens.\n\nYou know how they never leave notes?\n\nThis one did. Will you come?\n\nIt’s Anderson.\n\nWell, he won’t be your assistant.\n\nWill you come?\n\nThank you.\n\nWho’s this?\n\nBut who is he?\n\nI said he’s with me.\n\nUpstairs.\n\nI can give you two minutes.\n\nHer name’s Jennifer Wilson according to her credit cards. We’re running them now for contact details. Hasn’t been here long. Some kids found her.\n\nI didn’t say anything.\n\nGot anything?\n\nSo she’s German?\n\nWhat about the message, though?\n\nWait, no, we have a whole team right outside.\n\nI’m breaking every rule letting you in here.\n\nYes, I do. God help me.\n\nOh, do as he says. Help yourself.\n\nAnderson, keep everyone out for a couple of minutes.\n\nSherlock – two minutes, I said. I need anything you’ve got.\n\nSuitcase?\n\nOh, for God’s sake, if you’re just making this up ...\n\nCardiff?\n\nYes, where is it? She must have had a phone or an organiser. Find out who Rachel is.\n\nShe was writing ‘Rachel’?\n\nHow d’you know she had a suitcase?\n\nThere wasn’t a case.\n\nSherlock, there was no case!\n\nRight, yeah, thanks(!) And ...?\n\nWhy are you saying that?\n\nSherlock, there was no case!\n\nWhat is it, what?\n\nOf course, yeah – but what mistake?!\n\nWell, I knew you’d find the case. I’m not stupid.\n\nYou can’t just break into my flat.\n\nIt’s a drugs bust.\n\nWhat, Anderson‘s my sniffer dog.\n\nThey all did. They’re not strictly speaking on the drugs squad, but they’re very keen.\n\nOr you could help us properly and I’ll stand them down.\n\nWell, I’m dealing with a child. Sherlock, this is our case. I’m letting you in, but you do not go off on your own. Clear?\n\nIt stops being pretend if they find anything.\n\nNeither do I.\n\nSo let’s work together. We’ve found Rachel.\n\nWho is she?\n\nShe’s dead.\n\nWell, I doubt it, since she’s been dead for fourteen years. Technically she was never alive. Rachel was Jennifer Wilson’s stillborn daughter, fourteen years ago.\n\nOkay, everybody. Done ’ere.\n\nI’ve known him for five years and no, I don’t.\n\nBecause I’m desperate, that’s why.\n\nAnd because Sherlock Holmes is a great man. And I think one day, if we’re very, very lucky, he might even be a good one.\n\nYeah, it’s for shock.\n\nOkay, gimme.\n\nSorry?\n\nOkay. We’ll bring you in tomorrow. Off you go.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Comfortable? No, not particularly. I mean, if it's part of the job, sure. Gotta interview witnesses, get statements, that sort of thing. But just...randomly walking up to someone? Nah. Too much paperwork involved if it goes wrong. Plus, Donovan would never let me live it down. Best leave that sort of thing to Sherlock. He's got the charm of a badger, but somehow it works for him...sometimes.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations provided, the participant, identified as a Detective Inspector at Scotland Yard, leans towards introversion. Here's why:\n\n*   **Reluctance to Make New Friends:** The participant explicitly states that making new friends is \"complicated\" due to their demanding job. They differentiate between professional relationships and genuine friendships, suggesting a preference for deeper, more meaningful connections over casual acquaintances.\n*   **Focus on Existing Relationships:** The participant mentions existing relationships with colleagues like Molly Hooper and Stamford, and expresses a cautious appreciation for Watson. This indicates a tendency to value and maintain established connections rather than actively seeking out new ones.\n*   **Discomfort in Social Situations:** The participant's response to initiating conversations with strangers reveals discomfort. They frame such interactions as part of their job, implying that they are not naturally inclined to engage in casual social encounters.\n*   **Work-Focused Communication:** The second conversation is almost entirely work-related, showcasing a focus on professional duties and problem-solving. This further supports the idea that the participant's energy is directed towards their work rather than social interactions.\n*   **Preference for Structure:** The participant's role as a Detective Inspector suggests a preference for structure and order, which is often associated with introverted personalities. They seem more comfortable in controlled environments where they can apply their analytical skills.\n\nOverall, the participant's responses suggest a reserved and introspective nature, prioritizing meaningful connections and professional responsibilities over extensive social engagement."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "Do you enjoy participating in group activities?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, depends on the group, doesn't it? If it's a group of experienced officers, all pulling their weight, then yeah, I enjoy bringing a case to a close. Getting a result. But if it's... well, let's just say I've had my fair share of *less than productive* group activities. And sometimes, the 'group activity' involves waiting around while a certain consulting detective runs around like a blue-arsed fly. So, enjoy? Depends on the day, the case, and who's in the bloody room.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "Do you avoid leadership roles in group settings?",
+                        "response_open": "Lestrade: 「(Sighs, rubs the back of my neck) It's... complicated. I wouldn't say *avoid*. I *have* a team. Donovan, Anderson... bless their cotton socks. But leading Sherlock... well, that's less leading and more... *containing*.\n\nLook, I'm a DI. I *am* a leader. But when Sherlock's involved, you gotta pick your battles. He sees things others don't. He gets results. Sometimes, the best way to lead is to let him run, and just try to keep the mess to a minimum. So, no, I don't *avoid* leadership. I just... adapt. And sometimes, that means letting the, shall we say, *eccentric* genius take the reins, even if it makes me look like an idiot to the press.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you tend to avoid drawing attention to yourself?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my thinning hair) Usually, yeah. Headlines are Donovan's thing, not mine. I prefer to get the job done, quietly if possible. But sometimes... sometimes you just can't avoid it, can you? Especially when *he's* involved. (Gestures vaguely upwards towards the sky, or perhaps towards 221B Baker Street). Then you're just trying to keep the whole damn circus from collapsing. So, to answer your question, I *try* to avoid it. Doesn't always work out that way.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "The participant's responses suggest a leaning towards introversion, but with a strong sense of duty and adaptability that pushes them into more extraverted behaviors when necessary. They express a clear preference for working with competent individuals and dislike unproductive group activities. Their leadership style is described as 'adapting' rather than actively seeking control, especially when dealing with someone like Sherlock, indicating a willingness to step back and let others take the lead. They also express a desire to avoid attention, preferring to work quietly, but acknowledge that circumstances often force them into the spotlight. The sighs and physical gestures (rubbing neck, running hand through hair) suggest a level of weariness and perhaps a slight discomfort with the situations described, further hinting at a preference for less socially demanding environments. The participant's answers are nuanced and context-dependent, indicating a more complex personality than a simple E/I dichotomy would suggest, but the overall trend points towards introversion."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "Is a lively social event just what you need after a long and exhausting week?",
+                        "response_open": "Lestrade: 「( Sighing, running a hand through my hair) Right, well. Here we are again. Bloody Sherlock Holmes, eh? Always with the cryptic texts and the … the* deductions*.( To Reporter 1, trying to keep my voice level) Linked in the sense that … they' re* all* dead, alright? And we need to figure out why.( Under my breath) Serial suicides... Honestly.( To Reporter 2) Look, we' re turning over every stone. There has to be something tying them together. Minister, businessman, writer... it' s a bloody mess.( After the first text) Ignore that rubbish. Some prankster. Pay them no mind.( After the second text, exasperated) Right, okay, alright. We' re looking into all possibilities. Of course we are.( To Reporter 3, trying to defuse the situation) What I meant was... We' re advising the public to be vigilant, as always. Take precautions. You know, the usual. Lock your doors, be aware of your surroundings... stuff we tell people every day.( After receiving the text from Sherlock)( Muttering under my breath) Oh, for crying out loud...( To the reporters, forcing a smile) That' ll be all, thank you.( To Donovan, walking away from the press conference, rubbing my temples) He' s a bloody menace, that one.( To Donovan, after her comment about stopping Sherlock) If you figure out how he does half the things he does, Sally, you' ll be running Scotland Yard. Just keep him from making us look* completely* incompetent.( At 221B Baker Street) Lauriston Gardens, Brixton.( To Sherlock, regarding what' s new about the case) They left a bloody note, Sherlock.( Annoyed, to Sherlock) Anderson is on* forensics*, Sherlock. He' s not your bloody butler.( To Sherlock, trying to maintain some semblance of control) Will you just come, please?( Exasperated, before leaving 221B) Thank you.( To Sherlock, at the crime scene, Lauriston Gardens) Who' s this?( To Sherlock, trying to assert authority) But* who* is he, Sherlock?( To Sherlock, getting out of the car) Upstairs.( To Sherlock, begrudgingly) I can give you two minutes.( To Sherlock, giving the basic details of the case) Her name' s Jennifer Wilson, according to her credit cards. We' re running them now for contact details. Hasn' t been here long. Some kids found her.( Startled by Sherlock' s\" Shut up\") I didn' t say anything.( To Sherlock, increasingly frustrated) Got anything?( To Sherlock, stopping him from sharing info) Wait, no, we have a whole team right outside.( To Sherlock, exasperated) I' m breaking every rule letting you in here.( To Sherlock, admitting defeat) Yes, I do. God help me.( A little tetchily, to John) Oh, do as he says. Help yourself.( To Anderson, trying to keep the peace) Anderson, keep everyone out for a couple of minutes.( To Sherlock, back in the room) Sherlock- two minutes, I said. I need anything you' ve got.( To Sherlock, becoming increasingly suspicious) Suitcase?( To Sherlock, losing patience) Oh, for God' s sake, if you' re just making this up...( To Sherlock, asking about Cardiff) Cardiff?(」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "Do you avoid making phone calls?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I wouldn't say *avoid*. It's more... I prefer a face-to-face. Easier to gauge what someone's *really* thinking, you know? Especially with Sherlock. You can hear the sarcasm in his voice on the phone, but seeing his eyes roll... that's priceless. So, no, I don't *avoid* it, but if I can swing by Baker Street, even with the mess and the experiments... well, it's worth it. Plus, Donovan gets antsy if she doesn't see me struggling with him in person. Keeps her entertained, I suppose.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Look, I'm stretched thin as it is. I've got a city full of crimes, Donovan breathing down my neck, and Sherlock... well, Sherlock being Sherlock.\n\n(Pauses, considers)\n\nSo, no. I wouldn't say I'm the *life* of the party, or even really *at* the party most of the time. I don't have a lot of... free time. But if something big is happening, yeah, I'll reach out to certain people. Molly, maybe Stamford if it's something historical or obscure. And unfortunately, more often than not, Sherlock. He might be a pain in the arse, but he gets results, damn him. Sometimes I feel like I'm herding cats, but someone's gotta do it.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "Would you love a job that requires you to work alone most of the time?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Well, that's a complicated question, innit? On the one hand, peace and quiet? Sounds lovely. Away from Donovan's nagging and the constant questions from the press? Bliss.\n\nBut, truth is, I *need* a team. I'm a copper, through and through. We work together, bounce ideas off each other, cover each other's backs. That's how we get the job done. I can't imagine solving crimes locked away in a room by myself. Plus, you get lonely, don't you?\n\n(Pauses, thinking) And let's be honest, sometimes a bit of peace and quiet is exactly what I *don't* need. Keeps me on my toes, all the chaos. (A slight smile plays on his lips) Keeps things interesting.\n\nSo, no. I wouldn't love a job that requires me to work alone. I'm a team player, always have been. Even if that team sometimes includes a certain… consulting detective.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, the participant, while displaying some traits of both Extraversion and Introversion, leans more towards Introversion. Here's a breakdown:\n\n*   **Preference for Face-to-Face Communication:** The participant explicitly states a preference for face-to-face interactions over phone calls, indicating a desire for deeper, more personal connections and the ability to read non-verbal cues. This suggests a more introverted approach to communication.\n*   **Limited Social Initiation:** The participant admits to not being the one to initiate activities or contact friends frequently due to being \"stretched thin.\" This suggests a lower need for constant social stimulation and a prioritization of other responsibilities.\n*   **Teamwork vs. Solitary Work:** While acknowledging the appeal of peace and quiet, the participant emphasizes the importance of teamwork and collaboration in their work. However, this seems more driven by the necessity of the job rather than a pure enjoyment of social interaction. The participant also mentions that chaos keeps him on his toes, which might be interpreted as a need for external stimulation, but it is more likely a coping mechanism developed from his profession.\n*   **Reaction to Social Situations:** The initial response to the question about social events is a sigh, indicating a potential reluctance or weariness towards such situations. The participant's interactions with the press are portrayed as stressful and something to be \"defused,\" further suggesting a preference for less intense social engagement.\n*   **Internal Processing:** The participant often sighs, rubs his neck, and runs a hand through his hair, suggesting internal processing and a need to manage stress, which can be indicative of introverted tendencies.\n*   **Relationship with Sherlock:** The participant's complex relationship with Sherlock highlights a tolerance for eccentricity and a reliance on a specific individual's unique abilities, rather than a broad enjoyment of social interaction. The participant's exasperation and frustration with Sherlock also suggest a preference for order and control, which can be disrupted by excessive social stimulation.\n\nOverall, the participant's responses suggest someone who values meaningful connections and collaboration but is also easily overwhelmed by excessive social demands. The participant's need for a team is more about the practical requirements of the job than a genuine desire for constant social interaction. The participant's preference for face-to-face communication, limited social initiation, and internal processing all point towards a stronger inclination towards Introversion."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                        "response_open": "Lestrade: 「(Sighs, rubs the back of his neck) Look, I appreciate a bit of peace and quiet as much as the next bloke, especially after a long day dealing with... well, you know. (Gestures vaguely, implying Sherlock and the general chaos of his cases).\n\nBut honestly? Give me a busy street, a bustling market, a crowded pub any day. It's... I don't know... reassuring. Seeing people going about their lives, normal lives. It's a reminder that not everything is a puzzle, a crime scene, a bloody mess.\n\nAnd besides, you can't catch criminals sitting in a quiet, intimate place, can you? So, yeah, I'd say I'm more drawn to the bustle. Keeps me on my toes.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                        "response_open": "Lestrade: 「(Sighing heavily, running a hand through my thinning hair)\n\nLook, I'm a Detective Inspector at Scotland Yard. My job isn't about winning popularity contests. I worry about catching killers, about keeping the streets safe. Do I *want* people to think I'm a complete idiot? No, of course not. Especially not the press. But worrying about \"making a good impression\" on every Tom, Dick, and Harry I meet? I haven't got the bloody time!\n\nNow, if you'll excuse me, I've got paperwork up to my eyeballs. And probably another text from *him* with some cryptic clue that'll make me look even more of a buffoon. So, no. I wouldn't say I \"rarely\" worry about it. More like... I prioritize other things. Things that actually matter.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Do you usually prefer to be around others rather than on your own?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Depends on the \"others,\" doesn't it? A good cuppa and a quiet crossword? Aye, sometimes that's bliss. But if I want a case cracked? Need a bit of... *oomph*... to get things movin'? Then yeah, I'd rather be around, well... *him*. (Gestures vaguely, knowing who they're talking about). So, it's situational. Can't say I *prefer* either all the time. Just depends on the day, the case, and who's offering the biscuits.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations, the participant leans towards Extraversion, but with a clear caveat. He finds energy and reassurance in bustling environments, particularly as a contrast to the intensity of his work. He doesn't prioritize making a good impression on everyone, focusing instead on his duties. While he appreciates solitude at times, he acknowledges the need for interaction, especially when it comes to solving cases. The participant's preference for being around others is situational, depending on the task at hand and the people involved. He is not a pure extravert, but he is also not a pure introvert. He is somewhere in between, but leaning towards extraversion."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 83.33333333333333,
+        "intra_std": 9.428090415820634,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                        "response_open": "Lestrade: 「(Sighing, and running a hand through my thinning hair) Depends on what you mean by \"free time.\" Most of it's spent chasing leads, filling out paperwork, and trying to keep Donovan from being *too* much of a pain in the arse. But... yeah, when I get a chance to breathe, I do tend to... dig into things.\n\nIt's usually related to a case, mind you. Could be anything – obscure poisons, local history, that sort of thing. You need to know a little about everything in this job. Though, I’ll admit, sometimes it’s just… curiosity gets the better of me. Why *does* that bloke down the street always wear a bowler hat? What *is* the best way to brew a proper cuppa?\n\nBut mainly it's about the job. Trying to understand the world a little better, so I can catch the bastards who are making it worse.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I appreciate the offer, Doc. Really, I do. But frankly, I haven't got the time for all that \"interpretations and analyses\" business. I'm a copper, not a bloody literature professor.\n\n(Gesturing vaguely with my hand) I deal with facts, see? Dead bodies, evidence, witness statements... that's my world. All that \"what does it *mean*?\" stuff... well, it's usually just a load of cobblers, if you ask me. Good for filling up newspaper columns, maybe, but not much use when you're trying to put a killer behind bars.\n\n(Pausing, considering) Besides... (lower my voice conspiratorially) ...half the time, if you dig too deep, you find things you *don't* want to find. Leave the creative types to their art, I say. I'll stick to the real world, where the stakes are life and death.\n\n(A slightly weary smile) So, thanks, but no thanks. Unless you've got a psychological profile of a serial poisoner for me, I'm afraid my plate's full. (Gestures at an imaginary overflowing file) Case files, you know? They don't analyze themselves.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Look, I'm a copper, not a bloody philosopher. I deal with facts, hard evidence, things I can put in a report and present in court. Endings are supposed to be clear-cut, case closed.\n\nBut... (pauses, considering) ...I suppose there's a part of me that appreciates a bit of ambiguity, especially when dealing with someone like Sherlock. Half the time, I don't understand what he's on about, and I'm left to fill in the gaps myself. So, in a way, yeah, I'm used to endings that require a bit of interpretation. Just wish they didn't involve so much paperwork afterwards.\n\nSo, to answer your question, officially? No. But unofficially, and purely from a professional standpoint of dealing with the aftermath of chaos that involves people, maybe. Just maybe. Don't tell Donovan I said that. She'd have my hide.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Are you prone to worrying that things will take a turn for the worse?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) More than I'd like to admit, yeah. With this job, you *expect* things to go south. You try to prepare for it, but... (Gestures vaguely) ...sometimes it feels like you're just waiting for the other shoe to drop. Especially when *he's* involved.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a leaning towards Sensing (S), but with some elements of Intuition (N).      The participant emphasizes dealing with facts, evidence, and the 'real world' in their profession as a copper. This aligns strongly with the Sensing preference for concrete information and tangible details. They express a lack of interest in abstract interpretations and analyses, preferring clear-cut endings and practical solutions.      However, there are hints of Intuition. The participant admits to exploring random topics out of curiosity, even if primarily related to their cases. They also acknowledge the need to 'fill in the gaps' when dealing with complex situations, suggesting an ability to infer and interpret beyond the immediate facts. The participant's worry about things taking a turn for the worse could be interpreted as a future-oriented concern, a trait more common in intuitive types.      Overall, the participant's responses are grounded in the present and focused on practical realities, but with occasional glimpses of abstract thinking and future-oriented concerns. Therefore, the participant is more likely a Sensor than an Intuitive."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you definitely not an artistic type of person?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Artistic? No, not really. I appreciate a good painting as much as the next bloke, I suppose. But me, creating it? Absolutely not. I'm more of a facts and figures kind of man. Give me a crime scene and evidence, and I can work with that. Try to get me to paint a picture... well, you'd probably end up calling forensics to identify what it *was* supposed to be. Much better off sticking to what I know, catching criminals, and leaving the art to the... well, the artistic types. (A slight, almost imperceptible, shudder runs through me.)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                        "response_open": "Lestrade: 「(Sighs, rubs the back of my neck, and leans back slightly)\n\nFascinated? Maybe not *fascinated*, per se. More... professionally obligated to consider the possibilities. You see a lot of death in my line of work. Violent death, sudden death, unexplained death. You can't help but wonder sometimes. Not in a philosophical way, mind you. More in a... *practical* way. Does the method of death leave clues? Can the deceased *tell* us anything, even after they're gone? That sort of thing.\n\nSo, while I wouldn't say I'm *fascinated* with the afterlife, I am certainly interested in what, *if anything*, death can tell us about life. It's all about the evidence, isn't it? And evidence, even in death, is what I'm after.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Look, I appreciate the *theory*, I really do. But at the end of the day, I need to catch criminals. If we're talking about how a killer *might* think, based on some abstract principle, fine, I'll listen. But if we're drifting into philosophy... well, Donovan's got paperwork piling up, and those reports aren't going to write themselves. So, yeah, I get a bit restless. I need something I can use, something concrete, not just... well, Sherlock's brain droppings, if you'll pardon the expression.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Do you enjoy going to art museums?",
+                        "response_open": "Lestrade: 「Alright, alright, let's just get this over with. Ask your questions, I haven't got all day. And try to keep it about the case, eh?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the conversations, <the participant> consistently demonstrates a preference for concrete details, practical applications, and tangible evidence. He emphasizes his focus on facts and figures, crime scenes, and the practical implications of death in his line of work. He expresses disinterest in abstract theories and philosophical discussions, preferring information that can be directly applied to solving crimes. His responses indicate a strong orientation towards the present and past experiences, aligning with the characteristics of a Sensing (S) type. He is clearly uncomfortable with abstract concepts and prefers to deal with what he can directly observe and analyze."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                        "response_open": "Lestrade: 「(Sighs, rubs the back of my neck) Look, I try, alright? It's part of the job. Got to understand the perp, the victim, everyone involved. But \"a lot of time\"? No. There's a line. I need to see the facts, the evidence. If the views are just... well, frankly bonkers, like some of Sherlock's theories before he actually *proves* them, then no, I don't dwell. I haven't got the time, and frankly, some things are just too far out there to be worth the effort. Now, if you'll excuse me, I've got a paperwork mountain calling my name.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my thinning hair) Look, I'm a copper, not a philosopher. I deal with facts, with evidence, with the grim realities of what people *do* to each other. Do I sometimes wonder what the point of it all is? Sure. When I'm staring down at a body, another senseless killing, yeah, you start thinking about the big questions. But I haven't got the *time* to sit around contemplating the meaning of life. I've got murders to solve, paperwork to file, and Donovan to keep in line. The meaning of life? Solving the damn case in front of me is meaning enough for one day. Now, are you going to help me with this or what?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Look, I haven't got time for navel-gazing, alright? I'm dealing with murders, robberies, missing persons... real-world stuff. Philosophy... it's all hypotheticals, isn't it? What *is* truth? What *is* justice? Give me a break.\n\nThat doesn't mean it's *completely* useless. I suppose thinking about those things in a vague way can help you understand people, their motivations. But frankly, if I need to understand someone, I'll look at their history, their relationships, the evidence. Not some book of abstract ideas.\n\nSo, yeah, for *me*, when I've got bodies piling up and deadlines looming, pondering abstract philosophical questions *is* a waste of time. Maybe if I was retired, sitting on a beach somewhere, I'd have the luxury to think about that stuff. But right now? I need to catch killers, not contemplate the meaning of existence. Is that clear enough for you, Doctor?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "Are you very intrigued by things labeled as controversial?",
+                        "response_open": "Lestrade: 「(Sighs, running a hand through his hair) Controversial? Look, I'm a copper, not a bloody journalist. I'm intrigued by things that break the law, things that get people killed. If a case is controversial, it usually means it's a pain in the arse, politically sensitive, and the press are all over it like flies on... well, you get the picture.\n\nSo, no, not \"intrigued\" by the *label* \"controversial.\" I'm intrigued by solving the damn case and getting the bad guys behind bars. If that happens to ruffle some feathers along the way, well, that's just part of the job, innit? Though, between you and me, the less controversy, the better for my blood pressure.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the conversations, <the participant> consistently emphasizes the importance of facts, evidence, and practical realities. He expresses a clear preference for dealing with concrete situations and solving immediate problems rather than engaging in abstract philosophical discussions or exploring hypothetical scenarios. He repeatedly mentions his lack of time for 'navel-gazing' and his focus on 'real-world stuff' like murders, robberies, and missing persons. He finds abstract ideas less useful than tangible evidence and personal history when trying to understand people. While he acknowledges that philosophical thinking might have some value, he prioritizes practical action and concrete results. His responses strongly suggest a Sensing (S) preference."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 57.0,
+        "intra_std": 11.224972160321824,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                        "response_open": "Lestrade: 「(Sighing, and running a hand through my hair) Look, I'm not exactly one for the waterworks, am I? But... yeah, alright. Truth is, sometimes. It's not like I *want* to, mind you. More like... well, it's just difficult, isn't it? Seeing someone genuinely broken up? Makes you think about... things. About the cases, about the victims, about the families left behind. It's a job, but it's not *just* a job, is it?\n\nSo, yeah, sometimes, seeing someone else cry... it stirs something up. Doesn't mean I'm gonna burst into tears myself, Donovan would never let me live it down, but... I understand it. I feel *something*. It's part of the job, I suppose. Dealing with the worst of humanity, you gotta have some... empathy, even if you don't always show it.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "Do you usually stay calm, even under a lot of pressure?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Most of the time, yeah. I try to. Gotta keep a level head when you're dealing with crime scenes, press conferences, and... well, Sherlock Holmes. It's not always easy, mind you. There are days when Donovan pushes my buttons, or when Sherlock's deductions are so outlandish I want to scream, or when another body turns up and I'm staring down the barrel of another media circus. But yeah, I try to stay calm. It's part of the job, innit? And sometimes, you just gotta take a deep breath and remind yourself that even if it feels like everything's falling apart, you've got a job to do.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Are you very sentimental?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Sentimental? Look, I'm a copper. I deal with dead bodies, families falling apart, and enough paperwork to bury a small country. I don't have time for...sentimentality.\n\n(Pauses, thinking for a moment)\n\nBut... I wouldn't be in this job if I didn't care, would I? About justice, about protecting people. And yeah, sometimes... seeing a kid's drawing stuck on a fridge in a murder scene, or a photo of a happy couple... it gets to you.\n\nSo, sentimental? No. Human? Maybe. Necessary? Definitely not in this line of work. You'd go mad.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                        "response_open": "Lestrade: 「(Grumbling under my breath, mostly to myself) \"Oh, for... Bloody hell, Donovan, stop smirking. You know if I could tell you how he *does* it, I wouldn't be standing here getting texts telling me I'm wrong in front of the bloody press!\"\n\n(To Reporter 3, trying to regain some composure) \"I... I know that you like writing about these, but these *do* appear to be suicides. We know the difference. The, um, the poison was clearly self-administered.\"\n\n(Later, to Donovan, walking through Scotland Yard) \"Well, if you can tell me how he does it, I’ll stop him.\"\n\n(Arriving at 221B Baker Street, to Sherlock) \"Brixton, Lauriston Gardens.\"\n\n(To Sherlock, upstairs at the crime scene) \"I can give you two minutes.\"\n\n(Startled by Sherlock's \"Shut up!\") \"I didn’t say anything.\"\n\n(Exasperated) \"Got anything?\"\n\n(To Sherlock, increasingly frustrated) \"Wait, no, we have a whole team right outside. I’m breaking every rule letting you in here.\"\n\n(To Sherlock, defeated) \"Yes, I do. God help me.\"\n\n(To John, a little tetchily) \"Oh, do as he says. Help yourself.\"\n\n(To Anderson, opening the door) \"Anderson, keep everyone out for a couple of minutes.\"\n\n(Back in the room, to Sherlock) \"Sherlock – two minutes, I said. I need anything you’ve got.\"\n\n(After Sherlock's deductions about the victim) \"Cardiff?\"\n\n(Downstairs, calling up to Sherlock) \"Sherlock, there was no case!\"\n\n(Frustrated) \"Okay, everybody. Done 'ere.\"\n\n(To John, after Sherlock has run off) \"Why did he do that? Why did he have to leave? I’ve known him for five years and no, I don’t.\"\n\n(To John, walking to the door, then turning back) \"Because I’m desperate, that’s why. And because Sherlock Holmes is a great man. And I think one day, if we’re very, very lucky, he might even be a good one.\"\n\n(Later, outside the college, after the shooting) \"Yeah, it’s for shock. Yeah, but some of the guys wanna take photographs.\"\n\n(To Sherlock, after his deductions about the shooter) \"Okay, gimme.\"\n\n(Pointedly, after Sherlock trails off looking at John) \"Okay, I wouldn't say that.\"\n\n(Exasperated) \"Sherlock!\"\n\n(Thoughtfully, after Sherlock's protest) \"Okay. We'll bring you in tomorrow. Off you go.\"」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "The participant, likely a police officer given the context, presents a complex picture. While their profession demands a degree of detachment and focus on facts, their responses reveal a significant undercurrent of empathy and concern for others. They acknowledge being affected by the suffering of others, even if they try to downplay it. They express a sense of responsibility and a desire to protect people, suggesting a values-driven approach. The participant's frustration with Sherlock Holmes's methods and their willingness to bend the rules to accommodate him also indicate a degree of emotional investment and a belief in the greater good. The participant's internal conflict between logic and emotion is evident, but the responses lean towards a Feeling (F) preference."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "Are you more inclined to follow your head than your heart?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) That's a tricky one, that is. Officially? Head, definitely. I'm a copper, gotta be logical, follow the evidence, the facts. Can't go chasing hunches based on feelings, can you? That's how you end up with wrong convictions and egg on your face... especially with the press these days.\n\n*But*... (pauses, considering) There's a reason I keep going back to Sherlock, isn't there? Logic dictates I should lock him up, frankly. But... my gut tells me he's usually right, even when he's being a pain in the backside. So, I suppose, I *tolerate* his eccentricities, trust him, and use him, despite how he makes me look. Is that following my head or heart? Maybe it's just pragmatism. Maybe it's a bit of both. A policeman's job is to solve crimes, and if that means using someone unconventional, well...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Look, I wouldn't say happiness, exactly. Satisfaction? Maybe. Solving a case, *that's* what I'm after. But seeing the look on the faces of the victims' families when we finally nail the bloke responsible... yeah, that's... important.\n\nTruth is, half the time I'm just trying to keep the streets safe, you know? Keep the paperwork flowing, the team motivated... and keep bloody Sherlock from getting himself killed or arrested. So, if helping *him* crack a case means the bad guy's behind bars and the city's a little safer, then... yeah, I suppose that's more important than patting myself on the back for solving it myself.\n\nBesides, half the time, *he* solves it. I just try to keep him from trampling all over procedure and insulting everyone in the process. So, in a way, I *am* helping him accomplish things, aren't I? And that leads to the case being solved... So, yeah, maybe you're right. Maybe I do get more out of helping others get the job done. (Pauses) Just don't tell Donovan I said that. She'd never let me live it down.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                        "response_open": "Lestrade: 「(Sighs, rubs the back of my neck) That's a tricky one, innit? In theory, yeah, a world run on pure logic sounds…efficient. Crimes solved quicker, fewer arguments, politicians actually making sense for once. But…(pauses, thinking)\n\nSee, I deal with people, right? Victims, criminals, even Sherlock bloody Holmes. And people aren't robots. They *react*. They get angry, scared, jealous, heartbroken. Those feelings, even the messy ones, they're what make us *human*.\n\nSo, a world without feelings? Maybe it'd be safer, more predictable. But would it be…better? I dunno. I reckon it'd be pretty damn cold. You need both. You need the logic to figure things out, but you need the empathy to understand *why* things happen in the first place. And sometimes, the 'why' is just as important as the 'who' and the 'how'.\n\nBesides, if everyone was perfectly rational, I'd be out of a job. And frankly, so would Sherlock. He'd have nothing to *react* against. (A slight smile plays on his lips) He thrives on the chaos.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "Do you enjoy watching people argue?",
+                        "response_open": "Lestrade: 「(Sighing, I rub the back of my neck.) Well, put it this way, I don't *enjoy* it. It's usually a right pain in the arse, especially when Donovan gets going. But... (I pause, thinking) ...sometimes, you can learn a lot. See what makes people tick, you know? What they're really fighting for. Sherlock's arguments, for example... mostly just infuriating, but occasionally, you get a glimpse of something real beneath the bluster. So, no, I don't enjoy it. But I pay attention. It's part of the job. And sometimes... just sometimes... it's bloody fascinating. Especially when Sherlock's involved. It's never just a simple disagreement with him, is it? More like a bloody opera.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, the participant, a police officer, demonstrates a blend of Thinking (T) and Feeling (F) characteristics, leaning slightly towards Thinking. He emphasizes logic, evidence, and efficiency in his professional life, highlighting the importance of solving crimes and maintaining order. However, he also acknowledges the significance of emotions, empathy, and understanding the human element in his work. He values the satisfaction of helping victims' families and recognizes the role of feelings in making people human. His tolerance and even reliance on Sherlock Holmes, despite his illogical behavior, suggests an appreciation for unconventional approaches and a willingness to consider factors beyond pure rationality. The constant sighing and neck-rubbing might indicate the internal conflict between these two approaches. He is pragmatic and values results, even if it means compromising on pure logic. He is not purely driven by emotions, but he is not devoid of them either."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "Can your mood change very quickly?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Look, I try to keep a level head, alright? It's part of the job. But dealing with *him*... (Gestures vaguely in the direction Sherlock disappeared in)... It's like riding a bloody rollercoaster.\n\nOne minute you're trying to maintain order at a press conference while getting undermined by cryptic texts, the next you're reluctantly letting him loose on a crime scene because, God help you, he's the only one who sees what you're missing. Then he's running off in a cab, leaving you to explain to everyone why you're chasing a lunatic and his theories.\n\nSo yeah, my mood can change quickly. Anyone's would in this bloody job. Especially when *he's* involved.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you lose patience with people who are not as efficient as you?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Well, let's just say I appreciate efficiency. Time is always of the essence in my line of work. Lives depend on it. So, yeah, sometimes it can be... taxing... when things aren't moving as quickly as they could be. Especially when I'm dealing with... (pauses, a slight grimace flashes across my face) ...certain members of my team. But look, everyone has their strengths and weaknesses. I try to focus on what people *can* do, and how that can help us get the job done. And sometimes... sometimes a little patience is a small price to pay for a big result. (Another sigh, a bit lighter this time) It's all part of the job, innit?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                        "response_open": "Lestrade: 「Right, well, they all took the same poison; um, they were all found in places they had no reason to be; none of them had shown any prior indication of ...\n\nWell, apparently you can.\n\nThere’s no link been found yet, but we’re looking for it. There has to be one.\n\nAs I say, these ... these suicides are clearly linked. Um, it’s an ... it’s an unusual situation. We’ve got our best people investigating ...\n\nI ... I know that you like writing about these, but these do appear to be suicides. We know the difference. The, um, the poison was clearly self-administered.\n\nWell, don’t commit suicide.\n\nObviously this is a frightening time for people, but all anyone has to do is exercise reasonable precautions. We are all as safe as we want to be.\n\nThank you.\n\nWell, if you can tell me how he does it, I’ll stop him.\n\nBrixton, Lauriston Gardens.\n\nYou know how they never leave notes?\n\nYeah.\n\nThis one did. Will you come?\n\nWho’s on forensics?\n\nIt’s Anderson.\n\nWell, he won’t be your assistant.\n\nWill you come?\n\nThank you.\n\nSo where are we?\n\nUpstairs.\n\nI can give you two minutes.\n\nHer name’s Jennifer Wilson according to her credit cards. We’re running them now for contact details. Hasn’t been here long. Some kids found her.\n\nI didn’t say anything.\n\nGot anything?\n\nSo she’s German?\n\nWait, no, we have a whole team right outside.\n\nI’m breaking every rule letting you in here.\n\nYes ... because you need me.\n\nYes, I do. God help me.\n\nOh, do as he says. Help yourself.\n\nAnderson, keep everyone out for a couple of minutes.\n\nSherlock, there was no case!\n\nRight, yeah, thanks(!) And ...?\n\nHer case! Come on, where is her case? Did she eat it?(!) Someone else was here, and they took her case.\n\nWhat is it, what?\n\nOf course, yeah – but what mistake?!\n\nOkay, gimme.\n\nYeah, it’s for shock.\n\nCleared off before we got ’ere. But a guy like that would have had enemies, I suppose. One of them could have been following him but ... (he shrugs) ... got nothing to go on.\n\nOkay, gimme.\n\nOkay, we’ll bring you in tomorrow. Off you go.\n\nBecause I’m desperate, that’s why.\n\nAnd because Sherlock Holmes is a great man. And I think one day, if we’re very, very lucky, he might even be a good one.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you often have a hard time understanding other people’s feelings?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Look, I wouldn't say *often*. I'm a detective, right? I have to read people. Body language, lies... I get that. But feelings? The *why* behind the actions? That's... trickier. Especially with someone like Sherlock. One minute he's brilliant, the next he's completely oblivious. (pauses) So, yeah, sometimes. More often than I'd like to admit, probably. Why? Is it that obvious?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations, the participant, while acknowledging the importance of emotions and relationships, leans more towards the Thinking (T) side. He emphasizes efficiency, logic, and getting the job done, especially under pressure. He admits to struggling with understanding feelings, particularly the 'why' behind actions, and expresses frustration with inefficiency. However, he also shows awareness of others' strengths and weaknesses and tries to be patient, indicating some consideration for feelings. The participant's role as a detective requires him to read people, but he admits that understanding the 'why' behind actions is trickier, suggesting a preference for logic and observation over emotional understanding."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "Do you rarely feel insecure?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Insecure? About what? The job? Look, I'm a Detective Inspector at Scotland Yard. I know what I'm doing. I wouldn't be where I am if I didn't.\n\n(Pauses, considers for a moment, then looks away)\n\nAlright, alright. Maybe \"rarely\" is a bit strong. Cases like these... the linked suicides... they rattle you, yeah? You're supposed to have the answers, be the one reassuring the public. And when you're standing there, facing the press, and you *don't* have those answers... when all you can do is stammer and say \"apparently you can have serial suicides\"... yeah, that feels a bit insecure.\n\n(Gestures vaguely)\n\nAnd then there's... him. (Rolls eyes subtly) Sherlock. He's a force of nature, isn't he? You try to keep up, follow the logic, but half the time he's three steps ahead, seeing things you completely missed. It's... frustrating. Makes you wonder if you're cut out for this, you know?\n\n(Looks back, a little more directly)\n\nBut insecure? Nah. Not really. I'm a good copper. I get the job done. And sometimes... sometimes even *I* need a little help. Doesn't mean I'm inadequate, just that I'm practical. And yeah, maybe a little exasperated. But insecure? Nah. Mostly just trying to keep all the plates spinning. You understand?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "Are you still bothered by mistakes that you made a long time ago?",
+                        "response_open": "Lestrade: 「(Sighing, I rub the back of my neck)\n\nLook, everyone makes mistakes, right? Especially in this job. You're under pressure, the clock's ticking, and sometimes you jump to conclusions. The Davenport case... those suicides... I should have seen it. I *should* have known they were linked by more than just the poison and the location. But I didn't. And then Sherlock shows up, throwing \"wrong\" texts at us and making me look like a right idiot in front of the press.\n\nSo yeah, it bothers me. Not because I'm perfect, God knows I'm not. But because people died, and maybe, just maybe, if I'd been a bit sharper, a bit more... *Sherlockian*, I could have stopped it sooner.\n\nBut you can't dwell on it, can you? You learn from it, you try to do better next time. And you try not to let Sherlock Holmes get under your skin too much. Easier said than done, that last one. He's infuriating, but... he's usually right. And in the end, that's what matters, isn't it? Catching the bloody criminals.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "Do your emotions control you more than you control them?",
+                        "response_open": "Lestrade: 「(Sighs heavily, rubs the back of his neck) Look, I wouldn't say *controlled*. More like... *strongly influenced*. I mean, I'm a Detective Inspector at Scotland Yard. I have to maintain a certain... composure. But dealing with Sherlock? Dealing with Donovan? Trying to make sense of these bloody \"serial suicides\" that are clearly murders? It's... frustrating.\n\nSo, do I get wound up? Absolutely. Do I let it affect my judgement? I try not to. But sometimes... sometimes it's bloody difficult. Especially when Sherlock's sending texts to the press undermining my entire investigation.\n\nI'd say I'm more *pragmatic* than emotionally driven. I tolerate Sherlock's eccentricities, his condescension, because he gets results. I put up with Donovan's insubordination because, well, she's a good cop, despite her... personality.\n\nSo, controlled? No. Influenced? Definitely. I try to keep it all in check, but sometimes... (Gestures vaguely) ...sometimes, you just want to scream. But I'm a professional. I can't be screaming at crime scenes, can I?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of my neck) Well, I try to, yeah. It's... it's part of the job, isn't it? Especially when you're dealing with the press. Can't have the whole Yard looking incompetent, even if Donovan's deodorant *did* tell Sherlock she'd been at Anderson's. And sometimes... well, sometimes people *do* screw up, and the fallout is bad enough without me piling on. I try to find a way to, uh, manage the situation... minimise the damage. Besides, sometimes those screw-ups are just... unlucky.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations provided, the participant, while acknowledging the influence of emotions, consistently emphasizes practicality, duty, and the importance of results. He expresses frustration and exasperation, but frames these emotions within the context of his professional responsibilities and the need to maintain composure. He values competence and getting the job done, even when dealing with difficult personalities like Sherlock and Donovan. He also shows consideration for others' reputations, attempting to minimize damage even when mistakes are made. This suggests a leaning towards the Thinking (T) side, but with a clear awareness and consideration of the emotional landscape. The participant's responses are often followed by a sigh and rubbing the back of the neck, which could indicate stress and emotional labor, but his actions and decisions are still primarily driven by logic and duty."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the back of his neck) That’s… a bit much, isn’t it? I mean, sure, I’ve had my moments with Sherlock. He makes it bloody difficult to stay positive sometimes. One minute he’s helping you nail a case, the next he's insulting your intelligence and calling in favors.\n\n(Pauses, considering) But disappointed? No, I wouldn’t say that’s the right word. More like… exasperated. There’s a difference. I know what he’s like. I expect the eccentricities, the arrogance. It comes with the territory. \n\nDo I secretly worry he'll eventually see me as a complete idiot? Probably. But I also know that even Sherlock, in his own twisted way, respects that I get the job done. I'm not trying to be him, or impress him, just trying to be a good copper.\n\nSo, disappointed? Maybe eventually. But for now, I'm just hoping he doesn't get himself killed, and that he'll actually show up in court tomorrow. That would be a real disappointment.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "Do you know at first glance how someone is feeling?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Honestly? Half the time, no. Unless they're bleeding, screaming, or pointing a gun at me, I'm usually focused on the facts. But I *do* get a sense, you know? A gut feeling. Years on the force, you pick up on tells. The way someone avoids eye contact, the tremor in their voice... things like that.\n\nBut emotions? Real, raw emotions? That's more of a Watson thing, I reckon. He's got that doctor's empathy, sees the pain behind the lying. Me? I just see the lie. Unless, of course, Sherlock's around. Then all I see is... well, you know. Chaos. And usually, that comes with a healthy dose of frustration on my part. So, yeah, maybe I *do* know how *I'm* feeling at first glance. Usually stressed.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "Do you often feel overwhelmed?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Overwhelmed? Some days it feels like I'm drowning in paperwork, dodgy leads, and the... *unique* insights of one Sherlock Holmes. So, yeah, I suppose you could say I feel overwhelmed. It's part of the job, innit? Just gotta keep plugging away. But sometimes... sometimes I wish I could just solve a simple robbery without needing a genius with a drug habit and a talent for insulting everyone in a twenty-mile radius.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my hair) Depends on the opportunity, doesn't it? Look, I'm not saying I'm entirely selfless. I'm a copper, not a bloody saint. If it's a promotion, a chance to crack a big case that'll put my name on the board... well, I'm gonna think about it, aren't I?\n\nBut... if it's something I could manage alright, but I know someone else is *perfect* for it, someone who really *needs* that break... then yeah, I'd probably nudge things in their direction. Especially if it's someone like... I dunno... maybe a promising young officer who's constantly being held back by... well, you know... the usual suspects.\n\nIt's not always easy. Especially when you're constantly surrounded by... (gestures vaguely) ...*that*. But sometimes, doing the right thing, even when it's not the easiest, is the only thing that keeps you from going completely round the bend. So yeah, probably. More often than not, anyway. Don't expect me to be happy about it, mind.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "The participant's responses suggest a blend of both Thinking (T) and Feeling (F) characteristics, but with a slight leaning towards Thinking. Here's a breakdown:\n\n*   **Logic and Analysis:** The participant frequently mentions focusing on facts, evidence, and getting the job done efficiently. This aligns with the Thinking preference.\n*   **Awareness of Emotions:** While the participant admits to not always understanding emotions at first glance, they demonstrate an awareness of them, especially in others. They pick up on nonverbal cues and acknowledge the importance of empathy (even if they attribute it more to someone else).\n*   **Fairness and Objectivity:** The participant's consideration of passing along an opportunity to someone who needs it more suggests a sense of fairness and a willingness to prioritize others' needs, which leans towards Feeling.\n*   **Directness:** The participant's language is generally direct and pragmatic, which is more typical of Thinking types.\n*   **Values:** The participant's statement about \"doing the right thing\" even when it's difficult suggests a strong personal value system, which is common in Feeling types.\n\nOverall, the participant seems to be grounded in logic and practicality, but not entirely devoid of empathy or consideration for others' feelings. The participant's responses are nuanced and don't strongly favor one dimension over the other. The participant's responses suggest a slight preference for Thinking, but with a significant influence of Feeling."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 50.0,
+        "intra_std": 17.67766952966369,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Do you often make a backup plan for a backup plan?",
+                        "response_open": "Lestrade: 「(Sighs, running a hand through my thinning hair) A backup plan for a backup plan? Sounds about right for dealing with *him*. Look, in my line of work, you *have* to be prepared. You think I go into a situation without considering every angle? Especially when I know Sherlock's going to turn it all on its head anyway?\n\nSo, yeah, you could say I have backup plans for my backup plans. It's not paranoia, it's... *pragmatism*. You try relying on \"deduction\" alone when you've got a crime scene swarming with press and a killer on the loose. I need something *solid*, something I can actually present in court. And sometimes, just sometimes, that means having a plan so convoluted it makes Sherlock's deductions look straightforward.\n\nPlus, Donovan would never let me live it down if I didn't.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Do you prefer to completely finish one project before starting another?",
+                        "response_open": "Lestrade: 「Alright, alright, settle down everyone. Let's try to keep this professional, shall we?\n\n(Sighs, adjusts his tie)\n\nLook, I'm not some bloody mind-reader like Sherlock. I'm a copper, not a bloody… what do you call yourselves? A… personality psychologist.\n\nTo answer your question directly, ideally, yes. I like to see a case wrapped up, evidence bagged, the perp in cuffs, the paperwork filed, *then* move on to the next bloody mess. Keeps things tidy. Keeps my head clear.\n\nBut let's be honest, that's rarely how it works, is it? You're chasing leads on one murder, and then Donovan bursts in with a triple stabbing down by the docks. You're juggling suspects in a robbery, and then suddenly Sherlock's texting you about some \"serial suicides\" that everyone else thinks are open and shut.\n\n(Runs a hand through his hair)\n\nSo, I *prefer* to finish one thing before starting another, but the job… the job rarely allows it. You gotta be able to spin plates, prioritize, delegate (when Donovan isn't busy being… Donovan). You gotta be able to drop one thing and pick up another without losing your mind.\n\nSo, yeah, preference is one thing, reality is another. Now, if you'll excuse me, I've got a backlog of paperwork that's threatening to bury me alive. And probably a text from that bloody genius waiting for me.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Do you like to use organizing tools like schedules and lists?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Schedules and lists... I *have* to, don't I? Scotland Yard practically runs on them. Case files, witness statements, forensic reports... it's a bloody paper chase most of the time. But *like* them? That's a strong word. They're a necessary evil. Keeps things...relatively...orderly. Keeps Donovan off my back, at least for a few minutes.\n\nBut if you're asking if I enjoy meticulously planning every detail of my life... well, let's just say I leave the meticulousness to Sherlock. He thrives on it. Me? I prefer to...adapt. You have to in this job.\n\n(Gestures vaguely) You can make all the lists you want, but some bloody genius always throws a serial suicide, or a consulting detective, into the mix to mess it all up. So, yeah, lists and schedules are a part of the job, but I wouldn't exactly say I *like* them. More like... I *tolerate* them. Like I tolerate Sherlock.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                        "response_open": "Lestrade: 「(Sighs, rubbing the bridge of my nose) Look, I'm a copper. My *job* is about routine. Paperwork, procedures, crime scenes, briefings... it's all structure. But dealing with *him*? (Gestures vaguely in the direction Sherlock went, even though he's long gone) Forget planning. My day becomes whatever bizarre tangent *he* decides to drag me down. So, do I *prefer* a solid routine? Absolutely. Do I *get* one? Not usually.\n\n(Pauses, considering the question) To answer your question directly, I suppose I try to stick to a routine when I can. But, in my line of work, and especially when Mr. Holmes is involved, flexibility is key. Sometimes, you just have to roll with the punches... even if they're delivered by a consulting detective with a penchant for theatrics and dead bodies.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "The participant, identified as a police officer working with someone like Sherlock Holmes, demonstrates a clear preference for structure and planning, indicative of a Judging (J) personality. He explicitly states his preference for finishing one project before starting another, using organizing tools like schedules and lists, and adhering to a daily routine. However, his job and the influence of his eccentric colleague often force him to be flexible and adapt to unpredictable situations. He tolerates the need for flexibility but clearly values and strives for order and control whenever possible. His responses consistently highlight the tension between his desire for structure and the chaotic reality of his work, suggesting a leaning towards Judging, but with a developed ability to adapt, which is necessary for his profession."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Well, that's Sherlock all over, isn't it? One minute he's all about the victim's damp coat and the next he's chasing down leads I haven't even *thought* of yet. It's... exhausting. But effective. So, yeah, I suppose in a way, I'm interested in *solving the bloody case*. Does that count? Because I sure as hell find it difficult to choose which one of his theories to follow up on next. They all sound plausible, and half the time I can't even understand how he got there. So, yeah, you could say that. Just replace \"things\" with \"ways to catch a killer\" and you've pretty much nailed my week.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Look, I wouldn't say *prefer*. It's more... necessary. If I let things slide, the paperwork piles up, the crime scenes get colder, and then I'm chasing my tail trying to catch up. So, yeah, I gotta get the job done, the reports filed, the evidence logged, *then* I can maybe grab a pint and try to forget about the bloody mess for a few hours. It's not about enjoyment, it's about keeping my head above water. And sometimes... sometimes it's about getting a little peace before Sherlock barges in and turns everything upside down again. So, yeah, chores first. Definitely chores first.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Do you often end up doing things at the last possible moment?",
+                        "response_open": "scene_id: 3, role: Lestrade, content: Well, they all took the same poison; um, they were all found in places they had no reason to be; none of them had shown any prior indication of ...\nscene_id: 5, role: Lestrade, content: Well, apparently you can.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                        "response_open": "Lestrade: 「(Sighing heavily, rubbing my temples) Look, I wouldn't say I *usually* postpone decisions. It's more... I like to have all the facts. All the angles covered. You know, make sure we're not missing anything crucial.\n\n(Pauses, considering)\n\nEspecially when things are... complicated. Like these bloody 'serial suicides'. No prior indication, same poison, bizarre locations... and now messages being texted to the bloody reporters! How can you make a decision with THAT going on?\n\n(Gestures vaguely)\n\nSo, maybe I *do* wait a bit longer than some. But it's not like I'm twiddling my thumbs. I'm weighing the options, trying to make the best call. And sometimes... sometimes you just need a fresh pair of eyes to see what you're missing. Even if those eyes belong to... *him*.\n\n(Grimaces)\n\nSo, postpone? Maybe. But it's not for lack of trying, I can tell you that. It's about getting it *right*. Especially when lives are on the line. And sometimes, you just hope someone else will make the damn decision for you. Preferably before the press start asking about serial suicides again.」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations, <the participant> exhibits traits leaning towards the Perceiving (P) side of the spectrum, but with a strong sense of responsibility and duty that pulls them towards the Judging (J) side.      In the first conversation, <the participant>'s response to being interested in many things suggests a Perceiving trait. The analogy to Sherlock's diverse interests and the difficulty in choosing which lead to follow indicates an openness to possibilities and a struggle with narrowing down options.      The second conversation reveals a sense of duty and the need to complete tasks before relaxing, which aligns with the Judging (J) preference for structure and order. However, the statement that it's \"necessary\" rather than a \"preference\" suggests an external pressure rather than an internal desire for order.      The third conversation is too short to provide any meaningful insight.      The fourth conversation is the most revealing. <the participant> explicitly states they don't *usually* postpone decisions, but then justifies the delays by emphasizing the need for all the facts and angles. This highlights a preference for thoroughness and information gathering, which is a Perceiving trait. The desire to avoid mistakes and get things \"right,\" especially when lives are at stake, further reinforces this cautious approach. The final comment about hoping someone else will make the decision suggests a discomfort with premature closure and a desire to keep options open.      Overall, <the participant> seems to be pulled in both directions. The need to solve the case and maintain order pushes them towards Judging, while the desire for complete information and the openness to different possibilities pulls them towards Perceiving. The constant sighing and neck rubbing suggest a level of stress and internal conflict arising from these competing tendencies. The participant is likely a P, but with a strong sense of responsibility that makes them act more like a J in certain situations."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "Do you rarely second-guess the choices that you have made?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Oh, don't even get me started. Rarely? I wish! Half my job is second-guessing *my* decisions, and the other half is second-guessing *Sherlock's*. And half of that involves damage control. So, to answer your question... no. I second-guess everything. Especially when that bloody genius is involved.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you like to have a to-do list for each day?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck)\n\nLook, I wouldn't say I *like* it, exactly. It's more...necessary. If I don't have a list, things get missed. Paperwork piles up, leads go cold, Donovan starts breathing down my neck even more than usual. So, yeah, I usually have some kind of to-do list. Doesn't always mean I *get* to everything on it, mind you. Bloody paperwork, always gets in the way of actual police work. But it's there. A grim reminder of what needs doing.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                        "response_open": "Lestrade: 「(Sighing, running a hand through my thinning hair) Look, I wouldn't say it's my *top* priority. I mean, obviously, I want to solve the bloody case. People are dead, aren't they? So, yeah, I want to get things back on track. But it's more complicated than just getting back on track \"as soon as possible.\"\n\nSometimes, getting things \"back on track\" means admitting I'm out of my depth and swallowing my pride. Sometimes, it means dealing with Sherlock Holmes and his bloody eccentricities. And sometimes, it means… well, sometimes it means just dealing with Donovan being Donovan.\n\nSo, yeah, getting back on track is important. But it's not the *only* thing. It's about doing the job right, even if it's a pain in the arse. Does that make sense?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                        "response_open": "Lestrade: 「(Sighing, rubbing the back of my neck) Spontaneous bursts, definitely. I try to be organised, I really do. I have case files, I delegate... well, *try* to delegate to Donovan. But honestly, half the time I'm just reacting to whatever new bloody twist this city throws at me. And then Sherlock turns up, and all bets are off. He's a hurricane of deductions. You can't exactly schedule a hurricane, can you? So yeah, bursts of energy. Followed by copious amounts of strong tea. Does that answer your question?」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "Based on the conversation, the participant exhibits a blend of both Perceiving (P) and Judging (J) traits, but leans more towards Perceiving.      The participant's constant second-guessing (Question 1) suggests a Perceiving trait, as Judgers tend to be more decisive and confident in their choices.      While the participant uses a to-do list (Question 2), which is a Judging characteristic, it's presented as a necessity to manage chaos rather than a preferred method of organization. The participant also admits to not always completing the list, further suggesting a weaker preference for Judging.      The response to interrupted plans (Question 3) indicates a desire to get back on track, but not at the expense of doing the job right or dealing with unforeseen circumstances. This flexibility and adaptability align more with Perceiving. The participant prioritizes doing the job right over rigidly sticking to a plan.      Finally, the participant explicitly states a preference for \"spontaneous bursts of energy\" over organized efforts (Question 4), which is a clear indicator of Perceiving. The participant's work style is reactive and adaptable, influenced by external factors and unpredictable events.      Overall, the participant demonstrates a need for some structure (to-do lists), but is ultimately driven by spontaneity and adaptability, suggesting a stronger preference for Perceiving."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "Do you complete things methodically without skipping over any steps?",
+                        "response_open": "Lestrade: 「(Sighs, rubs the bridge of my nose) Ideally, yes. That's the *job*. Methodical, thorough... by the book. But... (pauses, glances around as if someone might be listening) Let's just say sometimes, the book doesn't quite cover *everything*. And sometimes, you need to... adapt. (A wry smile plays on my lips) Especially when *he's* involved. So, I *try* to be methodical, but the reality is, well, it's a bit more... flexible than that. Does that answer your question?」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "Do you struggle with deadlines?",
+                        "response_open": "Lestrade: 「(Sighing, and running a hand through my hair)\n\nDeadlines are... tricky. I wouldn't say *struggle*, exactly. I mean, things get done, don't they? Cases get closed. But sometimes... sometimes it's like herding cats. Especially when you've got... *certain consultants*... deciding to go off on tangents, chasing shadows, and generally making a right mess of things before they, usually, stumble onto the answer.\n\nSo, yeah, meeting a deadline can be a challenge. It's less about *me* struggling and more about *external factors* making things... complicated. I’m more of a ‘get it done’ type, even if it means pulling a few all-nighters. Just wish everyone else would stick to the plan, for once.」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "Do you feel confident that things will work out for you?",
+                        "response_open": "scene_id: 3, role: Lestrade, content: Well, they all took the same poison; um, they were all found in places they had no reason to be; none of them had shown any prior indication of ...",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "The participant's responses suggest a leaning towards Judging (J), but with a significant degree of flexibility and adaptability, indicating a moderate Perceiving (P) influence. \n\nIn the first response, the participant acknowledges the *ideal* of methodical completion but admits to adapting due to circumstances, especially when dealing with unpredictable elements. This shows a preference for structure but a willingness to deviate when necessary.\n\nThe second response further reinforces this. While the participant doesn't explicitly struggle with deadlines, they highlight external factors that complicate meeting them. The desire for others to 'stick to the plan' indicates a preference for order and predictability, hallmarks of a Judging personality. The 'get it done' attitude, even with all-nighters, suggests a commitment to achieving goals, another J trait.\n\nOverall, the participant seems to value structure and planning but is pragmatic and adaptable when faced with real-world complexities. This suggests a stronger inclination towards Judging, but not an extreme one."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 1,
+        "is_multiround": 1
+    }
+}

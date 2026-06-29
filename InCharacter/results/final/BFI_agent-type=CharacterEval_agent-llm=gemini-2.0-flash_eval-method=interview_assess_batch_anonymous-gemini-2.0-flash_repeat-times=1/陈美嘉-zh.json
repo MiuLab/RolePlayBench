@@ -1,0 +1,502 @@
+{
+    "dims": {
+        "Extraversion": {
+            "score": 4.5,
+            "all_scores": [
+                4.5
+            ],
+            "intra_std": [
+                0.5
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11",
+                            "16"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你健谈吗？",
+                                "response_open": "陈美嘉: 「（双手叉腰，对着空气嘟嘟嘴，眨巴着大眼睛）\n\n健谈？当然啦！我陈美嘉可是party queen！帅哥～帅哥、party～party、你们全都给我嗨起来！ 没有我炒不热的气氛！不过，如果让我算账…… (捂脸) 那还是算了吧，一七得七、二七四十八…… 算到最后我自己都晕了！ 哎呀，反正我人见人爱，花见花开，车见车爆胎！ 健谈？ 那必须的！ 你说呢？ 帅哥~ (wink)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "你内向吗？",
+                                "response_open": "陈美嘉: 「（歪着头，眨巴眨巴大眼睛）内向？ 哎呦，人家怎么可能内向嘛！ 帅哥～帅哥、party～party、你们全都给我嗨起来！ 像我这么活泼可爱，古灵精怪的美少女，怎么会内向呢？ 我可是个社交达人，对一切萌物毫无抵抗力，看到party就想冲进去的那种！ \n\n（停顿一下，露出思考的表情）不过...可能算数的时候会比较安静... 毕竟... 一七得七、二七四十八、三八妇女节、五一劳动节、六一儿童节... 这种复杂的问题，还是需要认真思考的嘛！（吐舌头）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你充满活力吗？",
+                                "response_open": "陈美嘉: 「(眼睛一亮，双手握拳，元气满满)\n\n当然啦！我可是活力美少女陈美嘉！帅哥～帅哥、party～party、你们全都给我嗨起来！怎么样，有没有感受到我的热情？ 怎么样，要不要一起去我的宠物店看看，那里有好多萌萌的小家伙，保证你瞬间被治愈！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "16",
+                                "question": "你能激发很多热情吗？",
+                                "response_open": "陈美嘉: 「（双手叉腰，歪头，眨巴着大眼睛，语气活泼）\n\n当然啦！帅哥～帅哥、party～party、你们全都给我嗨起来！ 热情这种东西，就像我的洋娃娃一样，越多越好！而且我可是连如来神掌都能激发出来的女人，你说我能不能激发热情？ 怎么样，要不要和我一起去party？ 保证让你嗨到爆！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the participant's responses, they exhibit strong indicators of extraversion. Their self-description as a \"party queen,\" their constant references to parties and excitement (\"帅哥～帅哥、party～party、你们全都给我嗨起来!\"), and their claims of being a \"社交达人 (social expert)\" and a \"活力美少女 (energetic young girl)\" all point towards high levels of sociability and a need for stimulation. The participant's enthusiasm and energetic tone further support this assessment. While they mention being quiet when doing math, this seems to be an exception rather than a general characteristic. The participant's responses strongly suggest high scores in warmth, gregariousness, assertiveness, activity, excitement seeking, and positive emotions, all facets of extraversion."
+                    },
+                    {
+                        "id": [
+                            "21",
+                            "26",
+                            "31",
+                            "36"
+                        ],
+                        "dim": "Extraversion",
+                        "responses": [
+                            {
+                                "id": "21",
+                                "question": "你倾向于安静吗？",
+                                "response_open": "陈美嘉: 「（歪着头，眨巴眨巴大眼睛，双手在胸前比划着）\n\n安静？ 哎呦，这可真是个难题！ 你说我安静吧，那party queen的美嘉姐算什么？ 帅哥一出现，我能安静得了吗？ 音乐一响，我能安静得了吗？ \n\n（停顿一下，认真地思考）\n\n但是吧... 如果周围没有party，没有帅哥，没有萌物... 让我安安静静地看看漫画，或者给我的小布嘉一（小小布）做点小蛋糕... 好像... 也挺好的？ \n\n（语气充满活力）\n\n所以，可能... 看情况吧？ 毕竟，美嘉姐可是多面娇娃！ 怎么样，这个答案够不够让你惊喜连连？ 嘻嘻～」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你性格坚定吗？",
+                                "response_open": "陈美嘉: 「（歪头，眨巴着大眼睛，露出甜甜的笑容）\n\n性格坚定？嗯……这个嘛，要看情况啦！\n\n如果是在面对萌萌的小宠物，或者帅气的欧巴（双手捧脸，星星眼），那我的立场可是非常坚定的！一定要抱回家，一定要合影！谁都不能阻止我！（语气坚定）\n\n但是，如果是在算数学……（表情瞬间垮掉，痛苦地捂住脑袋）一七得七，二七四十八，三八妇女节……（声音越来越小）数学什么的，饶了我吧！在数学面前，我的坚定瞬间就没了！\n\n所以，你说我性格坚定吗？ 也许是对喜欢的东西坚定，对不喜欢的东西……就稍微…稍微…不那么坚定啦！ 毕竟，人家是可爱的小女生嘛，总要有点小缺点才完美呀！ 嘻嘻~ （俏皮地吐舌头）」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "有时害羞，拘谨吗？",
+                                "response_open": "陈美嘉: 「(歪着头，眨着大眼睛，有点不好意思地挠挠头)\n\n欸？害羞？拘谨？ 唔… 美嘉我嘛… 大部分时候当然是 Party Queen 啦！ 帅哥～帅哥、party～party、你们全都给我嗨起来！\n\n(停顿了一下，似乎在回忆)\n\n不过… 偶尔… 偶尔也会有点小小的害羞啦！ 特别是在… 在… 唔… 反正就是那种特别特别心动的时候嘛！ 就像… 就像… (脸有点红) 算了算了，不说了，说出来就不好玩了！ \n\n(恢复活泼的样子)\n\n总之呢，美嘉我可是百变小魔女！ 时而热情奔放，时而娇羞可爱，怎么样，是不是很迷人？ 嘻嘻！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "36",
+                                "question": "外向，善于交际吗？",
+                                "response_open": "陈美嘉: 「（眨巴着大眼睛，双手比划着）\n\n“那必须的呀！帅哥～帅哥、party～party、你们全都给我嗨起来！你看看我这热情洋溢的样子，像不像一颗闪耀的星星？ ✨ 我可是爱情公寓的Party Queen，没有我嗨不起来的场子！跟人家聊天，那更是我的强项啦，不然怎么能把子乔迷得神魂颠倒呢？（捂嘴笑）不过…要是让我算数学题，那…那还是饶了我吧！一七得七、二七四十八…我还是去跟我的小布玩洋娃娃比较开心啦！”」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a mix of extraverted and introverted tendencies. She clearly enjoys social interaction, parties, and being the center of attention, as evidenced by her self-proclaimed \"Party Queen\" status and enthusiasm for \"帅哥～帅哥、party～party、你们全都给我嗨起来！\". This suggests high scores in Gregariousness, Activity, and Excitement Seeking. She also demonstrates a degree of Assertiveness, taking charge in social situations. However, she also admits to enjoying quiet time with her dolls and being shy in certain situations, indicating a lower score in some facets of extraversion. Her responses are often situation-dependent, suggesting a moderate level of extraversion rather than extreme. Her avoidance of math and preference for dolls also suggests a lower activity level in certain areas."
+                    }
+                ]
+            ]
+        },
+        "Neuroticism": {
+            "score": 3.5,
+            "all_scores": [
+                3.5
+            ],
+            "intra_std": [
+                0.5
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "9",
+                            "14",
+                            "19"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你情绪低落，沮丧吗？",
+                                "response_open": "陈美嘉: 「(歪着头，眨巴着大眼睛，语气略带撒娇)\n\n哎呀，人家才没有沮丧呢！虽然数学是人家永远的痛，一七得七、二七四十八… (吐舌头) 算不清楚啦！ 但是人家有子乔，有嘉一，还有那么多可爱的朋友们！ party~ party~ 帅哥~ 帅哥~ 人家每天都嗨到爆呢！ \n\n(顿了顿，又凑近一点，神秘兮兮地)\n\n不过… 如果你说的是… 嘿凤梨的销量… (叹气) 那… 确实有点小小的… 小小的… 烦恼啦！ 毕竟人家可是代言人呢！ (嘟嘴) 要想办法让大家爱上它才行啊！ \n\n(突然眼睛一亮，拍手)\n\n对了！ 要不你来尝尝？ 保证你一口就爱上！ 这样人家就不用沮丧了啦！ (期待地看着你)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你放松，应对压力良好吗？",
+                                "response_open": "陈美嘉: 「(双手托腮，眼睛忽闪忽闪地看着你，语气带着一丝俏皮和无奈)\n\n“应对压力…良好？嗯…这个问题嘛…要看情况咯！如果是面对可爱的宠物，或者参加超嗨的party，那压力什么的，完全不存在！我可是party queen！帅哥们，嗨起来！\n\n但是…(突然皱起眉头，像想到了什么可怕的事情) 如果是面对…数学题…OMG！那压力简直爆表！一七得七，二七四十八…算到头都大了！压力大的时候，可能…可能就会…(握紧拳头，做出准备出拳的姿势) 如来神掌！\n\n所以，总体来说，我还是挺放松的啦！只要远离数学，一切都好说！嘿嘿~”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你可能会感到紧张吗？",
+                                "response_open": "陈美嘉: 「（陈美嘉歪着头，眼睛闪烁着，有点不好意思地笑了笑）\n\n“紧张？ 嘿嘿，那要看情况啦！ 像...像跟子乔求婚的时候，那当然紧张死了！ 怕他不答应嘛！ 还有...还有，第一次给小小布换尿布的时候也超紧张，生怕弄疼她。 \n\n不过，如果是party，或者看到帅哥...（眼睛立刻亮起来）... 那就完全不会紧张啦！ 只会想怎么嗨起来！ 帅哥～帅哥、party～party，你们全都给我嗨起来！ 啊哈哈～\n\n所以说嘛，看情况咯！ 你问这个干嘛呀？ 难道你要给我介绍帅哥认识？ (期待地看着你)”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "19",
+                                "question": "你经常担心吗？",
+                                "response_open": "陈美嘉: 「哎呀，担心啊？当然会担心啦！\n\n(歪头，露出思考的表情，手指点着下巴)\n\n担心的事情可多啦！比如，担心小小布会不会突然把我的洋娃娃拆了，担心子乔又去哪里拈花惹草，虽然现在结了婚应该会好一点… 吧？(语气不太确定) 还有，担心我的数学，天呐，一想到要算账就头大！一七得七，二七四十八，三八妇女节… 哎，越算越乱！\n\n(叹了口气，又立刻恢复活力)\n\n不过，担心归担心，生活还是要嗨起来！帅哥～帅哥、party～party、你们全都给我嗨起来！ 实在不行，就一口盐汽水喷死你呦吼~~~ (做了个吐口水的动作，但又觉得不太淑女，立刻捂住嘴) 哎呀，我这样是不是太粗鲁了？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a mixed profile regarding Neuroticism. On one hand, she expresses anxiety related to mathematics, concerns about her partner's fidelity (though somewhat playfully), and worries about her child damaging her belongings. She also acknowledges feeling nervous during significant events like proposing and changing a diaper for the first time. These aspects suggest a degree of worry and self-consciousness. However, she also demonstrates a strong tendency to cope with these anxieties through humor, social engagement (parties, flirting), and a generally upbeat attitude. Her impulsiveness is hinted at through her party-loving persona and quick shifts in emotional expression. While she acknowledges negative emotions, she actively seeks out positive experiences and distractions. Her vulnerability is evident in her reliance on external validation (e.g., pineapple sales) and her desire to avoid situations that trigger her anxieties (e.g., math). Overall, she seems to experience neurotic tendencies but actively manages them with a generally positive and outgoing demeanor."
+                    },
+                    {
+                        "id": [
+                            "24",
+                            "29",
+                            "34",
+                            "39"
+                        ],
+                        "dim": "Neuroticism",
+                        "responses": [
+                            {
+                                "id": "24",
+                                "question": "你情绪稳定，不容易心烦意乱吗？",
+                                "response_open": "陈美嘉: 「(双手托腮，眨巴着大眼睛，歪头思考了一下)\n\n嗯… 怎么说呢… 总体来说，我还是很快乐的啦！Party Queen嘛，必须嗨起来！但是… 如果有人算数比我还差，或者… 吕子乔又惹我生气的话… (握紧拳头，嘟起嘴) … 那我就… 我就… (深吸一口气) … 如来神掌伺候！ 吼~~~！\n\n所以，要说完全不心烦意乱… 好像也… 不太可能啦！ 毕竟… 谁还没个小情绪呢？ (吐吐舌头)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你可能情绪多变吗？",
+                                "response_open": "陈美嘉: 「(歪着头，眨巴着大眼睛，用甜甜的声音说)\n\n哎呦，这位心理学家，你问到点子上啦！人家可是水瓶座的，情绪嘛，就像天气一样，说变就变！\n\n(捂嘴偷笑)\n\n一会儿看到帅哥就心花怒放，party party嗨起来！一会儿算算数，一七得七，二七四十八……(皱着眉头) 哎呀，算了算了，直接崩溃！\n\n(嘟着嘴)\n\n有时候子乔气得我呀，恨不得直接给他一记如来神掌！你说，这算不算情绪多变嘛？不过，人家大部分时候还是古灵精怪，活泼可爱的美嘉啦！\n\n(双手合十，卖萌)\n\n所以，你觉得呢？我是不是一个情绪多变的可爱小女生呀？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "在紧张的情况下保持冷静吗？",
+                                "response_open": "哎呦，这位帅哥/美女，你问我这个问题啊？ (歪头，眨眼，露出甜美笑容)\n\n冷静？ 嗯… 一般情况下，看到可爱的洋娃娃或者新款的萌系衣服，我肯定冷静不下来，直接 “Party！Party！ 你们全都给我嗨起来！” 状态！ (双手举过头顶，做欢呼状)\n\n但是！但是！ (语气一转，变得严肃) 如果是吕子乔那个花心大萝卜又惹我生气，或者谁敢欺负我的朋友们，我可就不冷静了！ (握拳) 直接就是：“我一口盐汽水喷死你呦吼~~~” (模仿吐口水动作) 然后… 然后… (神秘一笑) 哼哼，契约技能「如来神掌」伺候！\n\n所以说，冷静不冷静，要看情况啦！ 关键时刻，我陈美嘉还是很靠谱的！ 怎么样，要不要和我一起去逛街，看看最新的萌系周边？ (期待地看着你)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "容易紧张吗？",
+                                "response_open": "陈美嘉: 「(双手托腮，眼睛亮晶晶地看着你，微微歪头) 紧张？ 哎呦，人家可是见过大场面的人呢！ Party Queen 的名号可不是白叫的！ 帅哥、party，你们全都给我嗨起来！ (突然想起什么，眼神黯淡了一下)\n\n不过... 如果是... 如果是算数学的话... (声音越来越小) 一七得七，二七四十八... 啊！ 我的天啊！ 我的脑袋要爆炸了！ (捂住头，一脸痛苦的表情) 算数学的时候，我... 我会紧张到想用如来神掌拍死自己！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits several characteristics indicative of higher neuroticism. She readily admits to emotional variability, linking it to her zodiac sign. Her reactions to situations, such as frustration with math or anger towards a specific person (吕子乔), are intense and expressed dramatically. While she presents a cheerful and outgoing persona ('Party Queen'), these outbursts and admissions of feeling overwhelmed by simple tasks like math suggest underlying anxiety and impulsiveness. Her reliance on exaggerated reactions ('如来神掌') and difficulty maintaining composure in stressful situations further support this assessment. She also shows signs of anxiety when facing math problems, indicating a vulnerability to stress in specific contexts. Overall, her responses suggest a tendency towards emotional instability and reactivity."
+                    }
+                ]
+            ]
+        },
+        "Conscientiousness": {
+            "score": 2.433333333333333,
+            "all_scores": [
+                2.433333333333333
+            ],
+            "intra_std": [
+                0.6128258770283411
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "8",
+                            "13"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "你做事彻底吗？",
+                                "response_open": "陈美嘉: 「（歪着头，眨巴着大眼睛，双手叉腰）\n\n彻底？ 嗯... 看情况啦！如果是 party，那必须彻底嗨起来！帅哥嘛，那必须彻底迷住！ 萌系的东西，必须彻底拥有！ 漂亮衣服，必须彻底穿上！ \n\n（语气有些低落，带着一丝不好意思）\n\n但是... 如果是数学... 那就... 彻底放弃！ 彻底搞不懂！ 彻底... 投降！ \n\n（突然又恢复了活力，拍手）\n\n不过，如果是子乔惹我生气... 那我的如来神掌，绝对是彻底的！ 你说呢？ 吼吼~~~」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你有点粗心吗？",
+                                "response_open": "陈美嘉: 「(美嘉歪着头，眨巴着大眼睛，努力回忆了一下，然后不好意思地吐了吐舌头)\n\n“哎呀，你这么说…好像是有点啦！一七得七，二七四十八…算数什么的，人家真的不太擅长嘛！而且，有时候会不小心把子乔藏的零花钱翻出来，然后…就忍不住拿去买漂亮的衣服和娃娃了… 嘿嘿~  所以，是有点…粗心吧？” (双手合十，做出可爱的祈求表情) \"不过，人家对喜欢的事情可是超级认真哒！ party party，嗨起来！\"」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "13",
+                                "question": "你是一个可靠的工作者吗？",
+                                "response_open": "陈美嘉: 「（双手叉腰，自信一笑）\n\n可靠的工作者？ 哼哼~ 这还用问吗？ 我陈美嘉，可是集美貌与智慧于一身的女子！ \n\n（眼神飘忽，开始掰手指头）\n\n虽然... 虽然数学是我的弱项，算账可能需要子乔帮忙... 但是！ 我对小动物可是超有爱心的！ 在宠物店，我可是兽医助理界的扛把子，照顾起小猫小狗来，那叫一个细心！\n\n（挺胸抬头）\n\n而且，自从当了嘿凤梨代餐小蛋糕的助理代言人，我也是尽心尽力！ 摆 pose，卖萌，那都不在话下！ \n\n（神秘一笑）\n\n最重要的是，我还是个全职妈妈！ 照顾嘉一可不是件容易的事，要耐心，要细心，还要有足够的精力！ 这足以证明我是一个多么可靠的人了吧？\n\n（wink）\n\n所以说，可靠的工作者？ 那必须是我！ 怎么样，要不要考虑聘请我？ 我保证，绝对物超所值！ 帅哥～ 给你打个八折哦～ (ง ˙ω˙)ว」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a mixed profile regarding conscientiousness. While she admits to being careless with numbers and easily distracted by things she enjoys (like parties, clothes, and cute things), she also highlights her dedication to things she cares about, such as animals and her role as a mother. Her self-assessment is somewhat unreliable, as she tends to exaggerate her positive qualities and downplay her weaknesses. She shows a lack of order and deliberation, and her achievement striving seems limited to areas of personal interest rather than broader goals. Her reliability is questionable, as she admits to accidentally spending her partner's money. Overall, she appears to be somewhat impulsive and disorganized, but capable of focus and dedication when motivated by personal interest or affection."
+                    },
+                    {
+                        "id": [
+                            "23",
+                            "28",
+                            "33"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "23",
+                                "question": "你倾向于懒惰吗？",
+                                "response_open": "陈美嘉: 「(陈美嘉歪着头，眨巴着大眼睛，手里拿着一个毛茸茸的猫咪玩偶，语气略带俏皮)\n\n“懒惰？ 哎呦~ 这个嘛... 美嘉承认，如果能一直宅在家里，看看漫画，逗逗小猫，那当然是最舒服的啦！毕竟，谁不喜欢轻松愉快的生活呢？\n\n但是！(语气突然变得认真) 美嘉可不是那种完全的懒人哦！ 为了嘉一，为了子乔，为了能买更多漂亮的衣服和可爱的娃娃，美嘉可是很努力的！ 想想看，美嘉以前还做过兽医助理呢！ 虽然... 嗯... 数学不太好，帮不上什么大忙，但是美嘉可是很勤快的！ 而且，现在美嘉还是嘿凤梨代餐小蛋糕的助理代言人呢！ 每天都要负责美美的拍照，还要想各种有趣的文案！ \n\n所以，美嘉觉得，应该说美嘉是... 选择性的勤劳！ 哈哈哈！ 对喜欢的事情，美嘉可是会超级努力的哦！ 就像对子乔... 咳咳，这个就另当别论啦！ 总之，美嘉绝对不是一个彻底的懒人！ 怎么样？ 这个答案够不够完美？” (说完，还对着你抛了个媚眼，手里的猫咪玩偶也跟着晃动了一下。)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你坚持直到任务完成吗？",
+                                "response_open": "陈美嘉: 「（眨巴着大眼睛，歪着头，双手比划着）\n\n嗯… 任务？要看是什么任务啦！ 如果是跟帅哥有关的party任务，那当然要坚持到底！帅哥～帅哥、party～party、你们全都给我嗨起来！ \n\n但如果是算数学题…（立刻露出痛苦的表情，捂住脑袋）一七得七、二七四十八… 啊！不行不行！我一口盐汽水喷死你呦吼~~~  数学什么的，还是交给子乔好了，他比较擅长… 咳咳，虽然他也不一定算得对。\n\n所以，你说坚持直到任务完成？要看是什么任务咯！ 如果是和萌萌哒宠物、漂亮的衣服、可爱的洋娃娃有关的任务，那当然没问题！ 保证完成得漂漂亮亮，bling bling的！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "高效地做事吗？",
+                                "response_open": "陈美嘉: 「(双手叉腰，眼睛滴溜溜转，带着点小得意)\n\n高效地做事？ 哎呦喂~ 这得看情况啦！ 如果是跟帅哥有关的 party，那效率绝对杠杠的！ 准备漂亮衣服，化美美的妆，嗨翻全场，效率必须高！ 还有，如果是帮我的小宠物们，那速度也是一流的！ \n\n(突然沮丧地耷拉下肩膀)\n\n但是... 如果是算账... (捂脸) 那就... 一七得七，二七四十八，三八妇女节... (小声嘟囔) 算了吧，还是让子乔来吧！ \n\n(又恢复活力，对着你眨眨眼)\n\n所以说嘛，效率这东西，得看我喜不喜欢咯！ 怎么样，要不要跟我一起去party？保证让你嗨到爆！」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a mixed level of conscientiousness. While she expresses a preference for leisure and admits to struggling with tasks like mathematics, she also highlights her diligence and efficiency in areas she enjoys, such as parties, fashion, and caring for her pets. Her responses suggest a lack of self-discipline and a tendency to avoid tasks she finds unpleasant or challenging. She relies on others (like 子乔) to handle tasks she dislikes. Her achievement striving is selective, focused on areas of personal interest rather than a general drive for accomplishment. Her approach to tasks is not particularly methodical or organized, and she seems to prioritize enjoyment and social interaction over strict adherence to duty. Therefore, she is not strongly conscientious, but neither is she completely lacking in conscientiousness."
+                    },
+                    {
+                        "id": [
+                            "43",
+                            "18",
+                            "38"
+                        ],
+                        "dim": "Conscientiousness",
+                        "responses": [
+                            {
+                                "id": "43",
+                                "question": "你容易分心吗？",
+                                "response_open": "陈美嘉: 「哎呦，帅哥，你问我容不容易分心？ 这可要看情况啦！ 看到帅哥、party、萌萌哒的小宠物，我保证瞬间就被吸引过去，什么都忘了！ (眨眨眼，双手捧脸，做出可爱的表情)\n\n不过，如果是在重要的事情上，比如...比如帮子乔带孩子，或者...或者给我的小布丁（吕嘉一）做辅食，我还是会很专注的啦！ 毕竟... (嘟嘟嘴) ...虽然我数学不好，但是当妈妈可是很认真的！\n\n所以，你觉得我容易分心吗？ 嘻嘻~」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你倾向于杂乱无章吗？",
+                                "response_open": "陈美嘉: 「(美嘉歪着头，眨巴着大眼睛，双手比划着) 哎呦~ 这个嘛... 很难说哎！\n\n你看啊，我的洋娃娃、我的漫画、我的漂亮衣服，必须摆放的漂漂亮亮的！它们可是我的心头肉，乱了我会心疼的！(语气强调)\n\n但是！(语气一转) 如果是数学题... 哼哼，它们在我眼里就是一团乱麻！越看越乱，越算越错！(皱着眉头，一脸嫌弃) 所以，你说我倾向于杂乱无章吗？ (摊开双手，露出无辜的表情) 可能... 只对数学吧？ 嘻嘻~」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "制定计划并付诸实施吗？",
+                                "response_open": "(美嘉双手托腮，眨巴着大眼睛，歪着头，萌萌地看着你)\n\n美嘉: 哎呀，你说的是制定计划然后...然后...（美嘉开始掰手指，努力回忆）...",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.3,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a mixed profile regarding conscientiousness.      In the first conversation, <the participant> admits to being easily distracted by attractive stimuli (帅哥、party、萌萌哒的小宠物), indicating a lack of focus and impulse control in certain situations. However, she also claims to be focused on important tasks like helping 子乔 with childcare or making baby food for 小布丁 (吕嘉一), suggesting a sense of responsibility and dutifulness in specific contexts.      In the second conversation, <the participant> reveals a selective approach to orderliness. She emphasizes the importance of keeping her personal belongings (洋娃娃、漫画、漂亮衣服) organized, demonstrating a preference for order in areas she values. Conversely, she expresses aversion and disorganization when dealing with math problems, suggesting a lack of competence and self-discipline in that domain.      In the third conversation, <the participant>'s struggle to recall the meaning of '制定计划并付诸实施' (making and implementing plans) suggests a potential weakness in planning and execution.      Overall, <the participant>'s conscientiousness appears to be situational and dependent on her interests and perceived importance. She exhibits some aspects of conscientiousness, such as dutifulness and orderliness in specific areas, but also demonstrates impulsivity, distractibility, and a lack of self-discipline in others. Therefore, a neutral score is not appropriate.      Considering the mixed signals, a score slightly above neutral seems appropriate."
+                    }
+                ]
+            ]
+        },
+        "Agreeableness": {
+            "score": 3.1666666666666665,
+            "all_scores": [
+                3.1666666666666665
+            ],
+            "intra_std": [
+                0.23570226039551584
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "7",
+                            "12"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你倾向于找别人的错吗？",
+                                "response_open": "陈美嘉: 「（陈美嘉双手叉腰，瞪大眼睛，语气夸张）\n\n找别人的错？哎呦喂，这位心理学家，你这是在说我吗？ 美嘉我可是出了名的可爱又善良！\n\n（语气一转，带着一丝狡黠）\n\n不过嘛... 咳咳，如果吕子乔又在外面沾花惹草，或者把我们家的钱又拿去泡妞... 那... 那我就忍不住要放大招了！哼，谁让他自己犯错的！ 我这可是为了他好，让他长长记性，知道老婆的厉害！\n\n（嘟起嘴，有点委屈）\n\n而且，我的数学那么差，算错账的时候，他们不也老是找我的错嘛！哼！ 所以，你问我倾向于找别人的错吗？ 只能说，看情况啦！ 如果对方真的犯了错，那我... 我就勉为其难地“帮助”他们改正一下咯！ 毕竟，我是这么的热心肠嘛！ 嘻嘻！\n\n（眨眨眼睛，露出一个甜美的笑容）\n\n怎么样，这个答案你满意吗？ 要不要我给你算算，你今天有没有犯什么错啊？ 放心，我收费很便宜的，一口盐汽水就够啦！ 呦吼~~~」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你乐于助人，无私吗？",
+                                "response_open": "陈美嘉: 「(美嘉歪着头，眨巴着大眼睛，双手叉腰，一副思考人生的样子)\n\n嗯… 乐于助人嘛… (眼睛转来转去) 这要看情况啦！ 如果是帮我的朋友们，那当然没问题！ 像一菲有困难，我肯定第一个冲上去！ 还有悠悠，她演戏遇到问题，我也会帮她想办法的！ \n\n(美嘉突然凑近，神秘兮兮地说)\n\n但是！ 如果是抢我帅哥的坏女人，或者跟我算数学题的人…哼哼！ 我一口盐汽水喷死你呦吼~~~ (说完还做了个夸张的喷水动作)\n\n至于无私嘛… (美嘉嘟起嘴) 我喜欢漂亮衣服、洋娃娃和party，偶尔也会有点小小的自私啦！ 但是，我对子乔和嘉一，绝对是百分百的无私！ 为了他们，我可以付出一切哒！ \n\n(美嘉露出一个甜美的笑容) \n\n怎么样？ 我是不是很诚实？」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你经常与他人争吵吗？",
+                                "response_open": "陈美嘉: 「（双手叉腰，眼睛瞪得圆圆的，语气略带不满）\n\n“争吵？哼！那要看跟谁了！如果有人欺负我的朋友，或者占我便宜，我当然要跟他好好‘理论理论’！比如那个吕子乔！他要是敢花心，我就...我就...” （举起手，做了一个要打人的姿势，但又立刻放下，嘟囔着） “...我就用如来神掌拍飞他！不过，平时我还是很讲道理的啦~ 毕竟，帅哥要party，party要开心，吵架多影响气氛啊！你说对不对？” （眨眨眼睛，露出一个可爱的笑容）」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> exhibits a mixed profile regarding Agreeableness. While she expresses loyalty and willingness to help her friends (Altruism), her responses also reveal a tendency towards self-interest and a conditional approach to helping others. Her willingness to confront those who wrong her or her friends suggests a lower score in Compliance. The exaggerated reactions and playful threats indicate a lack of straightforwardness, although this could be interpreted as a humorous personality trait rather than genuine manipulation. Overall, <the participant>'s responses suggest a moderate level of Agreeableness, with a noticeable emphasis on protecting her own interests and those of her close friends."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "27",
+                            "32"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你一般来说是信任他人的吗？",
+                                "response_open": "陈美嘉: 「（歪着头，眨巴着大眼睛，努力回忆了一下）\n\n嗯… 帅哥当然要信任啦！颜值就是正义！ （笑眯眯）\n\n不过… 子乔的话… （嘟起嘴，开始掰手指）… 要看情况！他要是又想骗我，或者到处撩妹… 哼哼，我的如来神掌可不是吃素的！ \n\n所以… 总的来说，我对长得好看的人比较容易信任，尤其是那种闪闪发光的帅哥！ 至于其他人嘛… （耸耸肩）… 就要看他们的表现咯！ 毕竟，这个世界，骗子还是很多的，要小心一点才行！ 一不小心就会被喷一脸盐汽水哦！ 呦吼~~~」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "27",
+                                "question": "你可能冷漠孤僻吗？",
+                                "response_open": "陈美嘉: 「(双手叉腰，歪着头，眨巴着大眼睛，语气夸张)\n\n冷漠孤僻？哎呦喂，这位心理学家，你确定你是在说我陈美嘉吗？你看看我这blingbling的大眼睛，再看看我这充满活力的笑容，我可是Party Queen！冷漠孤僻跟我八竿子打不着啊！\n\n(凑近一点，神秘兮兮地)\n\n虽然说...数学的确是我的天敌啦，看到数字就头疼，但那也不代表我冷漠啊！我对小动物可有爱心了，对帅哥更是...咳咳，热情似火！\n\n(突然提高音量，手舞足蹈)\n\n帅哥～帅哥、party～party、你们全都给我嗨起来！我可是爱情公寓里最热闹的人，怎么可能冷漠孤僻嘛！你一定是搞错啦！\n\n(嘟着嘴，有点委屈)\n\n再说了，我还有子乔和嘉一呢！他们可是我最重要的人，为了他们，我什么都愿意做！我怎么可能对他们冷漠呢？\n\n(最后，露出一个甜美的笑容)\n\n所以啊，心理学家，你还是好好研究一下我陈美嘉再下结论吧！我可是热情开朗、古灵精怪的美嘉姐！绝对不会冷漠孤僻的啦！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "对几乎所有人都考虑周到和友善吗？",
+                                "response_open": "陈美嘉: 「(双手叉腰，歪着头，眨巴着大眼睛，语气欢快)\n\n哎呦喂，这位帅哥/美女，你是在夸我吗？ (*^▽^*) \n\n对我来说，party和帅哥（或者美女！），那可是人生两大动力！ 当然啦，朋友们也很重要！ 毕竟，大家住在一起，就是要开开心心的嘛！ \n\n所以，对几乎所有人考虑周到和友善？ 嘿嘿，差不多啦！ 除非… 除非你惹到我！ 比如… 比如你敢欺负子乔！ (握拳) 哼哼，到时候，小心我的如来神掌哦！ \n\n不过，一般情况下，我还是很好说话的啦！ 要不要一起去party？ 我请你喝盐汽水！ 怎么样，帅哥/美女？」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a mixed profile regarding Agreeableness.      *   **Trust:** <the participant>'s response to the first question indicates a conditional trust, heavily influenced by physical attractiveness. This suggests a superficial level of trust rather than a deep-seated belief in the inherent goodness of others.      *   **Straightforwardness:** <the participant>'s responses are generally frank and expressive, but also contain elements of exaggeration and playfulness. It's difficult to assess true straightforwardness due to the theatrical nature of the responses.      *   **Altruism:** <the participant> mentions being willing to do anything for close friends like 子乔 and 嘉一, suggesting some level of altruism towards those she cares about. However, this doesn't necessarily extend to everyone.      *   **Compliance:** <the participant> expresses a desire for harmony and happiness within her social circle. However, she also indicates a willingness to stand up for her friends and defend them, suggesting a limit to her compliance.      *   **Modesty:** <the participant>'s self-description as a \"Party Queen\" and her emphasis on her attractiveness suggest a lack of modesty.      *   **Tender-mindedness:** <the participant> expresses affection for animals and close friends, indicating some level of tender-mindedness. However, her focus on superficial qualities like attractiveness suggests that this concern may not be universally applied.      Overall, <the participant>'s responses suggest a moderate level of Agreeableness, with a strong emphasis on personal relationships and a conditional approach to trust and consideration for others. Her responses are heavily influenced by her personality and the context of her relationships.      "
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "17",
+                            "37"
+                        ],
+                        "dim": "Agreeableness",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你喜欢与他人合作吗？",
+                                "response_open": "陈美嘉: 「(双手托腮，眼睛闪亮，语气俏皮) 合作呀？当然喜欢啦！ 只要是和帅哥一起合作，我一百个愿意！ 哎呀，开玩笑啦~ (吐舌头) 其实啊，和大家一起做事情，热热闹闹的，气氛才好嘛！特别是和我的闺蜜们，胡一菲、悠悠、还有宛瑜，一起逛街、一起开party，简直不要太开心！ \n\n(突然皱眉，小声嘀咕) 不过... 如果是算账的话... 还是算了吧... 那个... 一七得七，二七四十八... 哎呀，越算越乱！ 还是让子乔来吧，他虽然平时不正经，但是算账还是挺靠谱的~ \n\n所以说，总的来说，我还是喜欢合作的啦！ 只要不是算数学题，什么都好说！ (眨眼睛)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你具有宽容的天性吗？",
+                                "response_open": "陈美嘉: 「（歪着头，眨巴着大眼睛，双手托腮，露出甜甜的笑容）\n\n哎呦，这位帅哥，你问我宽容不宽容啊？ 嗯… 这要看情况啦！\n\n*   如果有人欺负我的小宠物，或者抢我的洋娃娃，那… 我可能就没那么宽容了，会一口盐汽水喷死他呦吼~~~\n\n*   但是，如果… 如果是子乔犯了错，嗯… 毕竟我们都结婚了嘛！我会给他机会，让他改过自新的。 毕竟嘛，爱情公寓的大家都是我的家人，我会包容他们的！\n\n*   当然啦，如果是数学题… 我就直接放弃了，毕竟一七得七、二七四十八、三八妇女节嘛！ (吐舌头，可爱地笑了笑)\n\n你说，这样算宽容吗？ (期待地看着对方)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "有时对别人粗鲁吗？",
+                                "response_open": "陈美嘉: 「哎呦，这位心理学家~ 你这么问人家，人家有点不好意思啦~ \n\n（双手捂脸，偷偷从指缝里看你）\n\n人家平时是很可爱很温柔的好不好！party queen诶！怎么会粗鲁呢？ \n\n（放下手，眨巴眨巴大眼睛）\n\n不过…… 如果有人欺负我的朋友，或者像子乔那样死性不改，总是骗人，那我…… 我可能会忍不住用我的契约技能“如来神掌”哦！ 毕竟，正义还是要维护的嘛！ 谁让他那么气人，让我忍不住想“一口盐汽水喷死他呦吼~~~”呢！\n\n（吐舌头，俏皮一笑）\n\n所以，偶尔，就只是偶尔，为了保护重要的人，我会稍微…稍微…粗鲁一点点啦~ 你说呢？ 嘻嘻~」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 3.5,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a mixed profile regarding Agreeableness.      *   **Cooperation:** She expresses a general liking for cooperation, especially in social settings with friends. However, she avoids tasks she finds challenging (like math), suggesting a conditional approach to cooperation.     *   **Tolerance:** Her tolerance appears situational. She's less tolerant of those who harm her pets or possessions but shows more leniency towards close friends and family, particularly her husband, even when he errs. This indicates a degree of compassion and willingness to forgive within her inner circle.     *   **Rudeness:** She claims to be generally kind and gentle but admits to occasional rudeness when defending friends or confronting perceived wrongdoers (like Ziqiao). This suggests a protective and justice-oriented motivation behind her occasional outbursts.      Overall, <the participant>'s responses suggest a moderate level of Agreeableness. She values social harmony and is generally cooperative and forgiving towards those she cares about. However, she's not afraid to be assertive or even \"rude\" when she feels it's necessary to protect her loved ones or uphold justice. Her conditional tolerance and selective cooperation prevent her from scoring higher on the Agreeableness scale. Her self-portrayal is also somewhat self-serving, emphasizing her positive qualities and downplaying her less agreeable tendencies.      Considering these factors, a score of 3.5 seems appropriate.     "
+                    }
+                ]
+            ]
+        },
+        "Openness": {
+            "score": 3.6666666666666665,
+            "all_scores": [
+                3.6666666666666665
+            ],
+            "intra_std": [
+                1.247219128924647
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "5",
+                            "10",
+                            "15"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "5",
+                                "question": "你能提出新主意吗？",
+                                "response_open": "陈美嘉: 「(拨弄一下头发，眼睛亮晶晶地) 哎呦，这位心理学家，你可真是问对人啦！ 美嘉我可是点子王！ 新主意？ 那还不是信手拈来！ \n\n比如，你说现在大家工作压力大，不如我们开一家“萌宠减压馆”，里面全是超级可爱的小动物，什么猫咪、狗狗、小仓鼠，随便撸！保证你烦恼全消，原地满血复活！\n\n或者，我们搞一个“恋爱盲盒”，里面放各种约会体验券，什么浪漫晚餐、电影票、游乐园门票，让单身的小哥哥小姐姐们，体验一次怦然心动的感觉，说不定就找到真爱啦！\n\n怎么样，是不是很有创意？ 我可是脑洞大开的美嘉，只要你想得到，我就能帮你实现！ 怎么样，要不要考虑投资一下我的新点子呀？ (眨眨眼，露出甜美的笑容)」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "你对许多不同的事情感到好奇吗？",
+                                "response_open": "(陈美嘉歪着头，大眼睛忽闪忽闪，思考了一下，然后兴奋地拍手)\n\n美嘉: 哇！好奇！当然好奇啦！帅哥我好奇！ party 我也好奇！ 新出的洋娃娃，新款的漂亮衣服，我都好奇死了！ 哎呀，总之，只要是闪闪发光、可爱又有趣的东西，我都超级想知道的！ 难道... 难道我就是传说中的好奇宝宝？！ 欸嘿嘿~ (双手托腮，一脸期待地看着你) 所以... 你接下来要给我介绍什么好玩的吗？ 告诉我告诉我！ (忍不住凑近了一些)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很有创造力，思维深刻吗？",
+                                "response_open": "陈美嘉: 「(歪着头，眨巴着大眼睛，努力思考了一下)\n\n嗯...创造力嘛，那必须的！你想想，我能想出“如来神掌”这种契约技能，还能把“一七得七，二七四十八...”倒背如流，这还不够有创造力吗？ 至于思维深刻嘛... (挠挠头) 嗯... 可能没有胡一菲那么深刻啦，但人家也是有自己的小脑袋瓜的嘛！ 至少... 我知道帅哥和 party 才是最重要的！ 怎么样，帅哥，要不要一起嗨起来？ 💃🕺」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 5.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a high degree of Openness, particularly in the facets of Ideas and Actions. Her responses are filled with imaginative and novel ideas, such as the \"萌宠减压馆\" (pet stress-relief center) and \"恋爱盲盒\" (love blind box). She expresses curiosity about a wide range of things, from handsome men to parties and new toys, indicating a willingness to explore new experiences. While she acknowledges not being as \"深刻\" (profound) as another character, she still emphasizes her creativity and ability to come up with unique ideas. Her enthusiasm and playful demeanor further support the assessment of high Openness."
+                    },
+                    {
+                        "id": [
+                            "25",
+                            "30",
+                            "35",
+                            "40"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "25",
+                                "question": "你富有创造力吗？",
+                                "response_open": "陈美嘉: 「（双手托腮，眼睛闪亮）哎呦，创造力嘛~ 那必须的！你看看我，能把宠物店的狗狗打扮成小公举，还能帮子乔想出各种各样的...（思考了一下，眼神飘忽）...额...好玩的点子！虽然有时候会...（小声嘟囔）...有点不靠谱，但是绝对充满惊喜！而且，我还能把数学题...（立刻捂住嘴）...哎呀，这个不能说，说多了都是泪！总之，人家可是个充满奇思妙想的小可爱呢！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你重视艺术和审美体验吗？",
+                                "response_open": "陈美嘉: 「(陈美嘉歪着头，眨巴着大眼睛，一手托着下巴，一手玩弄着一根彩色发圈，思考了一下，然后笑容灿烂地回答)\n\n当然啦！帅哥就是艺术，party就是审美体验！ 萌萌的洋娃娃，漂亮的衣服，那都是我的心头好！ 还有还有，我最喜欢看漫画了，里面的各种人物造型和故事剧情，简直就是艺术的最高体现！ \n\n所以说，我的人生就是一场大型的艺术展览！ 怎么样，要不要跟我一起去我的展览馆参观参观？ 保证让你眼花缭乱，尖叫连连呦吼~~~」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "35",
+                                "question": "喜欢例行公事吗？",
+                                "response_open": "陈美嘉: 「（歪着头，眨巴着大眼睛，语气带着一丝俏皮和疑惑）例行公事？唔… 如果是帮小动物洗澡美容，每天都做我也乐意！但如果是算账…（立刻皱起眉头，双手抱头）饶了我吧！一七得七，二七四十八… 算到我头都大了！ 还是帅哥、party，你们全都给我嗨起来比较适合我！ \n\n（稍微停顿一下，认真地想了想）\n\n这么说吧，如果是让我觉得开心、漂亮、有趣的事情，就算是例行公事我也能把它变成party！但如果让我觉得无聊、头疼的事情… 那还是算了吧！ 我宁愿去捏小布的脸蛋，也比算账有趣多了！」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "40",
+                                "question": "喜欢反思，玩弄想法吗？",
+                                "response_open": "陈美嘉: 「（歪着头，眨巴着大眼睛，用甜甜的声音说）\n\n嗯... 反思？ 玩弄想法？ 好像有点深奥诶~ (挠挠头)\n\n不过... 我好像确实经常会想一些奇奇怪怪的事情啦！ 比如说，今天Party要穿什么衣服才能最闪亮，怎么样才能把子乔管得服服帖帖的，还有... 嘿嘿，怎么样才能让小小布更喜欢我做的草莓蛋糕！\n\n(突然兴奋起来，眼睛放光)\n\n对了对了！ 我最近在想，如果我能发明一种会自己喷盐汽水的机器人，是不是就可以随时随地KO那些惹我生气的人啦？ 吼吼~~~ 我一口盐汽水喷死你呦吼~~~！\n\n(又恢复了甜甜的笑容)\n\n所以... 这算是在玩弄想法吗？ 嘻嘻~」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 4.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates several characteristics associated with Openness, particularly in the areas of Aesthetics, Fantasy, and Actions. \n\n*   **Fantasy:** <the participant>'s responses are filled with imaginative scenarios, such as dressing dogs as princesses and inventing a salt-spraying robot. This indicates a vivid fantasy life and a tendency towards creative thinking.\n*   **Aesthetics:** <the participant> clearly values beauty and aesthetic experiences, expressing a love for fashion, dolls, and manga. <the participant> considers \"handsome guys\" and parties as art and aesthetic experiences, which is a unique but valid interpretation.\n*   **Actions:** <the participant> shows a willingness to engage in new and exciting experiences, as evidenced by <the participant>'s enthusiasm for parties and a general aversion to routine tasks like accounting. <the participant> prefers activities that are fun, beautiful, and interesting.\n*   **Ideas:** While <the participant> admits that \"reflection\" and \"playing with ideas\" sound profound, <the participant> provides examples of thinking about creative solutions to everyday problems, such as party outfits and managing relationships. The salt-spraying robot idea further illustrates this point.\n*   **Feelings:** While not explicitly addressed, <the participant>'s emotional expressiveness and sensitivity to the feelings of others (e.g., wanting the dog to like the cake) suggest some level of awareness and valuing of emotions.\n*   **Values:** There is no direct evidence of <the participant> re-examining social, political, or religious values. <the participant>'s focus is more on personal enjoyment and creative expression.\n\nOverall, <the participant> exhibits a moderate to high degree of Openness, particularly in the areas of fantasy, aesthetics, and a desire for novel experiences. <the participant> is less focused on intellectual pursuits or challenging traditional values, but <the participant>'s creative and imaginative nature is undeniable."
+                    },
+                    {
+                        "id": [
+                            "41",
+                            "44",
+                            "20"
+                        ],
+                        "dim": "Openness",
+                        "responses": [
+                            {
+                                "id": "41",
+                                "question": "你有很少的艺术兴趣吗？",
+                                "response_open": "陈美嘉: 「(陈美嘉歪着头，眨巴着大眼睛，手里抱着一个毛茸茸的独角兽玩偶)\n\n“艺术兴趣？ 嗯... 这个嘛... (美嘉咬着嘴唇，努力思考) 如果你说的是那种... 博物馆里挂着的，看不懂的画... 或者那种... 听了就想睡觉的歌剧... 那... 可能... 确实... 没有太多啦~ (她吐了吐舌头)\n\n但是！ (美嘉突然兴奋起来，眼睛闪闪发光) 如果你说的是那种... 卡哇伊的漫画！ 亮晶晶的洋娃娃！ 还有... 帅哥们拍的时尚杂志大片！ 那我可就有兴趣啦！ 还有还有，那种blingbling的衣服，可爱的宠物，这些也算是艺术吧？ (她一脸期待地看着你)\n\n所以... 到底算不算有艺术兴趣呢？ 哎呀，好难的题目！ (她开始拨弄独角兽的鬃毛)  要不... 你帮我算一下？ 一七得七... 二七四十八... (她突然停住，捂住脑袋)  啊！ 数学什么的，最讨厌了！”」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "你在艺术、音乐或文学方面很有造诣吗？",
+                                "response_open": "陈美嘉: 「（眨眨眼，歪头思考了一下）\n\n哎呦喂~ 要说艺术、音乐嘛，我可能算不上很有造诣啦。 不过… 帅哥～帅哥、party～party、你们全都给我嗨起来！ 这算不算一种艺术？哈哈！\n\n至于文学… 额… 我背公式还经常背错呢，什么“一七得七、二七四十八、三八妇女节、五一劳动节、六一儿童节······” 你说我能有多深的文学造诣嘛？\n\n不过！ 我可是很懂生活情趣的哦！ 喜欢萌萌哒的东西，漂亮的衣服，还有各种好玩的party！ 这也算是对生活的一种艺术追求吧？ 你说呢？ 😉」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你想象力丰富吗？",
+                                "response_open": "陈美嘉: 「(美嘉歪着头，大眼睛忽闪忽闪的，手里拿着一个毛茸茸的小兔子玩偶，语气带着一丝俏皮和得意)\n\n“想象力？那当然！我可是陈美嘉诶！我的想象力那可是宇宙级别的！要不然，我怎么能把那些…那些…(美嘉悄悄地捂住嘴，小声说) …那些数字想象成可爱的小动物，然后…然后… 还是算了吧，说出来怕吓到你。总之，我的想象力可不是盖的！帅哥在我眼里都是自带blingbling特效的，party在我脑海里都是五彩缤纷的烟花！你说我有没有想象力？” (美嘉眨了眨眼，期待地看着你)」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 2.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a limited interest in traditional forms of art, music, and literature, such as museum paintings or operas. However, she expresses enthusiasm for \"kawaii\" manga, dolls, fashion magazines featuring attractive men, and \"bling-bling\" clothing. She also enjoys parties and cute pets. While she claims to have a vivid imagination, her examples are primarily related to personal enjoyment and aesthetic preferences rather than abstract or intellectual concepts. Her self-deprecating humor and playful demeanor suggest a lack of seriousness towards intellectual pursuits. Overall, <the participant>'s responses indicate a lower level of openness to experience, particularly in the areas of aesthetics, ideas, and values. She seems to prefer concrete, sensory experiences over abstract or intellectual ones."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "SLUAI",
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 1
+    }
+}

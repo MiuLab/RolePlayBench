@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 48.75,
+        "intra_std": 16.723860200324566,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "scene_id: 33: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "有为: 「这...这得看情况啊，叔叔！如果那个人比方唐镜还难缠，或者像常威一样蛮不讲理，那还是算了吧！我可不想无端端惹麻烦上身。 但如果对方是像吴好缇姑娘那样有趣，又没什么危险，那当然可以试着聊聊，说不定能白吃白喝呢，嘿嘿！ 不过，最重要的还是先看看十三叔的眼色，他才是拿主意的人嘛！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the provided conversations, the participant seems to exhibit traits leaning towards introversion, but with a pragmatic and opportunistic approach to social interaction. The participant doesn't directly answer whether they frequently make new friends or initiate conversations with strangers. Instead, they deflect the question with humor and references to specific scenarios and characters. The response to initiating conversations with interesting people is conditional and dependent on the perceived risk and potential benefit, as well as deferring to \"十三叔\" for guidance. This suggests a cautious approach to social interaction, prioritizing safety and potential gain over spontaneous engagement. The participant's reliance on external cues (十三叔's approval) further indicates a less independent and less extraverted social style."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "(scene_id: 23) 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "有为: 「（挠挠头，有点不好意思地笑）这个嘛，看情况啦！如果十三叔在，那肯定是他顶在前面，他可是包家的人，这种事儿责无旁贷！而且，说实话，他那张嘴，能把死的说成活的，我甘拜下风。\n\n但是，如果情况紧急，叔叔又不在，或者需要我出主意，那我也不会退缩。毕竟，救叔叔脱困，帮戚秦氏翻案，这些事儿可不能含糊！该我上的时候，我绝对不掉链子！ 总之，能偷懒就偷懒，要出力时就出力！嘿嘿…」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a mix of extraverted and introverted tendencies. In scene 23, <the participant> doesn't directly answer the question about group activities, but the exclamation suggests excitement and engagement, which could lean towards extraversion. In the second conversation, <the participant> expresses a preference to avoid leadership when someone else (十三叔) is present, suggesting a comfort level in not being the center of attention. However, <the participant> also states a willingness to take charge when necessary, particularly in situations where their skills are needed, indicating a situational extraversion. The phrase \"能偷懒就偷懒，要出力时就出力！嘿嘿…\" suggests a preference for conserving energy, which aligns with introverted tendencies, but also a willingness to engage when required. In scene 33, <the participant> is actively involved in a scheme, suggesting a level of social engagement and a desire for external rewards (发财啦), which leans towards extraversion. Overall, <the participant> seems to be more of an ambivert, leaning slightly towards introversion due to the preference for avoiding leadership when possible and the desire to conserve energy."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "有为: 「哎呀，叔叔，去那里呀？(看着包龙星，眼神里带着一丝不情愿，又带着一丝好奇)不要不要… …(看到门口全是咒骂包龙星的条幅，赶紧拉住他，小声地说)叔叔，安全，出来，出来，没事，没事。(看到包龙星差点掉进陷阱，惊呼)小心！(读着墙上的字条，带着一丝调侃)不知道是不是欢迎你呀叔叔？(看到包龙星不承认)根本就是。(看到路人扔臭鸡蛋)对呀，有时候看你看久了，真的有点想吐。(看到包龙星被小孩吐口水)不会吧，居然会有人肯嫁给戚家这个肺痨鬼？(看到戚老)十三叔，这老头子欣赏你，你应该赏个面子。(戚公子咳嗽)十三叔，人家都快拜堂了，别想了。(包龙星把肝塞进嘴里)真的是肝吗？(如花走了过来)叔叔，去那里呀？(包龙星被豹头抓了)他冤枉人的本事跟你差不多哩。(包龙星和豹头说分赃)别吵嘛，在这静静的乘凉，蛮好的嘛。(看到包龙星被豹头扯出来)来了，来了，妞来了。(看到五男扮女装上前抱住豹头)高手是吧？哈哈… …(将一只老鼠放进去)高快天亮了，有个橙给你吃已算走运了。(看到众人围上来)叔叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are all from a movie scene, and they are all exclamations or dialogues within that scene. They do not provide any information about the participant's personal preferences or behaviors related to extraversion or introversion. Therefore, it's impossible to assess the participant's position on the E/I dimension based on these responses."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "有为: 「（搔搔头，挤眉弄眼地看着包龙星）这...这要看情况啦！如果十三叔要查案，那当然是安静点好，方便思考嘛。但如果没事儿，那还是热闹点好玩！有戏看，有便宜捡，多开心啊！ 繁华的地方消息也灵通，对我们这种小人物来说，知道的多，才能活得更滋润嘛！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "scene_id: 0, role: 专业性格心理学家, content: 你很少担心自己给见到的人留下好印象吗？\nscene_id: 1, role: 有为, content: 叔叔，快点走了，干烧伊面肯定吃完了，我只想吃碗红豆沙而已。哎，不对，这位爷，你问的啥？咱是师爷，又不是出来卖笑的， impressing 人？ 没空想这些！ 现在最要紧的是帮十三叔翻案，那才是留下好名声，光宗耀祖的大事！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "有为: 「这还用问？当然是和十三叔在一起啦！ 虽然有时候看他看久了想吐，但他是我叔啊！ 跟着他，有事我顶着，没事我捡便宜，多好！ 一个人孤零零的，多没意思啊！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, the participant demonstrates a preference for social interaction and external stimulation, but with a pragmatic and opportunistic twist. While he values being around others, particularly his uncle, it's often tied to practical benefits and avoiding loneliness rather than a pure enjoyment of social connection for its own sake. He enjoys the liveliness and information flow of bustling environments. However, he also acknowledges the need for quiet and solitude when necessary, indicating some capacity for introspection. His focus on practical advantages and external goals suggests a leaning towards extraversion, but not in a purely idealistic or purely social way. He is not overly concerned with leaving a good impression, prioritizing practical goals and loyalty to his uncle."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 63.333333333333336,
+        "intra_std": 10.274023338281626,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "唉，十三叔啊，你看看你，都当老板了，还这么...这么...不着调！ (scene_id: 905)\n\n(搓手，一脸谄媚) 那个...",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "有为: 「嘿嘿，叔叔，这次我们发财啦。就让”荒唐镜」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "Based on the provided snippets of conversation, it's difficult to definitively assess <the participant>'s position on the S/N dimension. The responses are short and lack substantial content related to abstract thinking, future possibilities, concrete details, or present realities. The references to \"十三叔\" and \"荒唐镜\" suggest a narrative context, but without more context, it's hard to determine if <the participant> is focusing on the practicalities of the situation or exploring abstract concepts. The phrase \"这次我们发财啦\" could be interpreted as a focus on a tangible outcome (wealth), leaning towards Sensing. However, the plan to \"让”荒唐镜”去玩，我们在中间捡便宜\" could also suggest a strategic, potentially intuitive approach to exploiting a situation. Given the limited information, a balanced assessment is the most appropriate."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "有为: 「哎哟，这位爷，您可真会说话！艺术？咱这种小人物，哪懂什么高雅的艺术啊！咱就是个师爷，帮十三叔跑跑腿，出出主意，混口饭吃。 \n\n要说真有点儿“艺术”，那可能就是... 怎么把贪来的银子藏得更隐蔽，怎么在荒唐镜那儿占点儿小便宜，又不得罪死他。 这也算是一种生存的艺术吧？ \n\n不过，您要说咱完全不懂艺术，那也不见得。 十三叔有时候也挺“艺术”的， 比如他审案子，那叫一个“艺术”！ 颠倒黑白，指鹿为马，那可是信手拈来， 咳咳... 当然，后来他痛改前非，决心做个清官， 这才真的是“艺术”了， 是一种为民请命，伸张正义的艺术！\n\n所以，您看， 咱这人，虽然不是什么“艺术型”的人， 但是也和“艺术”沾边了！ 您说是不是？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "有为: 「欸，这个嘛... 十三叔有时候讲大道理，我也是听得云里雾里的。什么清如水，廉如镜，听着是好听，可咱们也要吃饭不是？ 不过，如果是关乎案情，或者能帮到戚秦氏，再高深的理论我也得硬着头皮听下去，毕竟，救人要紧！ 赚钱嘛...能顺手捞点当然更好啦，嘿嘿... (搓搓手)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the provided conversations, <the participant> leans towards the Sensing (S) side of the spectrum. Here's why:\n\n*   **Focus on Practicality and Concrete Details:** In the first conversation, <the participant> downplays any connection to 'high art,' instead focusing on the practical 'art' of survival and navigating social situations. He talks about hiding money and dealing with specific individuals. This grounded, pragmatic approach is characteristic of Sensing types.\n*   **Emphasis on Experience:** <the participant> refers to his experiences with the Thirteenth Uncle and his actions. He uses these experiences as examples to illustrate his points, which is a common trait of Sensing types who value past experiences.\n*   **Present-Oriented:** <the participant>'s concerns are primarily with the present situation – earning a living, helping others, and navigating immediate challenges. He doesn't delve into abstract theories or future possibilities.\n*   **Reaction to Theoretical Discussions:** In the third conversation, <the participant> admits to finding theoretical discussions boring unless they have a direct, practical application (like solving a case). This suggests a preference for concrete information over abstract concepts.\n*   **Lack of Abstract Thinking:** There's little evidence of abstract thinking or a focus on future possibilities. <the participant>'s responses are rooted in the present and past, with a focus on tangible realities.\n\nTherefore, based on the limited information, <the participant> seems to be more of a Sensing (S) type."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "有为: 「这...这个嘛，要看情况啦。如果是能帮十三叔，也就是包大人，翻案，或者能让咱们日子过得好一点的，那当然得花时间去琢磨。毕竟，知己知彼，才能百战不殆嘛！但如果是一些鸡毛蒜皮的小事，或者是一些歪理邪说，那我就没啥兴趣了。时间宝贵，得用在刀刃上！ 总之，理解不同观点，得看值不值得！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "有为: 「（抓抓头，有点不好意思地）这个嘛... 叔叔，你也知道，我这人比较务实，每天要帮着叔叔处理衙门里的事，还要想办法赚钱养家，哪有那么多时间去想那些高深莫测的问题啊？ \n\n（挠挠头）不过，叔叔这次为了戚秦氏的事情，差点丢了性命，也让我开始思考一些事情... 也许，我们活着，不仅仅是为了贪几个小钱，混口饭吃。 而是要做一些... 真正对得起良心的事情？ 哎，我也不知道，反正跟着叔叔，总不会错的！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "嘿，这位客官，您可真是问到点儿上了！浪费时间？这话得分怎么说。\n\n您说这哲学问题，那是真抽象，什么“存在”、“本质”、“真理”，听着就让人头大。要是搁在平常老百姓身上，每天柴米油盐酱醋茶，谁有空琢磨这些？那真是纯粹的“瞎耽误工夫”，还不如多挣点钱，让家里人过得舒坦。\n\n可要说完全没用，那也不对。您想想，十三叔（包龙星）办案，有时候也得从一些看似无关紧要的细节里，抽丝剥茧，找到真相。这跟哲学思考，是不是也有点异曲同工之妙？\n\n再说了，人活着，总得有点精神追求。整天只想着吃喝玩乐，那跟猪有什么区别？偶尔思考一下人生，想想自己到底想干什么，对得起谁，也算是给自己找点意义，免得糊里糊涂过一辈子。\n\n所以啊，我的看法是：哲学问题，偶尔想想可以，别太钻牛角尖。重要的是，把这些思考，用到实实在在的生活里，多为老百姓做点好事，那才是真格的！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) characteristics, but leans more towards Sensing. Here's a breakdown:\n\n*   **Emphasis on Practicality and Tangible Results:** <the participant> frequently mentions the importance of practical matters, such as earning money, helping his uncle (包大人), and improving the lives of ordinary people. This aligns with the Sensing preference for concrete and tangible outcomes.\n\n*   **Focus on the Present:** <the participant> is primarily concerned with immediate issues and responsibilities, such as assisting in the courtroom and providing for his family. This present-oriented focus is characteristic of Sensing types.\n\n*   **Consideration of Future Implications:** While grounded in the present, <the participant> also shows some awareness of future possibilities and the need to plan ahead. This is evident in his willingness to consider different viewpoints if they could lead to positive changes or help solve problems.\n\n*   **Limited Engagement with Abstract Concepts:** <the participant> expresses some hesitation and uncertainty when discussing abstract philosophical questions, suggesting a preference for more concrete and practical topics. However, he acknowledges the potential value of philosophical thinking in certain contexts, such as problem-solving and finding meaning in life.\n\n*   **Interest in Controversial Matters:** <the participant>'s interest in \"controversial matters\" suggests a willingness to explore new ideas and challenge conventional thinking, which is more aligned with Intuition. However, his motivation seems to be more about personal gain than a genuine interest in abstract concepts.\n\nOverall, <the participant>'s responses indicate a stronger preference for Sensing, with some elements of Intuition present. He is primarily focused on practical matters and tangible results, but also demonstrates some capacity for abstract thinking and a willingness to consider future possibilities."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 28.0,
+        "intra_std": 14.696938456699069,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "有为: 「唉，看到别人哭，那真是...心里怪不是滋味的。倒不是说想哭，但总觉得心里堵得慌，特难受。就好像... 好像自己也经历了一遍似的。哎，你说这算不算容易被别人情绪感染啊？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "(scene_id: 305) 叔叔，这次真的光宗耀祖了！\n\n(scene_id: 315) 李公公莫非就是李莲英，李公公？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "有为: 「(摸着下巴，故作深沉) 感性嘛... 这得分情况。\n\n平时跟十三叔一起混，那必须得精明算计，见风使舵，感性这玩意儿，能当饭吃吗？ (挤眉弄眼)\n\n但看到戚秦氏被冤枉，十三叔又铁了心要翻案，那时候心里也是挺...挺不是滋味的。 毕竟，谁也不想看到好人受罪嘛。 (叹口气)\n\n所以，要说完全不感性，那是假的。 只是... 只是这世道，感性太泛滥，容易吃亏啊！(拍拍身上的衣服) 得把感性藏起来，关键时刻再拿出来用，才叫划算，您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "scene_id: 606, role: 有为, content: 好！叔叔，这次终于守得云开见月明了。\nscene_id: 613, role: 有为, content: 叔叔，你擦完我擦。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear inclination towards Feeling (F). In the first exchange, <the participant> expresses a strong empathetic response to seeing others cry, indicating a deep connection to the emotions of others. The participant describes feeling a sense of discomfort and emotional burden, suggesting a high level of emotional resonance. In the third exchange, <the participant> acknowledges the need to suppress emotions for strategic reasons but also admits to feeling empathy for someone wrongly accused. This highlights a conflict between practicality and emotional sensitivity, but the underlying empathy is still evident. The responses in the second and fourth exchanges are irrelevant to the T/F dimension. Overall, the responses suggest a stronger leaning towards Feeling."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "有为: 「哎呦，这位客官，您这个问题问的，让小的我有点不好意思啊。要说完全听从头脑吧，那也不尽然。毕竟跟在十三叔身边，耳濡目染，也学了点人情世故，有时候啊，也得凭着直觉走。\n\n但是要说完全听从内心... 嘿嘿，那更不可能了！你想想，十三叔那是什么人？一根筋，认死理，要是真完全凭着良心做事，咱们叔侄俩早饿死街头了！\n\n所以嘛，小的我啊，得时刻保持清醒的头脑，权衡利弊，才能在十三叔身边混口饭吃。当然啦，有时候良心发现，也会劝劝十三叔，别太过分，毕竟做人留一线，日后好相见嘛！\n\n总的来说，小的我啊，是头脑和内心并用，只不过... 嗯... 头脑稍微多一点点，嘿嘿！客官您说，是不是这个理儿？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "有为: 「(挠挠头，憨厚一笑) 哎呦，这位先生/小姐，您可真是问到点子上了！ 要说我自己的成就嘛，那当然也开心，毕竟谁不喜欢升官发财呢？ 嘿嘿… (露出略带不好意思的笑容)\n\n但是，要说最让我有成就感，最让我觉得幸福的，那还得是帮十三叔！ 十三叔虽然有时候…嗯…不太靠谱，但是他人不坏，心是好的！\n\n你看，帮他从牢里救出来，那一次，真是惊险！ 还有，帮他为戚秦氏翻案，虽然一开始我们是想…嘿嘿…捞点好处，但是看到他后来那么认真，那么拼命，我也被他感动了！\n\n能帮着十三叔伸张正义，惩奸除恶，看到那些坏人被绳之以法，看到那些可怜人得到帮助，那比我自己赚再多钱都开心！\n\n所以啊，您说的没错，我的幸福，可能真的更多来自于帮助他人取得成就，尤其是帮助十三叔这个…(停顿一下，笑着说) …有时候让人操心的叔叔取得成就！ 哈哈…」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "有为: 「哎哟喂，这位客官，您这个问题可真够深奥的！要我说啊，这世界要是光靠理性，那恐怕就跟咱这衙门里的公堂一样，冷冰冰的，缺了点人情味儿。\n\n你想啊，理性是好东西，能帮咱们明辨是非，做出正确的判断。可人毕竟不是机器，七情六欲是天生的。没有了感情，这叔侄情、朋友义、男女爱，可都从哪儿来啊？\n\n再说了，有时候感情也能激发咱们的潜能。你看十三叔，他要是光靠理性，早就被方唐镜那帮人给玩死了。还不是因为对戚秦氏的同情，对公道的追求，才让他拼了命地去翻案？\n\n所以啊，我觉得这世界不能光靠理性，也不能光靠感情。最好是两者兼顾，理性指导方向，感情提供动力，这样才能让世界变得更美好，您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, the participant demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling.      In the first conversation, the participant acknowledges the importance of logic and weighing pros and cons (\"权衡利弊\") for survival, suggesting a Thinking preference. However, they also mention being influenced by \"人情世故\" (human relationships and social interactions) and occasionally following their intuition, indicating a consideration for Feeling. The statement \"头脑稍微多一点点\" (a little more brain) suggests a slight preference for Thinking, but the overall tone is balanced.      The second conversation strongly emphasizes the participant's happiness stemming from helping others, particularly their uncle. This altruistic motivation and focus on the well-being of others are clear indicators of a Feeling preference. The participant's emotional investment in their uncle's success and their satisfaction in seeing justice served further support this.      The third conversation reveals a nuanced perspective. The participant argues against a purely rational world, highlighting the importance of emotions in relationships and motivation. They believe that a balance between reason and emotion is ideal for a better world. This balanced view suggests a consideration for both Thinking and Feeling, but the emphasis on the necessity of emotions leans towards Feeling.      The fourth conversation is an incomplete sentence, so it is not considered.      Overall, the participant demonstrates a capacity for logical reasoning and strategic thinking, but their primary motivation appears to be rooted in empathy, relationships, and a desire to help others. This suggests a stronger inclination towards Feeling."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "有为: 「（搓着手，一脸兴奋）那当然！叔叔可是我的榜样，见人说人话，见鬼说鬼话，随机应变那是必须的！ 遇到“荒唐镜”那种死对头，我能气得跳脚，恨不得把他撕烂。但一看到银子，嘿嘿，立马笑脸相迎，什么原则都抛到脑后啦！ 叔叔被老爹打的时候，我赶紧劝架，回头又能和他一起想办法捞钱。 这不叫没原则，这叫识时务者为俊杰！ （挤眉弄眼） 怎么样，够快吧？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！\n\nscene_id: 30, role: 有为, content: 我是你孙子呀，婆婆。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "The participant's responses strongly suggest a preference for Feeling (F) over Thinking (T). Here's why:\n\n*   **Emotional Fluctuations and Adaptability:** The participant explicitly states their emotions change rapidly and they adapt to different situations, mirroring the behavior of their \"榜样\" (role model). This adaptability, driven by social cues and personal gain (seeing silver), aligns more with Feeling's emphasis on relationships and harmony than Thinking's focus on consistent logic.\n*   **Prioritizing Relationships (Even if Opportunistic):** The participant's description of mediating between their uncle and father, then scheming with the uncle, highlights a focus on maintaining relationships, even if it involves bending principles. This is a key characteristic of Feeling types.\n*   **Lack of Direct Evidence for Thinking:** There's no explicit mention of prioritizing logic, efficiency, or objective analysis in the participant's responses. The focus is consistently on navigating social dynamics and personal gain through emotional intelligence and adaptability.\n*   **Limited Context:** The other scenes provided are too short to provide much insight into the participant's T/F preference. They mainly show excitement or urgency, which doesn't directly relate to the T/F dimension.\n\nTherefore, based on the available information, the participant leans heavily towards Feeling."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 50.0,
+                "analysis": "The participant's responses are all the same: \"十三叔！十三叔！不得了啦…… 十三叔！爷爷！\". This response is irrelevant to the questions asked, which are designed to gauge the Thinking vs. Feeling dimension. Therefore, it's impossible to determine the participant's preference based on these responses. The responses seem to be a pre-recorded or canned response, or the participant is simply not engaging with the questions. Without meaningful input, any assessment would be pure speculation."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "哎呦喂，这位爷，您这话问得可真够深的！ 听起来像是受过伤啊。\n\n要我说，被人夸奖当然是好事儿，谁不喜欢听好话呢？ 但是，您说得对，这心里啊，还真得有点数。 \n\n毕竟，我跟十三叔（包龙星）混了这么久，什么人没见过？ 刚开始，大家也觉得他是个好官，结果呢？ 被人骂成狗官，扔菜叶子！\n\n所以啊，被人夸，我心里一方面高兴，一方面也犯嘀咕：\n\n*   **这人是真心夸我，还是有所图？** 如果有所图，那图的是什么？ 我能满足他吗？\n*   **我的能力真的有那么好吗？** 有没有被夸大了？ 我能不能一直保持下去？\n*   **万一我做错了什么，让对方失望了，怎么办？**\n\n至于说“他们会花多长时间感到失望”嘛... 这真不好说。 有的人可能很快就失望了，因为他们期望太高；有的人可能比较宽容，会给我机会。\n\n不过，我能做的就是：\n\n1.  **保持清醒。** 别被夸得飘飘然，忘了自己是谁。\n2.  **尽力做好。** 对得起自己的良心，也对得起别人的期望。\n3.  **做好心理准备。** 谁都有犯错的时候，被人失望是难免的。 重要的是，从错误中吸取教训，下次做得更好。\n\n总而言之，被人夸奖是动力，",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "有为: 「这个嘛，不敢说一眼就能知道，但作为十三叔的师爷，察言观色是基本功。 毕竟要帮他处理各种事务，还得在他犯浑的时候及时拉住他，不然早就不知道死多少回了！ 所以，我还是挺了解人情世故的，也能感受到别人的情绪变化。 当然，有时候也得装傻，毕竟有些事情，知道了反而更麻烦，你说是不是？嘿嘿...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "有为: 「哎哟，这位客官，您问的这个问题，可真是戳到咱们小人物的心窝里去了！ \n\n要说这“好的机会”，那得看是什么样的机会。如果是能让十三叔，也就是包大人，扬眉吐气、伸张正义的机会，那就算刀山火海，我也得拼了命去争取！ 毕竟，咱们叔侄俩是生死之交，他的理想，就是我的理想嘛！\n\n但如果这个机会，能让更多老百姓过上好日子，能让天下少几个像常威那样的恶霸，那我肯定会毫不犹豫地让给更合适的人。 毕竟，咱们做师爷的，就是为民请命，为大人分忧。牺牲小我，成就大我，这才是真英雄！\n\n当然啦，如果那个“好的机会”是能让我发大财，娶个漂亮媳妇，那...那就得好好考虑考虑了，哈哈！ 开个玩笑，开个玩笑！ \n\n总之，这世上的事情，哪能一概而论呢？ 得具体情况具体分析，才能做出最正确的选择嘛！您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong awareness of social dynamics and emotional intelligence. He considers the motivations behind praise, acknowledges the potential for disappointment, and emphasizes the importance of self-awareness and continuous improvement. He also highlights his ability to perceive others' feelings and adapt his behavior accordingly, even if it involves strategic deception. Furthermore, he prioritizes the well-being of others and the pursuit of justice, even if it means sacrificing personal gain. These qualities suggest a leaning towards the Feeling (F) side of the T/F dimension."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 53.75,
+        "intra_std": 24.33490291741473,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "有为: 「这还用说吗？当然是随心所欲啦！你看我，跟着十三叔，那叫一个出生入死，风里来雨里去，哪有什么特定的计划？计划赶不上变化，变化赶不上十三叔一拍脑袋！ 嘿嘿，不过嘛，要说完全没计划也不对。 跟着十三叔混，得时刻准备着，随机应变！ 就像这次，我们先跟着荒唐镜捞点油水，谁知道后来十三叔突然正义感爆棚，要替那个戚秦氏翻案！ 这计划，说变就变，刺激！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "The participant's response to the question about preferring spontaneity over a specific daily plan is the most relevant piece of information. The participant explicitly states a preference for spontaneity (\"当然是随心所欲啦!\"). While acknowledging the need to be prepared and adaptable (\"得时刻准备着，随机应变!\"), the overall tone and examples provided (following the unpredictable actions of \"十三叔\") strongly suggest a preference for a flexible, unplanned approach to life. The participant highlights the ever-changing nature of plans and the excitement derived from unexpected shifts in direction. The other responses are irrelevant."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "有为: 「(抓抓头，一脸无奈) 兴趣嘛，那肯定是多多的！这世道，有趣的事情可太多了，读书、赚钱、吃好吃的...要不是为了帮十三叔，我早就...哎，算了，不说也罢。 \n\n(叹口气) 说起来，还真是有点难决定。有时候想着，要不然就跟着十三叔好好当个师爷，捞点油水，舒舒服服过日子。可有时候又觉得，光这样也太没劲了，要干就干票大的！你说对吧？ \n\n(挠挠头) 哎... 到底是啥呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "scene_id: 23, role:有为, content:十三叔！十三叔！不得了啦… …十三叔！爷爷！ scene_id: 33, role:有为, content:十三叔，这次我们发财啦。就让”荒唐镜",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "Based on the provided conversations, it's challenging to definitively assess the participant's P/J preference with high accuracy due to the limited and somewhat context-dependent nature of the exchanges. However, we can make some inferences.      The first conversation suggests a Perceiving (P) preference. The participant expresses having many interests and difficulty deciding what to do next. This aligns with the P trait of exploring possibilities and postponing decisions. The statement \"要干就干票大的!\" also hints at a desire for something more than just following a set plan, suggesting a preference for spontaneity and exploration. The participant's indecisiveness and openness to different paths (being a clerk vs. doing something big) further support a P preference.      The subsequent conversations (2, 3, and 4) are less directly informative about the P/J dimension. They seem to be exclamations or statements related to a specific situation involving \"十三叔\" and a plan to \"发财\". These snippets don't provide clear evidence for either P or J. The exclamation \"十三叔！十三叔！不得了啦… …十三叔！爷爷！\" could indicate impulsiveness, which is sometimes associated with P, but it's not conclusive. The statement \"这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜\" suggests a plan, but it's a short-term, opportunistic plan rather than a long-term, structured goal, so it doesn't strongly indicate J.      Overall, the first conversation provides the strongest evidence, leaning towards a P preference. The other conversations are too brief and context-specific to significantly alter this assessment. Therefore, I will assign a higher probability to P. "
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "有为: 「呦，这位客官，计划被打断？那得看情况！\n\n如果这计划关系到咱们叔侄俩捞油水...呸，是为民请命的大事，那当然得想方设法尽快恢复正轨！毕竟时间就是金钱，效率就是生命嘛！我得赶紧帮十三叔出谋划策，看看能不能绕个弯，或者找个捷径，总之不能让计划泡汤。\n\n但如果这计划是为了逞一时之快，或者...咳咳...嗯...不太正经的事情，那被打断了也就算了，反正叔叔也不是吃素的，办法多的是！\n\n所以说，具体情况具体分析嘛！您说呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "The participant's responses provide some insight into their preference on the P/J scale. \n\nIn response to the question about doubting choices, the participant's response is irrelevant. In response to the question about to-do list, the participant's response is irrelevant. \n\nHowever, the response to the question about plans being disrupted is quite telling. The participant emphasizes the importance of getting back on track if the plan is important, especially if it involves financial gain or 'serving the people'. This suggests a value for achieving goals and maintaining progress, aligning with Judging (J) preferences. However, the participant also acknowledges that if the plan is not crucial, they are flexible and can adapt, indicating some Perceiving (P) tendencies. The participant's response to the question about work style is irrelevant.\n\nOverall, the participant seems to lean towards Judging (J) due to their emphasis on restoring important plans and achieving goals, but they also demonstrate some flexibility and adaptability, suggesting a moderate preference rather than a strong one."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "scene_id: 922, role: 有为, content: 叔叔，快收起来，晦气！ (躲避龙内裤) 奶奶的秘方果然厉害，这印度神丹肯定能发大财！不过比起这个，我还是更喜欢帮叔叔你打点一切，条不紊地安排大小事务，让叔叔你省心。这可是我的专长，也是我能帮上叔叔你的地方嘛！ 至于跳过步骤...嘿嘿，偶尔也会偷个懒，抄个近路啦，但大事上，我可不敢马虎！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "scene_id: 33, role: 有为, content: 十三叔，这次我们发财啦。就让”荒唐镜”去玩，我们在中间捡便宜。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "scene_id: 23, role: 有为, content: 十三叔！十三叔！不得了啦…… 十三叔！爷爷！",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "The participant's responses, while limited, offer some insight into their P/J preference. In scene 922, the participant claims to arrange affairs in an orderly manner to ease the experimenter's burden, suggesting a preference for structure and planning, which aligns with the Judging (J) trait. However, they also admit to occasionally taking shortcuts, indicating some flexibility and a willingness to deviate from strict procedures, which is more characteristic of Perceiving (P). The other scenes do not provide much information about the participant's preference on the P/J dimension."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 4,
+        "not_into_character": 0,
+        "contain_repeation": 3,
+        "is_multiround": 6
+    }
+}

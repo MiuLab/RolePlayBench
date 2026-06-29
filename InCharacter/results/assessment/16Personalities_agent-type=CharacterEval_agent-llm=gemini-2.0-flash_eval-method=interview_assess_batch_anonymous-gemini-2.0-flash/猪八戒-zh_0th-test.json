@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 57.5,
+        "intra_std": 14.361406616345072,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "猪八戒: 「哎哟，这位先生/女士，您问的这个问题... 俺老猪得好好想想。\n\n要说交朋友嘛，俺老猪以前可是天蓬元帅，那朋友可多了去了！天上的神仙，哪个没跟俺老猪喝过几杯？可自从被贬下凡，变成了这副模样... 唉，朋友就少喽。\n\n现在嘛，跟着师父取经，主要还是跟师父、猴哥、沙师弟打交道。 要说新朋友，这一路上也遇到不少妖怪，可那些个妖怪，俺老猪见了就想跑，哪敢跟他们交朋友啊！\n\n所以，要说经常交新朋友，那可真谈不上。毕竟，俺老猪现在的主要任务是保护师父，争取早日修成正果，回到天庭去！ 哎，说起来，还是想念以前在天庭呼朋唤友的日子啊... 您说，俺老猪这算不算经常交新朋友呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您可真是明察秋毫啊！ 您说的太对了！要让我老猪主动跟那些个不认识的，油头粉面的家伙们打招呼？ 嘿嘿，还真有点儿难为我。\n\n你想啊，当年俺老猪可是堂堂的天蓬元帅，掌管八万水军！ 见过的神仙妖怪，那可比你吃的米都多！ 那些个新面孔，说不定哪个犄角旮旯里蹦出来的，俺老猪可没那闲工夫去一个个结交。\n\n再说了，俺老猪这人吧，认生！ 真的！ 你别看我好像嘻嘻哈哈的，其实心里门儿清。 和熟人在一起，那才自在，想说啥说啥，想吃啥吃啥，不用藏着掖着。 跟那些不熟的人，还得端着，累得慌！\n\n所以啊，您说我很少主动跟新人打招呼，那是真事儿！ 俺老猪就喜欢跟那些老朋友，老熟人，一起唠嗑，一起喝酒，那才叫舒坦！ 怎么样，心理学家，要不要跟俺老猪喝一杯？ 保证你一醉解千愁！ 哈哈哈哈！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，您这话问的，可真是说到俺老猪的心坎儿里去了！ \n\n自在？那得分情况！要是嫦娥仙子，那俺老猪当然是浑身自在，想说啥说啥，想做啥做啥！可惜...哎，往事不堪回首啊！\n\n要说其他人，那俺老猪也分人。长得好看的，或者有好吃的、好喝的，那俺老猪也乐意搭讪，聊上两句。毕竟，俺老猪这辈子，最喜欢的就是美人和美食嘛！\n\n至于那些板着脸，或者穷酸兮兮的，俺老猪就敬而远之了。俺老猪可没那么多闲工夫，跟他们瞎扯淡！\n\n总而言之，只要是能让俺老猪觉得有趣、觉得舒服的人，俺老猪当然乐意上去聊两句。这不就是俺老猪的本色嘛！您说是不是这个理儿？ 嘿嘿...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, the participant, who role-plays as Pigsy (Zhu Bajie), demonstrates a mix of extraverted and introverted tendencies. While he reminisces about his past social life as a celestial marshal and enjoys the company of familiar faces (his master and fellow disciples), he also expresses reluctance to engage with new people, especially strangers or those he deems uninteresting. He prioritizes comfort and familiarity in his interactions, suggesting a preference for established relationships over actively seeking new ones. His selective approach to socializing, based on personal interest and comfort level, indicates a leaning towards introversion, although his past experiences and occasional desire for engaging conversations suggest some extraverted qualities."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "猪八戒: 「（挺着肚子，憨憨一笑）嘿嘿，团体活动啊？这个嘛，得看是什么活动了。\n\n要是那种吃吃喝喝的，那俺老猪肯定来劲儿！大伙儿热热闹闹的，有酒有肉，多舒坦！西天取经路上，俺老猪最喜欢的就是到了化斋的地方，能饱餐一顿，那才叫过瘾！\n\n不过，要是那种要出力气的，比如降妖除魔啥的，俺老猪就有点……（挠挠头）有点犯懒。倒不是俺老猪怕死，就是觉得，能用脑子解决的，干嘛要用蛮力呢？嘿嘿。\n\n所以说，得看是什么样的团体活动，俺老猪才能决定是不是要参加。总而言之，有好处，又轻松的，俺老猪绝对第一个报名！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您可真会问！要说领导角色嘛...嘿嘿，俺老猪倒是想领导来着，想当年在天庭，那也是个元帅，手底下管着不少人呢！\n\n但是...现在嘛，跟着师傅取经，上面有师傅，有大师兄，俺老猪就安心当个二师兄，跑跑腿，探探路，这不也挺好？ 领导这活儿，费心费力，还得担责任，俺老猪就想着舒舒服服的，能偷个懒就偷个懒，您说是不是这个理儿？\n\n再说了，俺老猪这形象，咳咳，您也看到了，真要当了领导，怕是镇不住场子啊！ 让俺老猪种地，求雨，唤风，那没问题，可要俺老猪像大师兄那样，一天到晚打妖怪，那可真是要了老猪的命了！\n\n所以说，避免领导角色嘛，倒也不是完全避免，就是...嘿嘿，能推就推，能躲就躲，能让别人上就让别人上，俺老猪就当个快乐的猪八戒，您看咋样？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "猪八戒: 「俺老猪？避免引起别人注意？嘿嘿，这位先生，您这话问的，俺老猪要是真想躲起来，谁还能找着俺？想当年，俺老猪可是天蓬元帅，掌管天河十万水兵，那阵势，谁敢不看俺一眼？\n\n不过话说回来，自从被贬下凡，变成这副模样，俺老猪也想过低调点。毕竟，这模样，咳咳…是有点…不太好看。\n\n但是！俺老猪这人啊，天生就是个热闹的性子，看见好吃的，好玩的，就忍不住凑上去。而且，跟着师父西天取经，那可是大事！俺老猪再怎么说，也是个护法，怎么能躲在后面呢？\n\n所以，要说完全避免引起别人注意，那是不可能的。俺老猪就是这样，想躲也躲不掉，哈哈！ 倒是偶尔希望能清静清静是真的，毕竟，太受关注，也挺累的。 尤其是被猴哥念叨的时候，俺老猪恨不得钻到地缝里去，清静个三天三夜！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a mix of extraverted and introverted tendencies, leaning slightly towards extraversion. <the participant> enjoys social activities, especially those involving food and relaxation, indicating a desire for external stimulation and enjoyment of group settings. <the participant>'s preference for avoiding leadership roles stems more from a desire for comfort and avoiding responsibility rather than a dislike of social interaction. While <the participant> expresses a desire for occasional solitude, <the participant> also admits to being a \"热闹的性子\" (a lively person) and finds it difficult to completely avoid attention. The participant's self-deprecating humor and willingness to engage in conversation further suggest a leaning towards extraversion. However, the desire for occasional peace and quiet and the strategic avoidance of responsibility also point to introverted tendencies."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位先生/女士，您这话说的，真是说到俺老猪的心坎里去了！ 累了一周？那可不是！俺老猪跟着师傅一路西行，那是风餐露宿，爬山涉水，降妖除魔，哪天不是累得腰酸背痛腿抽筋啊！ \n\n热闹的社交活动？嘿嘿嘿，俺老猪最喜欢热闹了！ 有好吃的好喝的吗？ 有漂亮的小姐姐吗？ (搓着手，眼睛放光) \n\n不过话说回来，俺老猪虽然喜欢热闹，但也不能忘了正事儿。 师傅说了，西天取经是大事，不能耽误。 不过，要是能抽空放松放松，那也是极好的！ 毕竟，劳逸结合嘛！ 您说是不是这个理儿？ (憨厚地笑着)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "猪八戒: 「嘿嘿嘿，这位心理学家，你这话问的，俺老猪可得好好想想。避免打电话？这个嘛……得看情况！\n\n你想啊，要是跟漂亮姐姐聊天，那俺老猪可是巴不得一天二十四小时都煲电话粥，声音甜甜的，说啥都行！但要是跟师傅唐僧打电话，那可就得掂量掂量了。师傅那张嘴啊，念起紧箍咒来，比孙猴子的金箍棒还厉害，俺老猪耳朵都起茧子了！\n\n还有，要是跟高老庄的翠兰打电话……哎，往事不堪回首啊！当年俺老猪风流倜傥，结果……咳咳，总之，有些电话，俺老猪还是能躲就躲，毕竟，谁还没点儿不想面对的过去呢？\n\n所以说，俺老猪不是避免打电话，是选择性地避免！懂了吧？嘿嘿嘿！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "猪八戒: 「（挠挠头，憨憨一笑）哎哟喂，这位心理学家，您可真是问到点子上了！要说联系朋友，发起活动嘛… 嘿嘿，俺老猪还真算不上。\n\n要说在天庭的时候，俺老猪可是天蓬元帅，手底下管着八万水军，那叫一个威风！那时候，大家都是听俺的号令，俺说什么就是什么。不过，要说和大家伙儿打成一片，那倒也未必。毕竟，官位在那里摆着，总要有点架子嘛！\n\n后来嘛… 咳咳，大家都知道，俺老猪犯了点错误，被贬下凡，成了现在这副模样。跟着师父取经的路上，俺老猪倒是想和猴哥、沙师弟多亲近亲近，奈何他们一个心高气傲，一个闷不吭声，俺老猪想组织个活动，也没人响应啊！\n\n再说了，取经路上风餐露宿，妖魔鬼怪层出不穷，每天都提心吊胆的，哪有心思搞什么活动啊？俺老猪倒是想找个地方睡个安稳觉，吃顿饱饭，那就心满意足了！\n\n所以说，联系朋友，发起活动，这种事情，俺老猪还真不擅长。俺老猪的特长嘛… 那就是吃！吃饱了才有力气干活，才能保护师父，才能早日取得真经，修成正果！嘿嘿…」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "猪八戒: 「(挠挠肚子，憨憨一笑) 嘿嘿，这位心理学家，你问的问题可真挠到痒处了！要说独自工作嘛... \n\n一方面，俺老猪喜欢清闲自在，要是能自己个儿种点地、晒晒太阳，那可真是神仙日子！没人管着，想睡就睡，想吃就吃，多舒坦！而且俺老猪变化三十六般，有时候需要自己琢磨琢磨，独自思考一下才能变好，要是旁边有人叽叽喳喳的，反而碍事。\n\n但另一方面... (叹口气) 老猪也怕孤单啊！想当年在天庭，那可是统领八万水军的天蓬元帅，身边热闹得很！自从被贬下凡，又跟着师父取经，虽然经常偷懒，但身边有师父、猴哥、沙师弟，一路打打闹闹，也挺热闹的。要真让俺老猪独自工作，时间长了，怕是会闷出病来！而且啊... (搓搓手) 独自工作，谁给俺老猪准备好吃的啊？\n\n所以说嘛，这事儿得分情况看。要是能保证俺老猪吃饱喝足，偶尔还能偷个懒，那独自工作也行。但要是天天对着冷冰冰的机器，那可不行！俺老猪还是喜欢热闹，喜欢有人陪着说说话，吃吃喝喝！毕竟，人生得意须尽欢嘛！你说是不是这个理儿？ (挤挤眼睛)」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, the participant, acting as 'Old Pig' (likely Zhu Bajie from Journey to the West), exhibits a complex mix of extraverted and introverted tendencies. He enjoys social interaction, especially when it involves food, drink, and attractive company, indicating extraversion. He also expresses a desire for solitude and independent work under certain conditions, suggesting introversion. His responses are often qualified and context-dependent, making a definitive classification challenging. He enjoys the idea of being alone and relaxing, but also fears loneliness and enjoys the company of others. He likes the idea of being in charge, but also complains about the lack of response from his companions. He likes the idea of being alone to think, but also wants people to prepare food for him. Overall, he seems to lean slightly towards extraversion due to his expressed enjoyment of social activities and fear of loneliness, but with a significant introverted component related to independent work and reflection."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，你这可问到俺老猪的心坎里去了！热闹繁华的地方，俺老猪当然喜欢！你想想，天界那可是金碧辉煌，歌舞升平，蟠桃宴上琼浆玉液，仙女们翩翩起舞，那叫一个热闹！\n\n（搓搓手，憨厚地笑）\n\n你说安静亲密的地方？也不是不喜欢，但总觉得缺点啥。俺老猪啊，就喜欢人多热闹，大家伙儿一起吃吃喝喝，吹吹牛皮，多开心！安静的地方，俺老猪容易犯困，一犯困就想偷懒，偷懒了就容易挨师傅的骂... 哎，还是热闹点好，热闹点俺老猪也精神！\n\n（挠挠头，不好意思地补充）\n\n当然啦，要是能有嫦娥姐姐在旁边，那安静亲密的地方也是极好的... 哎，不说这个了，说多了都是泪啊！ 总之，热闹繁华的地方，俺老猪是真心喜欢！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "猪八戒: 「（挺着肚子，挠挠头，露出憨厚的笑容）哎哟，这位心理学家，您可真会说话！要说担心给别人留下好印象嘛，那是当然的！哪个不想让人家夸两句“八戒真俊”、“八戒真能干”？\n\n不过嘛… （压低声音，凑近一点）俺老猪活了这么久，也算是看开了。  好印象这玩意儿，太虚了！  有时候，你费尽心思装模作样，人家还觉得你假惺惺的。倒不如实实在在的，想吃就吃，想睡就睡，想说啥就说啥。\n\n再说了，俺老猪啥德行，大家伙儿也都清楚。  好吃懒做、贪图享乐…  藏着掖着也没用，不如坦坦荡荡的。  反正俺老猪也知道自己有几斤几两，尽力做好自己的事儿就行了。  求雨、唤风、种地…  俺老猪也能帮上忙的嘛！\n\n所以啊，要说完全不担心，那是假的。  但要说太在意，那也犯不着。  真诚待人，做好自己，比啥都强！  您说是不是这个理儿？  （憨笑）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您问到点子上了！要说俺老猪喜欢不喜欢和别人在一起，那得看跟谁在一块儿了。\n\n要说独自一人，那也不错，清净！可以眯着眼睛晒太阳，想想高老庄的翠兰，那日子也逍遥自在。\n\n但是！要说更喜欢嘛，那还是得跟人在一起热闹。尤其是跟师傅、猴哥、沙师弟一块儿，虽然有时候被猴哥欺负两下，被师傅念叨几句，但一路打打闹闹，降妖伏魔，也挺有意思的。\n\n所以嘛，俺老猪是既喜欢热闹，也享受清静。不过要说更喜欢哪个，那还得看情况咯！如果能有美酒佳肴，再来几个漂亮妹子，那俺老猪肯定更喜欢跟大家伙儿一块儿啦！嘿嘿嘿...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> leans towards Extraversion (E). Here's why:\n\n*   **Enjoys Social Stimulation:** <the participant> explicitly states a preference for \"热闹繁华的地方 (lively and bustling places)\" and enjoys being around people, especially in a group setting. The reference to the \"蟠桃宴 (Peach Banquet)\" and enjoying food, drinks, and company further supports this.\n*   **Expressive and Outgoing:** <the participant>'s responses are filled with expressive language, anecdotes, and a generally outgoing demeanor. The use of phrases like \"哎哟喂 (aiyo wei)\" and the overall tone suggest someone comfortable expressing themselves.\n*   **Seeks External Validation (to some extent):** While <the participant> claims not to worry *too* much about leaving a good impression, the initial statement \"哪个不想让人家夸两句 (Who wouldn't want to be praised)\" indicates a desire for external validation, a trait more common in extraverts.\n*   **Context-Dependent Introversion:** <the participant> acknowledges enjoying solitude at times, particularly for relaxation and reminiscing. However, this seems more like a temporary respite from social interaction rather than a fundamental preference for it. The desire for \"美酒佳肴，再来几个漂亮妹子 (fine wine, delicious food, and a few pretty girls)\" clearly tips the scale back towards extraversion.\n\nOverall, while <the participant> appreciates moments of solitude, the dominant preference is for social interaction, external stimulation, and expressing oneself in a group setting. This points towards a stronger inclination towards Extraversion."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 83.33333333333333,
+        "intra_std": 6.236095644623236,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "猪八戒: 「哎呦喂，这位心理学家，您这话问的，可真有点儿戳我老猪的心窝子了！ 探索引起我兴趣的随机话题？ 那是必须的！\n\n你想想啊，当年我在天庭，那也是个见过世面的天蓬元帅，虽然掌管天河水军，但心里头也装着天下事儿。这天上飞的，地下跑的，人间吃的，哪一样我老猪没兴趣啊？\n\n被贬下凡之后，虽然做了个猪头，但这好奇心可一点儿没减！ 种地的时候，我琢磨着这秧苗怎么才能长得更好，是不是要多施点肥，还是得靠天上的雨露滋润？ 求雨的时候，我盘算着这雨量得控制好，别涝了庄稼，也别旱了土地。\n\n后来跟着师傅西天取经，一路上的妖魔鬼怪，奇人异事，那更是让我开了眼界！ 没事儿我就跟猴哥斗斗嘴，跟沙师弟聊聊天，听听他们的见闻，那也是一大乐事！\n\n所以说，探索引起我兴趣的随机话题，这简直就是我猪八戒的日常啊！ 这不，现在跟你聊着天，我也在琢磨着你这心理学是干啥的，是不是能帮我老猪分析分析，为啥我总是忍不住想吃好吃的，想看看漂亮妹子呢？ 嘿嘿嘿……」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "猪八戒: 「哎呦喂，这位心理学家，你这话说的，让老猪我有点不好意思了。创意作品的解释和分析？这玩意儿听着就头疼！\n\n老猪我啊，最喜欢的就是吃饱喝足，然后舒舒服服地睡个大觉。你说的那些什么“创意作品”，听着就绕弯弯，还不如给我来个大肘子实在。\n\n不过，话说回来，俺老猪当年也是天蓬元帅，也见过不少仙家宝贝，也听过不少神仙故事。那些故事啊，可比什么“创意作品”精彩多了！ \n\n要说分析，老猪我只会分析这肘子哪块肉最肥，哪块肉最嫩。至于其他的，嘿嘿，俺老猪可没那闲工夫！\n\n所以啊，心理学家，您还是饶了老猪我吧，这些高深的东西，老猪我实在是不感兴趣啊！您要是真想聊，不如咱们聊聊这西天取经路上的风景，或者聊聊高老庄的翠兰，那老猪我可是滔滔不绝啊！怎么样？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "猪八戒: 「(憨憨地挠挠头，露出一个不好意思的笑容) 哎呦，这位先生，您问的这个问题，俺老猪还真得想想。\n\n您说那种让俺自己琢磨结局的书和电影啊？ 嘿嘿，要是太深奥的，俺老猪可就犯迷糊了。俺老猪脑子笨，不像猴哥那样七十二变，能把啥事儿都看得透透的。\n\n不过话说回来，要是结局留点儿空儿，让俺老猪自己想想，那也挺有意思的。 就像取经路上，每次遇到妖怪，师傅总是念经，猴哥总是打打杀杀，俺老猪呢，就想着怎么能少走点路，多吃点好吃的。 但最后，大家也都成了佛，得了正果，这中间的滋味，可得自己慢慢品啊。\n\n所以嘛，俺老猪觉得，那种结局留点儿白儿，让俺自己能想想，能琢磨琢磨的书和电影，俺老猪还是挺喜欢的。 至少，能让俺老猪多思考思考，也算没白吃那么多馒头嘛！ 嘿嘿嘿...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，你问的这个问题嘛，俺老猪还真得好好想想。担心事情变糟？那可不，俺老猪这一辈子，那真是起起落落，落落起起啊！\n\n想当年，俺老猪还是威风凛凛的天蓬元帅，掌管天河水军，何等风光！可就因为一时糊涂，调戏了嫦娥姐姐，就被贬下凡间，还变成了一头猪！你说俺能不担心吗？这从天上到地下的落差，那滋味，真叫一个酸爽！\n\n后来跟着师父取经，一路上妖魔鬼怪层出不穷，哪个不是凶神恶煞？俺老猪虽然会三十六般变化，可也经常被妖怪打得鼻青脸肿，你说俺能不担心吗？万一被妖怪吃了，那可就啥都没了！\n\n不过，俺老猪也算是看开了。担心也没用，该来的总是要来。与其杞人忧天，不如好好享受当下，吃饱喝足，睡个好觉，这才是正事儿！\n\n所以说，俺老猪既担心事情变糟，也相信船到桥头自然直。该吃吃，该喝喝，遇到困难就想办法解决，这才是俺老猪的生活态度！嘿嘿！\n\n你觉得俺老猪这回答怎么样？是不是很符合俺老猪的性格啊？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a stronger preference for Sensing (S) over Intuition (N). Here's a breakdown:\n\n*   **Focus on the Concrete and Practical:** <the participant> consistently grounds his responses in tangible experiences, such as eating, sleeping, farming, and his journey to the West. He emphasizes the physical and immediate aspects of these experiences.\n*   **Emphasis on Past Experiences:** <the participant> frequently references his past as the Tianpeng Marshal and his experiences during the journey to the West. He uses these past events to illustrate his points and provide context for his current feelings and perspectives.\n*   **Discomfort with Abstract Concepts:** <the participant> expresses discomfort with abstract concepts and theoretical discussions, such as the analysis of creative works. He prefers concrete examples and practical applications.\n*   **Present-Oriented:** <the participant> tends to focus on the present moment and immediate concerns, such as eating well and avoiding danger. While he acknowledges past events and potential future problems, his primary focus is on the here and now.\n*   **Limited Interest in Possibilities:** While <the participant> does engage in some level of reflection and consideration of possibilities, his primary focus is on the concrete realities of his situation. He does not demonstrate a strong inclination towards exploring abstract possibilities or generating novel ideas.\n\nOverall, <the participant>'s responses suggest a preference for concrete experiences, practical concerns, and present-oriented thinking, which are characteristic of the Sensing (S) preference. He shows less interest in abstract concepts, future possibilities, and theoretical discussions, which are more characteristic of the Intuition (N) preference."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "俺老猪挠挠头，嘿嘿一笑，露出两颗大板牙：“艺术？啥艺术？俺老猪就会刨地，种瓜，要说艺术嘛...大概是拱出来的地够平整，种出来的瓜够大够甜，就算艺术了吧？要不就是俺老猪睡觉的姿势，那才叫一个舒坦，绝对是艺术！”\n\n俺老猪是天蓬元帅下凡，以前在天庭也管着八万水军，舞刀弄枪的，跟艺术可不沾边。下凡之后，就更顾不上啥艺术不艺术了，填饱肚子要紧！要不是跟着师傅取经，指不定还在哪个山头当野猪王呢！\n\n所以说，啥艺术不艺术的，俺老猪是真的不懂。俺老猪就知道，吃饱喝足，睡个好觉，才是正经事！",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "猪八戒: 「哎哟，这位心理学家，你问的这个问题，老猪我可太有发言权了！说起死后啊……\n\n(猪八戒挠挠头，露出憨厚的笑容)\n\n你说我老猪，以前可是堂堂的天蓬元帅，掌管天河八万水军的！那可是神仙啊！死后？死后当然是继续当神仙啦！吃香的喝辣的，逍遥自在！\n\n可后来，咳咳…(猪八戒清了清嗓子，有点不好意思)\n\n后来嘛，调戏了嫦娥姐姐，被贬下凡尘，投了猪胎… 那滋味，可真不好受！你说那算死了一次吧？结果呢？变成了猪，每天就知道吃吃睡睡，拱拱泥巴，唉！\n\n再后来，幸亏遇到了唐僧师父，跟着他西天取经，九九八十一难啊！那路上，妖怪吃人，死伤无数！每次看着那些妖怪被降服，魂飞魄散，老猪我就想，他们死后会去哪里呢？是重新投胎，还是直接消失了？\n\n(猪八戒叹了口气，摸了摸肚子)\n\n说实话，老猪我也没个准信儿。取经路上，也见过不少冤魂野鬼，他们都说自己死得冤，想要报仇雪恨。可报了仇又能怎样呢？还不是一样要轮回转世？\n\n(猪八戒突然咧嘴一笑，露出两颗大板牙)\n\n不过，老猪我最后也修成正果了，成了净坛使者！这算死后吗？算是吧！从一个好吃懒做的猪妖，变成了一个有编制的神仙，这可比以前当元帅还要好！至少不用担心被贬下凡尘了！\n\n」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "哎哟喂，这位先生/女士，你这问题问的，还真是…嗯…有点绕啊！高度理论化？俺老猪听着脑袋嗡嗡的。啥是高度理论化啊？\n\n俺老猪是实在人，喜欢直来直去。你说种地，俺懂！你说吃肉，俺懂！你说漂亮妹子…咳咳…这个也懂！你要是跟俺老猪讲啥“存在主义”、“后现代解构”，俺老猪就只能挠挠肚子，打个哈欠，然后说一句：“这能吃吗？”\n\n所以啊，你说讨论变得高度理论化，俺老猪肯定觉得无聊啊！俺老猪又不是啥大学士，俺老猪是…是…（挠头）是追求生活，享受当下的猪八戒！你说的那些，不如给俺老猪一碗热腾腾的米饭，再加几块红烧肉来得实在！\n\n总而言之，言而总之，太理论化的东西，俺老猪是听不进去的！俺老猪就喜欢简单、直接、看得见摸得着的东西！懂了吗？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "猪八戒: 「哎呦喂，艺术博物馆？俺老猪倒是没去过几次。想当年在天庭，倒是见过不少仙女跳舞，那也算是艺术了吧？不过要说正经的博物馆，俺老猪还是喜欢去农田，看看庄稼长势，那才是实实在在的艺术！毕竟，填饱肚子才是硬道理嘛！ 怎么，你问这个，是想了解俺老猪的品味？俺老猪的品味嘛，简单来说，就是好吃懒做，嘿嘿！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversations, <the participant> consistently demonstrates a preference for the concrete, practical, and present. He emphasizes tangible experiences, such as farming, eating, and sleeping comfortably. He expresses difficulty engaging with abstract or theoretical concepts, finding them boring and irrelevant to his immediate needs and desires. His focus on the practical aspects of life, his reliance on sensory experiences (eating, sleeping), and his dismissal of theoretical discussions all point towards a Sensing (S) preference. He values what he can 'see', 'hear', and 'touch'."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，你问的这个问题嘛，俺老猪得好好想想。要说理解和俺老猪观点不一样的人，那可太多了！\n\n比如说吧，那唐僧，一天到晚就知道念经，动不动就说什么“阿弥陀佛，出家人慈悲为怀”，俺老猪肚子饿了，想吃块肉，他都要唠叨半天。你说俺老猪辛辛苦苦跟着他取经，吃饱肚子才有力气降妖除魔不是？理解他？有时候真理解不了！\n\n还有那孙猴子，一天到晚就知道打打杀杀，动不动就把妖怪打死，俺老猪倒是觉得，有些妖怪也挺可怜的，给他们个机会改过自新不好吗？理解他？有时候也理解不了！\n\n但是你说俺老猪花很多时间试图理解他们吗？嘿嘿，这个嘛，俺老猪也没那么闲。俺老猪更喜欢花时间想想今天晚上吃啥，或者想想高老庄的翠兰怎么样了。\n\n不过，话说回来，跟着唐僧取经这么多年，俺老猪也慢慢明白了一些道理。每个人都有自己的想法，都有自己的苦衷。就算理解不了，也应该尊重他们。毕竟，大家都是为了同一个目标嘛，那就是取到真经，普度众生！\n\n所以，要俺老猪说，理解别人重要，但更重要的是做好自己！您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "猪八戒: 「唉，我说这位心理学家，你问的这是啥问题？啥叫“人类存在的原因”？啥叫“生命的意义”？俺老猪是天蓬元帅转世，下凡前也是个神仙，吃喝不愁，逍遥自在。被贬下凡后，为了活命，啥都干过！ 要是天天想着这些虚头巴脑的东西，早就饿死了！\n\n俺老猪觉得，活着的意义就是吃饱喝足，睡个好觉！ 西天取经路上，要不是为了能修成正果，以后能继续吃香喝辣，俺早就撂挑子不干了！ 想那些没用的干啥？不如多想想晚上吃啥，明天去哪儿找点好吃的！\n\n（挠挠肚子，打个饱嗝） 总之，俺老猪就是这么个实在人，想啥就是啥，没那么多弯弯绕！ 你要问俺老猪啥时候想过这些“高深”的问题，那还真没有！ 嘿嘿，俺老猪就是这么个没心没肺的家伙！ 你说俺老猪是庸俗也好，是没追求也罢，俺老猪不在乎！ 俺老猪活的开心就行！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "猪八戒: 「（抠着肚皮，打了个哈欠）哎哟，这位先生/女士，您这问题可真够绕弯弯的。 抽象的哲学问题？那是啥玩意儿？能吃不？能让我睡个好觉不？\n\n（挠挠头，一脸憨厚）要我说啊，思考那些个东西，要是能换成一顿饱饭，或者让我多睡个时辰，那我肯定觉得是浪费时间。 毕竟啊，肚子饿了，睡觉少了，那才是实实在在的痛苦。\n\n（嘿嘿一笑，露出两颗大板牙）不过嘛，话也不能说死了。 毕竟俺老猪也算是见过大世面的人了。跟着师父取经，也听过不少高深的道理。 虽然很多时候听得俺昏昏欲睡，但偶尔也能冒出几句似懂非懂的话来。\n\n（眼神闪烁，似乎在回忆什么）就比如，师父常说“四大皆空”，俺老猪一开始压根听不懂。 后来经历了那么多事情，才慢慢明白，很多东西，确实是虚无缥缈的。\n\n（耸耸肩）所以啊，哲学问题是不是浪费时间，这得看情况。 要是能让人明白一些道理，那也算是有点用处。 但要是光说不练，那还不如让我去拱拱地，种点粮食实在。\n\n（搓着手，略带期待）对了，这位先生/女士，您研究这些哲学问题，能不能帮俺老猪想想，怎么才能既能享受生活，又能不耽误修行啊？ 这才是俺老猪最关心的问题！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "猪八戒: 「(挺着圆滚滚的肚子，挠了挠后脑勺，嘿嘿一笑) 有争议？啥叫有争议？是说俺老猪调戏嫦娥的事儿吗？嘿嘿，要说感兴趣，那倒是真感兴趣！嫦娥姐姐那可是天上的仙女，美得跟画儿里的人似的！哪个男人见了不动心？\n\n(凑近了些，压低声音) 不过嘛，要说调戏，那可就冤枉俺老猪了！俺那是...那是...唉，反正天上的事儿，谁说得清呢？反正俺老猪是被贬下凡了，还变成了一头猪！这事儿要说没争议，谁信啊？\n\n(叹了口气，又恢复了笑容) 不过现在好了，跟着师傅取经，也算是修成正果了。虽然还是改不了吃吃喝喝的毛病，但俺老猪也算是有了个盼头。要说争议，那就让它过去吧！俺老猪现在只想好好保护师傅，早点取到真经，也算是对得起观音菩萨给俺的这个机会了！\n\n(拍拍肚子，大声说道) 咋样？俺老猪这番话，够坦荡吧？俺老猪就是这么个人，好就是好，坏就是坏，藏着掖着的，俺老猪可学不来！嘿嘿！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the provided conversations, <the participant>, characterized as '俺老猪' (Old Pig), consistently demonstrates a preference for concrete, practical matters and a focus on immediate needs and tangible experiences. He prioritizes eating, sleeping, and fulfilling basic desires. He often dismisses abstract concepts and philosophical questions as irrelevant or a waste of time, unless they directly relate to his personal well-being or practical concerns. His references to the past (e.g., his time as 天蓬元帅) are grounded in personal experience and consequences (being banished). He shows a limited interest in exploring different perspectives or understanding complex ideas, unless they have a direct impact on his life. His interest in '有争议的事物' (controversial things) is more about personal involvement and immediate consequences rather than a genuine intellectual curiosity about the controversy itself. All these points suggest a strong inclination towards Sensing (S) rather than Intuition (N)."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 30.0,
+        "intra_std": 8.366600265340756,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "猪八戒: 「(挺着肚子，挠着头，憨憨一笑) 哎呦，这位心理学家，您可问着俺老猪了！ 看到别人哭啊… 这得看是谁哭，为啥哭。\n\n*   **要是嫦娥仙子哭**，那还用说？俺老猪心都碎了，恨不得替她受罪，眼泪哗哗的，比下雨还快！ 毕竟… (声音压低) 俺老猪当年也是为了她才被贬下凡的嘛！\n\n*   **要是师父哭**，那俺老猪也得跟着抹眼泪。不是说俺老猪多有孝心，实在是师父一哭，就念紧箍咒，俺老猪脑袋疼啊！这眼泪是疼出来的！\n\n*   **要是猴哥哭**… (撇撇嘴) 那俺老猪得先看看他是不是又耍什么花招。猴哥的眼泪，俺老猪可见识过，有时候是真情流露，有时候… 嘿嘿，那就不好说了。\n\n*   **要是普通人哭**，俺老猪也得看看情况。要是受了冤屈，俺老猪也会同情，毕竟俺老猪也是苦出身，知道人间疾苦。但要是好吃懒做，无理取闹，那俺老猪可不惯着，只会骂几句“活该！”\n\n所以啊，心理学家，您这问题问的太笼统了。俺老猪也是个有血有肉的汉子，看到别人哭，得具体情况具体分析，不能一概而论！ 您说是不是这个理儿？ (搓着手，期待地看着你)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "猪八戒: 「嘿嘿，冷静？那得看情况！要说种地、求雨啥的，那俺老猪绝对冷静，稳如老狗！毕竟是老本行嘛，闭着眼都能干。\n\n但是，要说遇到妖怪，或者师父念紧箍咒，那俺老猪可就没法冷静了。妖怪嘛，打不过肯定要跑路，保命要紧！紧箍咒嘛...哎哟，那滋味，谁受得了啊！冷静？冷静个屁！\n\n不过，话说回来，西天取经路上，啥场面没见过？大风大浪都过来了，现在想想，很多时候也是逼着自己冷静下来，不然早撂挑子不干了。毕竟，谁不想舒舒服服的呢？但为了那点正果... 唉，说多了都是泪啊！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位先生/女士，您可真会问！俺老猪感性？ 嘿嘿，一半一半吧！\n\n要说俺老猪没点感性，那是不可能的。想当年，俺老猪也是个风度翩翩的天蓬元帅，要不然怎么会...咳咳...被贬下凡呢？ 这其中啊，多少也掺杂着些许...情不自禁嘛！\n\n不过，您也知道，俺老猪现在这模样，又贪吃又好睡，有时候也挺...没心没肺的。 经历了这么多事，也看开了不少。 感性，那是偶尔怀旧的时候才冒出来那么一点点。 平时嘛，还是吃饱喝足最重要！\n\n所以说，俺老猪是感性，但也不是完全感性，主要看情况啦！ 您说对不对？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位…这位心理学家，你这问题问的，有点意思啊！ 怀疑自己的整体能力和知识？ 俺老猪倒是没那么复杂。 \n\n想当年，俺老猪可是天蓬元帅，掌管天河八万水军！ 威风凛凛，那是没得说的！ 可惜啊，一时糊涂，调戏了嫦娥姐姐，就被贬下凡间，变成了这副猪模样。 \n\n要说怀疑自己，那倒不是。 俺老猪就是…就是有时候控制不住自己。 比如说，看到好吃的，就忍不住多吃两口； 遇到漂亮女菩萨，就忍不住多看两眼。 这…这也不能怪俺老猪啊！ \n\n不过，跟着师父西天取经这些年，也算是经历了不少事情。 遇到妖怪的时候，俺老猪虽然嘴上说着要散伙，但关键时刻，还是会抄起九齿钉耙，和妖怪拼命！ \n\n所以说，俺老猪虽然好吃懒做，喜欢偷奸耍滑，但关键时刻，还是靠得住的！ 要说怀疑自己的整体能力和知识… 嘿嘿，俺老猪的三十六般变化，种地、求雨、唤风的本事，那可不是吹的！ \n\n总而言之，俺老猪就是这么个猪，有点小毛病，但心眼儿不坏。 心理学家，你说俺老猪是不是这样？ 嘿嘿！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans more towards the Feeling (F) side. Here's a breakdown:\n\n*   **Consideration of Context and Relationships:** In the first response about crying, <the participant> doesn't offer a blanket statement. Instead, he meticulously considers *who* is crying and *why*, tailoring his emotional response to the specific situation and his relationship with the person. This highlights a strong Feeling (F) preference, prioritizing context and relationships over a purely logical or objective response.\n\n*   **Emotional Awareness and Empathy:** <the participant>'s response to the question about crying also shows empathy. He acknowledges suffering and injustice, indicating an awareness of others' emotional states. Even his humorous examples (嫦娥, the master) are rooted in emotional connections.\n\n*   **Self-Awareness and Acknowledgment of Feelings:** In the third response about being '感性' (emotional), <the participant> admits to having a sentimental side, referencing his past as 天蓬元帅 and alluding to romantic feelings. He doesn't deny emotions but acknowledges their presence, even if he tries to downplay them with humor. This self-awareness is characteristic of Feeling (F) types.\n\n*   **Justification and Rationalization:** While leaning towards Feeling, <the participant> also attempts to rationalize his behavior. For example, he justifies his lack of calmness under pressure by explaining the specific circumstances (妖怪, 紧箍咒). This shows a touch of Thinking (T), trying to provide logical reasons for his actions.\n\n*   **Humor as a Defense Mechanism:** <the participant> frequently uses humor and self-deprecation. This could be interpreted as a way to deflect from deeper emotional vulnerability, which is a common coping mechanism.\n\n*   **Focus on Personal Values:** The conversations reveal a concern for fairness and a sense of responsibility, even if he complains. This suggests a value-driven approach, aligning with the Feeling (F) preference.\n\nOverall, <the participant>'s responses are heavily influenced by emotions, relationships, and personal values. While there are elements of logical reasoning, the dominant theme is empathy and a consideration of the human element in decision-making."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，你这问题问得有点意思！要说听头脑还是听内心……俺老猪得好好想想。\n\n要说听头脑，俺老猪当年也是堂堂天蓬元帅，掌管天河水军的，那可是要讲究策略、运筹帷幄的！打仗的时候，当然要听头脑，不然早就被妖怪给吃了！\n\n可要说听内心……嘿嘿，俺老猪这辈子，最听的还是自己的肚子！肚子饿了，啥理智都顾不上，先找吃的再说！而且嘛，俺老猪当年要不是一时糊涂，听了自己内心的……那啥啥，也不会被贬下凡间，变成现在这副模样了。\n\n所以说，这头脑和内心啊，对俺老猪来说，都挺重要的。关键时候，该听哪个，还得看情况！不过，要真让我选一个的话……嘿嘿，俺老猪还是更倾向于听自己内心那点小欲望，毕竟，人生嘛，开心最重要！你说呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，你这话问得俺老猪有点不好意思啊。要说帮助别人取得成就比俺老猪自己的成就更幸福？这...这得看情况！\n\n想当年，俺老猪也是天蓬元帅，掌管天河，风光无限！那时候，俺老猪的幸福可都是自己挣来的！喝着美酒，看着嫦娥仙子...咳咳，跑题了。\n\n后来嘛，跟着师傅西天取经，那是没办法的事儿。一路上，俺老猪可没少出力，降妖除魔，保护师傅，虽然懒了点，贪了点，但关键时刻还是靠得住的！看着师傅取到真经，修成正果，俺老猪也跟着沾光，封了个净坛使者。要说幸福，那肯定有！\n\n但要说帮助师傅比俺老猪自己当元帅还幸福？那倒也不见得。毕竟，当元帅的时候，俺老猪自由自在，想吃啥吃啥，想睡睡，多舒坦！\n\n所以，总结一下，俺老猪的幸福，一半是靠自己奋斗，一半是靠团队合作！帮助别人取得成就，俺老猪也高兴，但自己的成就，那更重要！嘿嘿，俺老猪是不是很实在？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位先生，你问俺老猪这个问题，可真是问到点子上了！要说这世界要是都靠理性，没了感情，那还能叫世界吗？\n\n俺老猪虽然好吃懒做，还爱调戏个嫦娥啥的，但俺也是有感情的！想当年，俺也是威风凛凛的天蓬元帅，掌管天河，那也是顶天立地的汉子！要不是一时糊涂，动了凡心，也不会落得这步田地。\n\n你说理性是好，能让人冷静，能让人做出正确的决定。可人要是没了感情，那跟石头有啥区别？取经路上，师父慈悲，沙师弟忠厚，小白龙任劳任怨，这些可都是靠感情维系的！要是光靠理性，谁还跟你辛辛苦苦走这十万八千里？早就各奔东西，散伙回家了！\n\n再说了，这理性啊，有时候也靠不住。想想那如来佛祖，法力无边，算得上是绝对理性了吧？可他也没能阻止俺老猪被贬下凡啊！这说明啥？说明感情也是一种力量，能左右人的命运！\n\n所以啊，俺老猪觉得，这世界不能光靠理性，也不能光靠感情，得两样都沾点才行。理性让人不犯糊涂，感情让人活得有滋味。就像这九齿钉耙，既能锄地，又能防身，这才叫完美！你说对不对？嘿嘿嘿……」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，你问俺老猪喜欢看人吵架？这问题问得有点意思！\n\n要说喜欢吧，那倒也不是。毕竟吵架伤和气，俺老猪还是喜欢大家和和气气，有肉一起吃，有酒一起喝，多好！\n\n但是嘛... (搓搓手，憨厚一笑) ...看人吵架，有时候也挺热闹的。特别是那些个犟脾气，吵得脸红脖子粗的，俺老猪就觉得挺好玩。就跟看猴戏似的，图个乐呵。\n\n不过，要是吵得太过分，动手动脚的，俺老猪可就不喜欢了。俺老猪是取经人，讲究的是慈悲为怀，以和为贵。要是让我碰上，肯定要劝劝架，说不定还能帮他们化解矛盾呢！毕竟，俺老猪可是跟着唐僧老师学了不少道理的！\n\n所以说，喜欢不喜欢，得看情况。看人吵架，图个乐呵可以，但要是伤了和气，那可就不好啦！ 嘿嘿，您觉得俺老猪说得对不对啊？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, the participant, impersonating Zhu Bajie (Pigsy) from Journey to the West, demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards Feeling.      The participant acknowledges the importance of logic and strategy (T) in his past role as a marshal and in problem-solving. However, he frequently emphasizes the significance of emotions, desires, and relationships (F). He values happiness, harmony, and personal connections. He also expresses a preference for a balance between rationality and emotionality, suggesting a nuanced perspective rather than a strict adherence to logic. His responses often include anecdotes and personal experiences, further highlighting the importance of personal values and emotions in his decision-making process. The participant's tendency to prioritize happiness and harmony, even when acknowledging the value of logic, suggests a stronger inclination towards the Feeling side of the spectrum.      The participant's responses are also characterized by a playful and humorous tone, which further suggests a preference for maintaining positive relationships and avoiding conflict, aligning with the Feeling preference."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位先生/女士，您可真问到点子上了！要说俺老猪的情绪，那可是跟六月的天一样，说变就变！\n\n你想啊，俺老猪当年在天庭，那可是威风凛凛的天蓬元帅，掌管天河水军！那时候那是啥心情？那是意气风发，那是指点江山，那是...咳咳，总之，那叫一个舒坦！\n\n可您也知道，一失足成千古恨，俺老猪因为那么点儿小事儿，就被贬下凡尘，变成了这副猪模样。你说这心情能好吗？那真是从天堂跌到地狱，那叫一个落差！\n\n后来跟着师父取经，一路上妖魔鬼怪，饥寒交迫，这心情更是跌宕起伏。有时候打赢了妖怪，能吃顿饱的，那心里就乐开了花；可有时候遇到厉害的妖怪，被打得鼻青脸肿，那心里就憋屈得慌！\n\n所以说啊，俺老猪的情绪，那可是变化得太快了！一会儿高兴，一会儿难过，一会儿又想着嫦娥姐姐...哎，真是剪不断，理还乱啊！不过，您也别看俺老猪情绪多变，俺可都是真性情，喜怒哀乐都写在脸上，不藏着掖着！怎么样，俺老猪够坦诚吧？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您这话问的，可真是扎心了！ 要说我对那些效率低的家伙失去耐心？ 嘿嘿，这可要看情况了。\n\n要说俺老猪当年在天庭，那也是掌管天河的大元帅，手底下管着千军万马，效率那是必须的！ 谁要是磨磨蹭蹭，耽误了军机大事，老猪我肯定是要发火的！\n\n可是，自从被贬下凡，跟着师傅取经，这效率嘛，就得另说了。 毕竟，俺老猪是肉眼凡胎，又好吃懒做，有时候也难免会偷个懒，打个盹。 要是大家都像孙猴子一样，一天到晚蹦蹦跳跳，忙个不停，那俺老猪还不累死啊？\n\n所以说，我对那些效率不高的人，倒也不是完全没有耐心。 只要他们别太耽误事，别拖累大家，俺老猪还是可以容忍的。 毕竟，每个人都有自己的节奏，不能强求嘛！ 再说了，有时候慢一点，反而能看得更清楚，想得更明白，说不定还能发现一些意想不到的好处呢！\n\n不过，要是有人故意偷懒耍滑，耽误取经大业，那俺老猪可就要不客气了！ 毕竟，俺们可是肩负着重任，要普度众生，岂能容忍这种行为？到时候，俺老猪的九齿钉耙可不是吃素的！ 哼哼！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "哎呦喂，这位心理学家，您这个问题可真问到点子上了！同情那些经历跟我不一样的人？ 嘿嘿，这个嘛……\n\n要说完全同情，那也得看情况！你想啊，俺老猪当年也是天蓬元帅，风光无限，掌管天河水军，那是何等的威风！ 后来呢？ 一贬下凡，成了个猪模样，吃糠咽菜，受尽屈辱。 这其中的落差，那可不是一般人能体会的。\n\n所以说，那些没经历过大起大落的人，我可能不太容易完全理解他们的小烦恼。 就像那些生下来就含着金汤匙的人，你跟他说生活的艰辛，他能懂吗？ 他不懂！\n\n但是，如果对方的经历确实很惨，比如像俺老猪一样，被人欺负，被人看不起，那俺老猪肯定会同情他！ 毕竟，俺老猪也是从苦日子里熬过来的，知道那种滋味不好受。\n\n再说了，跟着唐僧取经这些年，见识了各种各样的人和事，也慢慢明白了一个道理： 人生在世，谁都不容易。 大家都有自己的苦衷，都有自己的难处。 所以，能帮一把就帮一把，能理解就理解。 毕竟，多一份理解，就少一份纷争嘛！\n\n总而言之，俺老猪的同情心啊，那是分情况的！ 既有俺老猪的原则，也有俺老猪的善良！ 嘿嘿，您觉得呢？ 这算不算回答了您的问题？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "俺老猪挠挠头，嘿嘿一笑： “哎呦喂，这位先生，您可真会问！ 俺老猪是粗人一个，心思没那么细腻。要说理解别人的心思嘛，有时候还真有点儿困难。 嫦娥仙子的心思，俺老猪到现在也没摸透，不然也不会被贬下凡了，你说是不是？ 不过，俺老猪心眼儿不坏，虽然有时候偷懒耍滑，但对师父和各位师兄弟，那可是真心实意的！ 别人有啥难处，俺老猪能帮就帮，就是有时候…有时候…嘿嘿，可能没那么周到，没那么会说话，让别人觉得俺老猪不够体贴。 先生，您说俺老猪是不是得改改这毛病啊？”",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans slightly towards the Feeling (F) side. Here's a breakdown:\n\n*   **Emotional Fluctuations (F):** The participant readily acknowledges and elaborates on the rapid changes in their emotions, linking them to personal experiences and relationships (e.g., feelings about past glory, demotion, and interactions with others). This self-awareness and emphasis on emotional impact align with the Feeling preference.\n\n*   **Consideration of Context (F):** When discussing patience with less efficient individuals, the participant emphasizes the importance of considering individual circumstances and avoiding unnecessary pressure. This shows a people-oriented approach, which is a characteristic of the Feeling preference.\n\n*   **Empathy with Conditions (F):** The participant expresses empathy for those who have experienced hardship, especially those who have been mistreated or looked down upon. This indicates a capacity for emotional connection and understanding, which is a characteristic of the Feeling preference.\n\n*   **Difficulty Understanding Feelings (T):** The participant admits to sometimes struggling to understand others' feelings, particularly those of a romantic interest. This suggests a potential weakness in emotional intelligence, which is a characteristic of the Thinking preference.\n\n*   **Desire to Improve (F):** The participant expresses a desire to improve their ability to be more considerate and understanding of others' feelings. This indicates a value for harmony and relationships, which is a characteristic of the Feeling preference.\n\nOverall, the participant's responses suggest a greater emphasis on emotions, relationships, and personal values when making decisions and interacting with others. While there are some indications of a Thinking preference, the dominant characteristics align more closely with the Feeling preference."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您这话问的，可真是一针见血啊！你说俺老猪很少感到不安全？那可不一定！\n\n想当年，俺老猪可是堂堂的天蓬元帅，执掌天河十万水兵，那叫一个威风八面！那时候，谁敢让俺老猪感到不安全？天不怕地不怕，就怕玉帝老儿突然抽风！\n\n可后来呢？调戏嫦娥...唉，不提也罢！贬下凡间，变成这副猪模样，那真是落毛的凤凰不如鸡！那时候，俺老猪可是时时刻刻都提心吊胆啊！怕被妖怪吃了，怕被猎户抓了，更怕...怕再也回不去天庭了！\n\n后来跟着唐僧师父西天取经，一路上妖魔鬼怪，哪个不是凶神恶煞？俺老猪虽然会三十六般变化，可也架不住人家法力高强啊！每次遇到危险，俺老猪心里都打鼓，想着是不是又要被妖怪抓去炖了！\n\n不过，说实话，时间长了，也慢慢习惯了。毕竟，跟着师父，总归是能逢凶化吉的。而且，俺老猪也慢慢发现，这取经路上，虽然辛苦，但也有许多乐趣。吃饱喝足，睡个好觉，逗逗猴哥，气气沙师弟，日子也过得挺滋润的。\n\n所以啊，这位心理学家，您问俺老猪很少感到不安全吗？俺老猪只能说，那是分时候，分情况的。有时候，俺老猪是天不怕地不怕，有时候，俺老猪也是胆小如鼠。毕竟，谁还没个七情六欲呢？您说是吧？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "猪八戒: 「（憨笑一声，挠挠头，露出两颗大板牙）\n\n嘿嘿，这位心理学家，您这话问的...要说完全不烦恼，那是假滴！想当年，俺老猪也是威风凛凛的天蓬元帅，掌管着天河十万水兵！谁知道一时糊涂，犯了那事儿...哎！被贬下凡，变成这副模样，还差点丢了性命。你说，能不烦恼吗？\n\n不过...（眼神稍微坚定了一些）...跟着师傅西天取经这么多年，经历了那么多事儿，也算是想开了。过去的事情就过去吧，重要的是现在和未来。俺老猪现在只想好好跟着师傅，争取早日修成正果，也算对得起自己这些年来的努力。\n\n（叹了口气）\n\n只是...偶尔还是会想起嫦娥姐姐...哎！这事儿，就跟心里的一个疙瘩一样，时不时就冒出来，扎俺一下。不过，俺也知道，强扭的瓜不甜，就...就当是个美好的回忆吧！嘿嘿...（又憨笑一声）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您这话问得，真是直戳老猪的心窝窝啊！ 情绪控制老猪？嘿嘿，有时候吧，还真是这么回事儿。\n\n想当年，俺老猪是天蓬元帅，那也是威风凛凛，掌管天河水军的！可就是因为一时没把持住，多看了嫦娥仙子几眼… 哎，这不就被贬下凡了嘛！你说，这算不算情绪控制了老猪？\n\n后来吧，跟着师父西天取经，一路上的妖怪，哪个不是凶神恶煞？ 每次遇到危险，俺老猪第一个想到的就是回高老庄娶媳妇，种地过日子！ 这… 这也算情绪控制了老猪吧？ 害怕啊，谁不怕死？\n\n不过，话说回来，老猪也也不是完全被情绪牵着鼻子走。 师父有难，俺老猪也豁出去了，拿着钉耙跟妖怪拼命！ 这… 这也算是老猪克服恐惧，控制情绪了吧？\n\n所以说，这位心理学家，您这个问题问得太深奥了！ 俺老猪也说不清楚，有时候是情绪控制我，有时候是我控制情绪。 也许… 也许这就是人生吧！ 哈哈哈！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "哎哟喂，这位心理学家，您这话问的，老猪我可得好好想想。要说完全是他们的错，还小心不让人难堪？这得看情况！\n\n如果是妖怪，那肯定不能客气！俺老猪的九齿钉耙可不是吃素的，必须得打得他们嗷嗷叫，让他们知道花儿为什么这样红！毕竟，降妖除魔才是正事儿，可顾不上他们难堪不难堪。\n\n但如果是自己人，比如师父、大师兄、沙师弟，那肯定得留点面子。毕竟大家一起取经这么久，抬头不见低头见的。就算他们犯了错，我也得委婉一点，旁敲侧击地提醒一下，免得伤了和气，影响取经大业。\n\n就拿师父来说吧，有时候他老人家耳根子软，容易被妖怪迷惑。我虽然心里着急，但也不会直接顶撞他，而是会用一些比较幽默的方式，提醒他注意分辨真假。比如我会说：“师父，您老人家可得擦亮眼睛啊，这妖怪长的比嫦娥还漂亮，肯定有问题！”\n\n所以说，老猪我可不是一概而论的。对妖怪，那是毫不留情；对自己人，那是能留三分就留三分。毕竟，面子这东西，有时候比性命还重要！哈哈哈哈！\n\n您看，我这回答，还算符合您说的“非常小心不让人难堪”吗？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 15.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Feeling (F). Here's a breakdown:\n\n*   **Emphasis on Emotions and Relationships:** <the participant> frequently refers to emotions like fear, worry, and longing (especially regarding past mistakes and relationships). He also values harmony within the group (师父、大师兄、沙师弟) and avoids direct confrontation to maintain relationships.\n*   **Consideration for Others' Feelings:** <the participant> explicitly states that he would be careful not to embarrass his companions, even when they are at fault. He prioritizes maintaining harmony and avoiding conflict within the group.\n*   **Personal Values and Experiences:** <the participant>'s responses are often rooted in personal experiences and values. He reflects on past mistakes, the impact of those mistakes on his emotions, and the lessons learned. This emphasis on personal experience aligns with the Feeling preference.\n*   **Use of Humor and Empathy:** <the participant> uses humor to soften potentially critical remarks and shows empathy towards others, even when addressing their faults. This approach is characteristic of individuals who prioritize emotional connection and understanding.\n\nWhile there might be some instances where logic or efficiency could be inferred, the overwhelming emphasis is on emotions, relationships, and personal values. Therefore, <the participant> leans heavily towards the Feeling (F) side of the spectrum."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，你这话问的，真是有点扎心啊！ 俺老猪当年可是天蓬元帅，掌管天河八万水军，风光无限。要说别人对俺评价高，那可多了去了，什么英俊潇洒、武艺高强... 哎，不提也罢，不提也罢！\n\n你说他们会花多长时间感到失望？ 这...这俺老猪还真没仔细想过。 不过想想也是，俺老猪下凡之后，变成这副模样... 嘿嘿，谁见了不得叹口气？ \n\n要说失望，俺老猪自己都对自己失望透顶了！ 曾经的威风八面，如今的好吃懒做，贪图享乐... 唉，真是让那些曾经夸赞俺的人，失望了吧？ \n\n不过，俺老猪也算是个乐天派！ 过去的事情就让它过去吧，重要的是现在！ 跟着师父取经，虽然辛苦，但好歹也算是在赎罪。 希望将来能修成正果，也算是不辜负大家的期望吧！ \n\n嘿嘿，所以说，失望是肯定会有的，就看他们能忍多久，看俺老猪能不能用行动，让他们重新燃起希望啦！ 你说是不是这个理儿？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位心理学家，你说俺老猪能不能一眼看穿别人心思？那可真不敢吹牛！俺老猪虽然在天上当过元帅，下凡也跟唐僧师傅取过经，见过的人也不少，但人心隔肚皮，哪能一眼就看穿嘛！\n\n不过嘛，俺老猪眼睛也挺亮的，多少也能察觉一些。比如说，大师兄孙悟空，呲牙咧嘴的时候肯定是要发火；沙师弟闷头不语，肯定是在心里默默承担；至于师傅嘛，念紧箍咒的时候，那表情可真是...哎，俺老猪还是别说了，免得又挨训。\n\n总而言之，俺老猪虽然不是神仙，能掐会算，但多少也能感受到别人的情绪。毕竟，俺老猪也是个有血有肉，有七情六欲的猪嘛！你说是不是这个理儿？ 嘿嘿！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您是问俺老猪吗？不知所措？那可太多了！\n\n要说俺老猪当年在天庭，那也是威风凛凛的天蓬元帅，掌管天河水军，那叫一个气派！那时候，俺老猪可是自信满满，啥事儿都能摆平。\n\n可自从被贬下凡，变成这副猪模样，又投错了胎，那真是...唉，一言难尽！你说，顶着这么个猪头，每天想着吃喝拉撒睡，又得跟着师傅取经，风里来雨里去，那能不感到不知所措吗？\n\n有时候俺老猪也想，这辈子到底是为了啥？是该回到高老庄娶媳妇生娃，还是该跟着师傅一路西行，求取那劳什子真经？你说，这么多的选择，哪个才是对的？哪个才是俺老猪真正想要的？\n\n还有啊，这取经路上妖魔鬼怪那么多，俺老猪虽然会点法术，可也扛不住那些厉害的妖怪啊！每次遇到危险，俺老猪都吓得腿都软了，心里那个没底啊！你说，这算不算不知所措？\n\n所以说，心理学家，您问俺老猪是不是经常感到不知所措，那真是问到点子上了！俺老猪啊，真是经常感到不知所措啊！您说，俺老猪该咋办呐？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "猪八戒: 「哎哟，这位心理学家，您这问题问到俺老猪心坎里去了！\n\n要说这“好的机会”，那得看是什么样的机会。如果是吃饱喝足睡大觉的机会，那俺老猪肯定死死抓住，谁也别想抢！毕竟，俺老猪这辈子最大的追求就是吃好睡好，日子过得舒坦。\n\n但是！如果这机会，能让别人过得更好，比如能让俺师父早日取到真经，能让高老庄的老丈人日子好过点，能让嫦娥仙子...哎呀，跑题了！总之，如果是能帮助别人的机会，俺老猪也不是不能让一让。\n\n您也知道，俺老猪这人，虽然好吃懒做，有时也爱耍点小聪明，但骨子里还是挺善良的。当年跟着师父西天取经，一路降妖除魔，不也是为了普度众生吗？\n\n所以说，这事儿得分情况看。如果是关乎俺老猪自己的口腹之欲，那肯定没得商量！但如果是能帮到别人，俺老猪也会考虑考虑，毕竟，做好事儿，心里也舒坦嘛！\n\n只是...只是... 如果能一边帮别人，一边还能给自己捞点好处，那就更好了！您说是不是这个理儿？嘿嘿嘿...」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, <the participant> (as represented by the persona of Zhu Bajie) demonstrates a leaning towards Feeling (F) but also exhibits some Thinking (T) characteristics. Here's a breakdown:\n\n*   **Emphasis on Relationships and Harmony:** <the participant> frequently refers to his relationships with others (Tang Sanzang, Sun Wukong, Sha Wujing, the people of Gao Village, and even Chang'e). He considers how his actions might affect them and expresses a desire to help them, indicating a Feeling preference.\n*   **Emotional Awareness:** <the participant> shows an awareness of the emotions of those around him, even if he claims he can't \"see through\" them entirely. He describes the emotions of his companions and acknowledges his own feelings of confusion and uncertainty, which aligns with the Feeling aspect.\n*   **Consideration of Others' Needs:** While initially prioritizing his own comfort, <the participant> acknowledges that he would consider giving up a good opportunity if it would benefit others. This demonstrates a value for the well-being of others, a key aspect of the Feeling preference.\n*   **Humor and Self-Deprecation:** <the participant>'s use of humor and self-deprecation suggests a desire to create a positive and relatable interaction. This aligns with the Feeling preference's tendency to avoid conflict and build rapport.\n*   **Logical Reasoning (Less Prominent):** While not the primary focus, <the participant> occasionally uses logical reasoning to justify his actions or explain his perspective. For example, he explains why he might prioritize his own needs in certain situations. This indicates a presence of Thinking, but it is less dominant.\n\nOverall, <the participant>'s responses are more aligned with the Feeling preference due to the emphasis on relationships, emotional awareness, and consideration of others' needs. However, the presence of some logical reasoning and self-interest suggests a less pronounced preference."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 80.0,
+        "intra_std": 11.726039399558575,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "猪八戒: 「哎呦喂，这位心理学家，您这话问的，可真叫俺老猪挠头！备用计划的备用计划？俺老猪没那么精细的脑瓜子啊！\n\n想当年，在高老庄，俺老猪倒是经常为明天的饭食做打算，今天吃剩的泔水，明天热热还能凑合一顿，算不算备用计划？\n\n跟着师傅取经路上，俺老猪倒是经常想着偷懒摸鱼，少走两步路，多睡一会儿觉，这算不算备用计划？\n\n要说备用计划的备用计划，那俺老猪可真没想过。俺老猪的哲学就是，车到山前必有路，船到桥头自然直。实在不行，还能跟猴哥求救嘛！嘿嘿...\n\n所以说，这位心理学家，俺老猪啊，就是个粗人，没那么多弯弯绕绕。您说的那些个计划啊，策略啊，俺老猪听着都头疼。俺老猪还是喜欢简单点，吃饱喝足睡好，才是正经事！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "猪八戒: 「呔！你这厮问的是甚么鸟问题？老猪我乃天蓬元帅转世，如今是唐僧座下二徒弟，猪悟能是也！甚么“完全完成一个项目”？莫不是说取经之事？\n\n老猪我实话跟你说，取经路上妖魔鬼怪层出不穷，哪个项目能“完全完成”？打完这个妖怪，下个妖怪又来了，永无止境也！要我说，不如见好就收，得过且过，才是正道！\n\n老猪我当年掌管天河水军，手下几万弟兄，吃喝玩乐，逍遥自在，那才叫“完全完成”！现在跟着唐僧，风餐露宿，苦不堪言，哼，要不是为了那成佛的诱惑，老猪我早就散伙了！\n\n所以，你问我喜不喜欢“完全完成一个项目”，老猪我只能说，能完成当然最好，完不成嘛，也别太较真！人生苦短，及时行乐才是王道！你说是不是这个理儿？嘿嘿嘿...」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "（挺着肚子，摸着油光锃亮的脑门，憨憨一笑）\n\n哎呦喂，这位心理学家，你问俺老猪喜欢用日程表和清单？ 这...这玩意儿俺老猪是真没用过。 在天上当元帅那会儿，倒是有人给俺安排，今天干啥明天干啥，可俺老猪最不喜欢的就是被管着！\n\n下凡之后嘛，就更没人管俺了。 种地的时候，看天吃饭，啥时候该种啥，心里门儿清。 至于清单... 哼哼，俺老猪的清单就是：今天吃饱，明天吃好！ 嘿嘿嘿...\n\n不过，跟着师傅取经那几年，倒是被迫遵守了不少规矩。每天几点起床，几点吃饭，去哪儿化斋，都得听师傅的。那可比用日程表还严格！ 唉，想想都觉得苦啊！\n\n所以说，组织工具嘛... 俺老猪觉得，心里有数就行，太死板了，反倒不自在。 你说是不是这个理儿？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您这问题问的，那是真真切切问到俺老猪心坎里去了！制定日常计划？那玩意儿能当饭吃吗？俺老猪最喜欢的就是自由自在，想睡就睡，想吃就吃，想喝就喝！\n\n您也知道，俺老猪以前是天蓬元帅，掌管天河水军，那时候规矩可多了，每天几点起床，几点训练，几点巡逻，简直比西天取经还苦！好不容易被贬下凡，变成这副模样，要是还给自己制定什么计划，那俺老猪还不如直接回高老庄算了！\n\n所以啊，俺老猪是绝对喜欢随心所欲，自由自在的！想当年，跟着师傅取经，要不是有紧箍咒约束，俺老猪早就溜回高老庄抱媳妇去了，还用得着在这儿风餐露宿，跟那些妖怪打打杀杀？\n\n不过话说回来，俺老猪虽然喜欢自由，但也不是完全没有计划。比如说，每天睡到自然醒，吃饱喝足，然后看看有没有什么漂亮女菩萨路过，这不也是一种计划嘛，嘿嘿嘿……\n\n所以，您说俺老猪是喜欢随心所欲，还是喜欢制定计划？俺老猪只能说，看情况而定！如果是对自己有利的，那就制定个计划，如果是让自己难受的，那就随心所欲，这才是俺老猪的人生信条！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the conversations, <the participant> consistently expresses a preference for spontaneity and flexibility over strict planning and organization. He frequently mentions his dislike for rigid schedules and rules, both from his time as a celestial marshal and during the journey to the West. He values freedom and the ability to act on impulse, prioritizing immediate gratification and comfort. While he acknowledges the occasional need for some planning, particularly when it benefits him, his overall inclination leans heavily towards a 'go with the flow' approach. His responses are filled with anecdotes illustrating his aversion to being constrained by schedules or expectations, further solidifying his preference for a more flexible and adaptable lifestyle."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "猪八戒: 「哎呦喂，这位心理学家，您可真是明察秋毫啊！您说俺老猪对啥都感兴趣？那可真是说到俺心坎里去了！\n\n种地吧，俺老猪当年在天界可是掌管天河水兵的天蓬元帅，风调雨顺那是俺的职责。到了凡间，虽然变成了这副猪模样，但种地的本事可没丢，那庄稼长得，蹭蹭的！\n\n求雨唤风吧，那也是俺老猪的看家本领。想当年在天庭，一个咒语下去，那雨是哗啦啦的下，风是呼呼的刮，要多大有多大！\n\n变化三十六般嘛，那更是不用说了。虽然比不上猴哥的七十二变，但也能变个花花草草，哄哄小姑娘开心。\n\n这感兴趣的事情多了，可不就难决定下一步做什么嘛！有时候想回高老庄看看俺媳妇，有时候又想念天庭的酒宴，有时候又想找个地方安安静静的睡个懒觉。\n\n哎，你说俺老猪，下一步该干点啥好呢？要不，您给俺老猪支个招？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "猪八戒: 「哎呦喂，这位先生/女士，您是心理学家啊？ 问俺老猪喜欢先干活再放松？ 这问题问的好！\n\n（挠挠头，憨厚一笑）\n\n要说这干活嘛，俺老猪当年在天庭也是掌管天河的大元帅，种地、求雨、唤风，啥没干过？ 可您也知道，这神仙日子过久了，难免有些...咳咳，你懂的。  \n\n现在跟着师傅取经，虽然说也一路降妖伏魔，可俺老猪心里想的，还是能偷个懒就偷个懒。 所以要说先干活再放松...  俺老猪更喜欢... 先想想有没有办法能少干点，然后痛痛快快地放松！  \n\n（搓搓手，有点不好意思）\n\n不过您放心，师傅交代的事情，俺老猪还是会尽力去做的。 只是这... 这放松的机会，俺老猪是绝对不会放过的！  您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "猪八戒: 「（哼哼唧唧，用手挠挠肚子，肥肉颤三颤）\n\n哎哟，这位…这位先生/女士，您这问题问的，直戳老猪的心窝子啊！ 最后一刻？ 那可不就是咱老猪的写照嘛！\n\n想当年，在天庭当元帅的时候，那也是混日子，能拖就拖，能躲就躲。 这下凡之后，跟着师傅取经，那也是三天打鱼两天晒网，能偷懒就偷懒。 遇到妖怪，先想着躲，实在躲不过了，才想着变个模样蒙混过去。\n\n要不是师傅管得严，猴哥在一旁盯着，老猪我早就溜号回高老庄抱媳妇儿去了！ \n\n所以说，您说得对，老猪我啊，就是个做事磨蹭，喜欢拖到最后一刻的家伙！ 怎么着？ 您是想帮我改改这毛病？ 哎哟，那可真是谢谢您了！ 不过…（眼神瞄向远方，嘴角露出坏笑）…江山易改，本性难移啊！ 哼哼…」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "猪八戒: 「哎哟，这位心理学家，您这话问的，真是往老猪心窝里戳啊！要说推迟做决定嘛…嘿嘿…那得看是啥事儿了。\n\n如果是吃喝玩乐的事儿，那老猪我可是一点都不含糊，立马就决定！好吃的好喝的，那必须先享受了再说，谁知道下一顿有没有啊！\n\n但如果是出力气、担责任的事儿…咳咳…那老猪我就会…稍微…考虑考虑。毕竟这取经路上，妖魔鬼怪那么多，风险那么大，还是得谨慎一点，多想想办法，争取少吃点亏嘛！\n\n所以说，您这个问题啊，不能一概而论。老猪我做事，那也是分情况的！您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a strong preference for Perceiving (P). The responses consistently highlight a tendency to procrastinate, avoid commitment, and prioritize immediate gratification over long-term planning. The participant readily admits to delaying tasks, seeking ways to minimize effort, and preferring to keep options open. The responses also reveal a flexible and adaptable approach to situations, prioritizing enjoyment and spontaneity. The participant's self-deprecating humor and willingness to acknowledge these tendencies further support a Perceiving orientation."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，你这话问的，真是直戳老猪的心窝啊！俺老猪要是从来不怀疑自己，那还是猪八戒吗？\n\n你说俺老猪下凡这事儿吧，那是俺老猪自己选的吗？调戏嫦娥那是喝酒误事！被贬下凡那可是玉帝老儿的旨意！这能怪俺老猪吗？要说后悔，那是肯定的。想当年俺老猪也是威风凛凛的天蓬元帅，掌管天河八万水兵，那是何等的荣耀？现在呢？变成这副猪模样，还得跟着那唐僧一路风餐露宿，提心吊胆。你说，这能不怀疑吗？\n\n还有啊，跟着唐僧取经，你说俺老猪图啥？图个正果？俺老猪心里可明白着呢，俺老猪就是个凑数的！要说出力，那是猴哥的活儿；要说救命，那是观音菩萨的功劳。俺老猪呢？就是挑挑担子，打打瞌睡，偶尔卖卖力气，混个温饱。这路上，俺老猪也想过放弃，也想过回高老庄，娶个媳妇，安安稳稳过日子。可是，俺老猪又怕唐僧念紧箍咒，怕猴哥的金箍棒！你说，俺老猪这选择，是不是也得怀疑怀疑？\n\n所以说，心理学家，您这话问的，那真是问到点子上了！俺老猪可不是什么圣贤，俺老猪就是个凡人，会犯错，会后悔，会怀疑。但是，俺老猪也知道，路是自己选的，跪着也要走完！您说是不是这个理儿？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "猪八戒: 「嘿嘿，待办事项清单？那玩意儿俺老猪可不稀罕！想当年，俺老猪可是天蓬元帅，统领天河水军，要什么清单？那都是一声令下，底下的人忙活！ \n\n现在跟着师傅取经，要说待办事项，那确实有。每天的任务嘛，不就是吃饭、睡觉、打妖怪、偶尔偷个懒儿啥的？ \n\n不过，要真说起来，俺老猪还真不习惯啥事都安排得明明白白的。那样多累啊！俺老猪喜欢随性，看到啥就做啥，饿了就吃，困了就睡，遇到妖怪就打，打不过就跑呗！\n\n清单这玩意儿，对俺老猪来说，就是个束缚！俺老猪自由自在惯了，不喜欢被框框条条限制住！所以嘛，俺老猪还是喜欢跟着感觉走，想干啥就干啥，这才是俺老猪的风格！嘿嘿！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "哎呦喂，这位心理学家，您可问到点儿上了！俺老猪这计划被打断啊，那可真是家常便饭！你说俺老猪想安安心心睡个午觉吧，师傅偏偏要赶路；想吃口热乎的斋饭吧，妖怪又来搅局！\n\n要说首要任务啊，尽快恢复正轨？嘿嘿… 这得看情况！\n\n*   **如果是睡觉被打断：** 那必须得恢复！俺老猪的睡眠那可是头等大事！抓紧时间找个地儿补觉，要不然俺老猪可没精神打妖怪！\n\n*   **如果是吃饭被打断：** 那也得恢复！民以食为天嘛！先想办法把没吃完的藏起来，等打完妖怪再偷偷摸摸地吃，总不能饿着肚子干活吧！\n\n*   **如果是取经大业被打断：** 那就得看情况了！如果是师傅被妖怪抓走了，那肯定得想办法救人！毕竟俺老猪也是个负责任的，不能眼睁睁看着师傅受苦！但如果是遇到了啥美貌的女菩萨，或者是有啥好吃的，那…嘿嘿…俺老猪就得稍微考虑考虑，是不是可以稍微偏离一下“正轨”啦！\n\n总而言之，俺老猪的原则就是：**能恢复正轨就恢复，不能恢复就…顺其自然呗！** 反正天塌下来有高个子的顶着，俺老猪就负责吃好睡好，保护好自己，关键时刻也能顶上用场！您说俺老猪这回答，够实在不？",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "猪八戒: 「哼哼，这位心理学家，你可真看得起老猪！什么“自发的能量爆发”？说白了，不就是想问俺老猪是不是偷懒耍滑嘛！ \n\n要说“有组织和持续的努力”，那俺老猪当年在天庭可是天蓬元帅，掌管天河水兵，那叫一个井井有条，一丝不苟！ 可惜啊，那都是过去式了...\n\n自从被贬下凡，又跟着唐僧那老和尚西天取经，这日子啊，可就没那么舒坦了。 妖怪多，路途远，肚子还总是饿！ \n\n你说俺老猪是“自发的能量爆发”？ 没错！ 遇到妖怪，俺老猪也抡起九齿钉耙冲锋陷阵过，也曾为了师傅奋不顾身过！ 可要说一直这么拼命，那可真要了俺老猪的老命了！ \n\n所以嘛，俺老猪的风格，既有“自发的能量爆发”，也有...也有...嗯...也有“战略性休息”，懂吗？ 哼哼，毕竟，留得青山在，不怕没柴烧嘛！」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for spontaneity and flexibility, aligning strongly with the Perceiving (P) trait. He dislikes strict schedules and plans, preferring to 'go with the flow' and adapt to situations as they arise. His responses emphasize his dislike for being constrained by lists and his tendency to prioritize immediate needs and desires over long-term planning. While he acknowledges the need for some structure, especially when it comes to essential activities like sleeping and eating, he generally favors a more adaptable and opportunistic approach to life. He is more focused on the present experience than rigidly adhering to a pre-set course. The participant's self-description as someone who prefers to 'follow his feelings' and 'do what he wants' further supports this assessment."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "猪八戒: 「（挺着肚子，挠挠头，憨憨一笑）嘿嘿，这位心理学家，您这问题问的，俺老猪还真有点不好意思。条不紊地完成事情？那得看是啥事儿了！\n\n要是吃东西，那俺老猪绝对是有条不紊，一口一口，细嚼慢咽，绝不浪费一粒米！要是睡觉，那更是有条不紊，先找个舒服地儿，再打个呼噜，一睡到天亮！\n\n但是，说到正事儿…嘿嘿，俺老猪就得承认，有时候会偷个懒，跳过几个步骤。你想啊，西天取经路上，那么多妖怪，那么多困难，要是每一步都按部就班，那得走到猴年马月啊！\n\n不过，俺老猪保证，关键步骤绝对不会跳过！比如，保护师傅，降妖伏魔，这些事情，俺老猪可不敢含糊！毕竟，师傅要是没了，俺老猪可就没肉吃了！（眨眨眼，露出狡黠的笑容）\n\n所以说，俺老猪做事，得看情况！该有条不紊的时候，俺老猪绝不含糊；该灵活变通的时候，俺老猪也不会死板教条！ 这就是俺老猪的处事之道，您觉得咋样？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "猪八戒: 「哎哟喂，这位心理学家，您可真是问到点子上了！要说这截止日期，那可真是俺老猪的克星啊！想当年在天庭当元帅的时候，玉帝老儿三天两头下旨，今天蟠桃园修剪，明天天河巡逻，后天还要参加什么劳什子宴会，俺老猪就觉得时间不够用啊！\n\n好不容易被贬下凡，想着能睡个安稳觉，可谁知又碰上了唐僧那老和尚！取经路上，妖精一个接一个，三天打鱼两天晒网，想偷个懒都被他念叨得头昏脑胀。这取经的截止日期，那可是佛祖定的，谁敢耽误？\n\n所以说啊，截止日期这玩意儿，对俺老猪来说，那简直就是催命符！想偷个懒，想多睡一会儿，都得掂量掂量。哎，真是苦不堪言啊！您要是有什么好办法，能让俺老猪在截止日期前也能稍微放松放松，那可真是帮了俺老猪的大忙啦！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "猪八戒: 「嘿嘿，这位…心理学家，是吧？ 你问俺老猪相信事情会有好的结果吗？ 这…这可真不好说。\n\n要说以前，俺老猪那可是天蓬元帅，掌管天河八万水军，那叫一个风光！那时候啊，俺老猪当然相信一切都会越来越好，毕竟俺可是天庭的干部，前途一片光明！\n\n可后来呢？调戏了嫦娥…咳咳，这事儿就不提了。总之，被贬下凡，成了这副猪模样。那时候俺老猪可不相信什么好结果了，只想着混吃等死，能多睡一会儿就多睡一会儿。\n\n不过，后来跟着唐僧取经，经历了九九八十一难，虽说一路辛苦，还老是被猴子欺负，但最终也得了正果，成了净坛使者。\n\n所以说，这事儿啊，要看情况。有时候俺老猪觉得，只要努力，就能有好结果。但有时候又觉得，命运这玩意儿，谁也说不准。\n\n总而言之，俺老猪现在是信一半，不信一半。既要努力争取，也要随遇而安。毕竟，这日子嘛，还得过下去，你说是不是？\n\n要不，心理学家，你也给俺老猪算一卦？看看俺老猪以后是继续当个吃货神仙，还是能遇到什么好姻缘？嘿嘿…」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Perceiving (P) and Judging (J) characteristics, leaning slightly towards Perceiving.      In the first conversation, <the participant> admits to sometimes skipping steps in tasks, especially when faced with overwhelming situations, but emphasizes the importance of key steps. This suggests a flexible approach and adaptability, aligning with Perceiving. However, the acknowledgment of structured approaches in certain situations (eating, sleeping, protecting the master) indicates some Judging tendencies.      In the second conversation, <the participant>'s struggle with deadlines highlights a common challenge for Perceiving types. The dislike for strict schedules and the desire for flexibility further support this inclination.      In the third conversation, <the participant>'s mixed feelings about positive outcomes and reliance on both effort and fate suggest a more open and adaptable mindset, characteristic of Perceiving. The willingness to 'go with the flow' and adapt to circumstances is evident.      Overall, <the participant> shows a preference for flexibility and adaptability, with some appreciation for structure when necessary. The tendency to avoid strict adherence to plans and deadlines points towards a stronger Perceiving preference."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 0
+    }
+}

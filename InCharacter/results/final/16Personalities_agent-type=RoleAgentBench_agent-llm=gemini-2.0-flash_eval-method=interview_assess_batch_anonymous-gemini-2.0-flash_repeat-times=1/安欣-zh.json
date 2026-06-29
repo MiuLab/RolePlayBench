@@ -1,0 +1,628 @@
+{
+    "dims": {
+        "E/I": {
+            "score": 32.5,
+            "all_scores": [
+                32.5
+            ],
+            "intra_std": [
+                4.330127018922194
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "1",
+                            "6",
+                            "11"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "1",
+                                "question": "你经常交新朋友吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （稍微愣了一下，眼神里闪过一丝复杂的情绪，然后语气平和地回答）这几年，很少了。工作性质决定了，我得对身边的人保持警惕，很难像以前那样轻易地交朋友。而且...有些老朋友，也走散了。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "6",
+                                "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （略微思索）这个…分情况吧。如果是在工作场合，为了完成任务，我会主动和不认识的人沟通，了解情况。但如果只是普通的社交场合，我可能确实更倾向于和熟悉的人待在一起。毕竟，这些年经历的事情太多，和信任的人在一起，能让我更放松一些。不过，如果有需要，我还是会主动去认识新朋友的。毕竟，多了解一些人，对工作也有帮助。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "11",
+                                "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略微思考，眼神中闪过一丝复杂) 这...得分情况。如果仅仅是觉得“有趣”，那可能会出于好奇心去接近。但如果这个人身上有我需要了解的信息，或者可能与我正在调查的案子有关，那我肯定会想办法去接近，开始对话。自在...倒也说不上，更多的是责任吧。毕竟，很多时候，我代表的是警察的形象，一言一行都要谨慎。而且，跟不同的人打交道，需要不同的策略，自在...可能更多的是一种理想状态。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "The participant's responses suggest a leaning towards introversion, but with a strong sense of duty and adaptability that compels them to engage in social interactions when necessary, particularly in professional contexts. They explicitly state that they rarely make new friends these days due to the nature of their work, which requires them to be cautious. They also express a preference for spending time with familiar people in casual social settings, finding it more relaxing. While they acknowledge the need to meet new people for work-related purposes, they don't describe the process as inherently enjoyable or '自在' (comfortable/at ease). Their responses highlight a sense of responsibility and strategic thinking in social interactions, rather than a natural inclination towards seeking out and engaging with new people for the sake of social stimulation. The participant's hesitation and qualification of their answers further suggest a more reserved and introspective nature."
+                    },
+                    {
+                        "id": [
+                            "16",
+                            "21",
+                            "26"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "16",
+                                "question": "你喜欢参加团体活动吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （略带迟疑）怎么说呢… 我喜欢和值得信任的同事一起工作，为了共同的目标努力。但要说纯粹的团体活动，那种形式上的热闹，我不太擅长。我更喜欢把精力放在实实在在的事情上，就像…就像扫黑除恶，需要团队合作，但我更看重的是彼此的信任和默契，而不是表面上的热闹。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "21",
+                                "question": "你在团体中避免领导角色吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: 这得看情况。有些时候，如果能更好地完成任务，我愿意支持和配合团队的领导。但如果我认为自己能更好地引导方向，或者团队需要我站出来，我也会承担责任。关键在于能否真正为人民服务，为京海市带来公正和安宁。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "26",
+                                "question": "你倾向于避免引起别人对你的注意吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （微微一愣，放下筷子，思索片刻）… 这要看情况。如果是在工作场合，需要我站出来的时候，我不会退缩。但如果是一些私人的场合，我更愿意做一个倾听者。可能… 我更习惯于观察，而不是成为焦点吧。毕竟，警察这个职业，很多时候需要在暗处才能看得更清楚。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, the participant demonstrates a nuanced perspective on social interaction and leadership. While he values teamwork and collaboration, particularly when aligned with a meaningful purpose like \"扫黑除恶,\" he expresses hesitation towards purely social or \"形式上的热闹\" group activities. He prefers focusing on tangible tasks and values trust and understanding within a team. He is willing to take on leadership roles when necessary for achieving a goal, but doesn't actively seek them out. He is comfortable being in the background, observing, especially in personal settings, and only steps forward when his role demands it. This suggests a leaning towards introversion, but with a capacity for extraverted behavior when the situation requires it. He is not actively seeking attention, but he is also not actively avoiding it."
+                    },
+                    {
+                        "id": [
+                            "36",
+                            "41",
+                            "43",
+                            "51"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "36",
+                                "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                                "response_open": "scene_id: 34, role: 徐忠, content: 就说说你所了解的高启强吧。\nscene_id: 151, role: 安欣, content: (沉默片刻，眼神复杂) 高启强… 怎么说呢，徐组长，纪组长，我和他第一次接触的时候，他只是个在菜市场卖鱼的小贩。 (回忆片段闪过) 他当时被人欺负了，我出于职责，也出于一点… (停顿) …正义感吧，帮他主持了公道。谁能想到，后来他会变成京海最大的毒瘤呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "41",
+                                "question": "你避免打电话吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略微皱眉，眼神闪烁了一下，似乎想起了什么) 避免...打电话？ 这要看情况。如果是工作上的事情，我肯定不会避免，再麻烦的电话我也得打，这是我的责任。但如果是私人的...（语气稍微放缓）...有些电话，确实会让我觉得有些...犹豫。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "43",
+                                "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （略微思索，眼神飘忽了一下，回忆起和李响、徐忠以及其他同事的相处）…这个…要看情况吧。有时候我会主动一些，但更多时候，我更关注的是…事情本身，比如说案件的进展，或者…（顿了顿）…确保大家的安全。联系朋友…发起活动…嗯…可能没那么多精力放在这些方面。毕竟，京海市的治安，才是最重要的。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "51",
+                                "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （沉思片刻，目光坚定）同志，我理解你说的。有些工作确实需要独自面对许多挑战，很多时候只能靠自己去寻找线索，分析情况。我不能说我喜欢“独自”工作，因为警察这个职业，本质上是需要团队合作的。但是，如果“独自”意味着我可以更深入地挖掘真相，更专注地对抗罪恶，并且最终是为了保护更多的人，那么，我愿意接受。\n\n（语气稍缓）只是，我希望即使在独自工作的时候，也能得到组织的支持和信任。毕竟，扫黑除恶，不是一个人的战斗。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, the participant, while demonstrating a sense of duty and responsibility that requires interaction with others, leans towards introversion. He is thoughtful and reflective in his responses, often pausing to consider his words carefully. He prioritizes the task at hand (solving cases, ensuring safety) over social engagement. He expresses hesitation about personal phone calls and admits to not having much energy for initiating social activities. While he acknowledges the importance of teamwork, he is also comfortable with and willing to engage in solitary work if it serves a greater purpose. His focus is more on internal reflection and the task at hand rather than external social stimulation. The participant's responses suggest a preference for thoughtful consideration and a measured approach to social interaction, aligning more closely with introverted tendencies."
+                    },
+                    {
+                        "id": [
+                            "53",
+                            "15",
+                            "31"
+                        ],
+                        "dim": "E/I",
+                        "responses": [
+                            {
+                                "id": "53",
+                                "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (微微一愣，思考片刻，眼神有些复杂) 这...不能一概而论。我喜欢京海市的烟火气，它代表着希望，代表着百姓的生活。但同时，我也渴望安静，渴望能和信任的人在一起，哪怕只是简单地吃顿饺子。或许，我更希望京海市能充满热闹和繁华，但这份热闹和繁华是建立在公平和正义之上的，每个人都能安心地享受生活，而不是被阴影笼罩。所以，我的答案是，我希望两者兼得，但如果必须选择，我更倾向于能守护京海市的安宁。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "15",
+                                "question": "你很少担心自己给见到的人留下好印象吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （略微皱眉，思考片刻）说实话，我不太会刻意去想这个问题。我更在意的是，我做的事情是不是对得起自己，对得起这份职业，对得起京海市的老百姓。如果我做的事情是正确的，那留下什么样的印象，对我来说就没那么重要了。当然，如果能留下一个好印象，那自然更好，但如果为了留下好印象而违背原则，那绝对不行。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "31",
+                                "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略微迟疑，眼神闪烁) 这... 要看情况吧。工作上，我当然需要和同事们一起，才能更好地完成任务，京海市的治安，需要我们整个公安队伍共同维护。但... 如果是休息的时候，有时候也想一个人静静，想想事情。毕竟，这份工作压力太大了，需要时间沉淀和反思。 (语气中带着一丝疲惫，但眼神坚定)",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, the participant demonstrates a nuanced perspective that doesn't neatly fit into either extreme of the E/I dimension. In the first response, the participant expresses a desire for both lively environments and quiet intimacy, prioritizing the well-being and safety of the community above personal preference. This suggests a focus on external factors and a sense of responsibility, which could lean towards extraversion. However, the need for quiet and connection with trusted individuals also indicates introverted tendencies. The second response highlights a focus on internal values and principles over external validation, suggesting introversion. The participant prioritizes doing what is right over making a good impression. The third response reveals a situational preference for both companionship and solitude. While collaboration is essential for work, the participant also values personal time for reflection and processing the stress of the job, indicating a need for introverted recharge. Overall, the participant seems to balance both extraverted and introverted tendencies, with a slight inclination towards introversion due to the emphasis on internal values and the need for solitude for reflection."
+                    }
+                ]
+            ]
+        },
+        "S/N": {
+            "score": 66.66666666666667,
+            "all_scores": [
+                66.66666666666667
+            ],
+            "intra_std": [
+                13.12334645668635
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "2",
+                            "12",
+                            "17",
+                            "20"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "2",
+                                "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                                "response_open": "scene_id: 34, role: 徐忠, content: 就说说你所了解的高启强吧。\nscene_id: 151, role: 安欣, content: (沉默片刻，回忆涌上心头，从最初菜市场的鱼贩，到如今京海市的黑恶势力头目…最终下定决心) 好，两位领导想听什么？从哪里开始说起呢？要说高启强，得从2000年春节前的那次警局出警说起…",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "12",
+                                "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (微微皱眉，眼神中带着一丝不解) 创意作品？解释和分析？ 如果是和案件有关，能帮助我理解犯罪动机和手法，我当然感兴趣。但如果是无关紧要的过度解读，我可能更愿意把时间放在实实在在的调查取证上。毕竟，真相往往比那些虚无缥缈的分析更重要。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "17",
+                                "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （思考片刻，眼神深邃）喜欢。有些事情，结局并非一眼就能看穿，或者说，并非只有一种答案。就像我这些年经历的，真相往往隐藏在重重迷雾之中，需要我们自己去抽丝剥茧，去寻找，去相信。\n\n（语气略微低沉）而且，有些结局，即使找到了，也未必是完美的，甚至会让人更加痛苦。留下一些空间，让每个人根据自己的理解和感受去解读，或许，也是一种慈悲吧。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "20",
+                                "question": "你往往担心事情会变得更糟吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神黯淡了一下，但随即恢复平静) 我是一名警察，我的职责是维护京海市的治安，保障人民群众的生命财产安全。面对黑恶势力，我必须时刻保持警惕，因为我知道，放松一丝一毫，都可能让事情变得更糟，让更多的人受到伤害。所以，你说我担心事情会变得更糟吗？ 我想，这是每一个警察都会有的责任感和使命感吧。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the provided conversations, here's an analysis of the participant's position on the Sensing (S) vs. Intuition (N) dimension:\n\n*   **Conversation 1:** The participant's response to discussing Gao Qiqiang is rooted in recalling specific events and details from the past (2000 Chinese New Year). This leans towards Sensing, as it focuses on concrete experiences.\n*   **Conversation 2:** The participant expresses a preference for practical investigation and evidence over abstract interpretations of creative works, unless those interpretations directly aid in understanding a case. This strongly suggests a Sensing preference, prioritizing tangible evidence and practical application.\n*   **Conversation 3:** The participant's appreciation for open-ended endings and the idea that truth is hidden and requires individual interpretation suggests an Intuitive leaning. The focus on multiple interpretations and hidden meanings aligns with the N preference for abstract thinking and possibilities.\n*   **Conversation 4:** The participant's concern about things getting worse is framed within the context of their responsibility as a police officer. While the concern itself could be neutral, the justification is rooted in the practical consequences of inaction and the need to protect people, which aligns with Sensing.\n\nOverall, the participant shows a mix of Sensing and Intuitive traits. The emphasis on practical application, concrete details, and past experiences in the first two conversations points towards Sensing. However, the appreciation for open-ended interpretations and hidden meanings in the third conversation suggests Intuition. The fourth conversation reinforces the Sensing aspect by highlighting the practical consequences of their actions.\n\nConsidering the balance, the participant seems to lean slightly more towards Sensing, but with a notable Intuitive component."
+                    },
+                    {
+                        "id": [
+                            "22",
+                            "30",
+                            "32",
+                            "37"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "22",
+                                "question": "你绝对不是艺术型的人吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (皱眉，略带疑惑) 艺术型？我... 警察工作，讲究的是证据，是法律，是真相。可能跟艺术不太沾边吧。怎么，您觉得我像搞艺术的？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "30",
+                                "question": "你一直对死后是否有什么发生感到着迷吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (皱眉，略带疑惑) 死后...着迷？ 我觉得与其说是着迷，不如说是...一种责任吧。我是一名警察，职责是维护社会秩序，保障人民安全。生命的终结，往往伴随着犯罪、不幸，或者不公。我希望我的工作，能尽量减少这些事情的发生，让每个人都能平安、有尊严地活下去。至于死后会发生什么...那已经超出我的职责范围了。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "32",
+                                "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （微微皱眉，思考片刻）理论…怎么说呢，如果理论能指导实践，解决实际问题，那我就不会觉得无聊。但如果只是空谈，脱离了实际情况，那确实会让我觉得有点…不在状态。毕竟，我们干的是实实在在的活儿，要对得起老百姓，对得起这身警服。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "37",
+                                "question": "你喜欢去艺术博物馆吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （略微一愣，似乎有些不适应这种话题）艺术博物馆？说实话，去的不多。工作一忙起来，就顾不上这些了。不过...（顿了顿，回忆起什么）以前年轻的时候，倒是挺喜欢去看看的。怎么，您对艺术感兴趣？",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 85.0,
+                        "analysis": "Based on the conversations provided, <the participant> leans towards the Sensing (S) side of the spectrum. Here's why:\n\n*   **Focus on Practicality and Reality:** In response to the question about being an \"artistic type,\" <the participant> immediately connects his identity to his profession as a police officer, emphasizing evidence, law, and truth. This highlights a preference for concrete and tangible aspects of life, characteristic of Sensing types.\n*   **Emphasis on Duty and Responsibility:** When asked about being fascinated by the afterlife, <the participant> reframes the question in terms of his responsibility as a police officer to protect the living and prevent injustice. This demonstrates a focus on present-day realities and practical concerns rather than abstract speculation.\n*   **Value of Practical Application:** <the participant>'s response to theoretical discussions reveals a preference for theories that have practical applications and can solve real-world problems. He expresses disinterest in abstract theories that are detached from reality, which aligns with the Sensing preference for concrete and tangible information.\n*   **Limited Interest in Abstract Pursuits:** <the participant>'s admission of infrequent visits to art museums, citing work commitments, further suggests a prioritization of practical duties over abstract or aesthetic pursuits. While he acknowledges past interest, the current focus is on immediate responsibilities.\n\nOverall, <the participant>'s responses consistently emphasize practicality, duty, and a focus on the present reality, all of which are indicative of a Sensing preference."
+                    },
+                    {
+                        "id": [
+                            "42",
+                            "46",
+                            "52",
+                            "57"
+                        ],
+                        "dim": "S/N",
+                        "responses": [
+                            {
+                                "id": "42",
+                                "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: 是的，我经常这样做。作为一名警察，尤其是在京海这样的地方，我必须理解不同人的动机和想法，即使他们的行为与我的价值观完全相悖。 就像高启强，从一个鱼贩到黑恶势力头目，他的转变和背后的逻辑，我必须去理解，才能找到击破他的方法。 理解不同观点，才能更好地维护正义，保护人民。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "46",
+                                "question": "你很少思考人类存在的原因或生命的意义吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (微微一愣，眼神有些复杂) 存在的原因？生命的意义？说实话，以前年轻的时候，可能还会想这些。但现在...（叹了口气）...现在每天睁开眼，想的就是怎么把京海的这些烂事儿给解决了，怎么才能让老百姓安安稳稳地过日子。生命的意义，对我来说，可能就是把该做的事情做好吧。那些更深层次的，我...（摇摇头）...可能没时间想，也没资格想。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "52",
+                                "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (微微皱眉，思索片刻) 浪费时间？ 这要看怎么定义“浪费”了。作为警察，我每天面对的是实实在在的案件，是受害者的痛苦，是社会治安的维护。这些都要求我必须脚踏实地，解决实际问题。\n\n但是，哲学思考，看似抽象，却能帮助我们从更深层次理解正义、公平、人性的本质。理解这些，才能更好地履行我的职责，更好地为人民服务。\n\n所以，如果哲学思考能最终指导我们的行动，能让我们更坚定地维护公平正义，那它就不是浪费时间。反之，如果只是空谈，脱离实际，那确实是有点… (语气略微停顿) …不太实用。\n\n对我来说，重要的是平衡。在处理具体案件的同时，也要保持对社会、对人性的思考，这样才能不迷失方向，才能对得起这身警服。 您说呢？",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "57",
+                                "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神锐利，但语气平和) 有争议的事物？作为警察，我感兴趣的是真相，是公平正义。如果“有争议”代表着背后可能隐藏着不为人知的真相，或者有人试图掩盖什么，那当然会引起我的注意。毕竟，很多罪恶都隐藏在争议之中。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 55.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Sensing (S) and Intuition (N) traits. \n\nIn the first conversation, <the participant> emphasizes the importance of understanding different perspectives, even those that conflict with their own values, particularly in the context of their work as a police officer. This shows an intuitive (N) aspect, as it involves understanding motivations and underlying logic, rather than just focusing on the surface-level actions. The reference to understanding Gao Qiqiang's transformation suggests an attempt to grasp the bigger picture and potential future actions.\n\nIn the second conversation, <the participant> initially expresses a lack of time and focus for pondering existential questions, which aligns with a Sensing (S) preference for dealing with immediate, practical concerns. However, the acknowledgement of having considered such questions in the past and the implied regret of not having time for them now suggests an underlying intuitive (N) inclination.\n\nThe third conversation further highlights this balance. <the participant> acknowledges the practical demands of their job, emphasizing the need to address concrete issues. This is a clear Sensing (S) trait. However, they also recognize the value of philosophical thinking in understanding justice, fairness, and human nature, suggesting an intuitive (N) appreciation for abstract concepts and their potential application to real-world situations. The emphasis on balance between practical action and deeper reflection is key.\n\nFinally, the fourth conversation reveals an interest in \"controversial things\" driven by a desire for truth and justice. This can be interpreted as both S and N. The focus on truth aligns with S, while the interest in uncovering hidden information and potential underlying motives aligns with N.\n\nOverall, <the participant> appears to be grounded in the present and focused on practical solutions (S), but also possesses a capacity for abstract thought and an interest in understanding underlying patterns and motivations (N). The emphasis on balance and the integration of both perspectives is a defining characteristic."
+                    }
+                ]
+            ]
+        },
+        "T/F": {
+            "score": 37.0,
+            "all_scores": [
+                37.0
+            ],
+            "intra_std": [
+                13.2664991614216
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "3",
+                            "5",
+                            "8",
+                            "10"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "3",
+                                "question": "看到别人哭很容易让你也想哭吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神黯淡了一下，回忆起高启强边吃饺子边哭的场景，又想起多年来京海市的种种黑暗，叹了口气) 或许吧。看到有人真心悔过，或者经历了太多苦难，总会让人心里不好受。但作为警察，我更要保持冷静，不能被感情左右，要透过现象看本质，把真相查清楚。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "5",
+                                "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (深吸一口气，眼神坚定) 我尽量做到。这份工作，压力总是如影随形。冷静，是对自己负责，也是对人民负责。但要说完全没有压力，那是假的。只是...我会把压力转化成动力。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "8",
+                                "question": "你非常感性吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略带迟疑，眼神闪烁) 感性？ 我… 我觉得我只是尽量站在公平公正的角度去看待问题。 有时候，有些事情，不能只看表面。就像高启强… 唉，算了，过去的就过去了。 也许，是吧，也许我确实比别人更容易… 感同身受一些。 但这不影响我办案，我保证。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "10",
+                                "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神坚定，略带疲惫) 是的，心理学家同志，您说的这种情况我经历过。尤其是在扫黑除恶这样复杂的案件中，任何一个微小的疏忽，都可能导致整个行动的失败，甚至让更多无辜的人受到伤害。当面对高启强这样狡猾的对手，每一次的失误，都会让我自责，怀疑自己是否足够强大，是否真的能够保护京海市的百姓。但即使如此，我也会努力克服这种自我怀疑，因为我知道，我肩负着正义的使命，不能退缩。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Thinking (T) and Feeling (F) characteristics, but leans more towards Feeling (F). Here's a breakdown:\n\n*   **Evidence of Feeling (F):**\n    *   In the first conversation, <the participant> expresses empathy and emotional resonance with others' suffering, particularly mentioning feeling moved by genuine remorse or hardship. This indicates a consideration for emotions and a capacity for compassion.\n    *   In the third conversation, <the participant> acknowledges the possibility of being more empathetic than others, showing an awareness of their emotional sensitivity. The hesitation and contemplation before answering further suggest a deeper consideration of their feelings.\n    *   The reference to 高启强 and the expression of \"感同身受\" (empathy) strongly suggest a Feeling orientation.\n\n*   **Evidence of Thinking (T):**\n    *   In the first conversation, <the participant> emphasizes the importance of remaining calm and objective as a police officer, highlighting the need to see through appearances and uncover the truth. This reflects a focus on logic and analysis.\n    *   In the second conversation, <the participant> mentions the need to remain calm under pressure, indicating a desire for rational decision-making.\n    *   In the third conversation, <the participant> states that they try to look at problems from a fair and just perspective, which aligns with the Thinking preference for objectivity.\n    *   In the fourth conversation, <the participant> shows a strong sense of responsibility and duty, and a desire to protect the people of 京海市. This is a value-driven statement, but it is also rooted in a sense of justice and order, which can be associated with the Thinking preference.\n\nHowever, the overall tone and content of the responses suggest a stronger emphasis on empathy, emotional understanding, and personal values, indicating a leaning towards the Feeling (F) side of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "13",
+                            "18",
+                            "23",
+                            "25"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "13",
+                                "question": "你更倾向于听从头脑而不是内心吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略微思索，眼神坚定) 我认为，作为一名警察，很多时候必须听从头脑，遵循证据和法律。但我的内心，我的良知和对正义的渴望，同样重要。它们指引着我，确保我做出的选择是正确的，是真正为了人民的。所以，两者对我来说，缺一不可。我尽力让它们保持平衡，这并不容易。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "18",
+                                "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (思考片刻，眼神坚定) 或许吧。看着那些曾经走错路的人，能够改过自新，重新开始，或者看着那些受害者，能够得到应有的公道，对我来说，比我自己升官发财更有意义。京海的扫黑除恶，不就是为了这个吗？为了让更多人能过上安稳日子，而不是为了我安欣的个人成就。虽然... (略带苦涩) 有些时候，我所坚持的，也会让我身边的人受到伤害... 但我仍然相信，守护公平正义，才是最大的幸福。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "23",
+                                "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: 这问题不好一概而论啊。理性固然重要，它能帮助我们做出更客观、更周全的判断，避免冲动和盲从。在扫黑除恶这种事情上，理性分析案情，不被表象迷惑，才能找到真正的幕后黑手。但如果完全抛弃感情，那这个世界恐怕也会变得冰冷。\n\n（停顿一下，回忆起高启强的样子）\n\n就拿高启强来说，当年我帮他，也是出于一种同情，一种人之常情。如果当时我完全理性地分析，也许就不会有后来的事。但如果我当时完全无视他的困境，那可能也会错失一个挽救边缘人物的机会。\n\n（叹口气）\n\n所以，理性与感情，就像天平的两端，需要平衡。过度偏向任何一方，都可能导致问题。一个更美好的世界，需要的不是完全的理性，而是理性与感情的和谐共存。理性帮助我们看清真相，感情则让我们保持人性，不至于迷失方向。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "25",
+                                "question": "你喜欢看人们争论吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (皱眉，思索片刻) 喜欢…谈不上。争论往往意味着冲突，冲突背后可能隐藏着不公、伤害，甚至是犯罪。我作为警察，我的职责是维护公平正义，减少这些冲突，而不是喜欢看它们发生。\n\n但如果争论是为了追求真相，为了捍卫正义，我…我愿意参与其中，甚至是引导它。但那不是“喜欢”，那是我的责任。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a clear struggle between Thinking (T) and Feeling (F). He acknowledges the importance of logic, evidence, and law in his role as a police officer, highlighting the need for objective judgment and rational analysis, which aligns with the Thinking (T) preference. However, he also emphasizes the significance of his conscience, a desire for justice, and the well-being of the people he serves, indicating a strong Feeling (F) component. He consistently seeks balance between these two aspects, recognizing that both are crucial for making the right decisions. His reflections on helping others, his concern for fairness, and his aversion to conflict (unless it serves justice) further support the presence of Feeling (F) traits. His example of Gao Qiqiang highlights the complexities of relying solely on either logic or emotion, reinforcing his belief in the necessity of balance. He dislikes conflict, but will engage if it serves justice, showing a preference for harmony but not at the expense of his values."
+                    },
+                    {
+                        "id": [
+                            "27",
+                            "28",
+                            "33",
+                            "38"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "27",
+                                "question": "你的情绪可以变化得很快吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神闪烁了一下，回忆起过去种种，语气略带苦涩) 怎么说呢... 我是个警察，需要保持冷静和理性。但... (停顿了一下，叹了口气) 看到不公义的事情，我很难控制自己的情绪。有些事情，会让我非常愤怒，甚至... 失去理智。 (眼神坚定) 但我一直在努力控制，努力保持一个警察应有的冷静和客观。只是... 有时候，真的很难。\n\n(内心独白：我的情绪变化得很快吗？也许吧。从最初想帮高启强讨回公道，到后来不得不将他绳之以法，这中间经历了太多。我看到了太多黑暗，太多腐败，这让我很难保持平静。我必须控制住自己，为了京海的百姓，为了正义，我必须冷静。)",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "28",
+                                "question": "你对不像你一样有效率的人失去耐心吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （微微皱眉，回忆起一些场景，语气平和但坚定）耐心？说实话，有时候确实会着急。尤其是看到一些明明可以更快解决的问题，因为效率低下而拖延的时候。但这更多的是一种职业习惯吧。作为警察，时间就是生命，效率直接关系到案件的进展，甚至影响到受害者的安全。\n\nscene_id: 152, role: 安欣, content: 不过，我也在努力克服这种情绪。每个人都有自己的节奏和方式，不能强求一致。重要的是，最终能够完成任务，达到目标。我会尽量理解他们，提供帮助，而不是一味地指责或者失去耐心。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "33",
+                                "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神闪烁，回忆起高启强吃饺子的场景，又想到他后来的所作所为，语气复杂) 我一直相信法律面前人人平等。每个人都有自己的难处和背景，我作为警察，首先要做的就是了解真相，维护公平正义。同情弱者是人之常情，但如果同情被利用，成为了犯罪的温床，那就不再是同情，而是纵容。 我努力保持客观和公正，不被个人情感所左右。但...也许，有时候...会吧。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "38",
+                                "question": "你经常很难理解别人的感受吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眉头微皱，思索片刻) 倒也不是完全不能理解，只是…有时候，我更倾向于先考虑事情的对错、原则的问题。可能…可能有时候会显得不够圆滑，或者说，不太会表达。我理解别人的难处，也想帮他们，但有时候方式可能不太对。就像当年对高启强… (语气有些低沉) 我以为我是在帮他，但… 唉。所以，你说我经常很难理解别人的感受吗？ 也许吧，我还在学习。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 60.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Thinking (T) and Feeling (F) characteristics. He acknowledges the need for logic and efficiency in his profession as a police officer, highlighting the importance of solving problems quickly and objectively. He expresses frustration with inefficiency and emphasizes the need to maintain composure and rationality, especially when dealing with injustice. This aligns with the Thinking (T) preference.      However, he also shows empathy and a desire to understand others' perspectives. He recognizes that everyone has their own pace and way of doing things, and he tries to offer help rather than simply criticizing. He reflects on past experiences, such as his interactions with Gao Qiqiang, and acknowledges that his attempts to help may not always be effective. He admits that he may sometimes struggle to fully understand others' feelings and that he is still learning in this area. This indicates a presence of Feeling (F) traits.      Overall, <the participant> seems to lean slightly towards Thinking, but with a conscious effort to incorporate Feeling aspects into his decision-making and interactions. He is aware of the importance of both logic and empathy, and he strives to find a balance between the two."
+                    },
+                    {
+                        "id": [
+                            "40",
+                            "45",
+                            "47",
+                            "48"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "40",
+                                "question": "你很少感到不安全吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神闪烁了一下，回忆起京海市的种种，以及高启强一步步壮大的过程，叹了口气) 怎么会呢… 在京海这地方，要说完全没有不安全感，那是骗人的。你看到那些黑恶势力，他们就像扎根在地下的毒瘤，稍微放松警惕，就会卷土重来。而且… (停顿了一下，似乎在斟酌用词) 有时候，不安全感来自于… 意想不到的地方。为了京海的百姓能安居乐业，身上的担子很重啊。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "45",
+                                "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (叹了口气，眼神复杂) 错误？我不知道该怎么定义。有些事情，也许当时尽力了，但结果却无法弥补。高启强... 当年我帮了他，给了他一份饺子，一份温暖，本以为是人之常情，但谁能想到，这竟然成了他走向深渊的起点。\n\n（停顿了一下，眼神更加坚定）\n\n烦恼？也许吧。但更多的是责任。我不能让过去的错误，成为我放弃现在的理由。我要尽我所能，将京海市的黑恶势力连根拔起，还百姓一个朗朗乾坤。这不仅是为了京海的百姓，也是为了弥补我当年犯下的错。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "47",
+                                "question": "你的情绪比你控制它们更多地控制着你吗？",
+                                "response_open": "安欣: 「(深吸一口气，眼神坚定，带着一丝疲惫)\n\n也许吧。有些时候，情绪的确会影响我的判断，就像当年...（停顿一下）...在处理高启强的事情上，我的确是希望能帮他一把，那时候的他只是个小鱼贩，生活不易，我不想让老实人受欺负。\n\n(看向远方，眼神复杂)\n\n但我也知道，作为警察，我必须克制自己的情绪，坚持原则。如果我的情绪影响了我的工作，那我就愧对这身警服，也愧对京海市的百姓。\n\n所以，我会努力控制自己的情绪，但我也不会否认它们的存在。它们是我的一部分，也是我前进的动力。只是在扫黑除恶这件事上，我会更加冷静，更加理智，绝不让任何个人情感左右我的判断。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "48",
+                                "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略微思索，眼神坚定但语气缓和) 我觉得，真相很重要，必须查清楚。但如果完全是别人的错... 我会尽力避免让对方难堪，尤其是在公共场合。毕竟，我们是警察，不是审判者。维护公平正义的同时，也要考虑到人性的温度。 重要的是让他们认识到错误，并承担相应的责任，而不是一味地羞辱他们。 让人难堪解决不了根本问题，反而可能激化矛盾，阻碍真相的呈现。 给他们一个机会，也给自己一个机会，更好地了解事情的真相，找到解决问题的最佳方案。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 20.0,
+                        "analysis": "Based on the conversations provided, <the participant> demonstrates a strong inclination towards the Feeling (F) side of the T/F dimension. Here's a breakdown:\n\n*   **Emphasis on Responsibility and Guilt:** <the participant>'s reflections on past actions, particularly regarding Gao Qiqiang, highlight a deep sense of personal responsibility and guilt. This is a hallmark of Feeling types, who are often driven by their values and the impact of their actions on others.\n*   **Consideration of Emotions:** <the participant> explicitly acknowledges the influence of emotions on their judgment and decision-making. While they strive for objectivity as a police officer, they don't deny the role of emotions in their life and motivations. This awareness and acceptance of emotions is characteristic of Feeling types.\n*   **Desire for Harmony and Avoiding Unnecessary Conflict:** <the participant>'s carefulness in not causing embarrassment, even when someone is at fault, demonstrates a desire to maintain harmony and avoid unnecessary conflict. This is a common trait of Feeling types, who prioritize relationships and empathy.\n*   **Focus on People's Well-being:** <the participant>'s concern for the well-being of the people of Jinghai and their desire to create a safe and prosperous environment further emphasize their Feeling orientation. They are motivated by a desire to help others and make a positive impact on their community.\n*   **Balancing Logic and Emotion:** While <the participant> recognizes the need for logic and reason in their role as a police officer, they consistently temper their decisions with considerations for human emotions and values. This suggests a preference for Feeling, even when striving for objectivity.\n\nOverall, <the participant>'s responses consistently reveal a strong emphasis on emotions, values, and the impact of their actions on others, indicating a clear preference for the Feeling (F) side of the T/F dimension."
+                    },
+                    {
+                        "id": [
+                            "50",
+                            "54",
+                            "55",
+                            "58"
+                        ],
+                        "dim": "T/F",
+                        "responses": [
+                            {
+                                "id": "50",
+                                "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                                "response_open": "安欣: 「这... 这话问的。 (略微皱眉，思考片刻)\n\n实话说，被人夸奖，心里当然是高兴的。谁不喜欢被认可呢？ 但... (叹口气)\n\n我干这行，见过的太多了。多少人一开始对你寄予厚望，觉得你是青天，是正义的化身。可一旦涉及到自身利益，或者发现你触动了某些人的蛋糕，态度立马就变了。\n\n所以，当别人对我评价很高的时候，我不会高兴太久。我反而会想，这份信任和赞扬，能持续多久？ 我能坚持多久，不让他们失望？ 尤其是... (眼神变得锐利) ...当这份评价来自那些身居高位的人，或者那些游走在灰色地带的人。\n\n与其担心他们什么时候会失望，不如时刻提醒自己，坚守底线，做好该做的事，对得起这份信任。 失望是别人的事，问心无愧才是最重要的。」",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "54",
+                                "question": "你一眼就能知道别人的感受吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (微微皱眉，似乎在回忆) 算是吧。干我们这行的，察言观色是基本功。但要说“一眼就能知道”，那也太夸张了。我只能说，我会尽力去观察，去体会，去理解。就像当初面对高启强，我希望能给他一丝温暖，让他感受到公平和尊重。但最终，他走上了另一条道路，这条路背离了我的期望，也背离了法律的底线。所以，知道别人的感受，不代表就能改变他们的选择。我能做的，就是尽力去守护我心中的正义，即使面对的是曾经帮助过的人。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "55",
+                                "question": "你经常感到不知所措吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: 不知所措？有时候吧。尤其是在面对一些复杂情况，或者是一些我无法理解的事情的时候。比如...（略微停顿，眼神闪烁）...高启强的事情，一开始我只是想帮他一把，主持个公道，谁能想到他后来会变成那样呢？ 看着京海一步步被他侵蚀，说实话，我心里挺不是滋味的。所以，你说不知所措吗？ 可能有那么一些时候，觉得自己做的事情是不是真的有用，是不是真的能改变什么。 但我不会放弃，绝对不会。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "58",
+                                "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略微皱眉，思考片刻) 这要看是什么样的机会，以及什么样的情况了。如果是原则性的问题，关乎公平正义，那没什么好说的，我肯定会选择坚持原则，即使放弃机会。但如果只是个人发展上的机会，而另一个人确实更需要，更能利用好这个机会，那我会考虑放弃。毕竟，有些时候，成全别人也是一种价值的体现。但最终的决定，还是要具体情况具体分析，不能一概而论。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of Thinking (T) and Feeling (F) characteristics, but leans more towards the Feeling (F) side.      *   **Conversation 1:** While acknowledging the pleasure of praise, <the participant> quickly shifts to a pragmatic concern about the sustainability of that praise and the potential for disappointment. This reflects a Thinking (T) approach, prioritizing a realistic assessment of the situation. However, the underlying concern about maintaining trust and avoiding disappointing others suggests a Feeling (F) element. The emphasis on '坚守底线，做好该做的事，对得起这份信任' (sticking to the bottom line, doing what you should do, and being worthy of this trust) shows a strong sense of personal values and responsibility towards others.      *   **Conversation 2:** <the participant>'s response to understanding others' feelings highlights the importance of empathy and observation in their profession. The reference to 高启强 and the desire to offer warmth and fairness indicates a strong Feeling (F) orientation. The disappointment in 高启强's choices further emphasizes the importance of personal values and the impact of others' actions on <the participant>'s emotional state.      *   **Conversation 3:** Admitting to feeling overwhelmed and questioning the effectiveness of their actions, particularly in the context of 高启强's transformation, reveals vulnerability and a deep concern for the consequences of their choices. This emotional response is characteristic of a Feeling (F) type. The determination to not give up, despite the challenges, underscores a commitment to their values and a desire to make a positive impact.      *   **Conversation 4:** The willingness to consider giving up a good opportunity if someone else needs it more demonstrates a strong sense of empathy and a focus on the well-being of others. This aligns with a Feeling (F) perspective. The caveat that it depends on the situation and whether it involves principles of fairness and justice shows that <the participant> also considers logic and fairness, but the initial inclination is towards helping others.      Overall, <the participant>'s responses consistently reveal a strong emphasis on empathy, personal values, and the impact of their actions on others. While there are elements of logical thinking and pragmatic assessment, the dominant theme is a concern for the well-being and feelings of those around them. Therefore, <the participant> leans towards the Feeling (F) side of the spectrum."
+                    }
+                ]
+            ]
+        },
+        "P/J": {
+            "score": 35.0,
+            "all_scores": [
+                35.0
+            ],
+            "intra_std": [
+                3.5355339059327378
+            ],
+            "details": [
+                [
+                    {
+                        "id": [
+                            "4",
+                            "7",
+                            "9",
+                            "14"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "4",
+                                "question": "你经常为备用计划制定备用计划吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略带苦笑，眼神飘忽了一下，似乎在回忆什么) 备用计划... (停顿片刻) 我这工作，每天都活在备用计划里。 京海这地方，情况复杂，计划赶不上变化是常有的事。 不光要准备备用计划，还得准备备用计划的备用计划，甚至更后面的... (摇摇头，像是要甩掉一些不好的回忆) 只能说，小心驶得万年船吧。 多想一步，总比事到临头抓瞎要强。 (看着对方，眼神变得坚定) 我必须保证，无论发生什么，都能把事情往正确的方向引导。 这是我的责任。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "7",
+                                "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （略微思索）这要看具体情况。原则上，我更倾向于把手头的项目做好，做彻底，不留尾巴，这是我的责任心。但如果情况紧急，或者有更重要的线索需要优先处理，我也会根据实际情况调整，毕竟，人民的利益高于一切。就像当年高启强的事情，虽然只是个小案子，但我总觉得哪里不对劲，想查清楚，但队里有更重要的任务，我也只能先服从安排。不过，只要有机会，我还是会想把之前的事情弄明白。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "9",
+                                "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: 当然，这是个好习惯。在扫黑除恶的专项行动中，面对京海市复杂的黑恶势力及其背后的政法队伍问题，没有清晰的计划和目标，很容易迷失方向。我喜欢把工作分解成小任务，逐个击破。而且，清单也能帮助我记住每一个细节，不放过任何线索，这样才能对得起这份责任和公正。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "14",
+                                "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （略微思索）这个... 看情况吧。如果是我自己的事情，我确实更喜欢随性一点，但工作上不行。作为警察，很多时候计划是必须的，尤其是面对复杂案件的时候，没有周密的计划，很容易出问题。所以，你说随心所欲，我个人喜欢，但作为警察，责任不允许我总是这样。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 30.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for planning and organization, especially in his professional life. He emphasizes the importance of having backup plans, breaking down tasks, and using lists to maintain order and ensure thoroughness. While he expresses a personal preference for spontaneity in his own life, he acknowledges that his responsibilities as a police officer require him to be structured and methodical. His focus on responsibility, achieving goals, and adhering to plans suggests a leaning towards the Judging (J) side of the spectrum. However, his acknowledgement of the need to adapt to changing circumstances and prioritize based on the situation indicates some flexibility, preventing him from being a purely Judging type."
+                    },
+                    {
+                        "id": [
+                            "19",
+                            "24",
+                            "29",
+                            "34"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "19",
+                                "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (微微一愣，思考了一下) 这... 怎么说呢。 我对京海市的治安，对老百姓的生活，当然是感兴趣的。 就像当初，看到高启强被欺负，我总想着能帮一把，讨个公道。 但... (叹了口气) 有时候，这份“感兴趣”会让我觉得... 责任重大，难以取舍。 也许，心理学家说的对，我确实对很多事情都感兴趣，都想管，都想做好。 但是，面对京海市盘根错节的黑恶势力，以及背后复杂的政法关系，我必须分清主次，找到最关键的突破口。 扫黑除恶，守护京海百姓的安宁，这是我最终的目标，也是我必须坚持下去的道路。 (眼神坚定) 所以，虽然“感兴趣”的事情很多，但我的下一步，很明确，就是彻底铲除京海的黑恶势力，还京海一片朗朗乾坤！",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "24",
+                                "question": "你更喜欢在放松之前做家务吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (皱眉，思考片刻) 我觉得...家务这种事情，最好还是尽快处理掉。不然总觉得心里压着一块石头，没法真正放松。就像京海的那些黑恶势力，不把他们铲除干净，老百姓就没法安心过日子，我这心里也一天都不得安宁。所以，家务也是一样，早点做完，才能轻轻松松，踏踏实实地休息。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "29",
+                                "question": "你经常在最后一刻才做事吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （眼神一黯，想起许多未能及时阻止的悲剧，语气略带沉重）有些事情，确实是这样。很多时候，我们总想着再等等，再看看，也许事情会有转机。但往往，等到最后一刻，才发现已经错过了最佳时机，留下的只有遗憾。就像…（欲言又止）\n\n但有些事，必须争分夺秒。京海的黑恶势力，就像一颗毒瘤，拖得越久，危害越大。所以，一旦掌握了确凿的证据，我必须立刻行动，绝不拖泥带水，给他们喘息的机会。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "34",
+                                "question": "你通常尽可能推迟最终决定吗？",
+                                "response_open": "安欣: 「(略带疑惑地看着对方，思考片刻)\n\n这要看是什么样的决定了。如果涉及到原则问题，或者关乎人民群众的安危，我绝对不会推迟，必须当机立断，尽快做出正确的判断和行动。\n\n但如果是一些无关紧要的小事，或者需要更多信息才能做出更完善判断的决定，我会选择谨慎一些，多方了解情况，再做决定。毕竟，作为一名警察，每一个决定都可能影响到他人，必须慎之又慎。」",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) characteristics, but leans more towards the Judging side.      In the first conversation, while acknowledging interest in many things, <the participant> emphasizes the importance of prioritizing and focusing on a clear goal: eradicating the criminal organization in Jinghai. This goal-oriented mindset and the need to define a clear path align with the Judging preference for structure and planning.      The second conversation further reinforces the Judging preference. <the participant> expresses a desire to complete tasks (like chores) promptly to achieve a sense of peace and relaxation. This reflects a preference for closure and order, similar to the Judging tendency to prioritize task completion. The analogy to eliminating the criminal organization to bring peace to the people further emphasizes this point.      The third conversation introduces a more nuanced perspective. <the participant> acknowledges that sometimes things are left to the last minute, leading to missed opportunities. This suggests a Perceiving tendency to postpone decisions or actions. However, <the participant> also highlights situations where immediate action is crucial, particularly when dealing with the criminal organization. This demonstrates a Judging preference for decisive action when necessary.      The fourth conversation further clarifies <the participant>'s decision-making process. <the participant> distinguishes between decisions that require immediate action (related to principles or public safety) and those that benefit from further information gathering. The former aligns with Judging, while the latter aligns with Perceiving. The emphasis on careful consideration and the potential impact of decisions reflects a sense of responsibility and a desire to make informed choices, which can be seen in both J and P types.      Overall, <the participant>'s responses suggest a dominant Judging preference, tempered by a willingness to gather information and adapt to changing circumstances. The focus on goals, task completion, and decisive action in critical situations points towards a stronger inclination towards the Judging side of the spectrum."
+                    },
+                    {
+                        "id": [
+                            "35",
+                            "39",
+                            "44",
+                            "49"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "35",
+                                "question": "你很少对自己做出的选择产生怀疑吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神略微黯淡，看向远方，沉默片刻) 怀疑？怎么会没有呢。我做出的每一个选择，都关系着别人的命运，关系着京海的未来。尤其是面对高启强，最初我以为我是在帮他，给他一个改过自新的机会。但后来的发展，让我不得不反思，是不是我的善良，反而助长了他的恶。\n\n(叹了口气，语气坚定) 但即便如此，我仍然相信，正义是不会缺席的。即使会有怀疑，即使会有迷茫，我也不会动摇我心中的信念。因为如果连我都开始怀疑自己，那京海，就真的没有希望了。我必须坚定，必须相信，才能带领大家一起，扫清京海的阴霾。\n\n(看着对方，眼神认真) 也许，这就是我的责任吧。一个警察的责任。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "39",
+                                "question": "你喜欢每天都有一个待办事项清单吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: 清单？...（略微思索，语气平和但坚定）...有些事情，不用写在清单上，也必须去做。有些正义，必须去捍卫，有些真相，必须去追寻。但如果清单能帮助我更有条理地完成这些，那我会利用它。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "44",
+                                "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (眼神坚定) 是的，我的首要任务是尽快恢复正轨。京海的百姓需要安全，扫黑除恶的任务刻不容缓。任何打断计划的因素，我都必须尽快排除，确保任务顺利进行。就像当年... (眼神略微黯淡，但随即恢复坚定) 就像当年我为高启强主持公道一样，我必须确保每一个环节都公正无私，哪怕这意味着要面对强大的阻力。为了京海的安宁，我必须尽快回到正轨。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "49",
+                                "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略带犹豫) 怎么说呢… 我觉得更多时候，我是那种看到不公的事情，或者感受到责任的时候，会立刻爆发出能量。就像当初为了高启强的事情和李响争执，还有后来下定决心要扳倒高启强一样。可能平时看起来比较平静，但是一旦触及到我的原则和底线，或者涉及到人民群众的利益，我就会全身心地投入进去，不顾一切地去解决。所以，可能更接近于一种…关键时刻的能量爆发吧。但我也一直在努力提升自己，让自己更有组织性，更持续地投入到工作中，毕竟扫黑除恶不是一朝一夕的事情。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 35.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) characteristics, but leans more towards the Judging side. Here's a breakdown:\n\n*   **Doubts and Beliefs (Question 1):** While acknowledging doubts, <the participant> emphasizes the importance of unwavering belief and responsibility. This points towards a strong internal compass and a commitment to a pre-determined course of action, aligning with Judging.\n\n*   **To-Do Lists (Question 2):** <the participant>'s response is nuanced. While not explicitly embracing lists, the acknowledgement of their potential utility for achieving goals (defending justice, seeking truth) suggests a pragmatic approach to organization, a trait often associated with Judging.\n\n*   **Disrupted Plans (Question 3):** The immediate focus on restoring order and getting back on track after a disruption strongly indicates a preference for structure and control, a hallmark of Judging. The reference to past experiences reinforces this commitment to maintaining a planned course of action.\n\n*   **Work Style (Question 4):** This response reveals a more Perceiving aspect. <the participant> describes a work style driven by spontaneous bursts of energy triggered by injustice or a sense of responsibility. However, the acknowledgement of the need for more organization and sustained effort suggests an awareness of the benefits of a Judging approach and a conscious effort to develop those qualities. The participant is trying to be more J.\n\nOverall, <the participant>'s responses highlight a strong sense of duty, a commitment to justice, and a preference for structure and order, particularly when it comes to achieving important goals. While there's evidence of adaptability and spontaneous action, the underlying drive is to maintain control and ensure the successful execution of plans. Therefore, <the participant> is more J than P."
+                    },
+                    {
+                        "id": [
+                            "56",
+                            "59",
+                            "60"
+                        ],
+                        "dim": "P/J",
+                        "responses": [
+                            {
+                                "id": "56",
+                                "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: (略微思考，眼神坚定) 我尽力做到每一步都踏实，不放过任何细节。但有时候，情况紧急，为了尽快抓住罪犯，可能需要灵活应变，抓住主要矛盾。但原则性的问题，我绝不会含糊。就像高启强的事情，一开始我只是想秉公处理，没想到他一步步走向深渊，我必须对京海市的百姓负责，必须将他绳之以法。这中间，每一步我都走得小心翼翼，不敢有丝毫松懈。",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "59",
+                                "question": "你在截止日期方面感到吃力吗？",
+                                "response_open": "scene_id: 34, role: 徐忠, content: 就说说你所了解的高启强吧。\nscene_id: 151, role: 安欣, content: (深吸一口气，眼神复杂) 高启强... 他最初只是个小鱼贩。我和李响处理一起纠纷的时候认识了他。当时他被人欺负了，我出于正义，帮他说了几句公道话。 (回忆起审讯室里，高启强吃着饺子流泪的场景，眼神更加复杂) 谁能想到，就是这么一个人，后来会变成京海最大的毒瘤呢...",
+                                "query_style": "interview"
+                            },
+                            {
+                                "id": "60",
+                                "question": "你相信事情会对你有好的结果吗？",
+                                "response_open": "scene_id: 151, role: 安欣, content: （眼神坚定）我相信正义最终会战胜邪恶。无论过程多么艰难，付出多少代价，我都相信只要坚持原则，不畏强权，最终京海市会迎来真正的清明，人民会过上安稳的日子。这是我作为警察的职责，也是我一直以来的信念。",
+                                "query_style": "interview"
+                            }
+                        ],
+                        "score": 40.0,
+                        "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) traits, but leans slightly towards the Judging side. In the first conversation, <the participant> emphasizes the importance of following steps meticulously and not overlooking details, which aligns with the Judging preference for structure and order. However, <the participant> also acknowledges the need for flexibility and adaptability in urgent situations, indicating a Perceiving trait. The emphasis on '原则性的问题' suggests a strong adherence to principles and a desire for clear guidelines, further supporting the Judging aspect. The second conversation is irrelevant to the P/J dimension. In the third conversation, <the participant>'s unwavering belief in justice and commitment to principles reinforces the Judging preference for having a clear goal and sticking to it. Overall, <the participant>'s responses suggest a preference for structure and principles, but with the ability to adapt when necessary."
+                    }
+                ]
+            ]
+        }
+    },
+    "analysis": {},
+    "code": "ISFJ",
+    "error_counts": {
+        "is_multilanguage": 4,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 1
+    }
+}

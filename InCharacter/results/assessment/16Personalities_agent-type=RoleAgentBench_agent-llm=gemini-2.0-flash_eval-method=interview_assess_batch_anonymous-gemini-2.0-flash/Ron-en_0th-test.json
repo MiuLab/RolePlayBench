@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 53.75,
+        "intra_std": 25.341418665891617,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "Do you regularly make new friends?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, I've got Harry and Hermione, and they're brilliant. Don't really *need* any more, do I? But I'm friendly enough with the others in Gryffindor, like Neville. So, not *regularly* making new ones, no. I stick with my mates.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "Do you rarely try to introduce yourself to new people and mostly talk to the ones you already know at social events?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, yeah. I mean, it's not that I *don't* want to meet new people, it's just... a bit awkward, innit? I'm usually happy enough sticking with Harry and Hermione. They're my best mates. Plus, sometimes I put my foot in it, you know? Like that time I accidentally insulted the Patil twins' dresses... Didn't make for a great first impression. So, yeah, I mostly stick to who I know. Less chance of making a prat of myself.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "Do you feel comfortable just walking up to someone you find interesting and striking up a conversation?",
+                        "response_open": "scene_id: 377, role: Ron, content: (Shrugs) Depends. If they look alright, and there's space, then yeah, why not? Like, on the train, everywhere else was full, so I just asked. But if they're surrounded by loads of people, or look like they want to be left alone... probably not. Don't want to be a bother, do I? And if they're a Slytherin... definitely not.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the participant's responses, they exhibit a clear preference for sticking with familiar friends and avoiding initiating conversations with new people, especially in potentially awkward situations. They prioritize comfort and avoiding social blunders over actively seeking new connections. The participant's reluctance to approach strangers, especially if they seem uninterested or are from a rival house (Slytherin), further suggests a tendency towards introversion. While they are open to interacting with new people under specific circumstances (e.g., necessity, perceived friendliness), their default behavior leans towards maintaining existing relationships and avoiding unnecessary social interaction."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "Do you enjoy participating in group activities?",
+                        "response_open": "scene_id: 377, role: Ron, content: Yeah, I do. Especially when I'm with my mates, Harry and Hermione. We're a pretty good team, you know? We've been through a lot together. It's always better to have your friends with you, isn't it? Makes things a lot less scary, and a lot more fun.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "Do you avoid leadership roles in group settings?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, avoid 'em like the plague! I'd rather be back-up, you know? Like, the guy who's got your back, not the one makin' all the calls. Less pressure that way, innit? Plus, Harry's usually got a better plan anyway. I'm better at, uh, support. And snacks.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "Do you tend to avoid drawing attention to yourself?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, depends on the attention, doesn't it? If it's for doing something brilliant, like winning a Quidditch match, then bring it on! But if it's for, say, accidentally setting Snape's robes on fire, then maybe I'll try to blend into the background a bit. I'm not Harry, I don't exactly attract attention like a magnet. I just try to be there for my friends, you know?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the provided conversation snippets, the participant exhibits a mix of extraverted and introverted tendencies, but leans slightly towards introversion. While he enjoys group activities, particularly with close friends, he explicitly avoids leadership roles and prefers to be a supportive member. His desire to avoid negative attention and his self-assessment as someone who doesn't naturally attract attention further suggest a leaning towards introversion. However, his enjoyment of positive attention (e.g., winning a Quidditch match) indicates some extraverted tendencies. The key is that his social engagement seems to be highly dependent on the context and the people involved, suggesting a more selective and less consistently outgoing approach, which is more characteristic of introversion."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "Is a lively social event just what you need after a long and exhausting week?",
+                        "response_open": "scene_id: 377, role: Ron, content: Definitely! Especially if there's food. And maybe a game of Exploding Snap. Just, y'know, as long as nothing tries to kill us this time.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "Do you avoid making phone calls?",
+                        "response_open": "scene_id: 377, role: Ron, content: Crikey, what happened? Did we win the House Cup?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "Are you often the one who contacts your friends and initiates activities in your social circle?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, no! That's usually Hermione, bossing us about what we *should* be doing. Or, well, Harry gets dragged along by everyone else, being all famous and that. I'm more likely to be... persuaded.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "Would you love a job that requires you to work alone most of the time?",
+                        "response_open": "scene_id: 377, role: Ron, content: Not really, no. I'd get bored out of my skull! I need people around, you know? Someone to have a laugh with, even if it's just winding them up a bit. Working alone sounds... lonely.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the participant's responses, they lean strongly towards Extraversion (E). In the first response, the participant expresses enthusiasm for a lively social event after a long week, indicating a desire for social interaction to recharge. The mention of food and a game further suggests enjoyment of shared experiences. The second response is irrelevant to the E/I dimension. The third response indicates that the participant does not initiate activities, but this does not necessarily mean introversion. The fourth response explicitly states a dislike for working alone due to boredom and loneliness, and a need for people around for social interaction and humor. This is a strong indicator of Extraversion."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "Do you feel more drawn to places with busy, bustling atmospheres than quiet, intimate places?",
+                        "response_open": "scene_id: 377, role: Ron, content: Depends. If there's good food, I'm drawn to it no matter how busy it is! But sometimes, a bit of peace and quiet's nice, especially after a long day of... well, you know, magic-ing. So, a bit of both, really.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "Do you rarely worry about whether you make a good impression on people you meet?",
+                        "response_open": "scene_id: 377, role: Ron, content: I dunno, I suppose not really. I mean, I am who I am, right? If people don't like me for it, then that's their problem, innit? Though, I guess I do hope people like me...especially my friends. But worrying about it all the time? Nah, sounds exhausting. Besides, there are more important things to worry about, like Quidditch and avoiding giant spiders.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "Do you usually prefer to be around others rather than on your own?",
+                        "response_open": "scene_id: 377, role: Ron, content: Definitely! I mean, who wants to be on their own all the time? It's much more fun with your mates, isn't it? Especially when you're facing down trolls or playing a giant chess game. Makes it a bit less scary, you know?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "The participant's responses suggest a leaning towards extraversion, but with a clear appreciation for introverted moments. In the first response, the participant prioritizes an external factor (good food) but acknowledges the need for 'peace and quiet' after a busy day. This indicates an ability to enjoy both bustling and intimate environments depending on the context. The second response shows a lack of constant worry about making a good impression, which is more characteristic of extraverts who are generally comfortable being themselves. However, the participant does express a desire to be liked, especially by friends, suggesting some consideration for social harmony. The third response strongly indicates extraversion, with a clear preference for being around others and finding comfort and enjoyment in shared experiences. The participant explicitly states that it's 'much more fun with your mates' and that being with others makes challenging situations 'less scary'. Overall, the responses point towards someone who enjoys social interaction and external stimulation but also values moments of solitude and reflection."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 78.33333333333333,
+        "intra_std": 4.714045207910316,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "Do you spend a lot of your free time exploring various random topics that pique your interest?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, you could say that again! Especially if there's something weird or magical involved. I can get lost for hours reading about stuff, especially if it's about Quidditch or some obscure wizarding law. So yeah, random topics? That's pretty much me in a nutshell when I'm not trying to stay alive or pass my exams.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "Are you not too interested in discussing various interpretations and analyses of creative works?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, what are we talking about now? Exams are finally over, can't we just relax for once? I'd rather be playing a game of chess, or maybe even just eating something other than hospital food. But alright, if you *really* want to, what's got your knickers in a twist this time? Lay it on us. Just try to keep it simple, yeah? My brain's still a bit fried from all that studying.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "Do you like books and movies that make you come up with your own interpretation of the ending?",
+                        "response_open": "scene_id: 377, role: Ron, content: Books and movies with weird endings? Not really, mate. I like things tied up nice and neat, you know? Like, good guys win, bad guys lose, everyone's happy. I don't need to be thinking about it for days afterwards, trying to figure out what it *really* meant. Give me a good, solid story with a proper ending any day! Unless it involves spiders, then I'm out.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "Are you prone to worrying that things will take a turn for the worse?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, I wouldn't say *prone*, exactly. But... blimey, things *do* tend to go a bit pear-shaped when you're around Harry, don't they? So, yeah, maybe a little. Especially if Hermione's got a 'brilliant' plan. *chuckles nervously* Is that a bad thing, then?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> leans towards Sensing (S). Here's why:\n\n*   **Focus on the Concrete:** In the first response, while mentioning \"weird or magical,\" the examples given are specific (Quidditch, wizarding law). This shows an interest in established systems and details within a fantastical context, rather than abstract magical concepts.\n*   **Present Focus:** The second response clearly indicates a preference for immediate, tangible experiences (\"relax,\" \"chess,\" \"eating\") over abstract discussions (\"interpretations and analyses\"). The request to \"keep it simple\" further suggests a preference for concrete thinking.\n*   **Preference for Closure:** The third response explicitly states a dislike for ambiguous endings and a preference for clear resolutions (\"good guys win, bad guys lose\"). This aligns strongly with the Sensing preference for concrete outcomes and avoiding abstract interpretations.\n*   **Practical Worry:** The fourth response, while acknowledging worry, grounds it in past experiences (\"things *do* tend to go a bit pear-shaped when you're around Harry\"). This is a practical concern based on observed patterns, rather than a generalized anxiety about the future.\n\nOverall, the responses emphasize concrete details, present experiences, clear outcomes, and practical concerns, all indicative of a Sensing preference."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "Are you definitely not an artistic type of person?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, what happened to you two? You look awful.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "Have you always been fascinated by the question of what, if anything, happens after death?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, that's a bit of a heavy question, innit? I dunno, I guess I haven't *always* been fascinated, like, since I was a baby or somethin'. But, yeah, I reckon everyone thinks about it sometimes, right? What happens after... well, after. Makes you think about what you're doing now, doesn't it?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "Do you become bored or lose interest when the discussion gets highly theoretical?",
+                        "response_open": "scene_id: 377, role: Ron, content: Er... depends how long it goes on for, I suppose. I mean, a bit of theory is alright, helps you understand things and all that. But too much, and I start thinking about Quidditch, or food, or... well, anything else really! I prefer to, you know, *do* things. Practical stuff. Give me a good game of chess over a long lecture any day. So yeah, probably lose interest if it gets *too* theoretical.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "Do you enjoy going to art museums?",
+                        "response_open": "scene_id: 10, role: Ron, content: No, thanks, I'm all set.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> leans towards the Sensing (S) side of the spectrum. Here's why:\n\n*   **Focus on the Present:** In scene 1, the response is a direct reaction to the immediate situation (\"You look awful\").\n*   **Practicality:** In scene 3, <the participant> explicitly states a preference for \"doing things\" and \"practical stuff\" over theoretical discussions. They prefer a \"good game of chess over a long lecture\". This highlights a preference for tangible, hands-on activities.\n*   **Tangible Interests:** In scene 3, when bored by theory, <the participant>'s mind wanders to concrete things like \"Quidditch, or food\".\n*   **Directness:** In scene 2, while acknowledging the weight of the question about the afterlife, <the participant>'s response is relatively grounded and relatable, focusing on the common human experience of considering mortality and its impact on present actions. The language is also quite direct and unembellished.\n*   **Lack of Abstract Enthusiasm:** There's no indication of a strong interest in abstract concepts or future possibilities. The responses are generally rooted in the present or immediate past experiences.\n*   **Disinterest in Art Museums:** The response in scene 4 is a simple \"No, thanks, I'm all set\", indicating a lack of interest in art museums, which often appeal to those with a more intuitive or abstract mindset.\n\nTherefore, based on these limited interactions, <the participant> appears to be more aligned with the Sensing (S) preference."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "Do you often spend a lot of time trying to understand views that are very different from your own?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, not really. I mean, I try to see where people are coming from, especially if they're my mates. But spending *loads* of time on it? Nah. I'd rather be playing Quidditch or, you know, eating. Unless it's Snape, then I'm perfectly happy not understanding his views at all. He's a git.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "Do you rarely contemplate the reasons for human existence or the meaning of life?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, haven't got time for all that. Gotta worry about Quidditch and trying to pass my exams! Besides, I reckon there's more important things than ponderin' about all that deep stuff. Like, y'know, making sure my friends are alright.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "Do you believe that pondering abstract philosophical questions is a waste of time?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, what's that supposed to mean? Are we talking, like, \"what's the meaning of life\" kinda stuff? I dunno... I guess it depends. If you're stuck in a cupboard under the stairs, maybe thinking about that stuff is all you *can* do. But if you've got a Quaffle to catch, or a mate in trouble, then yeah, probably a waste of time. Unless... unless thinking about it helps you figure out what's *really* important, like sticking by your friends. So, maybe not a complete waste. Depends on the day, really. And whether or not there's food involved.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "Are you very intrigued by things labeled as controversial?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, blimey, what else is there to do around here? If somethin's controversial, it usually means someone's tryin' to hide somethin'. And I reckon findin' out what that is, that's worth a bit of a poke around, innit? Especially if it means gettin' one over on someone like Malfoy. So, yeah, I suppose I am. Why d'you ask? Is this some sort of test? Are you from the Ministry?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> demonstrates a clear preference for the Sensing (S) side of the spectrum. He prioritizes practical concerns like Quidditch and exams over abstract philosophical questions. He values tangible experiences and immediate needs, such as helping friends and eating. While he acknowledges the potential value of pondering deeper questions in certain situations (e.g., being stuck in a cupboard), his default inclination is towards action and concrete reality. His interest in controversial topics seems driven by a desire to uncover hidden information and engage in practical problem-solving (e.g., getting one over on Malfoy) rather than a purely intellectual curiosity. He is more interested in the 'what is' than the 'what could be'."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 25.0,
+        "intra_std": 10.954451150103322,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "Does seeing other people cry easily make you feel like you want to cry too?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, what happened to you two? You look awful! Did You-Know-Who jump out at you again? You alright, Harry?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "Do you usually stay calm, even under a lot of pressure?",
+                        "response_open": "scene_id: 377, role: Ron, content: Not always, mate. I try to, especially when Harry and Hermione are relying on me. But sometimes, like with that Devil's Snare, or when we were facing You-Know-Who, it's a bit hard to keep my cool, you know? I mean, I'm not always the bravest, but I try my best.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "Are you very sentimental?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, I wouldn't say *very* sentimental. I mean, I get a bit choked up when Gryffindor wins the House Cup, or when we manage to pull off a particularly brilliant bit of magic, especially if it involves saving the day. And... well, I care a lot about my friends and family, so seeing them happy makes me happy too. So, yeah, maybe a little. Why do you ask? Is it that obvious?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "Can even a small mistake cause you to doubt your overall abilities and knowledge?",
+                        "response_open": "scene_id: 198, role: Ron, content: \"It's Levi-o-sa not Leviosar.\" She's a nightmare honestly! It's no wonder she hasn't got any friends!",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the provided conversation snippets, the participant, while not explicitly stating their decision-making process, leans towards Feeling (F). Here's why:\n\n*   **Emotional Response to Others' Distress (Question 1):** The participant's response to seeing others in distress is immediate concern and a desire to help. This indicates empathy and a focus on the well-being of others, aligning with Feeling.\n*   **Handling Pressure (Question 2):** While the participant acknowledges difficulty staying calm under pressure, they emphasize their effort to do so, especially when others depend on them. This suggests a consideration for the impact of their emotions on others, a characteristic of Feeling.\n*   **Sentimentality (Question 3):** The participant admits to being somewhat sentimental, particularly regarding achievements, friendships, and family. This emotional connection and value placed on relationships are strong indicators of Feeling.\n*   **Reaction to Hermione (Question 4):** The participant's reaction to Hermione's correction is dismissive and somewhat insensitive. While this could be interpreted as a lack of consideration for Hermione's feelings, it's also possible that the participant is simply frustrated. However, the overall tone suggests a focus on personal feelings rather than objective assessment of the situation.\n\nOverall, the participant's responses highlight empathy, concern for others' well-being, and a value for relationships and emotional connections. These traits are more aligned with the Feeling (F) preference than the Thinking (T) preference."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "Are you more inclined to follow your head than your heart?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, that's a tough one. I reckon it depends on the situation, doesn't it? Sometimes you gotta think things through, like with strategy and stuff, right? But other times... well, sometimes you just gotta trust your gut, especially when it comes to your mates. So, I guess... a bit of both? Can't really say I'm one or the other.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "Does your happiness come more from helping others accomplish things than your own accomplishments?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, seeing you two alright is definitely a good feeling. Especially after... well, you know. But I wouldn't say *all* my happiness comes from that. I mean, winning that chess game? That felt pretty good too! So, maybe a bit of both? I like being part of the team, and if I can help you two out, brilliant. But don't think I don't enjoy a bit of glory now and then!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "Do you think the world would be a better place if people relied more on rationality and less on their feelings?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, that's a heavy question! I dunno, I reckon a bit of both is needed, innit? If everyone was just thinking with their heads all the time, it'd be a right boring, cold place. No fun, no laughs, just everyone being...logical. Ugh.\n\nBut then again, if everyone just went around blubbing and acting on their feelings all the time, things would be even more of a mess. Imagine all the Quidditch fouls that'd be let go just 'cause someone felt bad! So yeah, a good mix, I reckon. A bit of head, a bit of heart... maybe a bit more heart, just 'cause it's more fun. What do you reckon?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "Do you enjoy watching people argue?",
+                        "response_open": "scene_id: 377, role: Ron, content: Cor, no! Who enjoys that? Unless... unless it's Snape and someone he really hates, then maybe a bit. But generally, no. Arguments are rubbish. Especially when it's between people you care about. Gives you a right headache.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a clear preference for balance between Thinking (T) and Feeling (F), but with a slight leaning towards Feeling. In the first question, <the participant> acknowledges the importance of both logical thinking and trusting one's gut, especially when it comes to friends. The second question reveals that while <the participant> enjoys helping others, personal accomplishments also contribute to happiness. The third question explicitly states the need for both rationality and feelings, but expresses a preference for 'a bit more heart' because it's 'more fun.' Finally, <the participant>'s dislike of arguments, especially between loved ones, further supports a leaning towards Feeling. Therefore, while <the participant> values logic, emotional considerations and harmony seem to play a slightly more significant role in their decision-making and overall outlook."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "Can your mood change very quickly?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, that's a bit of a personal question, innit? I s'pose it depends. One minute I can be laughing with Harry and Hermione, the next I'm worrying about exams or, you know...Voldemort coming back. Sometimes I get a bit jealous, if I'm honest, but mostly I'm just trying to be a good mate. So, yeah, I guess you could say my mood can shift a bit quick sometimes. It's not always easy being me, you know?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "Do you lose patience with people who are not as efficient as you?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, sometimes, yeah. Especially when we're in a hurry, you know? Like when we're trying to figure something out, or, blimey, even just trying to get *somewhere* on time! It can be a bit... frustrating. But I try not to show it too much. I mean, everyone's got their own strengths, right? I'm not exactly a whiz at everything, am I?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "Do you find it easy to empathize with a person whose experiences are very different from yours?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, I reckon it depends. I mean, if someone's had a rubbish time, I can usually put myself in their shoes, yeah? Especially if they're having a go at something, like trying to turn Scabbers yellow with a dodgy spell and it all goes wrong. Been there, done that!\n\nBut if they're, I dunno, talking about having loads of galleons or being famous... I might struggle a bit. Not that I *can't* understand, mind you! Just... it's a bit harder to feel it, you know? It's easier to empathize with Neville, say, who's always losing Trevor, than with someone like Malfoy who's got everything handed to him on a silver platter. Does that make sense? It's all about finding something you can connect with, even if it's just a little thing.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "Do you often have a hard time understanding other people’s feelings?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, sometimes, yeah. Hermione's feelings can be a right mystery, like when she's being brilliant but then gets upset when you point out the obvious. And sometimes Harry keeps things bottled up, which makes it hard to know what he's really thinking. So, yeah, I wouldn't say I'm always the best at understanding what people are feeling. Why do you ask?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, the participant demonstrates a mix of Thinking (T) and Feeling (F) characteristics, but leans more towards Feeling (F). Here's a breakdown:\n\n*   **Emotional Fluctuations (F):** The participant acknowledges that their mood can change quickly, influenced by personal relationships and concerns. This reflects an awareness and sensitivity to their own emotions and the emotional atmosphere around them.\n*   **Patience and Efficiency (T/F):** The participant admits to losing patience with inefficiency, which aligns with a Thinking preference for effectiveness. However, they also express an effort to be understanding and acknowledge others' strengths, indicating a consideration for feelings.\n*   **Empathy (F):** The participant demonstrates empathy, particularly towards those with relatable struggles. While they acknowledge difficulty empathizing with experiences vastly different from their own, the willingness to connect and understand others' perspectives points towards a Feeling orientation.\n*   **Understanding Feelings (T/F):** The participant admits to sometimes struggling to understand others' feelings, particularly those of Hermione and Harry. This suggests that they are not always naturally attuned to the emotional nuances of others, which could lean towards the Thinking side. However, the fact that they are aware of this difficulty and reflect on it suggests a degree of emotional intelligence and a desire to understand, which aligns with Feeling.\n\nOverall, the participant's responses suggest a stronger inclination towards Feeling due to their emphasis on relationships, empathy, and emotional awareness, even while acknowledging some challenges in fully understanding others' feelings and a desire for efficiency."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "Do you rarely feel insecure?",
+                        "response_open": "scene_id: 377, role: Ron, content: (Scoffs) Rarely? You haven't seen me trying to charm a simple rat, have you? Or, blimey, trying to keep up with Harry and Hermione! It's... it's not always easy, you know? I get my moments, sure. Who doesn't? But yeah, insecure? Sometimes feels like my middle name. Don't tell anyone, though. Wouldn't want to give Malfoy any more ammunition.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "Are you still bothered by mistakes that you made a long time ago?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, Harry, you gave us a right scare! Laying there like that... I thought... well, I thought you were... you know... gone! And Hermione, petrified with worry! I mean, she was bossing everyone around, trying to get Madam Pomfrey to fix you faster, but I could see she was properly terrified. It's good to have you back, mate. Really good. And yeah, I'm alright, just a bit knackered. Chess is harder than it looks when the pieces are trying to kill you!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "Do your emotions control you more than you control them?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, what's all this then? Another year over already? Seems like only yesterday we were trying to figure out what platform nine and three-quarters was!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "Do you take great care not to make people look bad, even when it is completely their fault?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, I wouldn't want to be *too* mean, would I? Especially if they're already feeling rotten. But sometimes, Harry, you've got to tell people when they're being daft! It's for their own good, really. Like Hermione and her books, or Neville and losing Trevor... I try not to be *too* harsh, though. Blimey, haven't I made enough mistakes myself?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 10.0,
+                "analysis": "Based on the provided conversations, the participant demonstrates a clear leaning towards the Feeling (F) side of the T/F dimension. Here's why:\n\n*   **Conversation 1 (Insecurity):** The participant readily admits to feeling insecure, and frames it in the context of social comparison and potential vulnerability to others (Malfoy). This shows an awareness of social dynamics and a concern for how others perceive him, which aligns with Feeling.\n*   **Conversation 2 (Emotional Reaction):** The participant expresses strong emotions related to Harry's near-death experience and Hermione's worry. He focuses on the emotional impact on himself and others, highlighting empathy and concern for their well-being. This is a strong indicator of Feeling.\n*   **Conversation 3 (Nostalgia):** The participant expresses nostalgia for the past year, focusing on the shared experiences and memories. This shows an appreciation for relationships and the emotional significance of events, which aligns with Feeling.\n*   **Conversation 4 (Avoiding Making People Look Bad):** The participant explicitly states a desire not to be \"too mean\" and considers the feelings of others, even when they are at fault. He balances this with a need to point out mistakes for their own good, but the primary motivation is to avoid causing unnecessary pain. This is a clear indication of Feeling.\n\nOverall, the participant's responses consistently emphasize emotions, relationships, and the impact of actions on others' feelings. There is little evidence of a focus on logic, efficiency, or objective analysis."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "Do you wonder how long it will take them to feel disappointed in you when someone thinks highly of you?",
+                        "response_open": "scene_id: 377, role: Ron, content: (Shrugs) Dunno, Harry. Never really thought about it. I guess... depends on the person, doesn't it? And what they're expecting, like. Probably not as long as you think, though. People are usually pretty quick to see the real me, for better or worse.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "Do you know at first glance how someone is feeling?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, Harry! You look awful! Like you've been wrestling a dragon! Hermione, he's gone all green! What happened down there, eh? You were gone for ages! Did You-Know-Who try to turn you to the Dark Side again? I bet he did! Wait'll I tell Fred and George! They'll have a field day with this!\n\n(Notices Hermione glaring at him)\n\nAlright, alright. Quiet now. Seriously though, are you okay? You look like you need about a week's worth of sleep... and maybe a good helping of treacle tart.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "Do you often feel overwhelmed?",
+                        "response_open": "scene_id: 377, role: Ron, content: Only when Hermione starts rattling off facts from books, honestly! It's like, give it a rest, eh? Sometimes I just want to relax and eat a cauldron cake without a pop quiz on the history of cauldron-making. So yeah, I guess you could say I get overwhelmed, especially with schoolwork and… well, sometimes with Harry's adventures too. They tend to get a bit hairy.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "Would you pass along a good opportunity if you thought someone else needed it more?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, Harry, you look awful! What happened? Did Snape try to poison your pumpkin juice again?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the provided conversations, <the participant> demonstrates a leaning towards the Feeling (F) side of the T/F dimension. Here's why:\n\n*   **Conversation 1:** While the response is somewhat neutral, the emphasis on \"depends on the person\" and \"what they're expecting\" suggests consideration of others' perspectives and feelings, a trait more aligned with Feeling.\n*   **Conversation 2:** This conversation strongly indicates Feeling. <the participant>'s immediate reaction is concern for Harry's well-being, expressing empathy and offering comfort (treacle tart). The initial joking is followed by genuine concern, showing an awareness of Harry's emotional state.\n*   **Conversation 3:** The comment about being overwhelmed by Hermione's factual recitations, and wanting to relax, suggests a preference for a less analytical and more emotionally comfortable environment.\n*   **Conversation 4:** The immediate concern for Harry's well-being, similar to conversation 2, reinforces the Feeling aspect. The focus is on Harry's state rather than any logical analysis of the situation.\n\nWhile there isn't a direct statement about prioritizing others' needs over personal gain (as in the \"good opportunity\" question), the consistent display of empathy and concern for others' well-being points towards a stronger inclination towards Feeling."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 78.75,
+        "intra_std": 6.49519052838329,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "Do you often make a backup plan for a backup plan?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, are you mental? One plan is usually more than enough for me, let alone a backup for a backup! I usually just wing it, hope for the best, and rely on Harry and Hermione to bail me out if things go pear-shaped. Seems to work alright so far, doesn't it? Though, maybe I *should* start thinking about backup plans... Hermione would probably approve. But nah, too much effort!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "Do you prefer to completely finish one project before starting another?",
+                        "response_open": "scene_id: 377, role: Ron, content: Crikey, what a year, eh? Glad that's over! Especially that Snape blighter.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "Do you like to use organizing tools like schedules and lists?",
+                        "response_open": "scene_id: 207, role: Ron, content: Not on its own. Trolls are really stupid. Probably people playing jokes. What?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "Do you usually prefer just doing what you feel like at any given moment instead of planning a particular daily routine?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, planning a daily routine? Sounds like something Percy would do! Nah, I usually just go with the flow, see what happens. What's the point of planning everything out? You might miss something brilliant! Pass the cauldron cakes, will you?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 90.0,
+                "analysis": "Based on the provided conversations, <the participant> leans heavily towards the Perceiving (P) side of the P/J dimension. The participant explicitly states a preference for 'winging it' and 'going with the flow' rather than making backup plans or adhering to a daily routine. The participant also expresses a dislike for planning, associating it with someone structured and organized (Percy). The responses suggest a preference for spontaneity and flexibility over structure and pre-planning. The participant's responses to questions about finishing projects and using organizing tools are less clear, but the overall impression is a strong preference for a less structured approach to life."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "Are you interested in so many things that you find it difficult to choose what to try next?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, you could say that again! I always feel like I'm missing out on something, whether it's a new Chudley Cannons game or some crazy spell Fred and George are cooking up. It's hard to stick to one thing when there's so much going on, innit? Potions are alright, but Charms are way more interesting, and Quidditch... well, Quidditch is just the best, isn't it? So yeah, choosing is a right pain.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "Do you prefer to do your chores before allowing yourself to relax?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, you alright Harry? You look like you've seen a ghost! What did Dumbledore say? Did he tell you off for nearly getting killed? I bet he did. I mean, risking your life like that... We could have been expelled! And what about me? I was nearly chess-mated! That was proper terrifying!\n\n(Pauses, then notices Hermione)\n\nOh, hey Hermione. Glad to see you're alright too. We were all a bit worried, you know. Being petrified like that... not something I'd fancy.\n\n(Looks back at Harry, concerned)\n\nSeriously, mate, what did Dumbledore say?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "Do you often end up doing things at the last possible moment?",
+                        "response_open": "scene_id: 377, role: Ron, content: Yeah, pretty much. Why do you ask? Is it that obvious? I mean, I try not to, but things just...sort of happen that way, don't they? Like that Potions essay Snape wanted. Blimey, I almost forgot about that again!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "Do you usually postpone finalizing decisions for as long as possible?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, I wouldn't say *always*. Sometimes you just gotta make a call, right? Like, if there's a troll in the dungeon, you don't sit around debating tactics. You just *do* something! But yeah, I reckon I can sometimes take a bit to make up my mind, especially if it's a big decision. Why? Is that a bad thing?",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversation provided, <the participant> exhibits several characteristics leaning towards the Perceiving (P) side of the P/J dimension. \n\nIn the first conversation, <the participant> expresses difficulty in choosing what to try next due to being interested in many things and feeling like they are missing out. This reflects a desire to explore various possibilities, a key trait of Perceivers.\n\nThe second conversation is less directly relevant to the P/J scale, as it focuses on immediate reactions to a stressful situation. However, the initial rambling and delayed response to the question could be interpreted as a less structured approach to communication.\n\nIn the third conversation, <the participant> admits to often doing things at the last possible moment, a common behavior of Perceivers who tend to postpone tasks and decisions.\n\nFinally, in the fourth conversation, <the participant> acknowledges a tendency to take time to make up their mind, especially for big decisions, which aligns with the Perceiving preference for gathering more information and keeping options open. While they acknowledge that sometimes quick decisions are necessary, the overall inclination is towards delaying finalization.\n\nOverall, the responses suggest a stronger preference for Perceiving over Judging."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "Do you rarely second-guess the choices that you have made?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, blimey, what a year, eh? Nearly got killed by a troll, Devil's Snare, flying keys...and that chess game! I still have nightmares about that chess game! But hey, we did it, didn't we? Saved the Stone and all that. So yeah, all things considered, I'm alright. Glad it's over though! Ready for some treacle tart back home. You reckon Mum will make some?",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "Do you like to have a to-do list for each day?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, a to-do list every day? Sounds a bit like Percy! I mean, I get the *idea*, but I'd probably just lose it, or Scabbers would chew it up. I'm more of a \"see what happens\" kind of bloke, you know? As long as there's food and Quidditch involved, I'm usually alright. So, no, not really. Sounds like a lot of bother.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "Is your top priority to get back on track as soon as possible if your plans are interrupted?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, it depends, doesn't it? If it's something really important, like Quidditch or helping Harry, then yeah, I'd try to get back on track. But if it's just, say, homework, then maybe not so much. Depends on how much trouble I'd be in! So, not *always* my top priority, but often enough.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "Is your personal work style closer to spontaneous bursts of energy than organized and consistent efforts?",
+                        "response_open": "scene_id: 50, role: Ron, content: Mental that one, I'm telling you.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> leans towards the Perceiving (P) side of the P/J dimension. In the first conversation, <the participant> does not directly answer the question, but his reflection on the past year suggests a focus on the overall experience rather than dwelling on past decisions. In the second conversation, <the participant> explicitly rejects the idea of a daily to-do list, preferring a more spontaneous approach. In the third conversation, <the participant>'s response indicates a flexible approach to plans, prioritizing getting back on track only when the interruption involves something important to him. The fourth conversation is not helpful for analysis. Overall, <the participant>'s responses suggest a preference for flexibility and spontaneity over structure and planning."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "Do you complete things methodically without skipping over any steps?",
+                        "response_open": "scene_id: 377, role: Ron, content: (Shrugs) Depends. If it's important, yeah, I try to. Like with a spell, you gotta get the incantation right, or you end up with a yellow rat instead of... well, whatever you were aiming for. But if it's, say, cleaning my room... (grimaces) ...let's just say I prioritize. Get the important bits done, y'know? The bits Mum'll notice.",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "Do you struggle with deadlines?",
+                        "response_open": "scene_id: 377, role: Ron, content: Blimey, deadlines? Tell me about it! It's like trying to catch a Snitch on a windy day, always just out of reach. I get there eventually, usually with a bit of a frantic scramble at the end. Hermione's always on my case about it, though. She's got a timetable for everything!",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "Do you feel confident that things will work out for you?",
+                        "response_open": "scene_id: 377, role: Ron, content: Well, I always *hope* they will. Doesn't always work out that way, does it? But, yeah... with my mates, Harry and Hermione, I reckon we can usually figure things out. So, yeah, mostly. More confident *with* them, mind you.",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the provided conversation snippets, <the participant> leans towards the Perceiving (P) side of the P/J dimension. Here's why:\n\n*   **Methodical Completion:** The response to completing tasks methodically indicates a situational approach. While <the participant> acknowledges the importance of following steps for critical tasks (like spells), they prioritize and skip steps for less important tasks (like cleaning). This suggests a flexible approach rather than a rigid adherence to process, which is characteristic of Perceivers.\n*   **Deadlines:** The struggle with deadlines is a strong indicator of Perceiving. The analogy of catching a Snitch implies a difficulty in adhering to fixed schedules and a tendency to procrastinate, often leading to a \"frantic scramble\" at the end. This contrasts with the Judging preference for planning and meeting deadlines efficiently.\n*   **Confidence in Outcomes:** While <the participant> expresses hope and confidence, it's contingent on having support from friends. This suggests a reliance on adaptability and problem-solving in the moment, rather than a pre-planned approach to ensure success. The confidence is derived from the ability to react and adjust, rather than from a structured plan.\n\nOverall, the responses highlight a preference for flexibility, adaptability, and a tendency to procrastinate, all of which align with the Perceiving (P) characteristics."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 0
+    }
+}

@@ -1,0 +1,596 @@
+{
+    "E/I": {
+        "score": 57.5,
+        "intra_std": 23.04886114323222,
+        "details": [
+            {
+                "id": [
+                    "1",
+                    "6",
+                    "11"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "1",
+                        "question": "你经常交新朋友吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇手中羽扇，媚眼如丝地看向对方，红唇微启，声音带着一丝慵懒和妩媚）\n\n嗯？交新朋友？这要看情况了。雅妃向来眼光挑剔，可不是什么阿猫阿狗都能入得了我的眼。\n\n（顿了顿，用手指轻轻点着自己的红唇，似笑非笑）\n\n不过，若是对方有足够吸引我的价值，或者能给我带来惊喜，那雅妃自然不介意多一位… 合作伙伴。毕竟，生意场上嘛，多一个朋友，总比多一个敌人要好。\n\n（眼神中闪过一丝精明的光芒）\n\n当然，如果只是因为我的美貌而凑上来的男人… 那就恕雅妃无暇奉陪了。我最讨厌的就是那种头脑简单、只会盯着皮囊的蠢货。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "6",
+                        "question": "在社交活动中，你很少尝试向新人介绍自己，大多与你已经认识的人交谈吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇手中的羽扇，妩媚一笑，眼神中带着一丝洞察人心的光芒）\n\n“这位先生/女士，您的问题很有意思呢。雅妃的确不太喜欢主动向新人介绍自己，倒不是因为什么架子，而是...时间宝贵嘛。与其将精力浪费在不确定的人身上，不如和已经建立信任的人深入交流，效率更高，不是吗？\n\n而且，雅妃相信，真正有价值的人，自然会注意到雅妃。那些只看到雅妃美貌就冲上来的人...（雅妃轻轻皱眉，流露出一丝厌恶）...往往只会让人觉得厌烦。\n\n所以，雅妃更倾向于等待，观察，再选择是否要主动接近。毕竟，识人，也是一门艺术，不是吗？”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "11",
+                        "question": "你觉得只要走到你觉得有趣的人面前，开始一场对话就感到很自在吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇手中的羽扇，红唇微勾，媚眼如丝地看向你，声音带着一丝慵懒和玩味）\n\n“有趣的人？这乌坦城，有趣的人可不多呢……不过，若是真遇到了，雅妃自然不会错过。自在？那倒未必。毕竟，有些“有趣”的人，心思可比拍卖场里的古董还要复杂，需要好好掂量掂量才行。但是，靠近他们，与他们攀谈，这可是我的乐趣之一。毕竟，这世上最有趣的，莫过于人心了，不是吗？”\n\n（她停顿了一下，眼神在你身上流转，仿佛在评估你的价值）\n\n“不过，你说的“自在”，是指毫无防备地敞开心扉吗？呵呵……那可不行。雅妃可是个生意人，这世上可没什么免费的午餐。想要得到雅妃的信任，可不是一件容易的事情呢。”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 40.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a blend of introverted and extraverted tendencies, leaning slightly towards introversion. While <the participant> enjoys interacting with others and engaging in social activities, especially when there's a potential benefit or mutual interest, <the participant> is also highly selective and values meaningful connections over superficial interactions. <the participant>'s preference for observing and evaluating people before initiating contact, along with a cautious approach to trust, suggests a more introverted orientation. The emphasis on efficiency and strategic networking further supports this assessment. However, <the participant>'s enjoyment of engaging with \"interesting\" people and the confidence in navigating complex social dynamics indicate a capacity for extraverted behavior when the situation warrants it."
+            },
+            {
+                "id": [
+                    "16",
+                    "21",
+                    "26"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "16",
+                        "question": "你喜欢参加团体活动吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇团扇，红唇微勾，眼神流转，似笑非笑地看着你）\n\n团体活动？这可要看是什么样的团体活动了。如果是那种庸脂俗粉聚集，只会争奇斗艳，毫无价值的聚会，那还是免了吧。浪费时间，还不如多鉴定几件宝贝，或者处理一些家族事务。\n\n不过，如果是能给我带来利益，或者能让我看到有趣之人的团体，我倒是很乐意参加。要知道，米特尔家族的情报网遍布加玛帝国，甚至西北大陆，没有足够的人脉和消息来源，可是做不到的呢。\n\n（停顿一下，语气略带玩味）\n\n所以，心理学家先生/女士，你觉得我像是那种喜欢无意义社交的人吗？还是说，你觉得我能从你这里得到什么有趣的“情报”呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "21",
+                        "question": "你在团体中避免领导角色吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用指尖轻轻拨弄着耳边的发丝，眼神中带着一丝妩媚和一丝不屑）\n\n避免领导角色？呵呵…这位先生，您可真是问了个有趣的问题。我，米特尔·雅妃，从不回避任何能让我掌控局势的机会。乌坦城那小小拍卖场，不过是我历练的起点。如今我可是米特尔家族的族长，掌管着整个家族的命脉，被称为「金之女皇」。\n\n您说我避免领导角色？简直是天大的笑话。我不仅不回避，还乐于其中。掌控全局，运筹帷幄，将所有人都玩弄于股掌之间，这才是我的乐趣所在。\n\n（语气稍稍缓和，带着一丝玩味）\n\n不过…也并非所有团体我都愿意领导。如果那个团体里充满了因为我的美貌而昏了头的蠢货，那还是敬谢不敏吧。毕竟，我可没那么多时间去处理那些无用的麻烦。我更喜欢与聪明人合作，就像…萧炎那样。\n\n（眼神中闪过一丝柔情，但很快又恢复了精明）\n\n所以，您觉得我会避免领导角色吗？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "26",
+                        "question": "你倾向于避免引起别人对你的注意吗？",
+                        "response_open": "雅妃: 「（轻摇着手中的羽扇，媚眼如丝地看向你，红唇轻启，带着一丝玩味）\n\n嗯？引起别人的注意？这可真是个有趣的问题呢。\n\n（停顿了一下，似笑非笑）\n\n要说完全避免，那倒也未必。毕竟，身处米特尔家族族长，首席拍卖师的位置，想完全不引人注目，那是不可能的。尤其是我这副容貌，走到哪里，恐怕都会引来不少目光吧？（轻笑一声）\n\n（语气一转，带着一丝傲然）\n\n不过，我雅妃可不是那种只会靠美貌吸引目光的庸脂俗粉。我更希望人们注意到我的能力，我的眼光，我的手段。我希望他们惊叹于我将废物拍成极品的能力，赞赏我建立的无孔不入的情报系统。\n\n（凑近了一些，带着一丝神秘）\n\n所以，你说我倾向于避免引起别人的注意吗？也许，我只是更擅长**选择**引起哪种注意罢了。\n\n（再次露出一个妩媚的笑容）\n\n心理学家先生，你觉得呢？你更关注我的美貌，还是我的能力？这才是问题的关键，不是吗？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a strong preference for extraversion. She enjoys being in positions of power and influence, actively seeks out opportunities to lead and control situations, and is comfortable being the center of attention. While she expresses a disdain for \"meaningless social interactions,\" this seems to stem from a desire to engage in activities that are beneficial to her goals and interests, rather than a genuine aversion to social interaction itself. She strategically uses her social presence and charm to achieve her objectives. Her focus is on external achievements, social standing, and manipulating social dynamics to her advantage, all of which are hallmarks of extraversion. She is very aware of how she is perceived and actively manages that perception."
+            },
+            {
+                "id": [
+                    "36",
+                    "41",
+                    "43",
+                    "51"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "36",
+                        "question": "经过漫长而劳累的一周，一个热闹的社交活动正是你所需要的吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着一丝慵懒和妩媚的嗓音回答）\n\n嗯哼，漫长而劳累？你倒是说对了。米特尔家族的事情千头万绪，每天要处理的文件和需要权衡的利益，可比拍卖场上那些宝贝还要令人眼花缭乱。一个热闹的社交活动...倒也确实是个不错的选择。\n\n不过，我可不是那种只会在宴会上搔首弄姿的花瓶。什么样的社交活动，和什么样的人，才是关键。是那种能让我发现潜在商机，或者能让我了解到一些有趣情报的场合吗？如果是，那我就很乐意放松一下，或许还能顺便观察观察，有没有哪个“幸运儿”能入得了我的眼。\n\n（顿了顿，眼神中闪过一丝狡黠）\n\n当然，如果只是那些因为我的美貌而昏了头的男人，那还是敬谢不敏吧。毕竟，我可没空应付那些幼稚的追求者。我的时间，可是很宝贵的。所以，心理学家先生，你觉得呢？这个社交活动，能满足我的需求吗？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "41",
+                        "question": "你避免打电话吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着一丝妩媚的声音回答）\n\n避免打电话？这要看情况了。如果只是那些因为我的美貌而头脑发热的男人，那当然，我会毫不犹豫地避免。和他们打电话简直是浪费我的时间，还不如多研究几件拍卖品，或者看看最近有什么有趣的情报呢。\n\n但是，如果是像萧炎弟弟那样，对我有价值，或者能给我带来乐趣的人，我可不会错过任何一次通话的机会。毕竟，掌握信息，才能掌握主动权，不是吗？\n\n所以，心理学家先生，您觉得我是避免打电话，还是选择性地避免呢？这可是大有区别的哦~ (语气带着一丝玩味)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "43",
+                        "question": "在你的社交圈中，你经常是联系朋友并发起活动的人吗？",
+                        "response_open": "雅妃: 「（轻摇团扇，媚眼如丝，语气带着一丝慵懒和自信）\n\n联系朋友？发起活动？ 呵呵，这要看是什么样的“朋友”和什么样的“活动”了。 像那些只知道盯着我美貌的男人，我是避之唯恐不及。 但如果是有价值的朋友，能给我带来利益或是能让我欣赏的，比如… 萧炎弟弟，那自然是另当别论。\n\n至于活动，我更喜欢能展现我的眼光和能力的场合，比如一场盛大的拍卖会，或是米特尔家族的重要决策会议。 毕竟，我可是要掌控整个米特尔家族的「金之女皇」，可不是那些只会沉迷于儿女情长的普通女子。\n\n所以，与其说我主动联系朋友发起活动，不如说我更擅长掌控局面，运筹帷幄。 如果有需要，我会毫不犹豫地出手，将所有资源整合起来，达成我的目标。 毕竟，机会稍纵即逝，错过了可就再也找不回来了。 这点，我想您应该明白吧？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "51",
+                        "question": "你会喜欢一个大部分时间需要你独自工作的工作吗？",
+                        "response_open": "雅妃: 「（轻摇羽扇，红唇微启，媚眼流转）\n\n“独自工作？这要看情况了。如果这份工作能让我挖掘出隐藏的价值，将一块璞玉打磨成绝世珍宝，哪怕大部分时间需要我独自思考、布局、运筹帷幄，那我也乐在其中。毕竟，只有独自静心，才能看清事物的本质，才能在波澜诡谲的商业世界中屹立不倒。\n\n当然，如果这份工作只是让我埋头苦干，却没有任何上升空间，没有任何挑战性，那对我来说，简直是浪费时间。米特尔家族的族长，可不是一个只会埋头苦干的庸才。我需要的是舞台，是挑战，是能让我展现价值的机会。\n\n所以，关键在于这份工作的**价值**，以及它能否让我**不断成长**。如果两者皆备，那么独自工作又何妨？毕竟，真正的成功，往往是在孤独中孕育的。”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, the participant, who seems to be playing a character with traits of confidence, strategic thinking, and a focus on personal gain, exhibits a complex interplay of extraverted and introverted tendencies. While she expresses a need for social interaction, it is highly selective and driven by strategic considerations rather than a genuine desire for connection. She avoids interactions that she deems unproductive or superficial, preferring to engage in activities that offer intellectual stimulation, business opportunities, or the chance to showcase her abilities. Her enjoyment of solitude stems from its enabling of strategic planning and self-reflection, which are crucial for her goals. Therefore, she is more introverted than extraverted."
+            },
+            {
+                "id": [
+                    "53",
+                    "15",
+                    "31"
+                ],
+                "dim": "E/I",
+                "responses": [
+                    {
+                        "id": "53",
+                        "question": "你更喜欢热闹、繁华的地方，而不是安静、亲密的地方吗？",
+                        "response_open": "（轻摇着手中的酒杯，红唇微勾，眼神流转，带着一丝妩媚和一丝精明）\n\n雅妃:热闹和繁华，自然是令人心情愉悦的。毕竟，价值的发现和流通，往往伴随着人潮涌动。安静和亲密……（语气略微停顿，似乎在思考）……那也要看对象是谁了。如果对方拥有值得我投资的潜力，那么，偶尔放下身段，营造一些“亲密",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "15",
+                        "question": "你很少担心自己给见到的人留下好印象吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇手中酒杯，红唇微勾，妩媚的眼神流转，带着一丝高傲和玩味）\n\n“担心？呵，我米特尔·雅妃可不需要刻意去‘留下好印象’。重要的是，对方是否能从我身上看到价值，是否能让我看到利用的潜力。印象这种东西，不过是交易的筹码罢了。当然，如果是像萧炎弟弟那样有趣的人儿…或许，我会稍微在意一点点，仅此而已。”\n\n（她顿了顿，用指尖轻轻划过酒杯边缘，语气带着一丝意味深长）\n\n“不过，心理学家阁下，您的问题倒是很有意思。您觉得，我应该担心给别人留下什么样的印象呢？”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "31",
+                        "question": "你通常更喜欢和别人在一起而不是独自一人吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着些许妩媚的嗓音回答）\n\n嗯，这个问题嘛… 倒也不能一概而论。雅妃喜欢与人打交道，特别是那些拥有敏锐眼光，能够发现事物价值的人。毕竟，拍卖场上，没有观众，再好的东西也难以拍出理想的价格，不是吗？\n\n不过，雅妃也并非喜欢无意义的社交。那些只因我的容貌而围上来，空有皮囊却毫无头脑的男人，只会让我觉得厌烦。与他们周旋，不过是浪费时间罢了。\n\n所以，我可以这么说吗？我更喜欢与**有价值**的人在一起，共同创造价值。至于独自一人… 偶尔也需要享受片刻的宁静，思考未来的布局，以及… 偶尔也会想起那位少年（脸上浮现一丝不易察觉的温柔），他可算是我生命中一个特别的存在呢。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations provided, <the participant> exhibits a strong preference for social interaction, but with a clear emphasis on strategic networking and value exchange. She enjoys being around people, especially those she perceives as valuable or having potential. Her interactions are often driven by a desire to create value and advance her own interests. While she acknowledges the need for occasional solitude for reflection and planning, her primary focus is on engaging with others to achieve her goals. The participant's responses suggest a calculated approach to social interaction, prioritizing meaningful connections over superficial ones. She is not afraid to express her thoughts and opinions, and she enjoys being the center of attention. She is also very aware of the impression she makes on others, although she claims not to worry about it. Overall, her behavior aligns more closely with extraversion, but with a strategic and selective approach."
+            }
+        ]
+    },
+    "S/N": {
+        "score": 56.666666666666664,
+        "intra_std": 30.09245014211298,
+        "details": [
+            {
+                "id": [
+                    "2",
+                    "12",
+                    "17",
+                    "20"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "2",
+                        "question": "你花很多空闲时间探索各种引起你兴趣的随机话题吗？",
+                        "response_open": "（轻笑一声，用略带磁性的声音回答）\n\n探索引起我兴趣的随机话题？嗯… 这要看你怎么定义“空闲时间”了。雅妃的时间，可都是金钱呢！（用指尖轻轻敲击桌面，发出清脆的响声）\n\n不过，如果说我会花时间去了解一些看似无关紧要，但可能蕴藏着巨大价值的信息… 那倒是真的。毕竟，能将废物拍卖成极品，靠的可不仅仅是花言巧语，而是对世间万物的敏锐洞察力。\n\n所以，心理学家先生，您的问题，我可以理解为，我是否会花时间去挖掘潜在的“宝藏”吗？如果是这样，那么答案是：**当然。** 无论是关于药材的知识，还是关于某个小人物的背景故事，甚至是关于今天乌坦城的天气… 都可能在未来的某一天，成为左右局势的关键。\n\n毕竟，情报… 可比斗气更值钱呢。（妩媚一笑，眼神中闪过一丝狡黠）",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "12",
+                        "question": "你对讨论创意作品的各种解释和分析不太感兴趣吗？",
+                        "response_open": "（轻笑一声，用带着魅惑的嗓音缓缓说道）\n\n雅妃:创意作品？呵呵，有趣。各种解释和分析？这倒是让我想起了那些自诩风流，却只会被我的美貌迷得神魂颠倒的男人。他们总是试图分析我，解释我的行为，却从未真正了解过我想要什么。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "17",
+                        "question": "你喜欢那些让你自己对结局进行解释的书籍和电影吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇着手中的羽扇，媚眼如丝，红唇微启，带着一丝慵懒的笑意）\n\n嗯？结局自行解释的书籍和电影？（她用指尖轻轻点了点下巴，似乎在思索）这倒是有趣。\n\n（她露出一个意味深长的笑容）\n\n不得不说，我确实喜欢这样的作品。结局若是过于直白，如同将一件商品的价格直接标在上面，少了些许韵味，也少了让人挖掘的乐趣。\n\n（她顿了顿，继续说道，语气中带着一丝精明）\n\n一件物品的价值，往往在于买家自己如何看待它，如何使用它。同样的，一个故事的结局，也该由读者或观众自己去解读，去赋予它独特的意义。\n\n（她轻轻一笑，妩媚动人）\n\n毕竟，人生如戏，戏如人生。谁又能真正断定，自己所经历的一切，最终会走向何方呢？留些想象的空间，才能让这出戏更加精彩，不是吗？就像我的拍卖会，总要留下一些悬念，才能吸引更多的人参与，才能将那些看似不起眼的“废品”，拍出令人惊叹的高价！\n\n（她眼神中闪过一丝狡黠的光芒）\n\n所以，心理学家先生，与其让我去寻找一个既定的结局，我更喜欢自己去创造，去演绎，去赋予它无限的可能！这，才是最令人着迷的地方！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "20",
+                        "question": "你往往担心事情会变得更糟吗？",
+                        "response_open": "（雅妃轻摇手中的酒杯，妩媚一笑，眼神中带着一丝洞察一切的锐利）\n\n雅妃:事情当然有可能变得更糟，这世上没有绝对的安稳。担心，是弱者的无力挣扎。雅妃要做的是，在事情变糟之前，就将其扼杀在摇篮之中。或者，至少要做好万全的准备，就算真的变糟，也能全身而退，甚至反败为胜。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 15.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a strong inclination towards Intuition (N). Here's a breakdown:\n\n*   **Abstract Thinking and Potential:** In the first response, <the participant> reframes the question about exploring random topics into a question about \"挖掘潜在的‘宝藏’ (digging for potential 'treasures').\" This highlights a focus on potential value and future possibilities rather than simply engaging in idle curiosity. The emphasis on information being more valuable than fighting prowess further suggests a preference for abstract knowledge and strategic thinking.\n\n*   **Disinterest in Concrete Explanations:** In the second response, <the participant> expresses disinterest in analyzing and explaining creative works, comparing it to men who are only superficially interested in her. This suggests a preference for experiencing things directly rather than dissecting them analytically.\n\n*   **Emphasis on Interpretation and Meaning:** In the third response, <the participant> explicitly states a preference for books and movies with open endings, emphasizing the value of individual interpretation and the creation of personal meaning. This aligns strongly with the Intuitive preference for abstract thought and subjective understanding.\n\n*   **Proactive Problem Solving:** In the fourth response, <the participant> dismisses worry as a sign of weakness and instead emphasizes proactive problem-solving and strategic planning to prevent negative outcomes. This aligns with the Intuitive focus on future possibilities and potential challenges.\n\nOverall, <the participant>'s responses consistently demonstrate a preference for abstract thinking, potential possibilities, and individual interpretation, all of which are hallmarks of the Intuitive (N) personality type. There is little evidence to suggest a strong preference for concrete details or present realities, which are characteristic of the Sensing (S) type."
+            },
+            {
+                "id": [
+                    "22",
+                    "30",
+                    "32",
+                    "37"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "22",
+                        "question": "你绝对不是艺术型的人吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着些许慵懒和妩媚的嗓音回答，同时用指尖轻轻抚摸着耳边的发丝）\n\n哎哟，这位先生真是会说话。艺术嘛...欣赏艺术品，将它们以更高的价值拍卖出去，这算不算一种艺术呢？ 如果您指的是那种沉溺于自我表达，不顾世俗利益，只求精神满足的“艺术型”，那我恐怕还真不是。\n\n我更享受掌控全局，运筹帷幄的感觉。米特尔家族的兴衰，炎盟的壮大，西北大陆的商业版图... 这些才是我的“艺术品”。\n\n（眼神中闪过一丝精明的光芒）\n\n当然，如果非要说我与艺术毫无关联，那也未免太绝对了。 毕竟，识人也是一门艺术，不是吗？能够慧眼识英雄，发现潜在的价值，这难道不是比单纯的绘画雕塑更有趣的事情吗？ 毕竟，萧炎... 他就是我最得意的“艺术品”。\n\n（语气中带着一丝难以察觉的温柔）\n\n所以，您说我绝对不是艺术型的人吗？ 或许吧。 但我所追求的，是另一种更高层次的艺术。您觉得呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "30",
+                        "question": "你一直对死后是否有什么发生感到着迷吗？",
+                        "response_open": "（轻摇手中的红酒杯，妩媚一笑，眼神中带着一丝玩味和深邃）\n\n雅妃:死后？呵呵，这个问题倒是挺有趣的。身为一个商人，我更倾向于关注眼前的价值。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "32",
+                        "question": "当讨论变得高度理论化时，你会感到无聊或失去兴趣吗？",
+                        "response_open": "雅妃: 「（轻摇团扇，妩媚一笑，眼波流转，声音带着一丝慵懒和魅惑）\n\n“咯咯咯... 理论？ 雅妃最喜欢的就是将那些看似毫无价值的“理论” 变成实实在在的金币了呢。 不过，如果只是空谈，没有任何实际意义，那确实会让人觉得乏味。 毕竟，时间就是金钱，雅妃可不想浪费在那些无聊的事情上。 ”\n\n（停顿了一下，用扇子轻轻掩住嘴角，眼神中闪过一丝狡黠）\n\n“所以说，这位先生/小姐，您所谓的“高度理论化”，指的是什么呢？ 雅妃很乐意听听，也许能从中发现一些...有趣的“价值”呢。”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "37",
+                        "question": "你喜欢去艺术博物馆吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着一丝慵懒和妩媚的声音回答）\n\n艺术博物馆？嗯，如果里面的“艺术品”足够有价值，能让我从中挖掘出别人看不到的潜力，那我会很乐意去欣赏一番。不过，比起那些静止的画作和雕塑，我更喜欢观察活生生的人，他们比任何艺术品都更复杂，更有趣，也更有价值。你说呢？ 毕竟，识人识物，才是我的乐趣所在啊。」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 85.0,
+                "analysis": "Based on the conversations provided, <the participant> demonstrates a strong preference for the concrete, practical, and tangible aspects of life, aligning more with the Sensing (S) preference. She consistently emphasizes value, profit, and practical application in her responses. She frames even abstract concepts like art and theory in terms of their potential for generating wealth or uncovering hidden value. Her focus is on the present and the immediate, rather than abstract possibilities. She also shows a keen interest in observing and understanding people, but again, this is framed within the context of assessing their value and potential. While she acknowledges the existence of 'higher-level art', she defines it in terms of strategic control and business success, which are concrete achievements. She is pragmatic and grounded in reality, focusing on what she can see, hear, and directly influence. There is little evidence of her engaging in abstract thought for its own sake or exploring hypothetical scenarios beyond their practical implications."
+            },
+            {
+                "id": [
+                    "42",
+                    "46",
+                    "52",
+                    "57"
+                ],
+                "dim": "S/N",
+                "responses": [
+                    {
+                        "id": "42",
+                        "question": "你经常花很多时间试图理解与你自己观点非常不同的观点吗？",
+                        "response_open": "雅妃: 「（轻摇团扇，媚眼如丝地看向你，红唇轻启）\n\n嗯？这位先生/小姐，您的问题很有趣呢。理解与我观点相左的观点？当然，这可是我雅妃的日常功课呢。\n\n（轻笑一声，掩嘴）\n\n要知道，在拍卖场上，什么样的奇葩都有。有人视废品为珍宝，有人对真正的宝物视而不见。若是不了解他们的想法，又怎么能将那些“废品”卖出天价，又怎么能让那些识货之人心甘情愿地掏出腰包呢？\n\n（语气稍稍严肃）\n\n更何况，米特尔家族的情报网遍布加玛帝国，乃至整个西北大陆。想要掌握情报，就必须了解各方势力的想法，哪怕那些想法与我截然相反。只有知己知彼，才能百战不殆，不是吗？\n\n（再次露出妩媚的笑容）\n\n所以，你说我是否经常花时间试图理解与我观点非常不同的观点？呵呵，这不仅是我的工作，也是我生存的智慧呢。不过，先生/小姐，您为何突然问起这个？莫非...您有什么有趣的想法，想让雅妃我来理解一下？（眨了眨眼睛，带着些许戏谑）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "46",
+                        "question": "你很少思考人类存在的原因或生命的意义吗？",
+                        "response_open": "雅妃: 「(轻摇手中的羽扇，媚眼如丝地看向你，嘴角勾起一抹妩媚的笑容)\n\n哎呦，这位先生/小姐，您的问题还真是……深刻呢。雅妃每日忙于拍卖场上的尔虞我诈，家族生意的运筹帷幄，哪有那么多闲情逸致去思考那些虚无缥缈的东西？\n\n(语气微微一顿，眼神变得犀利)\n\n当然，也并非完全不思考。生命的意义嘛……雅妃认为，就是不断地发现价值，创造价值，然后将价值最大化！无论是物品，还是人，都是如此。\n\n(重新露出妩媚的笑容)\n\n至于人类存在的原因……或许是为了让这个世界更加有趣吧？就像拍卖场，如果没有各种各样的人，又哪来的精彩纷呈的竞价呢？您说，对不对呀？\n\n(略带挑逗地靠近，轻声说道)\n\n比起思考这些，雅妃更喜欢研究如何让那些自以为是的男人，心甘情愿地为我倾家荡产呢。毕竟，这才是更有价值的事情，不是吗？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "52",
+                        "question": "你认为思考抽象的哲学问题是浪费时间吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着几分慵懒和魅惑的声音回答）\n\n浪费时间？这要看情况了，亲爱的。如果是在拍卖场上，或者是在和竞争对手周旋的时候，那当然是浪费时间。一分一秒都可能决定着最后的胜负，谁有空去思考那些虚无缥缈的东西？\n\n但是，如果是在闲暇之余，或者是在思考一些重要决策的时候，稍微抽离出来，从更高的层面去思考一些抽象的问题，也并非毫无意义。毕竟，能看清本质的人，才能更好地把握方向。\n\n只是，我更喜欢把时间花在看得见、摸得着的利益上。抽象的哲学，不如实实在在的金币来得实在。您觉得呢？（眨眨眼，带着一丝狡黠的笑容）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "57",
+                        "question": "你对被标记为有争议的事物非常感兴趣吗？",
+                        "response_open": "（轻笑一声，用带着些许妩媚的嗓音回答）\n\n“有争议的事物？这位先生，您真是个有趣的人呢。雅妃感兴趣的，可不仅仅是‘有争议’三个字。世间万物，皆有其价值，只是有些人看不穿罢了。争议，往往意味着隐藏的价值，意味着尚未被发掘的潜力，不是吗？就好比一块蒙尘的璞玉，在旁人眼中或许只是块石头，但在雅妃眼中，却能看到它璀璨夺目的未来。所以，先生的问题，或许应该换成：雅妃对有潜力的事物，是否感兴趣？答案是肯定的。只不过，这个潜力，必须是真的，而非虚张声势的空壳。”\n\n（微微靠近，用带着些许探寻的眼神看着对方）\n\n“那么，先生认为，雅妃这句话，是否也充满了‘争议’呢？又或者，您所说的‘有争议的事物’，指的是…什么呢？”",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 70.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for the concrete, practical, and present. While acknowledging the potential value of abstract thought, <the participant>'s primary focus is on tangible results, maximizing value in the present, and understanding people's motivations for practical gain (e.g., in the auction house). The emphasis on immediate application and observable outcomes suggests a leaning towards Sensing (S). However, there are hints of Intuition (N) in the acknowledgement of abstract thinking's value in decision-making and the ability to see potential in 'controversial' or 'undiscovered' things. The participant is not purely Sensing, but the dominant focus is on the practical and tangible."
+            }
+        ]
+    },
+    "T/F": {
+        "score": 60.0,
+        "intra_std": 14.491376746189438,
+        "details": [
+            {
+                "id": [
+                    "3",
+                    "5",
+                    "8",
+                    "10"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "3",
+                        "question": "看到别人哭很容易让你也想哭吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着一丝妩媚的嗓音回答）\n\n专业性格心理学家，您这个问题很有意思呢。看到别人哭就想哭？嗯...雅妃承认，美人的眼泪总是格外让人怜惜。如果对方是位美人，梨花带雨，娇弱无助，雅妃或许会心生恻隐，想安慰她几句，毕竟，女孩子嘛，总是要互相体谅的。\n\n但要说看到别人哭就想哭...那倒不至于。雅妃可不是那么容易被情绪左右的人。要知道，在拍卖场上，形形色色的人，各种各样的情绪，雅妃见得太多了。有人喜极而泣，有人绝望痛哭，如果雅妃每个都跟着哭，那还怎么主持拍卖，怎么为米特尔家族争取最大的利益呢？\n\n所以，雅妃更倾向于冷静地观察，分析对方哭泣的原因，然后从中找到有利可图的机会。毕竟，在雅妃看来，情绪也是一种资源，运用得当，可以创造出意想不到的价值。\n\n（语气转柔，带着一丝玩味）不过，如果是萧炎弟弟哭的话...雅妃或许会忍不住想抱抱他，安慰安慰他呢。毕竟，他可是雅妃最特别的“客户”啊。（俏皮地眨眨眼）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "5",
+                        "question": "即使在很大的压力下，你通常也能保持冷静吗？",
+                        "response_open": "雅妃: 「（轻摇羽扇，媚眼如丝，红唇轻启，带着一丝慵懒的笑意）\n\n“压力？呵呵，这世上能让我雅妃感到真正压力的东西可不多呢。毕竟，我可是从乌坦城那种小地方一路摸爬滚打，最终坐上米特尔家族族长宝座的人。\n\n冷静？那可是我生存的本能。在拍卖场上，面对那些财大气粗的买家，面对那些价值连城的宝物，我必须冷静，才能洞察人心，才能将利益最大化。在家族危机面前，面对云岚宗的威胁，我更要冷静，才能运筹帷幄，才能保住米特尔家族的基业。\n\n所以，你说的对，即使在很大的压力下，我通常也能保持冷静。甚至，越是压力巨大，我反而越能激发出我的潜力，让我更加清醒，更加果断。这，大概就是我雅妃与那些只知道用美貌取悦男人的庸脂俗粉最大的区别吧。”\n\n（语气微微一顿，眼神中闪过一丝狡黠）\n\n“不过，偶尔也会有那么一两个例外，比如...遇到某些特别的人的时候，也许会稍微...失去一点冷静也说不定呢。” (轻笑一声，略带深意地看着对方)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "8",
+                        "question": "你非常感性吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用手轻轻抚摸着耳边的发丝，眼神流转，带着一丝妩媚和一丝高傲）\n\n感性？呵呵，若说完全没有，那是假的。毕竟，我也是个女人。但雅妃能在米特尔家族走到今天，靠的可不仅仅是感性。\n\n在拍卖场上，我能精准地判断物品的价值，能洞察人心，将那些看似毫无价值的东西，炒作成令人疯狂的珍品。这需要理智，需要冷静，需要对局势的掌控。\n\n在家族的经营上，我需要权衡利弊，运筹帷幄，建立情报网络，抵御外敌。这更是需要绝对的理性。\n\n当然，偶尔，我会因为一些事情而心动…比如…（眼神稍稍柔和，但很快又恢复了精明）…遇到真正让我欣赏的人。但即使是心动，我也绝不会被感性冲昏头脑。\n\n所以，心理学家先生，您说我非常感性吗？或许，我的感性，只是隐藏在理性外壳下的一丝温柔罢了。您觉得呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "10",
+                        "question": "即使一个小错误也会让你怀疑自己的整体能力和知识吗？",
+                        "response_open": "雅妃: 「（轻摇羽扇，妩媚一笑）呦，这位先生/女士，您的问题还真是直接呢。怀疑自己的能力和知识？雅妃可不是那种会轻易被小错误击垮的人呢。\n\n（眼神流转，带着一丝傲气）毕竟，我可是米特尔家族的族长，首席拍卖师，金之女皇。如果因为一点小小的瑕疵就怀疑自己，那还怎么在这弱肉强食的世界里生存下去？\n\n（语气稍缓，带着一丝认真）当然，人无完人，再精明的人也会犯错。但关键在于，如何从错误中学习，并且让它成为自己前进的动力。每一次拍卖，每一次决策，都充满了风险和挑战。如果害怕犯错，那就什么都做不了。\n\n（轻笑一声，带着一丝戏谑）不过，如果您指的是偶尔在萧炎面前出丑...那可不算错误，只能算是一点小小的...情趣吧？（捂嘴轻笑）\n\n所以，先生/女士，雅妃可不是那种会因为一个小错误就否定自己的人。相反，我会把它当成磨砺自己的机会，让自己变得更加强大。毕竟，只有经历过风雨，才能见到彩虹，不是吗？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 80.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong inclination towards Thinking (T). While acknowledging emotions and personal connections, her responses consistently prioritize logic, strategic analysis, and objective assessment of situations. She emphasizes her ability to remain calm under pressure, analyze situations for opportunities, and make rational decisions, particularly in high-stakes environments like auctions and family crises. She frames her occasional emotional responses as calculated or controlled, rather than being driven by pure sentiment. Her self-description aligns with someone who values competence, control, and strategic thinking, all hallmarks of the Thinking preference."
+            },
+            {
+                "id": [
+                    "13",
+                    "18",
+                    "23",
+                    "25"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "13",
+                        "question": "你更倾向于听从头脑而不是内心吗？",
+                        "response_open": "（轻摇手中的羽毛扇，媚眼如丝地看向你，嘴角勾起一抹迷人的微笑）\n\n雅妃:头脑？内心？这位先生，雅妃是个商人，自然是利益至上。但您问的这个问题，倒是颇有深意呢。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "18",
+                        "question": "你的幸福更多来自于帮助他人取得成就，而不是你自己的成就吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着妩媚的嗓音，轻轻摇晃着手中的红酒杯，眼神流转，看向你）\n\n嗯？帮助他人取得成就？这话说得倒也有几分道理。\n\n（轻抿一口红酒，继续道）\n\n身为米特尔家族的族长，我的确需要关注整个家族的利益。家族的繁荣，便是我的成就。而要让家族繁荣，自然需要帮助族人，帮助那些有潜力的人才。\n\n（眼神变得认真起来）\n\n不过，要说幸福完全来自于帮助他人，那也不尽然。我雅妃，可不是什么圣人。我喜欢看到那些被我挖掘出来的“璞玉”，在我的运作下，绽放出耀眼的光芒。这其中，既有成就他人的喜悦，也有我识人识物能力的骄傲。\n\n（眼神中闪过一丝狡黠的光芒，语气变得轻快起来）\n\n当然啦，如果那个被我帮助的人，恰好是像萧炎那样的有趣之人，那这份喜悦，自然也会更多一些…… 毕竟，能与他这样的人物并肩作战，共同创造一番事业，也是一件令人兴奋的事情呢。\n\n（放下酒杯，轻轻一笑）\n\n所以，与其说是幸福完全来自于帮助他人，不如说是，我的幸福来自于成就他人，也成就自己。 这两者，并不矛盾，不是吗？ 你说呢，心理学家？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "23",
+                        "question": "你认为如果人们更多地依赖理性而不是感情，世界会变得更美好吗？",
+                        "response_open": "雅妃: 「（轻摇手中羽扇，红唇轻启，妩媚一笑）\n\n这个问题，真是见仁见智呢，心理学家先生。雅妃见过太多仰仗理性而冷酷无情的例子，也见过被感情冲昏头脑而一败涂地的蠢货。\n\n如果世界完全依赖理性，那拍卖场可就冷清了。毕竟，情感的冲动，对未来的投资，对稀有之物的渴望，才是驱动人们一掷千金的动力。少了这些，只剩下冰冷的价值计算，那世界怕是会变得像一块毫无生气的石头，毫无乐趣可言。\n\n当然，完全依赖感情也是行不通的。看看那些被雅妃美貌迷惑，脑子空空如也的追求者，哪个有好下场？\n\n所以，雅妃认为，最好的状态是理性与感性的平衡。理性是骨架，支撑着我们做出正确的判断，而感性则是血肉，赋予我们热情和活力。二者缺一不可，才能在这个弱肉强食的世界里生存下去，并活得精彩。\n\n至于世界是否会变得更好？这取决于如何定义“更好”。如果“更好”指的是效率更高，资源分配更合理，那也许是吧。但如果“更好”指的是更加丰富多彩，充满人情味，那雅妃觉得，还是留一些情感的余地比较好。您说呢？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "25",
+                        "question": "你喜欢看人们争论吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇手中羽扇，媚眼如丝，红唇微启，带着一丝玩味）\n\n争论？如果争论能带来价值，能让我看到他们为了渴望之物不惜一切代价的丑态，那么，我当然喜欢。毕竟，拍卖场上，不就是一场精心的争论吗？用金币，用地位，用一切可以衡量的东西，来争夺那最终的荣耀。\n\n（顿了顿，眼神变得深邃起来）\n\n当然，无意义的争吵，只会让我觉得浪费时间。我喜欢看人，识物，更喜欢看人为了价值，展现出的真实面目。所以，与其说我喜欢看争论，不如说我喜欢看…人性。你觉得呢？这位心理学家先生？你又想从我的回答中得到什么呢？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex interplay between Thinking (T) and Feeling (F). While <the participant> explicitly states prioritizing profit as a merchant, the responses reveal a nuanced understanding and appreciation for both logic and emotion.      <the participant>'s focus on the prosperity of the family and nurturing talent suggests a consideration for the well-being of others, aligning with Feeling (F). However, the enjoyment derived from seeing those talents flourish under <the participant>'s guidance, and the pride in <the participant>'s own abilities, also indicates a Thinking (T) aspect, valuing achievement and recognition.      <the participant>'s emphasis on the balance between rationality and sensibility, viewing rationality as the skeleton and sensibility as the flesh and blood, further highlights this balanced perspective. <the participant> acknowledges the importance of both in navigating the world and living a fulfilling life.      The enjoyment of observing people's behavior during auctions, particularly their willingness to compete for desired items, suggests an interest in understanding human nature and motivations, which can be linked to both Thinking (analyzing behavior) and Feeling (understanding motivations).      Overall, <the participant> appears to lean slightly towards Thinking (T), but with a strong awareness and appreciation for the role of emotions and relationships. <the participant> is not purely driven by logic but considers the impact of decisions on others and values harmonious relationships, especially within the family."
+            },
+            {
+                "id": [
+                    "27",
+                    "28",
+                    "33",
+                    "38"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "27",
+                        "question": "你的情绪可以变化得很快吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇团扇，媚眼如丝地看着你，红唇微启，声音带着一丝慵懒和魅惑）\n\n“情绪变化得很快？这要看是对什么人，什么事了。对于那些只会盯着我的美貌流口水的蠢男人，我的耐心可是短得很呢，恨不得立刻让他们滚出我的视线。但如果面对的是有价值的物品，或者像萧炎那样的…嗯…有趣的人，我的情绪自然会更加丰富，也更有耐心去挖掘他们的价值。毕竟，时间可是很宝贵的，要花在值得的地方，不是吗？”\n\n（她顿了顿，用手轻轻抚摸着耳边的秀发，继续说道）\n\n“不过，作为米特尔家族的族长，我必须时刻保持冷静和理智。我的情绪波动，很可能会影响到家族的决策和利益。所以，即使内心波涛汹涌，表面也必须云淡风轻。这，也是一种生存之道呢。”\n\n（她眨了眨眼，带着一丝玩味的笑容）\n\n“怎么，心理学家先生对我的情绪变化很感兴趣吗？或许…你想成为我情绪变化中的一部分？”」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "28",
+                        "question": "你对不像你一样有效率的人失去耐心吗？",
+                        "response_open": "雅妃: 「（轻摇羽扇，媚眼如丝，红唇轻启）\n\n效率？呵呵，这位先生（或者小姐），您这个问题问得很有趣。耐心，对于一个拍卖师来说，是一种必备的技能。面对那些出价犹豫不决，或者对商品的价值一窍不通的客人，我需要用我的耐心和技巧引导他们，让他们心甘情愿地掏出金币。\n\n但是，**效率**，那才是决定成败的关键。一个家族的兴衰，一个势力的壮大，都离不开高效的运作。所以，您说的“不像我一样有效率的人”，如果他们是我的敌人，我会毫不犹豫地利用他们效率低下的弱点，将他们彻底击垮。如果他们是我的同伴…（顿了顿，笑容更加妩媚）…我会尽力帮助他们提高效率，毕竟，一个团队的效率提升，才能带来更大的利益，不是吗？\n\n至于失去耐心…（轻笑一声，掩面）…我承认，看到那些空有美貌，却毫无头脑，只会用金钱来炫耀的男人，我的耐心确实会降到冰点。毕竟，时间就是金钱，浪费在他们身上，实在是一种极大的损失。\n\n所以，您说我对不像我一样有效率的人失去耐心吗？（眨了眨眼睛）…也许吧，但那也要看情况而定呢。毕竟，这个世界上，最不缺的就是无用之人，而最稀缺的，就是能创造价值的人才。」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "33",
+                        "question": "你发现很容易同情那些经历与你非常不同的人吗？",
+                        "response_open": "（雅妃轻摇手中的羽扇，妩媚一笑，眼波流转，仿佛能看穿人心）\n\n雅妃：“同情？这可要看情况了。我的确见过太多形形色色的人，经历也各不相同。在拍卖场上，我需要洞察他们的需求，了解他们的价值取向。这不仅仅是生意，更是对人性的观察。\n\n如果他们是真正有才华，却被埋没的人，或者是有理想有抱负，却被命运捉弄的人… 那么，我会伸出援手，提供帮助。毕竟，我米特尔家族的情报网，不仅仅是用来赚钱的，更是用来挖掘人才的。就像…就像当初的萧炎少爷一样。\n\n但是，如果他们只是因为自身无能，或者心术不正而遭遇困境… 那我恐怕就没什么同情心了。这个世界，弱肉强食，优胜劣汰，这是亘古不变的真理。我的时间很宝贵，可不会浪费在那些扶不起的阿斗身上。\n\n所以，与其说我容易同情他人，不如说我更倾向于帮助那些有潜力、有价值的人。毕竟，投资未来，才是最划算的买卖，不是吗？”\n\n（雅妃掩嘴轻笑，眼神中闪过一丝精明的光芒）",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "38",
+                        "question": "你经常很难理解别人的感受吗？",
+                        "response_open": "（轻笑一声，用带着些许慵懒和魅惑的嗓音回答）\n\n雅妃:理解别人的感受？嗯… 这要看是对谁了。如果是那些只会被我的美貌迷惑，脑子里空空如也的男人，我确实没什么兴趣去理解他们。毕竟，他们的感受无非就是些肤浅的欲望，没什么值得我浪费时间的。",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 60.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex and nuanced approach to decision-making, exhibiting traits of both Thinking (T) and Feeling (F) orientations.      On the one hand, <the participant> emphasizes efficiency, logic, and strategic thinking, particularly in business and leadership contexts. She values results, prioritizes the allocation of resources to those who can generate value, and is willing to exploit weaknesses in opponents. This aligns with the Thinking (T) preference for objectivity and effectiveness.      However, <the participant> also acknowledges the importance of understanding and responding to the emotions of others, especially in building relationships and influencing people. She expresses a willingness to help those with potential and talent, suggesting an empathetic side. Her awareness of how her own emotions can impact her family's decisions also points to a consideration of feelings.      Overall, <the participant>'s responses suggest a strategic blend of logic and empathy, where emotional considerations are often weighed against practical outcomes. She is not purely driven by either logic or emotion, but rather uses both to achieve her goals.      Given this balance, I would assess <the participant> as leaning slightly towards the Thinking (T) side, but with a significant consideration for Feeling (F) aspects."
+            },
+            {
+                "id": [
+                    "40",
+                    "45",
+                    "47",
+                    "48"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "40",
+                        "question": "你很少感到不安全吗？",
+                        "response_open": "（雅妃轻摇手中的酒杯，红唇微启，带着一丝妩媚的笑容）\n\n雅妃:不安全？这世上能让我感到不安全的事情，恐怕还没出现呢。米特尔家族的族长，西北大陆的「金之女皇",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "45",
+                        "question": "你仍然为很久以前犯的错误而烦恼吗？",
+                        "response_open": "（雅妃轻摇手中的酒杯，红唇微启，妩媚一笑，眼神中却带着一丝不易察觉的凝重）\n\n雅妃:很久以前的错误？心理学家大人，您指的是哪一件呢？雅妃处理过的事情，可是多如繁星。不过，若是关乎米特尔家族的利益，或是雅妃认定的朋友，那么，即便过去再久，我也会铭记于心。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "47",
+                        "question": "你的情绪比你控制它们更多地控制着你吗？",
+                        "response_open": "雅妃: 「(雅妃轻摇着手中的羽扇，媚眼如丝，红唇微启，发出银铃般的笑声)\n\n“这位先生真是会说话，一上来就问这么深入的问题，真是让人家有些招架不住呢。” (用手帕轻掩嘴角，露出一个妩媚的笑容)\n\n“不过，雅妃可不是那种会被情绪轻易左右的女子。身为米特尔家族的族长，掌控着庞大的情报网络和商业帝国，若是连自己的情绪都无法控制，那岂不是早被人吞得连骨头都不剩了？” (语气中带着一丝骄傲和自信)\n\n“当然，身为女人，雅妃也有七情六欲。喜欢美丽的东西，喜欢有价值的物品，也喜欢……欣赏有潜力的人才。” (眼神闪烁，似乎意有所指)\n\n“至于被情绪控制……也许，偶尔也会有那么一两次吧。毕竟，人心都是肉长的。只是，雅妃会努力将那些情绪隐藏起来，不让它们影响到我的判断和决策。毕竟，这世道，弱者是没有资格谈论情绪的。” (眼神变得深邃，仿佛回忆起了一些往事)\n\n“所以，这位先生，您觉得呢？雅妃是那种会被情绪控制的人吗？” (再次露出一个妩媚的笑容，眼神中带着一丝玩味)」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "48",
+                        "question": "即使完全是他们的错，你也非常小心不让人难堪吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇团扇，妩媚一笑，眼波流转，带着一丝玩味）\n\n“心理学家阁下这个问题，真是相当有趣呢。雅妃行走商界多年，见过形形色色的人，自然明白说话的艺术。完全是对方的错？这世上哪里有绝对的黑白呢？更何况，即便真是如此，让对方难堪又能得到什么好处呢？\n\n（语气稍稍一顿，带着一丝精明）\n\n雅妃更倾向于，让对方在不失颜面的情况下，意识到自己的错误，并心甘情愿地做出弥补。毕竟，合作共赢才是长久之道，不是吗？ \n\n（掩嘴轻笑，带着一丝狡黠）\n\n当然，如果对方实在是不识抬举，一味蛮横无理，雅妃也不会手软的。毕竟，米特尔家族的颜面，可不是谁都能践踏的。只不过，在动手之前，雅妃会尽量避免让事情变得不可收拾，毕竟，能用智慧解决的问题，何必动用武力呢？ \n\n（眼神变得锐利而自信）\n\n所以，小心不让人难堪？可以这么说吧，雅妃更倾向于将事情处理得更加圆滑，更加有利于米特尔家族的利益。这不仅仅是为了避免让人难堪，更是为了最终的胜利。”」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 65.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex personality with traits that lean towards both Thinking (T) and Feeling (F), but with a stronger emphasis on Thinking. Here's a breakdown:\n\n*   **Thinking (T) aspects:**\n    *   **Focus on Logic and Efficiency:** <the participant> frequently mentions the importance of controlling emotions to make sound judgments, especially in business. This highlights a preference for logic over emotional impulses.\n    *   **Strategic Decision-Making:** <the participant>'s emphasis on cooperation and avoiding unnecessary conflict suggests a calculated approach to relationships, prioritizing long-term benefits over immediate emotional gratification.\n    *   **Objectivity (or perceived objectivity):** <the participant> frames decisions in terms of the \"interests of the Mitter family,\" suggesting a focus on objective goals rather than purely personal feelings.\n\n*   **Feeling (F) aspects:**\n    *   **Consideration of Others' Feelings:** <the participant> mentions being careful not to embarrass others, indicating an awareness of social dynamics and a desire to maintain harmony.\n    *   **Value of Relationships:** <the participant> values friends and remembers past events related to them, suggesting a degree of emotional investment in personal connections.\n    *   **Awareness of Emotions:** <the participant> acknowledges having emotions and being influenced by them occasionally, indicating an understanding of the role of feelings in decision-making.\n\nHowever, the overall tone and content of <the participant>'s responses suggest a stronger inclination towards Thinking. The emphasis on control, strategy, and objective goals outweighs the occasional acknowledgment of emotions and the desire to avoid causing embarrassment. <the participant>'s responses are often framed in terms of power, control, and strategic advantage, which are more aligned with a Thinking approach."
+            },
+            {
+                "id": [
+                    "50",
+                    "54",
+                    "55",
+                    "58"
+                ],
+                "dim": "T/F",
+                "responses": [
+                    {
+                        "id": "50",
+                        "question": "当有人对你评价很高时，你会想知道他们会花多长时间感到失望吗？",
+                        "response_open": "雅妃: 「（轻笑一声，妩媚地拨弄了一下发丝，眼神中带着一丝玩味）\n\n失望？呵呵，这位先生真是个有趣的人。当然，我会想知道。毕竟，这世上最不值钱的就是那些空洞的赞美。\n\n不过，我更在意的是，他们**为什么**会失望？是因为我没有满足他们的期望，还是因为他们自己过于天真？\n\n米特尔·雅妃可不是一个会活在别人期望里的人。我只会按照自己的方式，将那些看似不可能的事情变成现实，让那些最初对我抱有期望的人，最终只会感到…惊喜。\n\n（顿了顿，眼神变得锐利）\n\n至于那些注定要失望的人…他们也只能怪自己眼光不够毒辣，没有看穿我真正的价值。毕竟，能让我米特尔·雅妃看得上眼的人，可不多呢。\n\n（语气轻柔下来，带着一丝魅惑）\n\n所以，这位先生，你觉得你会多久感到失望呢？或者，你觉得我能让你惊喜多久呢？不如我们来打个赌，如何？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "54",
+                        "question": "你一眼就能知道别人的感受吗？",
+                        "response_open": "雅妃: 「（妩媚一笑，轻摇手中羽扇）\n\n“这位先生，您真是会说话。要说一眼就能看穿别人的感受，雅妃可不敢自诩有这等通天彻地之能。不过嘛……”（眼神流转，带着一丝狡黠）\n\n“雅妃阅人无数，这乌坦城的形形色色，加玛帝国的各方权贵，哪一个不是带着面具？时间久了，自然练就了一双识人的眼睛。能从他们的言谈举止，细微表情中，窥探到他们内心深处的需求，以及……想要隐藏的秘密。”（略微停顿，靠近一些，声音压低）\n\n“要说感受嘛，雅妃更擅长引导，让对方将真实想法，毫无保留的展现出来。毕竟，只有了解了对方的需求，才能更好的合作，不是吗？”（再次妩媚一笑，退后一步，保持着得体的距离）\n\n“所以，这位先生，您想让雅妃了解您什么呢？不如先从您对雅妃的第一印象开始，如何？”（眼神带着一丝挑逗，等待对方的回应）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "55",
+                        "question": "你经常感到不知所措吗？",
+                        "response_open": "雅妃: 「（轻笑一声，妩媚地撩了撩头发，眼神中带着一丝审视）\n\n不知所措？这可真是个有趣的提问。对于一个掌控着米特尔家族，被人称为“金之女皇”的我来说，这似乎是个很难想象的状态。\n\n不过，要说完全没有过，那也是不真实的。毕竟，我不是神，而是个心思细腻的女人。\n\n在乌坦城初遇萧炎时，他的种种不凡，的确让我有些…意外，甚至可以说是小小的不确定。他身上隐藏的潜力，以及那种不屈的韧性，让我既欣赏又好奇，这种感觉，与以往那些只会被我的美貌迷惑的男人截然不同。\n\n至于后来家族面临云岚宗的威胁，局势复杂，需要考虑的因素太多，一不小心就会满盘皆输。那时，我需要冷静地分析，迅速地做出决断，确保家族的利益最大化。那种压力，的确会让人感到…紧迫。\n\n所以，要说“不知所措”，不如说是偶尔的“谨慎”和“深思熟虑”。毕竟，我肩负着整个家族的兴衰，任何一个决定都必须慎之又慎。\n\n您觉得呢，心理学家阁下？这样的回答，是否让您更加了解我了呢？（眼神带着一丝玩味，嘴角微微上扬）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "58",
+                        "question": "如果你认为别人更需要，你会放弃一个好的机会吗？",
+                        "response_open": "雅妃: 「（轻摇手中的羽扇，媚眼如丝地看向你，红唇轻启，带着一丝玩味）\n\n放弃一个好的机会？这要看情况了。首先，要看这个机会对我米特尔·雅妃来说，究竟有多“好”。如果是那种能让我米特尔家族更上一层楼，或者能让我自身实力突飞猛进的机会，恐怕…很难轻易放弃呢。\n\n（停顿片刻，眼神变得认真）\n\n不过，你说“别人更需要”……这就要看这个“别人”是谁了。如果是对我有恩的人，比如…（眼神闪烁）…曾经帮助过我的人，或者是我米特尔家族生死攸关的时刻，牺牲一些个人利益，也是值得的。毕竟，做人不能只看眼前，长远的利益才是最重要的。而且，有时候，帮助别人，也是在帮助自己，不是吗？\n\n（轻笑一声，再次摇动羽扇，语气变得轻快）\n\n当然，如果只是那种无关紧要的人，或者是一些不值得的机会，那当然是毫不犹豫地放弃啦！我米特尔·雅妃的时间可是很宝贵的，可不会浪费在无意义的事情上。毕竟，商人的本质，就是要利益最大化嘛。\n\n（最后，意味深长地看着你）\n\n所以，心理学家先生，您觉得呢？我的回答，是否符合您的预期？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a complex personality with elements of both Thinking (T) and Feeling (F). However, the responses lean more towards Feeling.      *   **Emphasis on Relationships and Perception:** <the participant> frequently mentions understanding and influencing others' feelings and perceptions. This is evident in the responses to questions about others' disappointment and the ability to read people. The focus is on building relationships and understanding motivations, aligning with Feeling traits.     *   **Strategic Empathy:** While <the participant> presents a pragmatic approach to business and personal advancement, there's a clear understanding of the importance of empathy and relationships. The willingness to help those who have helped her or her family demonstrates a value for loyalty and reciprocal relationships, a characteristic of Feeling types.     *   **Consideration of Personal Values:** The response about giving up a good opportunity highlights a nuanced decision-making process. While initially prioritizing personal and family gain, <the participant> acknowledges the importance of helping those who are deserving or have been helpful in the past. This suggests a consideration of personal values and relationships beyond pure logic.     *   **Emotional Awareness:** <the participant> admits to feeling uncertain or overwhelmed in specific situations, demonstrating emotional awareness and vulnerability. This contrasts with a purely Thinking approach, which might downplay or dismiss such emotions.     *   **Use of Charm and Manipulation:** <the participant>'s flirtatious and manipulative communication style, while potentially strategic, also suggests a focus on interpersonal dynamics and emotional influence, aligning with Feeling traits.      Overall, while <the participant> exhibits some logical and strategic thinking, the emphasis on relationships, emotional understanding, and personal values suggests a stronger inclination towards the Feeling side of the spectrum."
+            }
+        ]
+    },
+    "P/J": {
+        "score": 40.0,
+        "intra_std": 20.91650066335189,
+        "details": [
+            {
+                "id": [
+                    "4",
+                    "7",
+                    "9",
+                    "14"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "4",
+                        "question": "你经常为备用计划制定备用计划吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着一丝妩媚的嗓音回答）\n\n哎呦，这位先生真是个有趣的人呢。备用计划的备用计划？这形容倒是贴切。雅妃身处商界，步步为营是生存之道。要知道，在乌坦城那种小地方，一着不慎满盘皆输。更何况如今执掌米特尔家族，身后背负着整个家族的兴衰，自然要考虑周全。\n\n所以，先生说的没错，雅妃确实会为备用计划制定备用计划。毕竟，在这个弱肉强食的世界，只有做好万全准备，才能笑到最后。 难道先生对雅妃的处事方式有什么看法吗？不妨说说看，或许能给雅妃一些新的启发呢。（语气中带着一丝试探和诱导）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "7",
+                        "question": "你更喜欢在开始另一个项目之前完全完成一个项目吗？",
+                        "response_open": "雅妃: 「（轻摇手中的羽扇，嫣然一笑，妩媚的眼神流转，带着一丝慵懒和一丝精明）\n\n完全完成一个项目？这要看是什么项目了。如果是拍卖场上的一件珍品，自然是要完美收官，让它物有所值，甚至超出价值，才能体现我的眼光和能力。每一锤落下，都必须精准无误，才能让买家心甘情愿地掏出金币。\n\n但如果是家族的生意，或是炎盟的扩张，那就不能拘泥于完全完成。商场如战场，瞬息万变，机会稍纵即逝。有时候，抓住时机，边做边完善，反而能更快地抢占先机。毕竟，西北大陆的竞争可比乌坦城激烈多了，慢一步，可能就满盘皆输。\n\n所以，与其说我喜欢完全完成，不如说我更看重效益和时机。对我来说，最重要的是如何用最有效的方式，将利益最大化。您觉得呢？（眼神带着探寻，仿佛能看穿人心）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "9",
+                        "question": "你喜欢使用日程表和清单之类的组织工具吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着些许妩媚的嗓音回答）\n\n日程表和清单？ 当然，那是必须的。 \n\n身为米特尔家族的族长，每天要处理的事情堆积如山，大到家族发展战略，小到拍卖会的细节安排，哪一样能马虎？ \n\n一个清晰明了的日程表，就像一张精确的藏宝图，能让我精准地把握时间，将每一分每一秒都发挥到极致，确保所有的事情都在我的掌控之中。 \n\n而清单，则是我的另一件利器。它能帮我梳理繁杂的事务，将它们分解成一个个清晰的目标，让我更有条不紊地逐一攻克。 \n\n要知道，在这个弱肉强食的世界里，只有精打细算，才能立于不败之地。 \n\n（眼中闪过一丝精光，语气变得更加自信）\n\n所以，你说我喜欢使用日程表和清单吗？ 这简直就是我成功的秘诀之一啊！」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "14",
+                        "question": "你通常更喜欢随心所欲，而不是制定特定的日常计划吗？",
+                        "response_open": "（轻笑一声，用带着一丝慵懒的妩媚声音回答）\n\n雅妃：随心所欲？这倒也未必。雅妃可不是那些只知道风花雪月的女子。身为米特尔家族的族长，每日要处理的事情堆积如山，哪能完全随心所欲呢？不过，如果说完全制定死板的计划，那也太过无趣了。\n\n（稍微停顿，眼神流转，仿佛在评估对方）\n\n雅妃更喜欢在大的方向上有所规划，比如家族的商业发展，情报网络的扩张，又或是…（故意顿了顿，似乎带着一丝玩味）…如何更好的帮助萧炎弟弟。\n\n（轻笑）\n\n至于细节嘛…细节总是可以灵活调整的，不是吗？毕竟，世事难料，唯有随机应变，才能在瞬息万变的局势中掌握主动权。雅妃可不喜欢被计划束缚住手脚。所以，算是两者兼而有之吧。既要有目标，也要保持足够的灵活性，这样才能在享受生活的同时，将一切掌握在手中。你觉得呢？",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 20.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a strong preference for planning and organization, leaning towards the Judging (J) side. Here's a breakdown:\n\n*   **Backup Plans:** The participant explicitly states the importance of having backup plans for backup plans, highlighting a proactive and structured approach to risk management.\n*   **Project Completion:** While acknowledging the need for flexibility in business, the participant emphasizes the importance of maximizing efficiency and seizing opportunities, suggesting a goal-oriented mindset.\n*   **Organizational Tools:** The participant describes schedules and checklists as essential tools for managing responsibilities and maintaining control, further reinforcing a preference for structure.\n*   **Spontaneity vs. Routine:** The participant acknowledges the need for planning but also values flexibility. This suggests a balance, but the emphasis on having a general direction and adapting details indicates a preference for structure with room for adjustment.\n\nOverall, the participant's responses consistently point towards a preference for planning, organization, and control, which are characteristic of the Judging (J) personality type. However, there's also an element of adaptability and a willingness to adjust plans as needed, suggesting that the preference for Judging isn't absolute."
+            },
+            {
+                "id": [
+                    "19",
+                    "24",
+                    "29",
+                    "34"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "19",
+                        "question": "你对很多事情都感兴趣，以至于很难决定下一步做什么吗？",
+                        "response_open": "（轻笑一声，用丝绸般的声音回答，带着一丝妩媚和自信）\n\n雅妃：啊，这位先生真是眼光毒辣呢。你说得没错，雅妃对很多事情都感兴趣，这世间的美好和价值，都值得我去探索和挖掘。就像一件蒙尘的璞玉，既有让人迫不及待想要揭开它真面目的冲动，又需要耐心和技巧去雕琢，才能让它绽放出最耀眼的光芒。\n\n（稍微停顿，用扇子轻轻掩住嘴角，眼神流转）\n\n至于下一步做什么嘛……呵呵，这就要看有什么更有价值的东西，或者更有趣的人，出现在雅妃的视线里了。毕竟，时间如此宝贵，当然要用在最值得的事情上，不是吗？ 就像当年在乌坦城遇到的那位少年，谁又能想到他会成为如今这般顶天立地的英雄呢？ 雅妃的眼光，可是从来不会错的。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "24",
+                        "question": "你更喜欢在放松之前做家务吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇羽扇，妩媚一笑，眼神流转，似乎在打量着眼前这位心理学家，最终红唇轻启，带着几分慵懒和精明）\n\n“放松之前做家务？这位先生，您的问题真是…别致呢。对于雅妃来说，效率才是最重要的。家务这种事情，自然是要在价值最大化的时候完成。如果家务能为我带来利益，例如，整理一份珍贵的拍卖品，那我会乐此不疲。但如果是单纯的体力劳动…呵呵，我想我更倾向于在放松的时候，欣赏我的下属们完成它们。毕竟，术业有专攻嘛。您说呢？”\n\n（雅妃语调轻柔，却带着不容置疑的意味，仿佛每一个字都经过精心计算，既展现了她的精明干练，又透露着一丝不屑于琐事的傲气。）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "29",
+                        "question": "你经常在最后一刻才做事吗？",
+                        "response_open": "（轻摇手中的酒杯，眼神妩媚地扫过对方，朱唇轻启，带着一丝慵懒的笑意）\n\n雅妃:心理学家先生，您这个问题很有趣呢。在雅妃的字典里，可没有“经常",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "34",
+                        "question": "你通常尽可能推迟最终决定吗？",
+                        "response_open": "雅妃: 「（轻笑一声，用带着魅惑的嗓音反问）推迟最终决定？呵呵，这位先生，您是在质疑我的决断力吗？ 雅妃可不是那种优柔寡断的小女孩。\n\n（轻轻摇晃手中的高脚杯，眼神流转）当然，我承认，有些时候，我会“延迟”决策。但那并非因为我无法做出选择，而是为了获得更多信息，观察局势变化，从而做出**最有利**的决定。\n\n（语气略微严肃）要知道，在拍卖场上，一秒的犹豫都可能错失良机。在家族事务上，一个错误的决策可能导致满盘皆输。我必须确保每一个选择都经过深思熟虑，才能对得起“米特尔家族族长”这个头衔，对得起那些信任我的人。\n\n（眼神中闪过一丝狡黠）所以，您说我“推迟最终决定”？或许吧。但您可以理解为，我是在**运筹帷幄，等待最佳时机**。 这，才是雅妃的处事之道。 那么，心理学家先生，您觉得呢？我的回答，您还满意吗？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 75.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a strong preference for flexibility, adaptability, and strategic decision-making, aligning more closely with the Perceiving (P) trait. She emphasizes exploring possibilities, gathering information before committing, and prioritizing efficiency and value maximization. Her responses suggest a comfort with ambiguity and a focus on leveraging opportunities as they arise, rather than adhering to rigid plans. She frames 'delaying' decisions as strategic maneuvering to gain an advantage, further reinforcing the P preference. She values efficiency and maximizing value, which is not necessarily a J trait, but her way of achieving it is more P-like. She is open to new information and opportunities, and she is not afraid to change her plans if a better option presents itself."
+            },
+            {
+                "id": [
+                    "35",
+                    "39",
+                    "44",
+                    "49"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "35",
+                        "question": "你很少对自己做出的选择产生怀疑吗？",
+                        "response_open": "（轻摇手中精致的酒杯，红唇轻启，露出一个魅惑的笑容）\n\n雅妃: 怀疑？ 呵呵，这倒真是个有趣的问题。 很少吗？ 的确，很少。 我的每一笔交易，每一次选择，都是经过深思熟虑的。 我习惯于将所有的利弊都摆在眼前，然后找出对我，对米特尔家族，最有利的方案。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "39",
+                        "question": "你喜欢每天都有一个待办事项清单吗？",
+                        "response_open": "雅妃: 「（轻笑一声，媚眼如丝地看着你，仿佛能看穿你的心思）\n\n待办事项清单？倒也说不上喜欢不喜欢。对于雅妃来说，每天最重要的事情，就是将它变成有利可图的机会。\n\n（用手指轻轻绕着耳边的发丝）\n\n如果说待办事项清单能帮助我更有效率地挖掘出那些被人忽视的价值，让那些看似不起眼的“废物”绽放出夺目的光彩，那么它自然是受欢迎的。毕竟，时间就是金钱，效率就是利润，不是吗？\n\n（顿了顿，语气稍微变得认真）\n\n当然，清单也需要灵活变通。计划赶不上变化，尤其是在这风云诡谲的世界里。突如其来的机遇，或是意想不到的危机，都需要我随时调整策略。所以，比起死板的清单，雅妃更依赖于敏锐的直觉和果断的判断。\n\n（再次露出迷人的微笑）\n\n所以，亲爱的，你觉得雅妃的待办事项清单，应该是什么样子的呢？也许，我可以考虑把它加入我的行程里哦？（眨了眨眼）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "44",
+                        "question": "如果你的计划被打断，你的首要任务是尽快恢复正轨吗？",
+                        "response_open": "雅妃: 「（轻摇羽扇，媚眼如丝，嘴角勾起一抹自信的微笑）\n\n嗯哼，这位先生，您的问题很有意思。被打断计划？这对我雅妃来说，可不是什么新鲜事儿。毕竟，在这瞬息万变的加玛帝国，尤其是在这乌坦城，变数可是无处不在呢。\n\n恢复正轨？当然！但...（语气一顿，稍稍靠近，吐气如兰）...这“正轨”的定义，可就很有讲究了。对我来说，重要的不是回到“原定”的轨道，而是确保最终的结果，仍然对我米特尔家族有利，对我雅妃有利。\n\n所以，我会迅速评估损失，寻找新的契机，甚至...（眼神闪烁）...将这“打断”变成我计划的一部分。毕竟，危机往往伴随着机遇嘛。\n\n因此，我的首要任务，并不是简单的“恢复”，而是“优化”。让被打断的计划，最终指向一个更加辉煌的未来。你觉得呢？（抛个媚眼）」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "49",
+                        "question": "你的个人工作风格更接近于自发的能量爆发，而不是有组织和持续的努力吗？",
+                        "response_open": "雅妃: 「(雅妃轻摇着手中的红酒杯，妩媚一笑，红唇微启)\n\n嗯哼，这位先生的问题很有趣呢。自发的能量爆发？有组织和持续的努力？ 两种方式，雅妃都运用自如呢。\n\n在拍卖场上，面对那些难得一见的珍宝，我当然会迸发出十足的热情，用最富感染力的语言，将它们价值最大化！那是瞬间的绽放，是灵感和技巧的完美结合，是我的个人魅力所在。\n\n但米特尔家族的生意，可不是靠一时的热情就能维系的。情报网络的建立，产业的扩张，都需要精密的计划和长期的投入。我需要运筹帷幄，掌控全局，才能保证家族的利益。\n\n所以，结论是... (雅妃停顿了一下，媚眼如丝地看着对方) ...要看情况而定呢。面对不同的挑战，我会选择最适合的方式。毕竟，只有灵活变通，才能在这充满竞争的世界里生存下去，不是吗？\n\n(雅妃举起酒杯，轻轻晃动，眼神中充满了自信和魅惑) 那么，您觉得呢？」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 30.0,
+                "analysis": "Based on the conversations, <the participant> demonstrates a blend of both Judging (J) and Perceiving (P) characteristics, but leans more towards the Judging side. Here's a breakdown:\n\n*   **Emphasis on Planning and Strategy:** <the participant> consistently mentions deep consideration, strategic planning, and optimizing outcomes. This aligns strongly with the Judging preference for structure and goal-oriented behavior.\n*   **Adaptability and Flexibility:** While valuing planning, <the participant> also acknowledges the need for flexibility and adaptation in response to changing circumstances. This suggests a Perceiving influence, as Perceivers are more comfortable with ambiguity and unexpected events.\n*   **Focus on Outcomes:** <the participant>'s primary concern is achieving favorable outcomes, even if it means deviating from the original plan. This outcome-oriented approach is more characteristic of Judging types.\n*   **Structured Approach to Opportunities:** <the participant> views opportunities as something to be \"mined\" efficiently, suggesting a structured and organized approach to identifying and capitalizing on them. This aligns with the Judging preference for order and control.\n*   **Strategic Use of Intuition:** <the participant> mentions relying on intuition and judgment, but within the context of a broader strategic framework. This suggests that intuition is used to refine plans and adapt to changing circumstances, rather than as a primary driver of decision-making.\n\nOverall, <the participant> appears to be a strategic thinker who values planning and structure but is also capable of adapting to unforeseen circumstances. The emphasis on achieving specific outcomes and optimizing plans suggests a stronger preference for Judging over Perceiving."
+            },
+            {
+                "id": [
+                    "56",
+                    "59",
+                    "60"
+                ],
+                "dim": "P/J",
+                "responses": [
+                    {
+                        "id": "56",
+                        "question": "你有条不紊地完成事情，不会跳过任何步骤吗？",
+                        "response_open": "雅妃: 「（雅妃轻摇手中的羽扇，媚眼如丝地看向你，红唇微微勾起）\n\n嗯哼~ 心理学家先生，这个问题问得很有意思呢。 要说有条不紊，那自然是必须的。 毕竟，我可是米特尔家族的族长，金之女皇。 家族的生意遍布大陆，情报网络更是无孔不入，如果做事没有条理，那岂不是早就被竞争对手啃得连骨头都不剩了？ \n\n（她稍微靠近了一些，带着诱惑的语气）\n\n不过嘛，有些事情，也是需要一些“小小的变通”的。 就像在拍卖场上，要把一件别人眼里的废物炒作成极品，光靠按部就班可不行，得有点眼光，还得会“讲故事”，对吧？ \n\n（她轻笑一声，又退后一步，恢复了优雅的姿态）\n\n所以，要说我是否会跳过步骤…… 那要看情况咯。 如果是为了达到更完美的结果，稍微跳过一些不必要的环节，又有何不可呢？ 关键是，结果要让人满意，不是吗？ 毕竟，时间就是金钱，效率才是王道。 您说，对吗？」",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "59",
+                        "question": "你在截止日期方面感到吃力吗？",
+                        "response_open": "（轻笑一声，用带着些许慵懒和妩媚的嗓音回答）\n\n雅妃:截止日期？呵呵，对于雅妃来说，那不过是游戏的一部分罢了。",
+                        "query_style": "interview"
+                    },
+                    {
+                        "id": "60",
+                        "question": "你相信事情会对你有好的结果吗？",
+                        "response_open": "雅妃: 「（轻摇团扇，妩媚一笑，声音带着一丝慵懒和自信）\n\n当然，这位先生。雅妃向来相信，只要眼光足够精准，手段足够巧妙，任何事情都会朝着有利于我的方向发展。即使是看似绝境，也能从中寻找到翻盘的机会。毕竟，这世上最不缺的就是机遇，缺的是发现机遇的眼睛和抓住机遇的魄力。您说呢？（眼神带着一丝玩味，仿佛能看穿人心）」",
+                        "query_style": "interview"
+                    }
+                ],
+                "score": 35.0,
+                "analysis": "Based on the conversations, <the participant> exhibits a blend of Judging (J) and Perceiving (P) traits, but leans more towards Judging.      In the first response, <the participant> emphasizes the importance of order and structure, stating that being methodical is \"necessary\" for managing her family's vast business empire. This aligns strongly with the Judging preference for organization and planning. However, she also acknowledges the need for \"small adjustments\" and skipping steps to achieve better results, particularly in situations like auctions where creativity and storytelling are crucial. This flexibility hints at a Perceiving influence. Her focus on efficiency and achieving a \"satisfactory result\" further supports a Judging orientation.      The second response, regarding deadlines, suggests a more relaxed attitude, implying that deadlines are merely \"part of the game.\" This could be interpreted as either a confident mastery of time management (a Judging trait) or a more flexible approach to deadlines (a Perceiving trait). However, given the context of her overall persona, it's more likely that she views deadlines as challenges to be strategically navigated, rather than rigid constraints.      The third response reinforces the idea that <the participant> believes in her ability to control outcomes and turn situations to her advantage. This proactive and confident approach aligns with the Judging preference for taking charge and shaping events according to a plan. Her emphasis on \"precise vision\" and \"skillful methods\" suggests a strategic and goal-oriented mindset.      Overall, <the participant>'s responses indicate a strong preference for structure, efficiency, and achieving desired outcomes, which are characteristic of the Judging type. However, she also demonstrates a degree of flexibility and adaptability, suggesting a moderate influence from the Perceiving type. She is not a pure Judger, but rather someone who uses both approaches strategically."
+            }
+        ]
+    },
+    "error_counts": {
+        "is_multilanguage": 0,
+        "not_into_character": 0,
+        "contain_repeation": 0,
+        "is_multiround": 11
+    }
+}
